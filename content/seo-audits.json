@@ -1,0 +1,100 @@
+{
+  "pg-66": {
+    "pageId": "pg-66",
+    "path": "/",
+    "score": 78,
+    "summary": "A strong, answer-first, nurse-led home page with a real decision table, 4 schema types and contextual links, held back by a title that carries the money-page term, an undersized title/meta, an unverified Perth presence and several claims that need client verification.",
+    "suggestedTitle": "Nurse-Led NDIS Provider Sydney & Perth | Abundance Healthcare",
+    "suggestedMeta": "Registered nurse-led NDIS provider for complex care in Sydney and Perth. High intensity supports, community nursing and daily care. We reply within 1 business day.",
+    "schemaRecommendation": "Keep Organization, WebSite, BreadcrumbList and FAQPage. Upgrade Organization to LocalBusiness/MedicalBusiness style with sameAs to real profiles, the Campbelltown base, areaServed for Sydney and Perth, and the NDIS registration ID. Confirm FAQPage mirrors the visible FAQs verbatim. A one-item BreadcrumbList on the home page adds little and can be dropped. No opening hours in schema unless confirmed by the client.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The home title 'NDIS Provider Sydney & Perth' targets the generic head term while sibling pages /nursing-agency/sydney, /nursing-agency/perth, /locations/wa and /locations carry the same Sydney/Perth NDIS provider pattern, and the H1 repeats it verbatim.",
+        "fix": "Make the home own the brand plus nurse-led positioning, and keep location head terms ('NDIS Provider Perth', 'Nursing Agency Sydney') for /locations/wa and /nursing-agency/*, checked against live rankings first.",
+        "rule": "M7/M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The current title is short (about 55 chars with brand) but spends its space on a generic head term and omits the strongest differentiator, 'nurse-led' or 'complex care'.",
+        "fix": "Use the suggested title, which pairs the nurse-led differentiator with both cities and the brand.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta is about 150 chars but reads as a feature list ending in a generic 'Enquire today' and does not carry the trust hook (within one business day response, registered).",
+        "fix": "Rewrite to lead with registration and nurse-led care and end with the one-business-day reply, within 160 chars.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page claims 'We reply to every enquiry within one business day' and that overnight and round-the-clock rosters are confirmed case by case, both capability and service-level claims.",
+        "fix": "Verify the one-business-day reply and the overnight/24-hour capability with the client and record both in the Fact Register before they stay in copy, meta or schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page says 'we are based in Campbelltown' and offers Perth delivery, yet a Campbelltown-based business serving Perth needs clear proof of a real WA presence, and the copy is the only evidence.",
+        "fix": "Verify the Perth service capability and base with the client, and do not publish a street address unless this is a real shopfront.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The registration ID 4-JCLD6XE, the specific NDIS registration group numbers (0104, 0114, 0107, 0108) and the claim that the Commission register lists 'high intensity personal activities and community nursing care' are stated as fact.",
+        "fix": "Confirm each against the NDIS Commission register and the client's registration certificate, and cite the register link.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "E-E-A-T is asserted in prose ('registered nurse behind every plan') but the excerpt shows no named clinical lead, nurse credentials, AHPRA registration or insurance on the home page.",
+        "fix": "Add a named clinical lead with a one-line credential byline and a link to the team page, only with details the client confirms and never invented.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Several service cards use 'Explore' as a separate button link next to the woven anchor, and the intro offers generic phrases like 'the team behind the care' and 'how the business is run' as anchors.",
+        "fix": "Use descriptive exact-match anchors from the KET ('about us', 'clinical capabilities', 'who we support') and avoid duplicating the same target with a bare 'Explore' link, without nesting anchors in cards.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Who we support' block spells out conditions as short card labels, while the 'Who we support' H2 sits directly under the 'Who we are' H2 in the excerpt with the same wording as the /who-we-support sibling.",
+        "fix": "Reword the home H2 to a distinct, question-style heading and lead with a 40-60 word answer so it does not mirror the /who-we-support page.",
+        "rule": "M15/M12"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "H2s such as 'Who we support' and 'For support coordinators and hospital discharge planners' echo the titles of /who-we-support and /for-referrers/hospital-discharge-planners.",
+        "fix": "Rephrase the home H2s so each is the home's own angle (overview and routing) and link to the owning pages with exact anchors.",
+        "rule": "M10/M12"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Schema types listed lack LocalBusiness/Service and an areaServed/sameAs signal, and it is unclear whether the FAQPage matches the visible FAQs and the Google reviews section.",
+        "fix": "Generate FAQPage from the visible Q&A text only, add sameAs and areaServed, and do not add Review/AggregateRating markup unless the reviews are real and sourced from the connected GBP.",
+        "rule": "M1/M2/M24"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Several sibling titles use a comma construction ('Disability Services Sydney, Complex Care | Abundance'), while the home title uses '&', showing inconsistent title patterns and brand suffixes across the site.",
+        "fix": "Standardise the brand suffix and separator pattern across titles while keeping each title unique, and confirm no em or en dashes appear anywhere on the page.",
+        "rule": "M26/M7"
+      }
+    ],
+    "auditedAt": "2026-12-01T22:27:44.113Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
