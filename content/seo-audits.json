@@ -95,7 +95,18 @@
     ],
     "auditedAt": "2026-12-01T22:38:00.211Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5",
+    "applied": [
+      {
+        "field": "seoTitle",
+        "label": "SEO title",
+        "from": "NDIS Provider Sydney & Perth | Abundance Healthcare Group",
+        "to": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
+        "at": "2026-12-02T01:12:47.675Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-02T01:12:47.675Z"
   },
   "pg-100": {
     "pageId": "pg-100",
