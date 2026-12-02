@@ -389,7 +389,18 @@
     ],
     "auditedAt": "2026-12-02T01:02:18.627Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5",
+    "applied": [
+      {
+        "field": "seoTitle",
+        "label": "SEO title",
+        "from": "NDIS Provider Inner West Sydney, Complex Care | Abundance",
+        "to": "NDIS Provider Inner West Sydney | Nurse-Led Care",
+        "at": "2026-12-02T01:05:51.468Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-02T01:05:51.468Z"
   },
   "pg-103": {
     "pageId": "pg-103",
