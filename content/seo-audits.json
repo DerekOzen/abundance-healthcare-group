@@ -553,8 +553,16 @@
         "to": "NDIS Provider Macarthur: Campbelltown, Camden Care | Abundance",
         "at": "2026-12-02T01:38:37.929Z",
         "by": "derek"
+      },
+      {
+        "field": "seoDescription",
+        "label": "Meta description",
+        "from": "NDIS provider in the Macarthur region for complex care at home: Campbelltown, Camden and Wollondilly, minutes from our Chamberlain Street office.",
+        "to": "Registered NDIS provider for complex care at home across Macarthur, from our Campbelltown office to Camden and Wollondilly. Nurse-led plans. Make an enquiry.",
+        "at": "2026-12-02T01:38:52.953Z",
+        "by": "derek"
       }
     ],
-    "lastAppliedAt": "2026-12-02T01:38:37.929Z"
+    "lastAppliedAt": "2026-12-02T01:38:52.953Z"
   }
 }
