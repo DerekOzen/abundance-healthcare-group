@@ -390,5 +390,103 @@
     "auditedAt": "2026-12-02T01:02:18.627Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-103": {
+    "pageId": "pg-103",
+    "path": "/locations/nsw/macarthur",
+    "score": 68,
+    "summary": "A substantive, fairly well-structured regional page with a table, multi-type schema and a single H1, but it risks cannibalising the Campbelltown sibling, its title is under-length, and it carries claims that need client verification.",
+    "suggestedTitle": "NDIS Provider Macarthur: Campbelltown, Camden Care | Abundance",
+    "suggestedMeta": "Registered NDIS provider for complex care at home across Macarthur, from our Campbelltown office to Camden and Wollondilly. Nurse-led plans. Make an enquiry.",
+    "schemaRecommendation": "LocalBusiness (or MedicalBusiness) with areaServed for Campbelltown, Camden and Wollondilly, a Service node for the NDIS complex care offered here, BreadcrumbList and FAQPage. Confirm the FAQPage mirrors the visible Macarthur FAQs verbatim, that the LocalBusiness address and opening hours match the confirmed client facts, and that the Service name and description are specific to this page rather than inherited from a sibling.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "This page and /locations/nsw/macarthur-campbelltown (title 'Disability Services Campbelltown, Complex Care') both target the Campbelltown and Macarthur area, and this page's H1 and copy name Campbelltown, Camden and Wollondilly.",
+        "fix": "Give this page the regional head term (Macarthur) and let the Campbelltown page own the Campbelltown suburb term, then differentiate H1s and keep the link between them as a clear parent-to-child anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title 'NDIS Provider Macarthur Region, Complex Care | Abundance' follows the same formula as sibling titles ('NDIS Provider Parramatta, Nurse-Led Care', 'NDIS Provider Liverpool, Clinical Care at Home', 'NDIS Provider Bankstown, High Intensity Care'), and the Campbelltown sibling title also carries 'Complex Care'.",
+        "fix": "Rewrite the title around Macarthur-specific terms such as Camden and Wollondilly and a distinct differentiator, so it is not a shared template across location pages.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states a street address (39 Chamberlain Street, Campbelltown), Monday to Friday 9 am to 5 pm office hours, a 'reply within one business day' promise, and 'visit or call us at the office by arrangement'.",
+        "fix": "Verify with the client that this is a real, public-facing office and that these hours and response times are approved; if it is a service-area business, remove the street address from copy and schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Claims such as 'screened workers, recorded incidents and scheduled plan reviews', 'Registration ID 4-JCLD6XE', 'Rosters are generally easiest for us to staff in Macarthur' and 'our nurses and many shifts already are' here are unsourced operational assertions.",
+        "fix": "Check each against the client fact register (registration number, staffing capacity, hospital-adjacent wording) and remove or soften anything not verified.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The 'Recent support in Macarthur' section claims photos taken with consent, and the hospital section implies discharge-planning capability with Campbelltown, Camden and Liverpool hospitals.",
+        "fix": "Confirm with the client that consent is actually on file for each image and that the discharge-planning wording is approved, since the page disclaims any formal arrangement.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The current title is roughly 56 characters but leads with generic 'NDIS Provider Macarthur Region' and omits the key towns that carry search demand (Camden, Wollondilly).",
+        "fix": "Use a tighter title with the primary term and one differentiator, such as the suggested title, keeping it within about 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is a single run-on sentence that reads as keyword-led, has no call to action, and also repeats 'minutes from our Chamberlain Street office', which may overlap the Campbelltown page.",
+        "fix": "Rewrite to about 150-160 characters with a clear benefit and a call to action, without leaning on the same address phrase as the sibling page.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sections open with scene-setting rather than a direct 40-60 word answer (e.g. 'Our home region: three councils...' and 'Macarthur is our home region...'), and the page does not define the core entity in a crisp opening sentence.",
+        "fix": "Open each H2 and FAQ with a self-contained answer, and add a one-sentence definition of what NDIS complex care at home in Macarthur is near the top.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The excerpt shows a bolted-on keyword sentence: 'We are an NDIS provider for Camden and Narellan as much as for Campbelltown, and disability services in Macarthur are the centre of what we do.'",
+        "fix": "Reword into natural prose that serves the reader, and avoid stringing supporting keywords together in a single sentence.",
+        "rule": "M22"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Several H2s are generic or labelled by function ('Costs and travel in Macarthur', 'Starting support in our home region', 'Macarthur questions') and follow the same pattern as sibling location pages; the page also lacks a signs, symptoms or 'which support do I need' section tied to a decision table.",
+        "fix": "Rephrase headings as researched, question-style titles specific to Macarthur, and add a decision table (e.g. which support for which need) beyond the council travel table.",
+        "rule": "M27"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows 'Make an Enquiry Home Locations Sydney Macarthur' breadcrumb text sitting in body content, and the body's contextual links (Campbelltown page, Sydney disability services, South West Sydney) are few, with no visible links to the four service pages mentioned in the prose.",
+        "fix": "Link each of the four service names in the 'Everything we deliver' prose to its service page with exact-match anchors, and link the Campbelltown page once with a descriptive anchor.",
+        "rule": "M9"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The page uses 'NDIS Provider Macarthur Region, Complex Care' style comma titles and the excerpt shows 'Sydney Macarthur' fragments; dashes cannot be confirmed from the excerpt, but the full body and FAQ text should be scanned.",
+        "fix": "Run a sitewide check to confirm no em or en dashes appear in copy, headings, meta, alt text or schema on this page.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T01:03:55.648Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
