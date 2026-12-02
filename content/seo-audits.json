@@ -544,6 +544,17 @@
     ],
     "auditedAt": "2026-12-02T01:03:55.648Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5",
+    "applied": [
+      {
+        "field": "seoTitle",
+        "label": "SEO title",
+        "from": "NDIS Provider Macarthur Region, Complex Care | Abundance",
+        "to": "NDIS Provider Macarthur: Campbelltown, Camden Care | Abundance",
+        "at": "2026-12-02T01:38:37.929Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-02T01:38:37.929Z"
   }
 }
