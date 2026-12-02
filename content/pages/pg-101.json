@@ -22,7 +22,6 @@
       "@id": "https://abundancehealthcaregroup.com.au/#organization",
       "name": "Abundance Healthcare Group",
       "url": "https://abundancehealthcaregroup.com.au",
-      "description": "Registered NDIS provider delivering nurse-led care at home for people with high physical support needs.",
       "identifier": {
         "@type": "PropertyValue",
         "name": "NDIS Registration ID",
@@ -34,17 +33,13 @@
       "@type": "Service",
       "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs#service",
       "name": "Disability Services in Sydney's Eastern Suburbs for High Support Needs",
-      "serviceType": "High support needs disability services",
+      "serviceType": "NDIS high support needs disability services",
       "url": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs",
-      "description": "Nurse-led care at home in the Eastern Suburbs of Sydney for people with high physical support needs, including bowel and bladder routines, skin care, transfers and repositioning, with every plan written by a registered nurse.",
+      "description": "Nurse-led care at home in Sydney's Eastern Suburbs for people with high physical support needs, including bowel and bladder routines, skin care, transfers and repositioning, with every plan written by a registered nurse. Supports include high intensity daily personal activities, community nursing, daily personal care, and community access and transport.",
       "provider": {
         "@id": "https://abundancehealthcaregroup.com.au/#organization"
       },
       "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "Eastern Suburbs, Sydney, NSW"
-        },
         {
           "@type": "Place",
           "name": "Randwick"
