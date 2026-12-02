@@ -316,9 +316,17 @@
         "to": "Organization, Service, BreadcrumbList, FAQPage",
         "at": "2026-12-02T01:09:28.262Z",
         "by": "derek"
+      },
+      {
+        "field": "schema",
+        "label": "Schema",
+        "from": "Organization, Service, BreadcrumbList, FAQPage",
+        "to": "Organization, Service, BreadcrumbList, FAQPage",
+        "at": "2026-12-02T01:11:18.624Z",
+        "by": "derek"
       }
     ],
-    "lastAppliedAt": "2026-12-02T01:09:28.262Z"
+    "lastAppliedAt": "2026-12-02T01:11:18.624Z"
   },
   "pg-102": {
     "pageId": "pg-102",
