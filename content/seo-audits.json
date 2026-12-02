@@ -292,5 +292,103 @@
     "auditedAt": "2026-12-02T00:58:51.954Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-102": {
+    "pageId": "pg-102",
+    "path": "/locations/nsw/inner-west",
+    "score": 72,
+    "summary": "A strong, locally specific Inner West page with a real comparison table, schema and answer-first openings, but weakened by a possible title/H1 near-twin pattern with sibling location pages, a few claims to verify, and a visible dash in the title and several unverified assertions.",
+    "suggestedTitle": "NDIS Provider Inner West Sydney | Nurse-Led Care",
+    "suggestedMeta": "Nurse-led complex NDIS care at home across Sydney's Inner West, from Marrickville to Burwood. Planned around terraces, stairs and narrow halls.",
+    "schemaRecommendation": "LocalBusiness/Service/BreadcrumbList/FAQPage is appropriate. Confirm the FAQPage mirrors the visible Inner West FAQs verbatim, that the Service areaServed lists only the Inner West suburbs, and that LocalBusiness carries no street address or hours that the client has not confirmed (Campbelltown office address should be verified before use in schema).",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The title follows the same 'NDIS Provider {Area}, {angle} | Abundance' formula as Parramatta, Blacktown, Liverpool, Bankstown, Hurstville and Macarthur, and also uses 'Disability Services {Area}' on other hubs, so the set reads as near-twin formula titles.",
+        "fix": "Rewrite the title around the Inner West's own angle (terraces, stairs, older homes) and run the site-wide 0.80 similarity check against all location titles.",
+        "rule": "M7"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title ('NDIS Provider Inner West Sydney, Complex Care | Abundance') uses a comma-appended angle shared with sibling pages, and 'Complex Care' appears in several other location titles (Macarthur, St George, Blacktown, Penrith), so it does not carry a unique keyword.",
+        "fix": "Swap the shared 'Complex Care' tail for a page-specific differentiator such as 'Nurse-Led Care' and keep the primary term 'NDIS provider Inner West'.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The body targets 'NDIS provider in Marrickville or Ashfield' and links the broader 'Sydney disability services' overview, while /locations-nsw and /nursing-agency/sydney also compete for Sydney-wide terms; the Inner West hub's supporting suburb terms may overlap other hubs.",
+        "fix": "Confirm in the KET that each suburb keyword has exactly one owning page and that the Sydney hub owns the 'disability services Sydney' term.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'We reply within one business day' and 'nursing visits can usually start sooner than a full roster', plus a registration ID, with no visible source.",
+        "fix": "Verify the response time, start-time claims and Registration ID 4-JCLD6XE with the client and record them in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page references a Campbelltown office and says travel is 'charged only where the NDIA's rules allow'; the office location and travel-charging practice may be unverified, and a street address must not appear for a service-area business.",
+        "fix": "Confirm with the client that the Campbelltown office is public, that travel charging is accurate, and that no street address is shown.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page names the NDIS registration and worker screening but shows no named clinical lead, nurse credential (e.g. AHPRA registration) or named reviewer for the supervision claims.",
+        "fix": "Add a verified named registered nurse or clinical lead with credential line, only if the client supplies it, and link the NDIS Commission registration.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The 'Recent support in the Inner West' section is a local-proof block, but the excerpt does not show whether it contains real jobs; empty or invented case examples would fail the proof requirement.",
+        "fix": "Populate only with real, consented, de-identified jobs, or hold the section back until real material exists.",
+        "rule": "M18"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "H2s 'Pricing' and 'When we can begin' are short and generic rather than question-style, answer-engine-friendly headings, and 'Pricing' does not include a local keyword or intent phrase.",
+        "fix": "Rephrase to researched question headings such as 'How much does NDIS complex care cost in the Inner West?' with a 40-60 word direct answer first.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to service pages (high intensity, community nursing, personal care, transport) appear as service mentions in H3 blocks, but the excerpt does not confirm exact-match anchors, visible link styling, or links to the hospital-discharge referrer page.",
+        "fix": "Verify each KET anchor appears verbatim in prose, is styled as a hyperlink, and add a contextual link to the hospital discharge planners page where discharge is discussed.",
+        "rule": "M9"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "FAQPage schema is present but the FAQ answers and schema parity cannot be confirmed, and LocalBusiness schema on a location page risks duplicating the sitewide business entity.",
+        "fix": "Generate FAQPage from the visible Q&A text only and reference the Organization by @id rather than redefining LocalBusiness.",
+        "rule": "M24"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 145 characters, lists suburbs, and ends without a call to action, so it is slightly under length and less compelling.",
+        "fix": "Extend to about 155 characters with a benefit and prompt, keeping Inner West and nurse-led in the first half.",
+        "rule": "M8"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Titles on sibling pages use commas as separators, and the page's H1 uses a colon structure; no em or en dashes are visible in the excerpt, but the full body should be scanned.",
+        "fix": "Run the dash scan across body, alt text, schema and meta before delivery.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T01:02:18.627Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
