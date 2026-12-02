@@ -194,5 +194,103 @@
     "auditedAt": "2026-12-02T00:45:01.229Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-101": {
+    "pageId": "pg-101",
+    "path": "/locations/nsw/eastern-suburbs",
+    "score": 72,
+    "summary": "A strong, locally specific Eastern Suburbs page with a real table, FAQ schema and clear headings, but the title is a near-twin of other location titles, the body links are not verifiably styled, and several claims need client verification.",
+    "suggestedTitle": "NDIS Provider Eastern Suburbs Sydney, High Support Care",
+    "suggestedMeta": "Nurse-led NDIS care at home in Randwick, Maroubra, Bondi and Coogee for people with high physical support needs, including after a spinal injury.",
+    "schemaRecommendation": "Keep LocalBusiness, Service, BreadcrumbList and FAQPage. Check that FAQPage mirrors the visible FAQs word for word. Confirm Service areaServed lists the Eastern Suburbs only and that LocalBusiness carries no street address or opening hours unless the client has confirmed them.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The title 'Disability Services Eastern Suburbs Sydney | Abundance' follows the same 'Disability Services {Area}' formula as /locations/nsw/western-sydney, /locations/nsw/south-west-sydney and /locations/nsw/sutherland-shire, and also competes with /locations-nsw ('Disability Services Sydney').",
+        "fix": "Move to an 'NDIS Provider Eastern Suburbs' or high-support angle that is not shared with the sibling titles, and check the head term against live rankings of /locations-nsw.",
+        "rule": "M7"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title carries no differentiator even though the H1 and body focus on high support needs and spinal injury, so it does not signal the page's actual angle.",
+        "fix": "Add the high-support or complex care angle and keep it to about 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 140 characters and reads as a restatement of the H1, with no call to action or clear proof point.",
+        "fix": "Rewrite to 150-160 characters with a nurse-led proof point and a soft call to action.",
+        "rule": "M8"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page makes claims that depend on client facts: 'We reply within one business day', 'a registered nurse writes every plan', Registration ID 4-JCLD6XE, 'trained workers who live within reach', and 'overnight repositioning, if needed' (after-hours capability).",
+        "fix": "Flag each for client verification against the Fact Register before publishing, and remove or soften any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The 'Recent support in the Eastern Suburbs' section may present job examples that are not real, and the page names Prince of Wales Hospital for geography.",
+        "fix": "Confirm with the client that each example is a real, consented job; if not, remove it. The disclaimer about no formal hospital arrangement is a good safeguard, so keep it.",
+        "rule": "M18"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Internal links to the spinal cord injury, hospital to home and Sydney overview pages are mentioned in prose, but the service pages (community nursing, high intensity personal activities, transport) that the H3s describe show no verifiable exact-match contextual anchors.",
+        "fix": "Link each H3 topic to its service page using the exact KET anchor inside the sentence, styled visibly, and keep every link inside the .wrap container.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sections open with context rather than a direct 40-60 word answer. 'Capacity in the east' and 'NDIS funding' lead with background before the answer.",
+        "fix": "Start each section with a self-contained 40-60 word answer, then elaborate.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Some H2s are short labels ('Capacity in the east', 'Clinical oversight') and omit the question searchers actually use, which weakens answer-first extraction.",
+        "fix": "Rephrase the headings as the searcher's question where it reads naturally, such as 'How quickly can care start in the Eastern Suburbs?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows NDIS registration and a clinical oversight section but no named clinical reviewer, author byline or visible last-updated date.",
+        "fix": "Add a named registered nurse reviewer with a credential line only if the client supplies one, plus a real last-updated date.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The location sections list Randwick, Maroubra, Bondi and Coogee but the page offers little beyond the spinal unit angle, such as other local services and travel and coverage detail from Campbelltown.",
+        "fix": "Add verified coverage specifics, such as how travel from Campbelltown affects rostering, and confirm them with the client.",
+        "rule": "M18"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "There are five images, but their width/height, lazy-loading, unique file names and alt text cannot be confirmed from the audit data.",
+        "fix": "Check explicit width and height, lazy-load below the fold, lowercase hyphenated /uploads/ names, and descriptive alt text.",
+        "rule": "M17"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The page title, headings and body use commas but a dash check is needed. The 'Randwick, Maroubra, Bondi and surrounds' section and the table need confirming that no em or en dashes appear in copy, alt text or schema.",
+        "fix": "Scan all copy, meta, alt text and JSON-LD for em and en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T00:58:51.954Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
