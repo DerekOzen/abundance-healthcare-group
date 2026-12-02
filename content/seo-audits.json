@@ -291,7 +291,18 @@
     ],
     "auditedAt": "2026-12-02T00:58:51.954Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5",
+    "applied": [
+      {
+        "field": "seoDescription",
+        "label": "Meta description",
+        "from": "Disability services in Sydney's Eastern Suburbs for high support needs: complex care at home across Randwick, Maroubra, Bondi and Coogee.",
+        "to": "Nurse-led NDIS care at home in Randwick, Maroubra, Bondi and Coogee for people with high physical support needs, including after a spinal injury.",
+        "at": "2026-12-02T01:08:36.794Z",
+        "by": "derek"
+      }
+    ],
+    "lastAppliedAt": "2026-12-02T01:08:36.794Z"
   },
   "pg-102": {
     "pageId": "pg-102",
