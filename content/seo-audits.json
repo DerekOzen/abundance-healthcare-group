@@ -96,5 +96,103 @@
     "auditedAt": "2026-12-01T22:38:00.211Z",
     "auditedBy": "derek",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-100": {
+    "pageId": "pg-100",
+    "path": "/locations",
+    "score": 78,
+    "summary": "A strong, honest, answer-first service-area hub with a real table, FAQ and layered schema, but the title is formula-like and near-twins sibling hub titles, internal links are card-style rather than woven, and several client claims need verifying.",
+    "suggestedTitle": "NDIS Service Areas: Sydney and Perth Coverage | Abundance",
+    "suggestedMeta": "See every Sydney region and Perth area where Abundance provides nurse-led NDIS complex care at home, plus places we do not yet cover. Check your suburb.",
+    "schemaRecommendation": "Keep CollectionPage, BreadcrumbList and FAQPage, and add ItemList for the region cards. Make sure FAQPage mirrors every visible FAQ verbatim, including the last one (the excerpt cuts off at 'Do you cover the C...'). Check the LocalBusiness address and openingHours match the confirmed Campbelltown office details. Do not list Perth as a physical location, since there is no Perth office.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "This hub's primary term (NDIS service areas, Sydney and Perth) overlaps with /locations-nsw ('Disability Services Sydney'), /locations/wa ('NDIS Provider Perth'), /nursing-agency/sydney and /nursing-agency/perth, and the page's body links out to Sydney and Perth pages without clear role separation.",
+        "fix": "Keep this page as the cross-city coverage hub and make sure the title and H1 avoid 'NDIS provider Sydney/Perth' phrasing owned by the city hubs and the home title.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Region links sit in a card grid with generic 'Explore' and 'See Western Sydney' style CTAs, so they do not carry descriptive exact-match anchors at the point the topic is discussed.",
+        "fix": "Weave each region link into the prose with descriptive anchors (for example 'NDIS provider in Western Sydney'), and make sure the card links are not nested inside other anchors.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no visible links from the body to the child suburb pages (Campbelltown, Bankstown, Fairfield, Liverpool, Hurstville, Blacktown, Penrith, Parramatta) from their parent regional cards.",
+        "fix": "Link each region card or its paragraph down to its child suburb page with a descriptive anchor, and make sure each child links back up to this hub.",
+        "rule": "M11/5.4"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page states a street address (39 Chamberlain Street, Campbelltown) with Monday to Friday 9 am to 5 pm hours, a one-business-day reply promise, and a Perth service with no Perth office.",
+        "fix": "Verify with the client that the address and hours are approved for public display, that the one-business-day reply is a real commitment, and that opening hours are only in schema if confirmed.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "Claims such as 'we confirm within one business day', 'nurse-led', 'registered nurse signs off every worker' and 'travel only where NDIA pricing rules allow' are specific commitments.",
+        "fix": "Confirm each one against the client fact register before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'NDIS Service Areas, Sydney and Perth | Abundance Healthcare' is about 62 characters, so it may be truncated, and it uses the shared 'Sydney and Perth' pairing that the home title ('NDIS Provider Sydney & Perth') also carries.",
+        "fix": "Shorten to about 55 characters with a distinct primary term ('NDIS service areas'), and keep 'provider' out of it.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is accurate but passive ('Where Abundance Healthcare provides...'), has no call to action, and runs roughly 150 characters with 'complex care' repeated from sibling metas.",
+        "fix": "Rewrite to lead with the coverage answer and add a prompt to check a suburb, within 160 characters.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Perth coverage' section is thin, with one paragraph and no named Perth regions or councils, while Sydney gets eight named regions.",
+        "fix": "Name the Perth areas actually served and link to the Perth page and the nursing agency Perth page in the prose, without inventing local facts.",
+        "rule": "M18/M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Several sections open with scene-setting rather than a 40-60 word direct answer, for example 'Two cities, one clinical standard'.",
+        "fix": "Open each H2 with a self-contained answer sentence set that states what is covered and how a suburb is confirmed.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "No visible accreditation (NDIS registration number, relevant NDIS Practice Standards or Quality and Safeguards registration) appears in the excerpt, and no named reviewer or clinical lead.",
+        "fix": "Add the verified NDIS registration details and a named clinical lead only if the client supplies them.",
+        "rule": "M16"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page has two images, but the excerpt does not show whether they carry width/height, lazy-loading or a location map.",
+        "fix": "Add explicit width/height, lazy-load below-the-fold images, and give the images descriptive alt text and unique /uploads/ filenames.",
+        "rule": "M17/M3"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The sibling titles use commas as dash substitutes consistently, but the body excerpt should be scanned for em or en dashes before delivery.",
+        "fix": "Run a site-wide check for em and en dashes in headings, tables, meta and schema and replace with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T00:45:01.229Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
   }
 }
