@@ -17,168 +17,178 @@
   "body": "",
   "_schemas": [
     {
-      "type": "LocalBusiness",
-      "data": {
-        "@type": "LocalBusiness",
-        "@id": "https://abundancehealthcaregroup.com.au/#organization",
-        "name": "Abundance Healthcare Group",
-        "url": "https://abundancehealthcaregroup.com.au/",
-        "logo": "https://abundancehealthcaregroup.com.au/uploads/logo-primary.png",
-        "image": "https://abundancehealthcaregroup.com.au/uploads/logo-primary.png",
-        "description": "Registered NDIS provider delivering nurse-led complex and clinical care at home in Sydney and Perth.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "39 Chamberlain St",
-          "addressLocality": "Campbelltown",
-          "addressRegion": "NSW",
-          "postalCode": "2560",
-          "addressCountry": "AU"
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": "https://abundancehealthcaregroup.com.au/#localbusiness",
+      "name": "Abundance Healthcare Group",
+      "url": "https://abundancehealthcaregroup.com.au",
+      "description": "Registered NDIS provider based in Campbelltown, delivering complex care, community nursing, daily personal care and community access across the Macarthur region.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "39 Chamberlain Street",
+        "addressLocality": "Campbelltown",
+        "addressRegion": "NSW",
+        "addressCountry": "AU"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "NDIS Registration ID",
+        "value": "4-JCLD6XE"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Campbelltown City"
         },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Sydney"
-          },
-          {
-            "@type": "City",
-            "name": "Perth"
-          }
-        ],
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
-            ],
-            "opens": "09:00",
-            "closes": "17:00"
-          }
-        ],
-        "identifier": {
-          "@type": "PropertyValue",
-          "name": "NDIS provider registration ID",
-          "value": "4-JCLD6XE"
+        {
+          "@type": "AdministrativeArea",
+          "name": "Camden"
         },
-        "sameAs": [
-          "https://www.facebook.com/abundancehealthcaregroup",
-          "https://www.instagram.com/abundancehealthcaregroup/",
-          "https://www.linkedin.com/company/abundance-health-care-group"
-        ]
-      }
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wollondilly"
+        }
+      ]
     },
     {
-      "type": "Service",
-      "data": {
-        "@type": "Service",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur/#service",
-        "name": "NDIS Provider in the Macarthur Region: Campbelltown, Camden and Wollondilly",
-        "serviceType": "NDIS disability support for complex and clinical needs",
-        "description": "NDIS provider in the Macarthur region for complex care at home: Campbelltown, Camden and Wollondilly, minutes from our Chamberlain Street office.",
-        "url": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur/",
-        "provider": {
-          "@id": "https://abundancehealthcaregroup.com.au/#organization"
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur#service",
+      "name": "NDIS Provider in the Macarthur Region",
+      "serviceType": "NDIS disability support services",
+      "url": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur",
+      "description": "NDIS support for participants in Campbelltown, Camden and Wollondilly, delivered from the Campbelltown office. Plans managed by the NDIA, by a plan manager or by the participant are all accepted.",
+      "provider": {
+        "@id": "https://abundancehealthcaregroup.com.au/#localbusiness"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Campbelltown City"
         },
-        "areaServed": [
-          {
-            "@type": "AdministrativeArea",
-            "name": "Macarthur"
-          }
-        ]
-      }
-    },
-    {
-      "type": "BreadcrumbList",
-      "data": {
-        "@type": "BreadcrumbList",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur/#breadcrumb",
+        {
+          "@type": "AdministrativeArea",
+          "name": "Camden"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wollondilly"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Supports available in Macarthur",
         "itemListElement": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://abundancehealthcaregroup.com.au/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "High intensity daily personal activities",
+              "description": "Workers trained in high intensity supports manage feeds, bowel routines and catheters at home."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Locations",
-            "item": "https://abundancehealthcaregroup.com.au/locations/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community nursing at home",
+              "description": "Community nursing care in Macarthur, with nurses beginning their day in the region."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Sydney",
-            "item": "https://abundancehealthcaregroup.com.au/locations/nsw/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Daily personal care",
+              "description": "Morning and evening routines, transfers and meals."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Macarthur",
-            "item": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community access and transport",
+              "description": "Support to reach Macarthur Square, Camden town centre, the Australian Botanic Garden at Mount Annan, appointments and family."
+            }
           }
         ]
       }
     },
     {
-      "type": "FAQPage",
-      "data": {
-        "@type": "FAQPage",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Do you cover Camden, Oran Park and Narellan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. All three are in the Camden council area, next to Campbelltown, and well inside our service area. In newer estates we confirm the street exists on our mapping before the first shift."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you go as far as Picton?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Picton and the other Wollondilly towns are confirmed case by case. They are rural and further from our office, so the answer depends on the hours needed and where trained workers live."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I visit the Campbelltown office?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We are at 39 Chamberlain Street, Campbelltown, open Monday to Friday from 9 am to 5 pm. Please arrange a time so the right person is there to meet you."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How fast can support start in Macarthur?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We reply within one business day with a realistic date. Macarthur is generally the easiest region for us to staff, but workers must still be trained on the participant's plan before clinical tasks begin."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do nurses visit rural properties?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, where the property is within reach and access is safe. We ask about the driveway, gates, dogs and mobile coverage beforehand, and schedule rural visits in daylight where possible."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is travel charged within Macarthur?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Rarely, and never without agreement. Travel can be claimed only where the NDIA's rules allow and the service agreement includes it. Most Macarthur addresses are close enough that it does not arise."
-            }
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://abundancehealthcaregroup.com.au"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Locations",
+          "item": "https://abundancehealthcaregroup.com.au/locations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macarthur",
+          "item": "https://abundancehealthcaregroup.com.au/locations/nsw/macarthur"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you cover Camden, Oran Park and Narellan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All three are in the Camden council area, next to Campbelltown, and well inside our service area. In newer estates we confirm the street exists on our mapping before the first shift."
           }
-        ]
-      }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you go as far as Picton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Picton and the other Wollondilly towns are confirmed case by case. They are rural and further from our office, so the answer depends on the hours needed and where trained workers live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I visit the Campbelltown office?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We are at 39 Chamberlain Street, Campbelltown, open Monday to Friday from 9 am to 5 pm. Please arrange a time so the right person is there to meet you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can support start in Macarthur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We reply within one business day with a realistic date. Macarthur is generally the easiest region for us to staff, but workers must still be trained on the participant's plan before clinical tasks begin."
+          }
+        }
+      ]
     }
   ]
 }
