@@ -17,168 +17,163 @@
   "body": "",
   "_schemas": [
     {
-      "type": "LocalBusiness",
-      "data": {
-        "@type": "LocalBusiness",
-        "@id": "https://abundancehealthcaregroup.com.au/#organization",
-        "name": "Abundance Healthcare Group",
-        "url": "https://abundancehealthcaregroup.com.au/",
-        "logo": "https://abundancehealthcaregroup.com.au/uploads/logo-primary.png",
-        "image": "https://abundancehealthcaregroup.com.au/uploads/logo-primary.png",
-        "description": "Registered NDIS provider delivering nurse-led complex and clinical care at home in Sydney and Perth.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "39 Chamberlain St",
-          "addressLocality": "Campbelltown",
-          "addressRegion": "NSW",
-          "postalCode": "2560",
-          "addressCountry": "AU"
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Sydney"
-          },
-          {
-            "@type": "City",
-            "name": "Perth"
-          }
-        ],
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
-            ],
-            "opens": "09:00",
-            "closes": "17:00"
-          }
-        ],
-        "identifier": {
-          "@type": "PropertyValue",
-          "name": "NDIS provider registration ID",
-          "value": "4-JCLD6XE"
-        },
-        "sameAs": [
-          "https://www.facebook.com/abundancehealthcaregroup",
-          "https://www.instagram.com/abundancehealthcaregroup/",
-          "https://www.linkedin.com/company/abundance-health-care-group"
-        ]
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://abundancehealthcaregroup.com.au/#organization",
+      "name": "Abundance Healthcare Group",
+      "url": "https://abundancehealthcaregroup.com.au",
+      "description": "Registered NDIS provider delivering nurse-led care at home for people with high physical support needs.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "NDIS Registration ID",
+        "value": "4-JCLD6XE"
       }
     },
     {
-      "type": "Service",
-      "data": {
-        "@type": "Service",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs/#service",
-        "name": "Disability Services in Sydney's Eastern Suburbs for High Support Needs",
-        "serviceType": "NDIS disability support for complex and clinical needs",
-        "description": "Disability services in Sydney's Eastern Suburbs for high support needs: complex care at home across Randwick, Maroubra, Bondi and Coogee.",
-        "url": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs/",
-        "provider": {
-          "@id": "https://abundancehealthcaregroup.com.au/#organization"
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs#service",
+      "name": "Disability Services in Sydney's Eastern Suburbs for High Support Needs",
+      "serviceType": "High support needs disability services",
+      "url": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs",
+      "description": "Nurse-led care at home in the Eastern Suburbs of Sydney for people with high physical support needs, including bowel and bladder routines, skin care, transfers and repositioning, with every plan written by a registered nurse.",
+      "provider": {
+        "@id": "https://abundancehealthcaregroup.com.au/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Eastern Suburbs, Sydney, NSW"
         },
-        "areaServed": [
-          {
-            "@type": "AdministrativeArea",
-            "name": "Eastern Suburbs"
-          }
-        ]
-      }
-    },
-    {
-      "type": "BreadcrumbList",
-      "data": {
-        "@type": "BreadcrumbList",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs/#breadcrumb",
+        {
+          "@type": "Place",
+          "name": "Randwick"
+        },
+        {
+          "@type": "Place",
+          "name": "Kensington"
+        },
+        {
+          "@type": "Place",
+          "name": "Kingsford"
+        },
+        {
+          "@type": "Place",
+          "name": "Coogee"
+        },
+        {
+          "@type": "Place",
+          "name": "Clovelly"
+        },
+        {
+          "@type": "Place",
+          "name": "Maroubra"
+        },
+        {
+          "@type": "Place",
+          "name": "Matraville"
+        },
+        {
+          "@type": "Place",
+          "name": "Malabar"
+        },
+        {
+          "@type": "Place",
+          "name": "Bondi"
+        },
+        {
+          "@type": "Place",
+          "name": "Bondi Junction"
+        },
+        {
+          "@type": "Place",
+          "name": "Bronte"
+        },
+        {
+          "@type": "Place",
+          "name": "Waverley"
+        },
+        {
+          "@type": "Place",
+          "name": "Dover Heights"
+        },
+        {
+          "@type": "Place",
+          "name": "Paddington"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Supports for people with high physical needs",
         "itemListElement": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://abundancehealthcaregroup.com.au/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "High intensity daily personal activities"
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Locations",
-            "item": "https://abundancehealthcaregroup.com.au/locations/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community nursing at home"
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Sydney",
-            "item": "https://abundancehealthcaregroup.com.au/locations/nsw/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Daily personal care"
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Eastern Suburbs",
-            "item": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community access and transport"
+            }
           }
         ]
       }
     },
     {
-      "type": "FAQPage",
-      "data": {
-        "@type": "FAQPage",
-        "@id": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can you set up care before discharge from Prince of Wales?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, given notice. A nurse reviews the spinal unit's plans, checks the home equipment and trains workers on the participant's routine before the discharge date. Tell us the date as early as possible."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you cover Bondi and Coogee?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Bondi is in the Waverley council area and Coogee in Randwick, and both are inside our service area. We confirm which trained workers live within reach before accepting a referral."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you provide overnight turns?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Overnight repositioning is confirmed case by case. It needs trained workers living close to the home for each night of the roster. We tell you within one business day whether we can staff it."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do workers have spinal injury training?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Workers are trained by our nurse on the participant's own plans: bowel care, bladder care, transfers, skin checks and the emergency plan for autonomic dysreflexia. Each is signed off before working alone."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is capacity limited in the east?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, more than in the south west. The east is a long way from our Campbelltown office, so we depend on finding workers who live nearby. We say plainly what we can cover before you commit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can you work with my private therapists?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. With your consent, our nurse shares the plans with your physiotherapist, occupational therapist or exercise physiologist and builds their recommendations into what workers do each day."
-            }
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://abundancehealthcaregroup.com.au"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Locations",
+          "item": "https://abundancehealthcaregroup.com.au/locations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sydney Eastern Suburbs",
+          "item": "https://abundancehealthcaregroup.com.au/locations/nsw/eastern-suburbs"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you set up care before discharge from Prince of Wales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, given notice. A nurse reviews the spinal unit's plans, checks the home equipment and trains workers on the participant's routine before the discharge date. Tell us the date as early as possible."
           }
-        ]
-      }
+        }
+      ]
     }
   ]
 }
