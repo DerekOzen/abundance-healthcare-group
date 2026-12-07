@@ -1083,11 +1083,13 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-07T05:03:46.690Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T05:06:13.942Z",
+    "updatedAt": "2026-12-07T05:12:40.043Z",
     "updatedBy": "gabriel",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/what-to-expect-in-your-first-weeks-of-co-4e84b8e6.jpg",
+    "featuredImageAlt": "Community nursing care at home with essential medical equipment prepared for a nursing visit. "
   }
 ]
