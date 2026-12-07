@@ -1160,10 +1160,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-07T21:48:43.214Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T21:48:43.214Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-07T21:51:06.432Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/ahg-blog-abundance-healthcare-clinical-team.jpg",
+    "featuredImageAlt": "Abundance Healthcare clinical team discussing complex NDIS care"
   }
 ]
