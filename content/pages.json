@@ -1040,17 +1040,19 @@
     "path": "/blog/ndis-transport-funding-levels",
     "type": "page",
     "title": "How NDIS Transport Funding Levels Work | Abundance Healthcare Group",
-    "seoTitle": "How NDIS Transport Funding Levels Work | Abundance Healthcare Group",
+    "seoTitle": "How NDIS Transport Funding Levels Work| Abundance",
     "seoDescription": "Learn how the three NDIS transport funding levels work, how your level is decided and paid, and what to do if your funding does not cover your travel.",
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-07T05:03:46.690Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T05:05:19.610Z",
+    "updatedAt": "2026-12-07T05:08:55.000Z",
     "updatedBy": "gabriel",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/how-ndis-transport-funding-levels-work-e9eecf6c.jpg",
+    "featuredImageAlt": "NDIS transport funding helping participants access community activities and appointments. "
   },
   {
     "id": "pg-116",
