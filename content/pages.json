@@ -1065,14 +1065,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-07T05:03:46.690Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T05:17:42.291Z",
+    "updatedAt": "2026-12-07T05:19:57.025Z",
     "updatedBy": "gabriel",
     "category": "Blog",
     "featuredImage": "/uploads/what-complex-care-means-in-an-ndis-plan-96beee39.jpg",
-    "featuredImageAlt": "Complex care equipment and medical supplies arranged in a home care setting. "
+    "featuredImageAlt": "Complex care equipment and medical supplies arranged in a home care setting. ",
+    "isHome": false
   },
   {
     "id": "pg-117",
