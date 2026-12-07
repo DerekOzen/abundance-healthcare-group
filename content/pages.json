@@ -1065,8 +1065,9 @@
     "status": "draft",
     "createdAt": "2026-12-07T05:03:46.690Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T05:03:46.690Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-07T05:06:06.212Z",
+    "updatedBy": "gabriel",
+    "category": "Blog"
   },
   {
     "id": "pg-117",
