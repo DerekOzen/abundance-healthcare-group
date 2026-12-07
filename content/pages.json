@@ -1045,14 +1045,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-07T05:03:46.690Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T05:18:40.495Z",
+    "updatedAt": "2026-12-07T05:19:14.431Z",
     "updatedBy": "gabriel",
     "category": "Blog",
     "featuredImage": "/uploads/how-ndis-transport-funding-levels-work-e9eecf6c.jpg",
-    "featuredImageAlt": "NDIS transport funding helping participants access community activities and appointments. "
+    "featuredImageAlt": "NDIS transport funding helping participants access community activities and appointments. ",
+    "isHome": false
   },
   {
     "id": "pg-116",
