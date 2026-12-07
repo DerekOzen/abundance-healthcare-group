@@ -1149,5 +1149,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/what-to-expect-in-your-first-weeks-of-co-4e84b8e6.jpg",
     "featuredImageAlt": "What to Expect in Your First Weeks of Community Nursing at Home"
+  },
+  {
+    "id": "pg-121",
+    "path": "/blog",
+    "type": "post",
+    "title": "NDIS Insights & Articles | Abundance Healthcare Group",
+    "seoTitle": "NDIS Insights & Articles | Abundance Healthcare Group",
+    "seoDescription": "Practical articles on complex and clinical NDIS care from a nurse-led registered provider. Reg ID 4-JCLD6XE.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-07T21:48:43.214Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-07T21:48:43.214Z",
+    "updatedBy": "gabriel"
   }
 ]
