@@ -1067,5 +1067,500 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-55": {
+    "pageId": "pg-55",
+    "path": "/blog/the-role-of-technology-in-disability-services",
+    "score": 44,
+    "summary": "A generic, templated informational article with an overlong title, no Article schema or named author, a duplicated H1 as H2, no answer-first definition or NDIS-specific information gain, and no comparison table.",
+    "suggestedTitle": "Technology in Disability Services: NDIS Guide | Abundance",
+    "suggestedMeta": "How assistive tech, telehealth and smart homes support NDIS participants in Sydney, what the NDIS may fund and how nurse-led care uses technology at home.",
+    "schemaRecommendation": "Carry BlogPosting or Article as the main entity with headline, a named Person author or clinical reviewer with sameAs, datePublished and dateModified, and publisher referencing the Organization or MedicalBusiness by @id. Keep WebPage and BreadcrumbList (Home > Blog > post). Keep MedicalBusiness only as a referenced entity, not the page's primary type. Include FAQPage only if its mainEntity matches the visible Frequently asked questions and answers verbatim.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page's schema is MedicalBusiness, WebSite, WebPage, BreadcrumbList and FAQPage, with no Article or BlogPosting describing this post.",
+        "fix": "Add a BlogPosting node with headline, author Person, datePublished and dateModified, and reference the business entity by @id as publisher.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No named author or clinical reviewer byline and no visible Last updated date appear on this informational post from a nurse-led provider.",
+        "fix": "Add a named author or registered nurse reviewer with a short credential byline, Person schema with sameAs, and a visible Last updated date matching dateModified.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 77 characters, so it will truncate, and its Title Case question-style formula matches the other legacy blog titles.",
+        "fix": "Shorten it to the suggested title of 60 characters or fewer, with the primary term first.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The first H2 repeats the H1 text word for word, and Conclusion is an H3 orphaned under the future-of-technology H2.",
+        "fix": "Replace the duplicate H2 with a researched question heading such as What assistive technology can the NDIS fund, and make Conclusion an H2 or remove it.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The body is generic global copy with no NDIS-specific detail, such as AT funding tiers, quotes for higher-cost AT, home modifications, or how clinical teams use remote monitoring.",
+        "fix": "Add Australian NDIS specifics and real examples from the nurse-led complex-care team so the page offers information gain over ranking competitors.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro opens on a broad 'revolution' narrative instead of a 40 to 60 word answer defining technology in disability services, and the sections do not lead with direct answers.",
+        "fix": "Open the post and each H2 with a self-contained 40 to 60 word answer, then elaborate.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no data table, even though the topic implies a comparison of technology types.",
+        "fix": "Add a semantic table under a question heading comparing technology type, what it helps with, examples and how it is typically funded under the NDIS, using verified information only.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no contextual in-body links to the money pages that own the related care, such as community nursing, complex high-intensity support or MND support.",
+        "fix": "Weave descriptive anchors into the relevant sentences, for example linking telehealth and remote monitoring to /services/community-nursing-care and smart home safety to /who-we-support/complex-high-intensity, each styled visibly.",
+        "rule": "M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta states 'Reg ID 4-JCLD6XE', but the confirmed facts only say NDIS Registered and give no registration number.",
+        "fix": "Verify the registration ID with the client before publishing it, and otherwise use 'registered NDIS provider' only.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "At about 120 characters, the meta is short and reuses the hero subline word for word, giving no specific reason to click.",
+        "fix": "Replace it with the suggested meta, about 155 characters, written for this topic.",
+        "rule": "M8"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The copy mixes US spelling ('personalized') with Australian English and has stray spaces before punctuation ('tasks ,', 'technology .').",
+        "fix": "Standardise to Australian English (personalised) and remove the stray spaces.",
+        "rule": "M26"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page has only one image, which is thin for a long AEO-target article.",
+        "fix": "Add at least two relevant /uploads/ images with alt text and width and height attributes, listing any unfilled slots as placeholders.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:51:07.703Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-56": {
+    "pageId": "pg-56",
+    "path": "/blog/the-shortage-of-nurses-and-carers",
+    "score": 41,
+    "summary": "This blog post is a generic workforce essay that misses its own promised NDIS angle, has a duplicated H1/H2, no named author or date, no Article schema, no contextual internal links or table, and overlaps a sibling post on nursing demand.",
+    "suggestedTitle": "Nurse and Carer Shortage in Australia: NDIS Impact",
+    "suggestedMeta": "Why Australia faces a nurse and carer shortage, how it affects NDIS participants with complex care needs, and how a nurse-led provider keeps care consistent.",
+    "schemaRecommendation": "Add a BlogPosting or Article node with headline, a named Person author with credentials and sameAs, datePublished and dateModified, and publisher referencing the Organization @id. Keep BreadcrumbList and WebPage. Use the business entity by @id only, not as the page's main entity. Keep FAQPage only if its mainEntity matches the visible FAQ questions and answers verbatim; the generic 'Frequently asked' block must be checked against the schema.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The meta and intro promise 'what the shortage means for people who need complex care', but the body only discusses what employers and government should do, with nothing on the impact for NDIS participants.",
+        "fix": "Rewrite the article around participant impact, such as rostering gaps, continuity of care and choosing a provider, and cut or condense the generic policy sections.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page adds no information gain. It has no Australian workforce data, no sources and no first-hand provider experience, only generic statements any competitor could publish.",
+        "fix": "Add cited, verifiable Australian figures and real provider experience supplied by the client, and remove filler paragraphs.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, 'Conclusion' is an H3 nested under 'Potential long-term solutions', and 'Frequently asked' is a generic template heading.",
+        "fix": "Replace the duplicate H2 with a researched question heading, promote or remove 'Conclusion', and give the FAQ a topic-specific heading.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The opening does not lead with a direct answer and never defines the core topic. It uses 'In this article, we will explore' instead, and the sections open with general statements rather than answers.",
+        "fix": "Open with a 40 to 60 word answer stating what the nurse and carer shortage is and how it affects NDIS participants, then lead every section with its answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "This informational post has no named author or clinical reviewer byline and no visible 'Last updated' date.",
+        "fix": "Add a named nurse author or reviewer byline with credentials supplied by the client, plus a visible Last updated date that matches dateModified in the schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The schema has no Article or BlogPosting node, so the post is described only as a MedicalBusiness, WebSite and WebPage.",
+        "fix": "Add a BlogPosting graph with headline, author Person, dates and publisher, and confirm FAQPage mirrors the visible FAQs exactly.",
+        "rule": "M1"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "No contextual in-body internal links are visible that funnel readers to the money pages that solve the problem.",
+        "fix": "Weave descriptive anchors into the relevant sentences, for example 'NDIS community nursing care' to /services/community-nursing-care, 'nursing agency in Sydney' to /nursing-agency/sydney and 'nurse and support worker jobs' to /careers, all styled as visible links.",
+        "rule": "M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "This post's ageing population and demand content overlaps the sibling /blog/why-is-the-demand-for-nursing-care-services-increasing, so both risk competing for the same workforce queries.",
+        "fix": "Give the demand drivers one home on the sibling post and keep this page focused on the shortage's impact on participants, linking across with a descriptive anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta cites 'Reg ID 4-JCLD6XE', but the confirmed facts only state 'NDIS Registered' and do not include a registration number.",
+        "fix": "Verify the registration ID with the client and the NDIS Commission register before keeping it in the meta or on the page.",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 62 characters, uses title case on every word, and follows the shared '{Post Name} | Abundance Healthcare Group' blog formula with no participant angle.",
+        "fix": "Use a unique title of 60 characters or fewer that is built on the primary term with the NDIS angle, such as the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no comparison or data table, although the topic suits one, for example shortage causes versus impact on participants versus what helps.",
+        "fix": "Add a semantic HTML table under a question heading using only sourced or client-verified information.",
+        "rule": "M14"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The copy uses US spelling such as 'aging', has stray spaces before commas from leftover emphasis spans ('retirement age ,'), and has only one image.",
+        "fix": "Switch to Australian English ('ageing'), clean up the spacing artefacts, and add relevant /uploads/ images with alt text, width and height.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:51:39.506Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-57": {
+    "pageId": "pg-57",
+    "path": "/blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney",
+    "score": 52,
+    "summary": "A substantive, well-structured first-timer NDIS guide held back by an overlong formula title, a template-style meta, a duplicated H1 as an H2, en dashes, no table, no in-body internal links visible in the excerpt, and missing Article and author signals.",
+    "suggestedTitle": "First-Time NDIS Guide, Step by Step, Sydney | Abundance",
+    "suggestedMeta": "New to the NDIS in Sydney? Follow 11 clear steps, from checking eligibility and gathering evidence to your planning meeting and using your first plan.",
+    "schemaRecommendation": "Add an Article or BlogPosting node with headline, datePublished, dateModified, a named Person author or clinical reviewer with sameAs, and publisher referencing the Organization by @id. Keep BreadcrumbList (Home > Blog > this post). The MedicalBusiness node should be referenced by @id as publisher, not presented as the page's main entity. Regenerate FAQPage from the visible FAQs verbatim, and confirm whether the inline Q&A H3s belong in it, because the page has both step Q&As and a separate FAQ block plus an empty 'Frequently asked' H2, which risks a schema mismatch.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 108 characters, repeats the H1 verbatim and follows the same 'Full Post Title | Abundance Healthcare Group' formula as the older blog siblings, so it will be truncated in results.",
+        "fix": "Replace it with a unique title of 60 characters or fewer, built from the primary term such as 'First-Time NDIS Guide, Step by Step, Sydney | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "high",
+        "issue": "The meta description repeats the title and appends a boilerplate provider line, so it does not describe what the guide covers and reads as a template.",
+        "fix": "Write a unique meta of about 150 to 160 characters that summarises the steps and benefit for first-time participants in Sydney.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, and a stray empty 'Frequently asked' H2 sits after the real FAQ section, which signals template leftovers.",
+        "fix": "Remove the duplicate H2 and the empty 'Frequently asked' H2, so the H1 stands alone and the FAQ section has one heading.",
+        "rule": "M10/M24"
+      },
+      {
+        "category": "style",
+        "severity": "high",
+        "issue": "En dashes appear in the 'Weeks 2 to 4' H3 and in the 'NDIA, Applying to access the NDIS' link label.",
+        "fix": "Replace each en dash with a hyphen or reword, for example 'Weeks 2 to 4' and 'NDIA: Applying to access the NDIS', then re-scan the page.",
+        "rule": "M26"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro body text repeats the title twice before the real content starts, then opens on scene-setting instead of a direct 40 to 60 word answer on what first-time participants need to do.",
+        "fix": "Remove the repeated title text and open with a self-contained answer summarising the steps from eligibility to using the first plan, then elaborate.",
+        "rule": "M15/M20"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The guide has no semantic table, although its topic implies a comparison such as NDIA-managed vs plan-managed vs self-managed funding, or Core vs Capital vs Capacity Building supports.",
+        "fix": "Add a real HTML table under a question heading, for example 'Which plan management option suits me?', comparing the options with factual, non-priced attributes.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows only an external NDIA link and no contextual internal links to related money pages or guides at the points where those topics are discussed.",
+        "fix": "Weave KET-approved descriptive anchors into prose, for example linking Step 7 to the registered vs non-registered providers guide, Step 10 to Level 3 support coordination, and Core Supports to the relevant service page.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No named author or clinical reviewer byline and no visible 'Last updated' date are shown, which matters on a guide about eligibility rules that change over time.",
+        "fix": "Add a named author or nurse reviewer with a short credential line, plus a visible last updated date, and mirror both in Article schema with dateModified.",
+        "rule": "M16/M17"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "Step 8 (first 30 days), the goal-setting method and Step 11 overlap with the sibling '/blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis'.",
+        "fix": "Keep this page focused on access and first plan setup, summarise goal tracking briefly, and link to that sibling as the single home for progress tracking.",
+        "rule": "M12/M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "Step 6 explains plan support categories in depth, which overlaps with the sibling '/blog/what-complex-care-means-ndis-plan'.",
+        "fix": "Keep the Step 6 summary short and link to that sibling for complex care plan detail, so each question has one primary home.",
+        "rule": "M32"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The meta cites registration ID 4-JCLD6XE, but only 'NDIS Registered' is in the confirmed facts, and eligibility details such as the under-65 rule and visa categories must reflect current NDIA policy.",
+        "fix": "Confirm the registration number with the client, and verify all eligibility and process statements against current NDIA guidance before republishing.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page carries only one image across nearly 3,000 words of step content.",
+        "fix": "Add relevant /uploads/ images with alt text, width and height where they genuinely support steps such as the evidence checklist or plan reading method.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:52:14.520Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-58": {
+    "pageId": "pg-58",
+    "path": "/blog/what-are-the-challenges-of-living-with-a-disability",
+    "score": 44,
+    "summary": "An informational post with one H1 and some schema, but it repeats the H1 as an H2, has no Article schema, named author or date, no answer-first opening, no table, and generic copy with no NDIS-specific information gain.",
+    "suggestedTitle": "Challenges of Living With a Disability | Abundance",
+    "suggestedMeta": "Living with a disability can bring mobility, communication, social and financial challenges. See how NDIS daily living supports in Sydney can help.",
+    "schemaRecommendation": "Add BlogPosting (or Article) with headline, author as a named Person with credentials and sameAs, publisher referencing the Organization/MedicalBusiness @id, datePublished and dateModified, plus BreadcrumbList (Home > Blog > post). Reference the MedicalBusiness by @id rather than making it the page's main entity. Keep FAQPage only if its mainEntity matches the visible 'Frequently asked' questions and answers verbatim, and regenerate it from the rendered FAQ.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The H1 text 'What Are The Challenges Of Living With A Disability?' is repeated as the first H2, which duplicates the heading and wastes a section slot.",
+        "fix": "Remove the duplicate H2 or replace it with a researched question heading such as 'What are the most common daily challenges for NDIS participants?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The post carries MedicalBusiness, WebSite and WebPage but no Article or BlogPosting node, so the informational content is not described as an article.",
+        "fix": "Add a BlogPosting node with headline, author Person, publisher @id, datePublished and dateModified, and link the WebPage mainEntity to it.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "There is no named author or reviewer byline and no visible 'Last updated' date on this informational guide.",
+        "fix": "Add a named author or clinical reviewer with a short credential byline, supported by Person schema with sameAs, plus a visible 'Last updated' date matching dateModified.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The opening is generic filler ('a journey filled with obstacles') with no direct 40 to 60 word answer and no plain one-sentence definition of disability near the top.",
+        "fix": "Open with a self-contained 40 to 60 word answer that lists the main challenges, then define disability in one plain sentence, ideally referencing how the NDIS defines it.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The content is generic and global with no Australian or NDIS specifics such as funding categories, plan reviews or how supports are claimed, so it adds no information gain over competitors.",
+        "fix": "Add NDIS-specific detail, for example which support categories address each challenge and how participants request them, using only verified facts.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The guide has no data table even though its topic implies a natural comparison of challenges against the supports that address them.",
+        "fix": "Add a semantic <table> under a question heading, for example 'Which supports help with which challenges?', mapping each challenge to the relevant NDIS support type and linking each to its service page.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt promotes 'assistance with daily life services' repeatedly, but there are no verifiable descriptive in-prose links to the matching money pages such as /services/assist-personal-activities or /services/participate-in-community.",
+        "fix": "Weave descriptive anchors into the relevant sentences, for example 'NDIS personal care' to /services/assist-personal-activities, 'community participation support' to /services/participate-in-community and 'NDIS transport services' to /services/assist-travel-transport, each styled visibly and linked once.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "'Conclusion' is a generic H3 sitting under an H2 it does not belong to, and 'Frequently asked' is a vague template heading.",
+        "fix": "Turn the conclusion into a specific H2 summary or remove it, and rename the FAQ heading to something descriptive such as 'Questions about living with a disability and NDIS support'.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The current title is about 81 characters, so it will truncate in results, and it uses unusual Title Case on minor words.",
+        "fix": "Shorten it to around 50 to 60 characters with the topic first, for example 'Challenges of Living With a Disability | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta and intro claim 'Nurse-led' and 'Reg ID 4-JCLD6XE', but only 'NDIS Registered' is confirmed in the client facts.",
+        "fix": "Verify the registration number and the nurse-led claim with the client before publishing them, otherwise use 'registered NDIS provider' only.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "At about 140 characters the meta is slightly short, and it spends space on a registration ID rather than a reason to click.",
+        "fix": "Rewrite it to around 150 to 160 characters, leading with the specific challenges covered and the NDIS support angle.",
+        "rule": "M7"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The copy uses US spelling ('aging') and has stray spaces before punctuation ('independently .', 'social isolation .'), which breaks the Australian English requirement and looks unpolished.",
+        "fix": "Change 'aging' to 'ageing', remove the spaces before punctuation, and proofread the full post in Australian English.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:52:42.758Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-59": {
+    "pageId": "pg-59",
+    "path": "/blog/what-do-nurses-need-to-provide-effective-patient-care",
+    "score": 44,
+    "summary": "An informational nursing post with a duplicated H1/H2, an intro that drifts to patient care assistants, no answer-first opening, no author or date, Business rather than Article schema, no table and generic copy with little information gain.",
+    "suggestedTitle": "What Nurses Need for Effective Patient Care | Abundance",
+    "suggestedMeta": "Communication, empathy, evidence-based practice and time management: the skills nurses need for safe, effective patient care, from a nurse-led NDIS provider.",
+    "schemaRecommendation": "Add an Article or BlogPosting node with headline, a named Person author with credentials and sameAs, datePublished, dateModified, publisher referencing the MedicalBusiness @id, and mainEntityOfPage. Keep BreadcrumbList (Home > Blog > post) and WebPage. Keep FAQPage only if its mainEntity matches the visible Frequently asked Q&As word for word. Regenerate it whenever the FAQ copy changes.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The H1 text is repeated word for word as the first H2, which duplicates the main heading and wastes a section heading.",
+        "fix": "Replace the duplicate H2 with a researched heading such as a one-sentence definition of effective patient care, or remove it.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page opens by asking what a patient care assistant does and spends two H2 sections on PCAs, so it drifts away from the nurse-focused H1 and primary term.",
+        "fix": "Open with a 40-60 word direct answer listing what nurses need, and move or cut the PCA sections so the page owns one topic.",
+        "rule": "M15"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The post carries MedicalBusiness, WebSite, WebPage, BreadcrumbList and FAQPage but no Article or BlogPosting node for the informational content.",
+        "fix": "Add Article or BlogPosting with a named Person author, datePublished and dateModified, with the publisher referencing the existing business @id.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No named author or clinical reviewer byline and no visible Last updated date appear on this health-related guide.",
+        "fix": "Add a byline naming the client-confirmed registered nurse author or reviewer with credentials, plus a visible Last updated date that matches dateModified.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The skills sections (communication, empathy, time management and similar) are generic and add no specifics beyond what competitors already say.",
+        "fix": "Add information gain, such as Australian nursing standards (NMBA Registered Nurse Standards for Practice), complex-care examples and NDIS nurse-led practice detail, all confirmed by the client.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The salary packaging section is off-topic for patient care and makes financial claims about pre-tax benefits with no source.",
+        "fix": "Remove the salary packaging section or move it to /careers with verified wording.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The guide has no comparison or data table, although its topic suggests one, such as registered nurse versus patient care assistant duties.",
+        "fix": "Add a semantic table under a question heading, for example What is the difference between a registered nurse and a patient care assistant.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "No contextual in-body internal links to related money or guide pages are visible in the body copy.",
+        "fix": "Weave descriptive anchors into the prose, for example community nursing care linking to /services/community-nursing-care and what a community nurse does linking to /blog/what-does-a-community-nurse-do, then confirm them against the KET.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 83 characters, so it will be truncated in search results.",
+        "fix": "Shorten it to about 55 characters, for example What Nurses Need for Effective Patient Care | Abundance.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta includes NDIS Registration ID 4-JCLD6XE, which is not in the confirmed client facts. Only NDIS Registered status is confirmed.",
+        "fix": "Verify the registration ID with the client before it appears in the meta or on the page, otherwise use NDIS registered provider only.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta is about 122 characters and mostly repeats the subheading, with no compelling summary of what the reader learns.",
+        "fix": "Rewrite it to about 150-160 characters naming the key skills covered, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 Frequently asked is a generic template heading and incomplete as a phrase.",
+        "fix": "Rename it to a topic-specific heading such as Questions about nursing patient care, and make sure each FAQ answer opens answer-first.",
+        "rule": "M27"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:53:07.900Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
