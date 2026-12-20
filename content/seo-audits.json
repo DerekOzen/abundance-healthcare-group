@@ -572,5 +572,500 @@
       }
     ],
     "lastAppliedAt": "2026-12-02T01:39:40.571Z"
+  },
+  "pg-50": {
+    "pageId": "pg-50",
+    "path": "/blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis",
+    "score": 46,
+    "summary": "A useful, well-structured NDIS first-year guide let down by an overlong title, a meta that just repeats the title, a duplicated H1 and FAQ block, an Article schema gap with no named author, a comparison written as prose instead of a table, en dashes, and a few claims that need checking.",
+    "suggestedTitle": "First 12 Months on the NDIS: Goals and Progress Tracking",
+    "suggestedMeta": "New NDIS participant? Learn how to set measurable goals, choose plan management, track progress and prepare evidence for your first plan review in Sydney.",
+    "schemaRecommendation": "Add an Article or BlogPosting node with headline, a named Person author with a credential and sameAs, datePublished and dateModified, and publisher referencing the Organization by @id. Keep BreadcrumbList (Home > Blog > post) and WebPage. Reference the MedicalBusiness entity by @id rather than presenting the guide as a business page. Rebuild FAQPage from the single visible FAQ set word for word, and remove the duplicate 'Frequently asked' block or exclude it from schema.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 120 characters, so it will be truncated, and it simply repeats the H1 with the brand appended.",
+        "fix": "Use a 50 to 60 character title built around the primary term, for example 'First 12 Months on the NDIS: Goals and Progress Tracking'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "high",
+        "issue": "The meta description restates the title and adds a boilerplate registration line, so it does not describe the page or invite a click.",
+        "fix": "Write a unique 150 to 160 character meta that summarises goal setting, plan management choices, progress tracking and review evidence.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, and the intro opens by repeating the H1 as a sentence.",
+        "fix": "Delete the duplicate H2 and the repeated sentence, then open with a 40 to 60 word answer-first summary of what the first 12 months involve.",
+        "rule": "M10/M15"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The page has two FAQ sections, 'FAQs' and 'Frequently asked', plus a generic 'Wrapping Up' heading, which suggests a template block was appended.",
+        "fix": "Merge everything into one FAQ section with at least 6 answer-first questions, remove the duplicate block, and rename the closing heading to describe its actual content.",
+        "rule": "M27/M10"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The schema has MedicalBusiness, WebSite, WebPage, BreadcrumbList and FAQPage but no Article or BlogPosting, author or dateModified, and FAQPage may not match the duplicated FAQ blocks.",
+        "fix": "Add an Article node with a named Person author and dates, then regenerate FAQPage from the single visible FAQ set verbatim.",
+        "rule": "M1/M2/M24"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "Section 3 says 'Below is a quick comparison', but the Self-Managed, Plan-Managed and NDIA-Managed options are written as H3 prose, not a table.",
+        "fix": "Add a semantic table under a question heading, such as 'Which plan management option suits me?', comparing who pays invoices, provider choice, admin load and flexibility.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "This informational guide has no named author or reviewer byline and no visible 'Last updated' date.",
+        "fix": "Add a named author or clinical reviewer with a short credential byline supplied by the client, plus a visible 'Last updated' date matched by dateModified.",
+        "rule": "M16/M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The claim that 'many Sydney families report that local plan managers process invoices within two business days' is an unsourced statistic, and 'Reg ID 4-JCLD6XE' in the meta is not in the confirmed facts.",
+        "fix": "Verify the invoice timing claim and the registration ID with the client, and remove or reword either one if it cannot be verified.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The portal is called the 'NDIA myPlan portal', and the FAQ 'Will unspent funds roll over?' needs an accurate answer under current NDIS rules.",
+        "fix": "Check the current official portal name and the rollover rules against NDIS sources, then correct the wording to what is verified.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The only visible in-body link, 'why work with an NDIS approved provider', has a stray space before the comma, and the page gives no contextual links to money pages such as /services or /services/community-nursing-care.",
+        "fix": "Fix the anchor spacing, link the registered vs non-registered guide with a descriptive anchor, and weave KET-approved links to the relevant service pages into the support team and plan management sections.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page overlaps with /blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney on first-time participant intent, and that sibling's topic is promoted inside this page.",
+        "fix": "Keep this page focused on the first-year goals, tracking and review term, leave the getting-started steps to the sibling guide, and link to it once with a descriptive anchor.",
+        "rule": "M12/M7"
+      },
+      {
+        "category": "style",
+        "severity": "medium",
+        "issue": "En dashes appear in the SMART list (for example 'Specific – e.g.') and in 'Look beyond glossy brochures – ask about'.",
+        "fix": "Replace each dash with a colon, comma or hyphen, or reword the sentence, then rescan the page.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:48:35.966Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-51": {
+    "pageId": "pg-51",
+    "path": "/blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability",
+    "score": 58,
+    "summary": "A useful, well-structured informational guide that is let down by an overlong title, en dashes in headings, a duplicated H1 as H2, a second FAQ heading, MedicalBusiness-led schema with no BlogPosting or named author, and no comparison table.",
+    "suggestedTitle": "How to Build a Circle of Support for Disability | Abundance",
+    "suggestedMeta": "Learn how to build a circle of support for a loved one with a disability, who to invite, how it fits the NDIS and how to keep it going. Sydney and Perth guide.",
+    "schemaRecommendation": "Lead the graph with BlogPosting (headline, datePublished, dateModified, author as a named Person with credential and sameAs, publisher referencing the Organization/MedicalBusiness @id) plus WebPage, WebSite and BreadcrumbList (Home > Blog > this post). Keep the business entity defined once by @id with the confirmed sameAs profiles rather than as the page's main entity. Keep FAQPage only if it mirrors the visible FAQ verbatim, and resolve the two FAQ headings ('Frequently Asked Questions' and 'Frequently asked') so the schema reflects a single visible FAQ set.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 94 characters and will truncate in results, well past the 50-60 character target.",
+        "fix": "Shorten to 'How to Build a Circle of Support for Disability | Abundance' (59 characters).",
+        "rule": "M7"
+      },
+      {
+        "category": "style",
+        "severity": "high",
+        "issue": "En dashes appear in the step H3s ('Step 1' to 'Step 6'), in 'Circles of Support in Sydney and Perth' and in 'Final Thoughts'.",
+        "fix": "Replace each en dash with a colon or comma, for example 'Step 1: Put the Person at the Centre', then rescan the page, schema and meta.",
+        "rule": "M26"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, and a second FAQ-style H2 'Frequently asked' follows 'Frequently Asked Questions', which makes the hierarchy look templated.",
+        "fix": "Remove or rewrite the duplicate H2 as a real section heading, and merge the two FAQ blocks under one H2.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The schema graph is built around MedicalBusiness with no BlogPosting/Article node, no author and no dateModified for an informational post.",
+        "fix": "Add BlogPosting with headline, dates, a named Person author and publisher by @id, and keep the business entity as a referenced node.",
+        "rule": "M1"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "There are two FAQ sections on the page, so FAQPage mainEntity may not mirror the visible questions and answers exactly.",
+        "fix": "Consolidate to one visible FAQ and regenerate FAQPage from its rendered questions and answers verbatim.",
+        "rule": "M24"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no visible named author or reviewer byline and no 'Last updated' date on this guide.",
+        "fix": "Add a named author or nurse reviewer byline with a short credential, a visible Last updated date and matching Person and dateModified schema, using details supplied by the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta cites 'Reg ID 4-JCLD6XE', but the confirmed facts only state 'NDIS Registered' and do not include this number.",
+        "fix": "Verify the registration ID with the client before keeping it in the meta, and record it in the Fact Register if it is confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro opens on general sentiment, and the core entity definition only appears in the second section.",
+        "fix": "Open under the H1 with a 40 to 60 word answer that defines a circle of support and says how to start one.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no data table, although the topic implies a comparison such as circle of support versus NDIS-funded supports, or member roles.",
+        "fix": "Add a semantic table under a question heading, for example 'What is the difference between a circle of support and funded NDIS supports?', using only accurate content.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Two in-body anchors ('NDIS social and community participation support' and 'innovative community participation programs for NDIS participants') appear to point to the same community participation topic, and the second has a stray space before the comma.",
+        "fix": "Confirm each target is linked only once with the KET anchor, fix the spacing and check the anchors are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The lead sentence 'How to build a strong circle of support around a loved one with a disability.' is repeated in the hero and again above the body.",
+        "fix": "Remove the duplicate line so the article opens once, with the answer-first definition.",
+        "rule": "M20"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The FAQ heading 'Is it a circle of support funded by the NDIS?' is ungrammatical and does not match natural search phrasing.",
+        "fix": "Rewrite it as 'Is a circle of support funded by the NDIS?' and update the FAQPage schema to match.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:49:04.194Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-52": {
+    "pageId": "pg-52",
+    "path": "/blog/how-to-manage-difficult-patients-in-home-nursing-care",
+    "score": 40,
+    "summary": "An informational blog post with a sound single H1 and some schema, but the title is too long, an H2 duplicates the H1, the copy is generic and written for care workers rather than NDIS participants, and it lacks an Article schema, a named author, a date, a table and specific information.",
+    "suggestedTitle": "Managing Difficult Patients in Home Nursing Care | Abundance",
+    "suggestedMeta": "How nurse-led teams handle challenging behaviour in home nursing care: listening, boundaries, behaviour support and family communication under the NDIS.",
+    "schemaRecommendation": "Add BlogPosting or Article with headline, a named Person author with credentials and sameAs, publisher referencing the Organization @id, datePublished and dateModified. Keep BreadcrumbList and WebPage. Make sure the FAQPage mainEntity matches the visible Frequently asked Q&As word for word. The MedicalBusiness node should be referenced by @id as publisher, not presented as the page's main entity.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The post addresses care professionals ('As a medical care professional') and drifts into aged care and 'traditional nursing facilities', while the client's confirmed audience is people seeking an NDIS provider and non-NDIS services are not offered.",
+        "fix": "Reframe the post for NDIS participants and families, for example what a good provider does when behaviour is challenging, and remove the aged care framing.",
+        "rule": "M48"
+      },
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 84 characters, so it will truncate, and it uses Title Case with a question mark plus the full brand name.",
+        "fix": "Shorten the title to 60 characters or fewer around the primary keyword, for example 'Managing Difficult Patients in Home Nursing Care | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, 'Frequently asked' is a generic template heading, and several H2s use the incorrect form 'in-home nursing care'.",
+        "fix": "Remove the duplicate H2, rename the FAQ heading to suit this topic, and write researched H2s such as behaviour support plans, de-escalation and restrictive practices under the NDIS.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The sections open with filler ('When it comes to...') rather than a direct 40 to 60 word answer, and the closing summary repeats earlier points almost verbatim, so the post adds little new information.",
+        "fix": "Open each section with a direct answer, then add specifics competitors omit, such as NDIS Practice Standards, Positive Behaviour Support, escalation pathways and the RN's role.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "There is no named author or clinical reviewer byline and no visible Last updated date on this health-related guide.",
+        "fix": "Add a named RN author or reviewer with a short credential byline, Person schema with sameAs, and a visible Last updated date with dateModified.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The schema graph has no Article or BlogPosting node, so the post is described as a MedicalBusiness rather than an article.",
+        "fix": "Add BlogPosting with headline, author, publisher by @id, datePublished and dateModified, and confirm the FAQPage mirrors the visible FAQs.",
+        "rule": "M1"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta cites 'Reg ID 4-JCLD6XE', but only 'NDIS Registered' is confirmed and the registration number is not in the confirmed facts.",
+        "fix": "Verify the registration ID with the client before publishing it, or use 'registered NDIS provider' only.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The post makes clinical and care claims, such as reducing stress and anxiety and handling depression and loneliness, in a regulated health context with no regulator check recorded.",
+        "fix": "Check the claims against Ahpra and NDIS Commission advertising rules with the client, and soften or evidence any clinical outcome statements.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The in-body anchors 'good home care service' and 'elderly home care problems' are vague, sit before a stray space and full stop, and the second points toward aged care rather than an NDIS money page.",
+        "fix": "Replace them with descriptive anchors to the owning money pages, such as 'NDIS community nursing care' linking to /services/community-nursing-care, placed in the relevant sentence.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "There is no comparison or decision table on a guide whose topic implies one.",
+        "fix": "Add a semantic table under a question heading, for example 'Which approach suits which situation?', mapping behaviours to strategies and who to involve.",
+        "rule": "M14"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The topic overlaps with the sibling '/blog/what-do-nurses-need-to-provide-effective-patient-care', which also targets nurse-facing patient care advice.",
+        "fix": "Give each post a distinct primary term and intent, and cross-link them contextually rather than letting both target generic patient care guidance.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The phrase 'a registered nurse professional standard' is garbled, and the page has only one image.",
+        "fix": "Rewrite the sentence to name the actual care team roles, and add relevant /uploads/ images with alt text and width and height set.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:49:31.264Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-53": {
+    "pageId": "pg-53",
+    "path": "/blog/is-home-care-safe-for-patients-with-dementia",
+    "score": 50,
+    "summary": "A reasonably full informational post on dementia home care safety, but it lacks a direct answer up front, Article schema with a named clinical author and date, and a comparison table, and it uses an over-long title, a short meta that cites an unconfirmed registration ID, and an NDIS scope that is not clearly stated.",
+    "suggestedTitle": "Is Home Care Safe for Dementia Patients? | Abundance",
+    "suggestedMeta": "Is home care safe for someone with dementia? See the real risks, how to make the home safer, and when to look at other care. Practical guidance for families.",
+    "schemaRecommendation": "Replace MedicalBusiness as the main entity with BlogPosting or Article (headline, author as a named Person with credentials and sameAs, publisher referencing the Organization @id, datePublished, dateModified). Keep WebPage and BreadcrumbList (Home > Blog > post). Reference the business by @id rather than redefining it. Keep FAQPage only if its mainEntity matches the visible FAQ questions and answers word for word, and regenerate it from the rendered FAQ.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The intro opens with framing and 'This article will explore' and never gives a direct answer to whether home care is safe for people with dementia.",
+        "fix": "Open under the H1 with a self-contained 40 to 60 word answer, such as 'yes, for many people when the home is adapted and carers are dementia trained, with clear limits', then expand.",
+        "rule": "M15"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The post carries MedicalBusiness, WebSite and WebPage but no Article or BlogPosting, no author Person and no dateModified, so the schema describes a business rather than this guide.",
+        "fix": "Add a BlogPosting graph with a named author Person, publisher by Organization @id, datePublished and dateModified, and make it the WebPage mainEntity.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "There is no visible named author or clinical reviewer byline and no 'Last updated' date on a health topic that needs strong E-E-A-T.",
+        "fix": "Add a byline with a named registered nurse or clinical lead, a short credential line and a visible Last updated date, using details supplied by the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta and intro state 'Reg ID 4-JCLD6XE' and 'nurse-led', but the confirmed facts only record 'NDIS Registered' and give no registration number or nurse-led claim.",
+        "fix": "Treat the registration ID and the nurse-led claim as items to verify with the client, and remove them from the meta until they are added to the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The client offers only NDIS supports, but the post reads as general dementia home care, which is mostly funded through aged care, so it may draw enquiries the client cannot serve.",
+        "fix": "Add a short section explaining when dementia support falls under the NDIS, for example younger onset dementia under 65, and say when aged care is the right pathway instead.",
+        "rule": "2.12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 72 characters, so it will be truncated, and the long brand suffix pushes it well past the 50 to 60 character target.",
+        "fix": "Use a title of about 52 characters with a short brand suffix, such as the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is only about 113 characters, repeats the H1 subtitle and spends space on an unverified registration ID instead of giving the reader a reason to click.",
+        "fix": "Rewrite it to about 155 characters, summarising the risks, the safety steps and when to consider other care.",
+        "rule": "M8"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The first H2 repeats the H1 word for word, and 'Conclusion: Making the best choice...' and 'Frequently asked' are generic template headings.",
+        "fix": "Replace the duplicate H2 with a researched question heading such as 'What are the biggest safety risks at home?', and give the conclusion and FAQ headings specific, page-written wording.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "There is no comparison table, although the topic implies one: home care versus residential or secure dementia care, by risk level and type of support.",
+        "fix": "Add a semantic HTML table under a question heading such as 'Home care or residential care: which suits each stage?', showing situation, safety needs, suitable setting and type of support, using no invented figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body excerpt shows no contextual internal links from this guide to the money pages that own the related service, so authority is not passed down.",
+        "fix": "Weave descriptive anchors into the relevant prose, for example community nursing care in the medication management point and progressive neurological support in the advanced dementia point, styled as visible links.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The statistic that Alzheimer's causes 60 to 80% of dementia cases is stated without a source, and much of the copy is generic advice with little first-hand information gain.",
+        "fix": "Cite an authoritative Australian source such as Dementia Australia or AIHW, and add specifics from the client's real practice, such as how carers handle wandering or medication.",
+        "rule": "M15"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page carries only one image, below the floor for an AEO guide, and image dimensions cannot be confirmed.",
+        "fix": "Add at least two more relevant images as /uploads/ files with descriptive alt text and explicit width and height.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:50:00.561Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-54": {
+    "pageId": "pg-54",
+    "path": "/blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you",
+    "score": 58,
+    "summary": "A useful, well-structured informational guide that is held back by an overlong title, a thin meta, missing Article schema and author byline, a comparison written as bullets instead of a table, a duplicated H1 and FAQ block, and a few regulatory statements that need checking.",
+    "suggestedTitle": "Registered vs Non-Registered NDIS Providers | Abundance",
+    "suggestedMeta": "Registered vs non-registered NDIS providers: how your plan type decides who you can use, what safeguards apply and what to check before signing up.",
+    "schemaRecommendation": "Add an Article or BlogPosting node with headline, a named Person author or clinical reviewer (with sameAs), datePublished and dateModified, and publisher set to the existing MedicalBusiness @id with sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles. Keep WebPage and BreadcrumbList (Home, Blog, this post). Merge the two visible FAQ blocks ('Frequently Asked Questions' and 'Frequently asked') into one, then regenerate FAQPage mainEntity so it matches that single visible FAQ word for word.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 101 characters, so it will be truncated well past the 60-character limit and the brand suffix will be lost.",
+        "fix": "Use the suggested 55-character title built from the page's own primary term, 'Registered vs Non-Registered NDIS Providers | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page is a blog guide but carries no Article or BlogPosting schema, so there is no headline, author or date entity, only MedicalBusiness, WebSite, WebPage, BreadcrumbList and FAQPage.",
+        "fix": "Add an Article or BlogPosting node with author, datePublished and dateModified, and reference the MedicalBusiness as publisher by @id.",
+        "rule": "M1"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The 'Registered vs Non-Registered: A Practical Comparison' section is written as two bullet lists, so the page has no semantic comparison table even though its whole topic is an X vs Y comparison.",
+        "fix": "Replace the bullets with a real <table> under a question heading such as 'Should I choose a registered or non-registered provider?', with rows for plan types allowed, Commission audit, complaints pathway, worker screening, incident reporting and best-fit support types.",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page renders two FAQ sections ('Frequently Asked Questions' with five H3 questions and a separate 'Frequently asked' block), so the FAQPage schema cannot cleanly mirror a single visible FAQ.",
+        "fix": "Remove the duplicate template FAQ block, keep one FAQ section, and regenerate FAQPage mainEntity from its questions and answers word for word.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The first H2 repeats the H1 word for word ('NDIS Registered vs Non-Registered Providers: What the Difference Means for You'), which duplicates the main heading and wastes a section heading.",
+        "fix": "Delete that H2 or rewrite it as a real question heading, such as 'What is the difference between registered and non-registered NDIS providers?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No named author or clinical reviewer byline and no visible 'Last updated' date appear on this informational guide for an NDIS health audience.",
+        "fix": "Add a named author or registered nurse reviewer with a short credential line, Person schema with sameAs, and a visible 'Last updated' date matched by dateModified.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro opens with scene-setting ('If you're navigating the NDIS in Sydney...') and the page does not give a direct 40 to 60 word answer on the core difference until later sections.",
+        "fix": "Open under the H1 with a plain answer-first definition of the difference, covering Commission registration, audits, and which plan types can use each kind of provider, before the scene-setting copy.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The copy says non-registered providers are 'not directly regulated by the Commission' and implies only registered providers have a Commission complaints pathway, which may understate the NDIS Code of Conduct and Commission complaint rules that apply to unregistered providers.",
+        "fix": "Check these statements and the 'How do complaints work with non-registered providers?' answer against current NDIS Commission guidance and any recent registration reforms, then cite the official source.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta is about 142 characters, mostly repeats the title, and does not give the searcher a concrete reason to click.",
+        "fix": "Rewrite it to about 150 to 160 characters stating what the reader will learn (plan type rules, safeguards, checks before starting), using the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta and copy show a registration ID ('Reg ID 4-JCLD6XE') that is not in the confirmed client facts, which only state 'NDIS Registered'.",
+        "fix": "Confirm this registration ID with the client and record it in the Fact Register before keeping it in the meta or on the page.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The in-body anchor 'learn more about NDIS support' is generic and does not clearly describe its target page.",
+        "fix": "Replace it with a descriptive anchor that names the destination topic, as set in the KET (for example the services hub term), and confirm all in-body links are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The 'Real-Life Sydney Scenarios' section may read as real client cases, but nothing confirms these are genuine jobs rather than illustrative examples.",
+        "fix": "Confirm with the client whether the scenarios are real, and if they are not, label them clearly as illustrative examples and include no clinical testimonial content.",
+        "rule": "M16"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:50:33.614Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
