@@ -3799,5 +3799,272 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-96": {
+    "pageId": "pg-96",
+    "path": "/nursing-agency/sydney",
+    "score": 78,
+    "summary": "A strong, answer-first Sydney nursing agency page with a real comparison table and appropriate schema. The main gaps are title overlap with the community nursing and Perth sibling pages, unverified capability and registration claims, possible regulated-testimonial exposure, and some keyword-variant padding.",
+    "suggestedTitle": "Nursing Agency Sydney for NDIS Nurse Visits | Abundance",
+    "schemaRecommendation": "Keep Service (serviceType community nursing, areaServed Sydney) and BreadcrumbList (Home > Nursing Agency > Sydney). Keep the confirmed Campbelltown LocalBusiness with confirmed Mo-Fr 09:00-17:00 hours, ideally using the most specific truthful subtype such as MedicalBusiness, referenced by @id with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Regenerate FAQPage verbatim from the visible 'Sydney nursing questions' FAQs. Add no AggregateRating or Review markup.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The title carries 'Home Nursing Care', which overlaps /services/community-nursing-care ('NDIS Community Nursing Care at Home') and the /nursing-agency parent ('NDIS Nursing Agency for Care at Home').",
+        "fix": "Drop the home nursing care phrase from this title so it targets only the Sydney nursing agency term, and confirm in the KET which page owns 'home nursing'.",
+        "rule": "M7"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title follows the same formula as /nursing-agency/perth ('Nursing Agency Perth, Home Nursing | Abundance Healthcare'), a near-twin pattern with only the city swapped.",
+        "fix": "Rewrite the Sydney and Perth titles so each leads with its own differentiating angle rather than a shared city-swap formula.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The NDIS Commission Registration ID 4-JCLD6XE and its scope covering community nursing care are not in the confirmed client facts.",
+        "fix": "Verify the registration ID and registration groups with the client before publishing, or remove the number until it is confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The H2 'Visit times, including after hours' and the line that visits outside office hours are possible advertise an after-hours capability that has not been confirmed.",
+        "fix": "Treat after-hours visits as to verify with the client, and soften or remove the heading until the client signs off.",
+        "rule": "2.12"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The 'Recent nursing support in Sydney' section on a nursing page may contain patient stories or testimonials with clinical aspects, and Ahpra advertising rules have not been checked.",
+        "fix": "Check the section against Ahpra s133 testimonial rules and remove or rewrite any client story that references clinical care.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Operational promises such as 'we reply within one business day' and 'the same nurse returning' are not backed by the confirmed facts.",
+        "fix": "Confirm each promise with the client, or rephrase it as non-committal wording.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several sentences look written to hold keyword variants, for example 'Among nursing agencies in Sydney...', 'Agency nursing in Sydney usually means...' and 'NDIS nursing in Sydney is funded...'.",
+        "fix": "Rewrite these sentences around the reader's question and keep only the variants that read naturally.",
+        "rule": "M22"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "H2s such as 'Our Sydney nurses', 'Sydney regions our nurses travel to' and 'Sydney nursing questions' risk being name-swapped against the Perth sibling.",
+        "fix": "Diff the headings against /nursing-agency/perth and write the non-functional H2s specifically for Sydney, for example around Campbelltown-based scheduling and the regions actually covered.",
+        "rule": "M18"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The up-link to the parent uses the vague anchor 'nursing agency', and the excerpt shows no in-prose links to /services/community-nursing-care or the Sydney location hubs.",
+        "fix": "Embed the KET anchors verbatim in context, linking up to /nursing-agency, across to /services/community-nursing-care, and to /locations-nsw in the regions section, all visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The cost section explains NDIA pricing but gives no support item numbers or an indicative price-limit table.",
+        "fix": "Add a cost-factors table using real current NDIA Pricing Arrangements items, with a 'guide only, not a quote' note and no invented figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The FAQ content is not visible in the excerpt, so it cannot be confirmed that FAQPage schema mirrors it verbatim or that there are at least 6 FAQs.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ text and confirm the page has at least 6 FAQs.",
+        "rule": "M24"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The H3 'Post hospital nursing' omits the compound hyphen.",
+        "fix": "Change the heading to 'Post-hospital nursing'.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:11:40.311Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-97": {
+    "pageId": "pg-97",
+    "path": "/privacy-policy",
+    "score": 72,
+    "summary": "A clean, single-H1 legal page with sound title and schema basics, but it repeats a template label, lacks a dated version and direct privacy contact details, and omits several standard Australian Privacy Principles topics.",
+    "suggestedMeta": "How Abundance Healthcare Group collects, uses, stores and protects personal and health information under the Privacy Act 1988 and Australian Privacy Principles.",
+    "schemaRecommendation": "Keep WebPage and BreadcrumbList (Home > Privacy Policy). Add a publisher reference to the site Organization @id (name, logo, telephone, email, sameAs to the confirmed Facebook, Instagram and LinkedIn profiles), and add dateModified on the WebPage that matches a visible Last updated date. FAQPage is not needed because the page has no visible FAQ.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The label \"Who we are\" appears before every section, including Information we collect, Disclosure and Storage and security, so it reads as a template eyebrow left over from another page.",
+        "fix": "Remove the repeated \"Who we are\" label, or replace it with a short who-we-are paragraph only at the top of the policy.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The Access, correction and complaints section only says to use the enquiry form and gives no direct privacy contact, even though the confirmed email and phone are available.",
+        "fix": "Add the confirmed contact details (info@abundancehealthcaregroup.com.au, 1300 973 556) and name a privacy contact role for access requests and complaints.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "At about 324 words the policy omits standard APP topics such as cookies and website analytics, overseas disclosure, anonymity and pseudonymity, how consent works for sensitive information, and the Notifiable Data Breaches scheme.",
+        "fix": "Add short answer-first sections for each of these topics, drafted with or reviewed by the client, so the policy reflects how data is actually handled.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page shows no Last updated date, which a privacy policy needs so readers know which version applies.",
+        "fix": "Add a visible Last updated date supplied by the client and a matching dateModified in the WebPage schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The NDIS registration ID \"4-JCLD6XE\" is not in the confirmed client facts, which only confirm NDIS Registered status.",
+        "fix": "Verify the registration ID with the client before keeping it, and add it to the Client Fact Register once confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The CTA promise \"we will be in touch within one business day\" is a response-time commitment that is not in the confirmed facts.",
+        "fix": "Confirm the response time with the client, or reword it as \"we will be in touch\" until it is verified.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The statement about retaining records \"for the periods required under NDIS and health-records legislation\" gives no actual periods or legislation names.",
+        "fix": "Have the client confirm the actual retention periods and the specific Acts, for example the NSW Health Records and Information Privacy Act, then state them plainly.",
+        "rule": "2.11"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description says \"the Privacy Principles\" instead of the correct name, the Australian Privacy Principles, and is a little short of the 150 to 160 character target.",
+        "fix": "Use the suggested meta, which names the Australian Privacy Principles and adds \"stores\".",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The body text mentions the enquiry form and referrers but contains no in-body internal links, so readers have no direct path to /contact or /referral.",
+        "fix": "Link \"contact us\" to /contact within the access and complaints sentence, using the KET anchor, and link the Office of the Australian Information Commissioner to oaic.gov.au.",
+        "rule": "M11"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The WebPage and BreadcrumbList schema do not reference the Organization entity that publishes the policy.",
+        "fix": "Add a publisher or about reference to the site Organization @id with the confirmed sameAs profiles.",
+        "rule": "M2"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:12:03.942Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-98": {
+    "pageId": "pg-98",
+    "path": "/referral",
+    "score": 82,
+    "summary": "A clear, well-structured referral page with an answer-first intro, contextual in-prose links to referrer pages and honest timing and consent copy; the main gaps are incomplete form fields, operational claims to confirm with the client, a slightly short title and meta, and schema that could be more specific.",
+    "suggestedTitle": "NDIS Referral Form, Refer a Participant | Abundance",
+    "suggestedMeta": "Refer a participant to Abundance Healthcare Group in Sydney or Perth: send a full NDIS referral, book a connection call or ask a question. Reply in one business day.",
+    "schemaRecommendation": "Keep Organization, WebPage and BreadcrumbList. Type the WebPage node as ContactPage, reference the Organization by its stable @id with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles, and include openingHours Mo-Fr 09:00-17:00 from the confirmed facts. No FAQPage is needed because there is no visible FAQ.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The connection call form has no email field, and the general enquiry form leaves phone optional, so not every form captures labelled name, phone and a required type=\"email\" field.",
+        "fix": "Add a required type=\"email\" field with autocomplete=\"email\" to the connection call form, and make phone required on the general enquiry form, or record a documented exception for each.",
+        "rule": "M43"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The full referral form asks only for a broad participant region, while the 'What to include' section asks referrers for the participant's suburb.",
+        "fix": "Add a participant suburb field to the full referral form so the form matches the page guidance and the Gate 12 enquiry field set.",
+        "rule": "M43"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The service promises 'A registered nurse reads every referral' and 'Reply within one business day' are not in the confirmed client facts.",
+        "fix": "Confirm both operational promises with the client and record them in the Client Fact Register, or soften the wording until they are confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page says 'Registered NDIS provider' but shows no NDIS registration number or registration groups for referrers to check.",
+        "fix": "Display the NDIS registration number and the relevant registration groups once the client supplies them, and list them as an open input until then.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The schema uses a generic WebPage type for a page whose purpose is referral and contact intake.",
+        "fix": "Change the WebPage node to ContactPage and reference the Organization @id with sameAs to the confirmed social profiles.",
+        "rule": "M1"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 143 characters, does not name Sydney or Perth and leaves out the one business day reply.",
+        "fix": "Use the suggested meta of about 158 characters, which adds the service area and response time.",
+        "rule": "M7"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title is 47 characters and repeats the full brand name, leaving room unused for the page's own action phrase.",
+        "fix": "Use 'NDIS Referral Form, Refer a Participant | Abundance' so the title matches the H1 and fills the length.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The general enquiry route on this page overlaps the enquiry purpose of the /contact page ('Contact Abundance Healthcare Group, Campbelltown').",
+        "fix": "Keep this page focused on participant referrals, and link general questions to /contact in prose rather than running a second full enquiry form.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The three referral routes are compared only in prose and cards, with no structured 'which route should I use' table.",
+        "fix": "Add a semantic table under a question heading such as 'Which referral route should I use?' with columns for who it suits, what you need and the reply time.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page has no images, so there is no visual trust signal such as the intake team or the nurse lead.",
+        "fix": "Add one real photograph of the intake or nursing team at a /uploads/ path, with alt text and explicit width and height.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:12:30.945Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
