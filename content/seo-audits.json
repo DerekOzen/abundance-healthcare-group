@@ -2,111 +2,100 @@
   "pg-66": {
     "pageId": "pg-66",
     "path": "/",
-    "score": 72,
-    "summary": "The home page is strong on answer-first copy, a real decision table, woven contextual links and registration proof, but its title carries service-page terms, headings include a few generic patterns, and some claims and schema details need verifying with the client.",
-    "suggestedTitle": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
-    "suggestedMeta": "Registered nurse-led NDIS provider in Sydney and Perth for complex and clinical care. We confirm capacity within one business day. Make an enquiry today.",
-    "schemaRecommendation": "Home should carry Organization (with sameAs to real profiles, address only if verified) plus WebSite and BreadcrumbList, which it has. Consider LocalBusiness/MedicalBusiness with areaServed for Sydney and Perth. Confirm the FAQPage mirrors the visible FAQ text verbatim and that no Service schema is duplicated from service pages.",
+    "score": 82,
+    "summary": "A strong, answer-first home page with a real decision table, NDIS registration shown and distinct openings, held back by an unchecked testimonial rule for a nursing service, unverified capability claims and a schema graph without a specific LocalBusiness entity.",
+    "suggestedMeta": "Nurse-led NDIS provider in Sydney and Perth for complex and clinical care: high intensity supports, community nursing and personal care. Enquire today.",
+    "schemaRecommendation": "Keep Organization, WebSite, BreadcrumbList and FAQPage. Add a WebPage node and the most specific truthful LocalBusiness subtype (for example MedicalBusiness) with a stable @id. Give it the confirmed name, telephone, url, logo, image, address, geo, Mo-Fr 09:00-17:00 hours, areaServed Sydney and Perth, and sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Regenerate FAQPage mainEntity word for word from the visible FAQ section. Include no Review or AggregateRating markup.",
     "findings": [
       {
-        "category": "title",
-        "severity": "medium",
-        "issue": "The title 'NDIS Provider Sydney & Perth' sits close to the title of /locations/wa ('NDIS Provider Perth...') and the Sydney location pages, and the home title is generic rather than brand/role-led.",
-        "fix": "Make the home own the brand plus the nurse-led positioning and keep location and service terms out of the title, as in the suggested title.",
-        "rule": "M7"
-      },
-      {
-        "category": "cannibalization",
-        "severity": "high",
-        "issue": "The home H1 and title target 'NDIS provider Sydney and Perth for complex care', which overlaps /locations (NDIS Service Areas, Sydney and Perth), /locations/wa and /who-we-support/complex-high-intensity (NDIS Complex Care).",
-        "fix": "Split roles: the home owns the brand and nurse-led hub term, and the location and service pages own their own head terms, with distinct H1s and no shared supporting keywords.",
-        "rule": "M12"
-      },
-      {
-        "category": "headings",
-        "severity": "medium",
-        "issue": "The H2 'Who we support' is repeated as a bare label and sits right next to the 'Who we are'/'What we specialise in' eyebrow structure, and the H2s 'Who we support' and 'Which NDIS support do you need?' are generic and not question-led or keyword-bearing.",
-        "fix": "Rephrase the H2s into researched, searcher-phrased headings (for example 'Which conditions do you support with complex NDIS care?') that carry real keyword intent.",
-        "rule": "M10"
-      },
-      {
-        "category": "honesty",
-        "severity": "high",
-        "issue": "The page states 'We reply to every enquiry within one business day' and says overnight and round-the-clock rosters are confirmed case by case, which are capability and response-time claims that may not be verified.",
-        "fix": "Verify the one-business-day response commitment and overnight/24-hour capability with the client and record them in the Fact Register before publishing.",
-        "rule": "M21"
-      },
-      {
         "category": "eeat",
-        "severity": "medium",
-        "issue": "The page shows Registration ID 4-JCLD6XE and states registration groups, but there is no visible named clinical lead or reviewer with credentials on the home page, and 'registered nurse behind every plan' is not tied to a named person or AHPRA registration.",
-        "fix": "Add a named clinical lead with a one-line credential byline (only if the client supplies it) and confirm the registration groups against the NDIS Commission register.",
-        "rule": "M16"
+        "severity": "high",
+        "issue": "The 'What clients and referrers say on Google' section shows reviews on a site that advertises community nursing, a regulated health service, and no check against Ahpra testimonial rules (National Law s133) is on record.",
+        "fix": "Check the Ahpra advertising rules at the primary source and record them in the Client Fact Register, then remove or reword any review that mentions a clinical aspect.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta advertises 'overnight care' but the body says overnight and round the clock rosters are confirmed case by case, and this capability is not in the confirmed facts.",
+        "fix": "Verify the overnight capability with the client, and until it is confirmed drop it from the meta and keep the case by case wording in the body.",
+        "rule": "2.12"
       },
       {
         "category": "honesty",
         "severity": "medium",
-        "issue": "The body says 'we are based in Campbelltown', which asserts a physical base for a service-area business, and the Google reviews section needs to show only real, connected-GBP reviews.",
-        "fix": "Verify with the client that naming Campbelltown as a base is approved and that every quoted review is a verbatim real GBP review.",
+        "issue": "Registration ID 4-JCLD6XE and the listed registration groups (0104, 0114, 0107, 0108) are not in the confirmed client facts, which only state 'NDIS Registered'.",
+        "fix": "Verify the ID and each group against the NDIS Commission register with the client, then record them as verified claims.",
         "rule": "M21"
       },
       {
-        "category": "links",
+        "category": "honesty",
         "severity": "medium",
-        "issue": "The service-card links ('Explore' buttons plus an anchor inside each card paragraph) risk nested or duplicate anchors, and the home does not visibly link to /nursing-agency, /for-referrers or location hubs from the body prose.",
-        "fix": "Keep one link per card, avoid anchors inside card links, and weave exact-match anchors to /for-referrers, /locations and the nursing agency pages in the sections that discuss them.",
-        "rule": "M11"
-      },
-      {
-        "category": "content",
-        "severity": "medium",
-        "issue": "Several sections open with a general statement rather than a tight 40-60 word direct answer, for example 'Who we support' and the referrers section, and the core entity definition is split across the hero and the first H2.",
-        "fix": "Open each section with a self-contained 40-60 word answer and define 'nurse-led NDIS provider' in one sentence directly under the H1.",
-        "rule": "M15"
+        "issue": "Service promises such as 'reply to every enquiry within one business day' and 'registered nurses design and oversee every care plan' are not backed by the confirmed facts.",
+        "fix": "Confirm these commitments with the client and add them to the Fact Register's verified claims before they stay on the page.",
+        "rule": "M21"
       },
       {
         "category": "schema",
         "severity": "medium",
-        "issue": "The schema list shows Organization and WebSite but no LocalBusiness/MedicalBusiness or areaServed for Sydney and Perth, and the page does not show ItemList/Service coverage for the four service groups.",
-        "fix": "Add areaServed for Sydney and Perth and sameAs links to real profiles on Organization, and make sure the FAQPage text matches the visible FAQ exactly.",
-        "rule": "M2"
+        "issue": "The graph uses only a generic Organization and has no specific LocalBusiness subtype, no WebPage node and no stated sameAs to the confirmed social profiles.",
+        "fix": "Add a MedicalBusiness (or the best-fitting subtype) node with the confirmed NAP, geo, hours, areaServed and sameAs, and reference it by @id from WebPage and FAQPage.",
+        "rule": "M1"
       },
       {
-        "category": "meta",
-        "severity": "low",
-        "issue": "The current meta is about 150 characters and ends on a generic 'Enquire today' call to action without the registered/nurse-led differentiator or the response-time hook.",
-        "fix": "Use the suggested meta, which adds the capacity-confirmation hook, after the one-business-day claim is verified.",
-        "rule": "M8"
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The excerpt does not show whether the FAQPage mainEntity matches the visible questions under 'Questions people ask before choosing an NDIS provider'.",
+        "fix": "Regenerate the FAQPage entities word for word from the rendered FAQ questions and answers.",
+        "rule": "M24"
       },
       {
-        "category": "technical",
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The confirmed 10 years in business is not shown anywhere in the visible trust section.",
+        "fix": "Add the 10 years of operation to the 'Why families and coordinators choose a nurse-led provider' section as a verified experience signal.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Each service card pairs an in-text link ('Read about high intensity daily personal activities') with an 'Explore' button, which risks a nested anchor if the card is a whole-card link.",
+        "fix": "Confirm no in-body anchor has an ancestor <a>, and if the cards are wrapped in links, move each descriptive anchor into the adjacent prose.",
+        "rule": "M11"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Where we deliver care across Sydney and Perth' section is not shown with contextual down-links to the /locations-nsw and /locations/wa hubs.",
+        "fix": "Weave descriptive in-prose links to the Sydney and Perth location hubs into that section, using the exact KET anchors.",
+        "rule": "2.15"
+      },
+      {
+        "category": "content",
         "severity": "low",
-        "issue": "Only 4 images are present on a 1,500+ word page, and the audit cannot confirm explicit width/height attributes, lazy-loading or descriptive /uploads/ file names.",
-        "fix": "Confirm every image has width, height, lazy-loading below the fold and a unique descriptive /uploads/ file name, and add alt text that is specific rather than generic.",
-        "rule": "M17"
+        "issue": "The 'Which NDIS support do you need?' table rows do not link to the money pages that own each support type.",
+        "fix": "Link each row's support type to its service page (for example /services/community-nursing-care) with that page's exact KET anchor, linking each target only once on the page.",
+        "rule": "M14"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The home title 'NDIS Provider Sydney & Perth' sits close to the /locations/wa title 'NDIS Provider Perth, Complex Care and Nursing', which may blur ownership of the Perth term.",
+        "fix": "Confirm in the KET that /locations/wa owns 'ndis provider perth', and make sure the home page links to it with that exact anchor so the Perth hub reads as canonical for the term.",
+        "rule": "M12"
       },
       {
         "category": "style",
         "severity": "low",
-        "issue": "The sibling titles use commas and pipes inconsistently, and the page copy should be checked for em or en dashes, which are banned in all output.",
-        "fix": "Scan the home HTML, meta and schema for em or en dashes and replace them with hyphens, commas or reworded sentences.",
-        "rule": "M26"
+        "issue": "Several anchors render with a stray space before the full stop (for example 'personal activities .'), which suggests whitespace inside or after the link element.",
+        "fix": "Trim the whitespace inside and after each anchor so the punctuation sits directly after the link text.",
+        "rule": "M9"
       }
     ],
-    "auditedAt": "2026-12-01T22:38:00.211Z",
+    "auditedAt": "2026-12-20T08:54:44.993Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5",
-    "applied": [
-      {
-        "field": "seoTitle",
-        "label": "SEO title",
-        "from": "NDIS Provider Sydney & Perth | Abundance Healthcare Group",
-        "to": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
-        "at": "2026-12-02T01:12:47.675Z",
-        "by": "derek"
-      }
-    ],
-    "lastAppliedAt": "2026-12-02T01:12:47.675Z"
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   },
   "pg-100": {
     "pageId": "pg-100",
@@ -1559,6 +1548,204 @@
       }
     ],
     "auditedAt": "2026-12-20T08:53:07.900Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-60": {
+    "pageId": "pg-60",
+    "path": "/blog/why-is-the-demand-for-nursing-care-services-increasing",
+    "score": 46,
+    "summary": "An informational post with one H1 and some schema, but it duplicates the H1 as an H2, has an over-long title, lacks Article and author schema, and uses generic, US-flavoured copy with no Australian or NDIS-specific information gain, no answer-first lead and no table.",
+    "suggestedTitle": "Why Demand for Nursing Care Services Is Rising | Abundance",
+    "suggestedMeta": "Ageing, chronic conditions and the shift to care at home are driving demand for nursing care services. See what it means for NDIS participants in Sydney.",
+    "schemaRecommendation": "Add an Article or BlogPosting node with headline, datePublished, dateModified, a named Person author with sameAs, and a publisher that references the MedicalBusiness @id. Keep BreadcrumbList as Home > Blog > post and keep WebPage. Regenerate FAQPage from the visible FAQ question and answer text verbatim, because a mismatch fails the FAQ_SCHEMA_MISMATCH check.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 text word for word, so the page has a duplicate top heading.",
+        "fix": "Remove that H2 or replace it with an answer-first heading such as 'The Short Answer: Ageing, Chronic Illness and Care at Home'.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 84 characters long and will be truncated in results.",
+        "fix": "Use 'Why Demand for Nursing Care Services Is Rising | Abundance', which is 59 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "This informational post has no Article or BlogPosting node, no Person author and no dateModified. It only carries business-level schema.",
+        "fix": "Add BlogPosting with headline, author Person, datePublished and dateModified, and reference the MedicalBusiness by @id.",
+        "rule": "M1"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The post shows no named author or reviewer byline, no credential and no visible 'Last updated' date.",
+        "fix": "Add a byline naming a real registered nurse or clinical lead with their credential, plus a visible 'Last updated' date. The client must supply the name.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The copy is generic and US-flavoured ('baby boomer', 'expanding healthcare coverage through private insurance'), with no Australian or NDIS specifics, data or first-hand experience.",
+        "fix": "Rewrite each demand driver around Australian and NDIS context, such as participant growth and home-based complex care, citing real public sources and genuine team experience.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro opens with filler ('In an era where...') and never answers the question directly near the top.",
+        "fix": "Open with a 40 to 60 word direct answer naming the main demand drivers, then define nursing care services in one plain sentence.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The ten demand drivers (Aging Population, Chronic Health Conditions and the rest) are not real H3 headings, 'Conclusion' is an H3, and 'Frequently asked' is a generic label.",
+        "fix": "Render each driver as a real H3 under the factors H2, make the conclusion a properly worded H2 or drop it, and retitle the FAQ heading descriptively.",
+        "rule": "M10"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The 'Shortage of Skilled Nurses' section overlaps the sibling /blog/the-shortage-of-nurses-and-carers, and 'What are Nursing Care Services?' overlaps /blog/what-does-a-community-nurse-do.",
+        "fix": "Summarise both topics briefly and link to those siblings as the primary home of each question rather than answering them in full here.",
+        "rule": "M32"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "There is no clear contextual link from the home-based care discussion to the money page /services/community-nursing-care.",
+        "fix": "Weave a descriptive anchor such as 'NDIS community nursing care at home' into the 'Shift Towards Home-Based Care' paragraph, pointing to /services/community-nursing-care, and confirm all links are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no data table, although the topic suggests a natural 'demand driver vs what it means for participants' comparison.",
+        "fix": "Add a semantic table under a question heading listing each driver, its Australian context and what it means for NDIS participants, using sourced figures only.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta description states 'Reg ID 4-JCLD6XE', but the confirmed facts only say 'NDIS Registered' and give no registration number.",
+        "fix": "Verify the registration ID with the client before publishing it, otherwise remove it from the meta.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The copy uses US spelling ('Aging', 'aging in place') although the client requires Australian English, and it frames care in hospitals and nursing homes, which the client does not offer.",
+        "fix": "Change to 'Ageing' and 'ageing in place', and refocus settings on NDIS-funded care at home and in the community.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:53:41.575Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-62": {
+    "pageId": "pg-62",
+    "path": "/blog/level-3-support-coordination",
+    "score": 72,
+    "summary": "A strong, answer-first informational guide with a real comparison table and a clear entity definition, held back by an overlong title, an H2 that duplicates the H1, missing FAQPage schema, and no named, credentialed author or visible update date to support its first-person experience claims.",
+    "suggestedTitle": "Level 3 Support Coordination Explained | Abundance",
+    "suggestedMeta": "Level 3 support coordination explained: how specialist coordination differs from Levels 1 and 2, when the NDIA funds it, and how to make the case for it.",
+    "schemaRecommendation": "Keep BlogPosting and BreadcrumbList. Add FAQPage built verbatim from the visible FAQ section. Add a named Person author with jobTitle and sameAs, plus datePublished and dateModified on BlogPosting. Reference the Organization by @id with its confirmed sameAs profiles (Facebook, Instagram, LinkedIn).",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page shows a visible Frequently asked questions section, but the schema carries only BlogPosting and BreadcrumbList, with no FAQPage.",
+        "fix": "Generate FAQPage mainEntity from the rendered FAQ questions and answers verbatim and add it to the page @graph.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, which duplicates the page's main heading and wastes a section heading.",
+        "fix": "Remove the duplicate H2 or replace it with a researched heading such as 'What is Level 3 support coordination?' that opens with a 40 to 60 word definition.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The copy is written in the first person ('I see it come up most often') with case detail, but no named author or reviewer with a credential byline is visible on the page.",
+        "fix": "Add a named author or clinical reviewer byline with their real role and credentials, plus Person schema with sameAs, confirmed with the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 85 characters, so it will be truncated well past the 60 character limit.",
+        "fix": "Shorten it to the primary keyword plus a short brand, for example 'Level 3 Support Coordination Explained | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows '7 min read' but no visible 'Last updated' date, and NDIA funding rules change over time.",
+        "fix": "Add a visible Last updated date and a matching dateModified in the BlogPosting schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The anecdote about a participant 'in hospital for eleven weeks' reads as real case experience, but it is not backed by the confirmed client facts.",
+        "fix": "Check with the client that the example reflects real, de-identified experience, or reword it as a clearly hypothetical scenario.",
+        "rule": "2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Statements about NDIA policy, Capacity Building categories and NDIS Practice Standards expectations have no visible source references.",
+        "fix": "Cite and link the NDIS Pricing Arrangements and the NDIS Practice Standards where these rules are described, so readers can check the claims.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The hospital discharge section, the page's most common trigger, does not appear to link to the matching referrer page or the specialist support coordinator referrer page.",
+        "fix": "Weave contextual, KET-approved anchors to /for-referrers/hospital-discharge-planners and /for-referrers/specialist-support-coordinators into the discharge and coordinator prose.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The hospital discharge and time-limited sections open with narrative rather than a self-contained direct answer.",
+        "fix": "Lead each of those H2 sections with a 40 to 60 word direct answer before the explanation, for example how long Level 3 is usually funded and why.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Contextual links such as 'complex and high intensity supports' and 'clinical nursing care delivered at home' sit in prose, but the excerpt shows a stray space before the comma after one anchor and their visible styling cannot be confirmed.",
+        "fix": "Remove the stray space after the anchor and confirm in-body links use a scoped style with a distinct colour and underline on hover.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The specialist support coordination topic sits close to /for-referrers/specialist-support-coordinators, although intent differs (informational versus referrer).",
+        "fix": "Keep this post on the informational term 'level 3 support coordination' and make sure the referrer page title and H1 target the provider-selection term, linking between them with distinct anchors.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The guide carries only one image for a long, roughly 1,860 word article.",
+        "fix": "Add one or two relevant /uploads/ images with descriptive alt text and explicit width and height, for example a diagram of the three coordination levels.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:54:08.829Z",
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
