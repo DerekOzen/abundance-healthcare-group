@@ -4990,5 +4990,104 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-121": {
+    "pageId": "pg-121",
+    "path": "/blog",
+    "score": 58,
+    "summary": "The blog hub has a single clear H1 and a reasonable title, but it has no schema, contains em dashes, has a short meta, a thin generic intro and FAQ, unverified capability claims, and money-page links parked in a detached strip rather than in prose.",
+    "suggestedTitle": "NDIS Complex Care Guides and Articles | Abundance Healthcare",
+    "suggestedMeta": "Practical guides on complex and clinical NDIS care from a nurse-led registered provider in Sydney and Perth, for participants, families and coordinators.",
+    "schemaRecommendation": "Add one JSON-LD @graph with CollectionPage plus Blog, an ItemList of every listed article URL as BlogPosting references, a BreadcrumbList (Home > Blog), and the Organization entity by stable @id. The Organization should use the confirmed name, phone, logo, Campbelltown address and areaServed Sydney and Perth, with sameAs to the Facebook, Instagram and LinkedIn profiles. Add FAQPage only if the visible FAQ is expanded and mirrored verbatim; the single current Q&A does not justify it. Include no AggregateRating or Review.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page carries no JSON-LD at all, so the blog hub, its article list and its breadcrumb trail are invisible to structured-data parsers.",
+        "fix": "Generate a page-specific @graph with CollectionPage, Blog, an ItemList of article URLs, BreadcrumbList and the Organization @id built from the confirmed client facts.",
+        "rule": "M1"
+      },
+      {
+        "category": "style",
+        "severity": "high",
+        "issue": "The body copy contains em dashes in two places: 'high-intensity NDIS care, written from clinical experience' and 'Yes, we take referrals'.",
+        "fix": "Replace both em dashes with a comma or a full stop and rescan the page, including attributes and meta, for any em or en dash.",
+        "rule": "M26"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The line 'Built for high-needs, 24/7 and clinically complex participants' advertises a 24/7 capability, while the confirmed opening hours are Mo-Fr 09:00-17:00.",
+        "fix": "Confirm with the client whether 24/7 rostered support is genuinely delivered before keeping the claim; otherwise reword it to a verified capability.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The NDIS registration ID 4-JCLD6XE and the 'usually the same business day' response promise appear in the copy and meta but are not in the confirmed facts register.",
+        "fix": "Treat the Reg ID and the response time as to verify with the client, and add them to the Fact Register before they stay in copy, meta or schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 108 characters, short of the 150-160 target, and spends space on a registration number instead of a compelling reason to read.",
+        "fix": "Use the suggested meta of roughly 152 characters, which names the topics, the audience and Sydney and Perth.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Links to Services, Who We Support and For Referrers sit in a detached 'Explore Our Services' strip rather than in sentences about those topics.",
+        "fix": "Weave descriptive anchors to /services, /who-we-support and /for-referrers into the intro and section prose, and remove the bare link strip.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The intro does not define what this resource hub covers in a direct 40-60 word answer, and the article list has no topic grouping or summaries, so information gain is low.",
+        "fix": "Open with a 40-60 word answer-first paragraph defining the hub, then group the articles under topic H2s (understanding the NDIS, high intensity and complex care, nursing at home) with one-line summaries.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page claims nurse-led clinical authorship but shows no named registered nurse author or reviewer, no credentials and no last-updated dates on articles.",
+        "fix": "Add a named clinical reviewer byline with credentials (Person schema with sameAs) and show each article's last-updated date in the listing.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2s 'Latest articles' and 'Frequently asked' are generic template headings that carry no topic or keyword signal.",
+        "fix": "Rewrite the H2s as researched topic headings, for example 'Guides to Complex and High Intensity NDIS Care', and phrase the FAQ heading as a real question set.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ section holds only one question, and it is a commercial referral question that belongs on a money or referrer page, not the blog hub.",
+        "fix": "Either remove the FAQ from the blog index or replace it with informational questions routed to their one home, linking the referral question to /for-referrers.",
+        "rule": "M32"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Two near-identical closing CTA blocks ('Talk to our complex-care team' and 'Have a complex participant to place?') repeat the same enquiry and referral buttons.",
+        "fix": "Consolidate them into one closing CTA so the main content is not padded with duplicated calls to action.",
+        "rule": "M20"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "There is no direct clash for this page, but several listed sibling posts carry titles well over 60 characters in a shared question-plus-brand formula, which weakens the hub's article signals.",
+        "fix": "Shorten the long sibling post titles, for example the first-12-months and circle-of-support posts, to about 60 characters with unique wording.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:24:34.515Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
