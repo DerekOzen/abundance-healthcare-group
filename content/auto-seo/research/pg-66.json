@@ -5,16 +5,218 @@
   "createdAt": "2026-12-20T10:13:58.440Z",
   "by": "derek",
   "serpTaskId": "dfs-live:mxvov0ed",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 1000286,
     "name": "Sydney, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://www.goodnurse.com.au/",
+      "domain": "goodnurse.com.au",
+      "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care ...",
+      "position": 2
+    },
+    {
+      "url": "https://kangaroocare.com.au/home-version-2/",
+      "domain": "kangaroocare.com.au",
+      "title": "Registered NDIS - Kangaroo Care",
+      "position": 3
+    },
+    {
+      "url": "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
+      "domain": "nursenextdoor.com.au",
+      "title": "NDIS Disability Support in Perth North",
+      "position": 4
+    },
+    {
+      "url": "https://hopevalleycare.com.au/care.html",
+      "domain": "hopevalleycare.com.au",
+      "title": "Nurse-led NDIS support in Perth - Hope Valley Care",
+      "position": 5
+    },
+    {
+      "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+      "domain": "athomecare.au",
+      "title": "In-Home Disability Nursing Care Services Perth",
+      "position": 6
+    },
+    {
+      "url": "https://apollocareservices.com.au/",
+      "domain": "apollocareservices.com.au",
+      "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
+      "position": 7
+    },
+    {
+      "url": "https://kinnex.com.au/directory",
+      "domain": "kinnex.com.au",
+      "title": "NDIS Provider Directory - Kinnex",
+      "position": 9
+    },
+    {
+      "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
+      "domain": "blog.ellesoncare.com.au",
+      "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
+      "position": 10
+    }
+  ],
   "keywords": [],
-  "costUsd": 0.012,
+  "costUsd": 0.018,
   "engine": "dataforseo",
   "market": "au",
   "language": "en",
-  "device": "desktop"
+  "device": "desktop",
+  "liveCalls": 1,
+  "serp": {
+    "at": "2026-12-20T10:16:09.514Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://abundancehealthcaregroup.com.au/locations/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Service Areas, Sydney and Perth",
+        "kind": "own"
+      },
+      {
+        "position": 2,
+        "url": "https://www.goodnurse.com.au/",
+        "domain": "goodnurse.com.au",
+        "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://kangaroocare.com.au/home-version-2/",
+        "domain": "kangaroocare.com.au",
+        "title": "Registered NDIS - Kangaroo Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
+        "domain": "nursenextdoor.com.au",
+        "title": "NDIS Disability Support in Perth North",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://hopevalleycare.com.au/care.html",
+        "domain": "hopevalleycare.com.au",
+        "title": "Nurse-led NDIS support in Perth - Hope Valley Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+        "domain": "athomecare.au",
+        "title": "In-Home Disability Nursing Care Services Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://apollocareservices.com.au/",
+        "domain": "apollocareservices.com.au",
+        "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "own"
+      },
+      {
+        "position": 9,
+        "url": "https://kinnex.com.au/directory",
+        "domain": "kinnex.com.au",
+        "title": "NDIS Provider Directory - Kinnex",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
+        "domain": "blog.ellesoncare.com.au",
+        "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://belovednursingcare.com.au/ndis/",
+        "domain": "belovednursingcare.com.au",
+        "title": "Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://ekaacare.com.au/ndis-nursing-sydney/",
+        "domain": "ekaacare.com.au",
+        "title": "NDIS Nursing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://nurseassist247.com.au/disability-support-provider-services/",
+        "domain": "nurseassist247.com.au",
+        "title": "Disability Support Provider: 10 Essential NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.facebook.com/61566916141503/reels/",
+        "domain": "facebook.com",
+        "title": "Kind Touch Care Provider",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.inspirationalcare.com.au/services",
+        "domain": "inspirationalcare.com.au",
+        "title": "Our NDIS Services | Nurse-Led Disability Care Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://lindacare.com.au/ndis-community-nursing-care/",
+        "domain": "lindacare.com.au",
+        "title": "NDIS Community Nursing Care in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/new-south-wales-nsw/greater-metropolitan-outer-sydney/",
+        "domain": "ndisprovider.nurselinkhealthcare.com.au",
+        "title": "24/7 Registered NDIS Provider in Greater Sydney (NSW)",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.myrtlenursing.com.au/compassionate-registered-ndis-provider-in-perth-wa/",
+        "domain": "myrtlenursing.com.au",
+        "title": "Registered NDIS Provider in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+        "domain": "austcareprofessionals.com.au",
+        "title": "Registered NDIS support services provider in Perth & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://brightlillyhealthcare.com.au/",
+        "domain": "brightlillyhealthcare.com.au",
+        "title": "Bright Lilly Healthcare: Registered NDIS Provider in Perth",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 1,
+    "itemTypes": [
+      "organic",
+      "local_pack",
+      "ai_overview"
+    ],
+    "checkUrl": "https://www.google.com.au/search?q=nurse-led%20ndis%20provider%20sydney%20%26%20perth&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
+  }
 }
