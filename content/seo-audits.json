@@ -4443,5 +4443,188 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-110": {
+    "pageId": "pg-110",
+    "path": "/locations/nsw/st-george",
+    "score": 80,
+    "summary": "A well researched, locally specific St George location page with a real table, schema and contextual links, held back by a geography-first opening, a sibling Hurstville term in the H1, a short meta and several operational claims to confirm with the client.",
+    "suggestedMeta": "Nurse-led NDIS provider for the St George area, with complex care at home in Kogarah, Rockdale, Bexley and Brighton-Le-Sands, supervised by a registered nurse.",
+    "schemaRecommendation": "Keep LocalBusiness (or a truthful MedicalBusiness subtype), Service, BreadcrumbList and FAQPage. Give Service an areaServed list of the St George suburbs, not the sitewide Sydney and Perth value. Add a WebPage node. Make the breadcrumb chain match the visible Home > Locations > Sydney > St George trail. Confirm FAQPage mainEntity mirrors every visible St George question and answer verbatim.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H1 names Hurstville, which is the primary term of the sibling /locations/nsw/st-george-hurstville page (NDIS Provider Hurstville, Georges River), so the parent hub competes with its own child.",
+        "fix": "Drop Hurstville from the H1, for example 'NDIS Provider for the St George Area: Kogarah, Rockdale and Bayside', and leave Hurstville to the child page through the existing down-link.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The opening sentence under the H1 starts with geography ('Between the Georges River and Botany Bay...') instead of the service and location answer.",
+        "fix": "Open with a 40 to 60 word answer such as 'Abundance Healthcare Group is a registered, nurse-led NDIS provider for the St George area...', then add the local angle.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'We reply to every enquiry within one business day' is a service-level promise that is not in the confirmed client facts.",
+        "fix": "Confirm the response commitment with the client before publishing, or remove it.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Registration ID 4-JCLD6XE is published, but only 'NDIS Registered' is confirmed in the client facts, not the ID itself.",
+        "fix": "Have the client confirm the registration ID against the NDIS Commission register and record it in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "Operational claims are not in the confirmed facts: rostering workers who live closer to St George, set nursing days in the area, and the conditions for charging provider travel.",
+        "fix": "Confirm each with the client, or soften the wording to what is verified.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 139 characters, below the 150 to 160 target, and lists Hurstville, which overlaps the sibling Hurstville page.",
+        "fix": "Use the suggested 150 to 160 character meta, which features Bayside suburbs and the nurse-led differentiator.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The H3 sections for high intensity daily personal activities, community nursing and community access do not show contextual links to their owning service pages.",
+        "fix": "Embed the KET anchors in that prose, linking /services/assist-personal-activities-high/, /services/community-nursing-care/ and /services/assist-travel-transport/ once each.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The only table is a council and suburb lookup, so there is no decision or comparison table for choosing a support type.",
+        "fix": "Add a 'Which support do I need in St George?' table under a question heading, covering situation, support type, typical frequency and the service page that owns it.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page does not mention the confirmed 10 years in business, and the supervising registered nurse is not named.",
+        "fix": "Add the 10-year track record, and name the clinical lead only if the client supplies the name and credentials.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The 'Recent support in St George' section shows participant imagery from a nursing-led service, so health advertising rules on testimonials and patient stories may apply.",
+        "fix": "Check the Ahpra advertising guidance with the client and keep any captions free of clinical outcome claims or testimonial wording.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "'St George Hospital is named for geography' reads awkwardly and does not clearly say why the hospital is mentioned.",
+        "fix": "Reword it, for example 'We mention St George Hospital as the local hospital only; we accept referrals from its staff but have no formal arrangement with it.'",
+        "rule": "M15"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Only part of the FAQ is visible in the excerpt, so the Nifty floor of at least 6 FAQs and the FAQPage mirror cannot be confirmed.",
+        "fix": "Confirm there are at least 6 visible St George FAQs, each opening answer-first, and regenerate the FAQPage mainEntity from them.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:19:30.975Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-112": {
+    "pageId": "pg-112",
+    "path": "/locations/nsw/sutherland-shire",
+    "score": 82,
+    "summary": "A well-researched, answer-first location page with a real table, local hospital detail and honest travel framing. The main gaps are a formula title shared with sibling location pages, a short meta, several credential and timing claims to verify, and service sections that may not link to their money pages.",
+    "suggestedTitle": "Sutherland Shire Disability Services, Nurse-Led | Abundance",
+    "suggestedMeta": "Nurse-led disability services in the Sutherland Shire for complex needs, from Menai to Cronulla. Check travel, lead times and NDIS travel charges.",
+    "schemaRecommendation": "Keep LocalBusiness, Service, BreadcrumbList and FAQPage. Add a WebPage node, and set Service areaServed to Sutherland Shire suburbs such as Menai, Engadine, Miranda, Cronulla and Kurnell rather than only Sydney and Perth. Reference the LocalBusiness by a stable @id with sameAs to the Facebook, Instagram and LinkedIn profiles. Make sure the FAQPage mainEntity matches the visible 'Sutherland Shire questions' FAQs word for word. Do not include the NDIS Registration ID or AggregateRating unless they are verified.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title follows the same 'Disability Services {Area} | Abundance Healthcare' formula as /locations/nsw/western-sydney and /locations/nsw/south-west-sydney, and is near-twin in form to the /locations-nsw hub title 'Disability Services Sydney, Complex Care'.",
+        "fix": "Rewrite the title so it leads with Sutherland Shire and a differentiator, for example 'Sutherland Shire Disability Services, Nurse-Led | Abundance', and rewrite the formula titles on the sibling pages too.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page states 'NDIS Registration ID 4-JCLD6XE', but the confirmed facts only say 'NDIS Registered' with no ID.",
+        "fix": "Verify the registration ID against the NDIS Commission provider register with the client before publishing, and leave it out until confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Operational claims such as 'We reply within one business day', 'a registered nurse writes every plan', 'a competency review each year' and nurses visiting the Shire on set days each week are not in the confirmed facts.",
+        "fix": "List these as claims to verify with the client and keep them only once confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The four service H3 sections describe high intensity support, community nursing, personal care and transport, but the excerpt shows no in-prose links to /services/assist-personal-activities-high, /services/community-nursing-care, /services/assist-personal-activities or /services/assist-travel-transport.",
+        "fix": "Weave each KET-listed service anchor into its H3 paragraph, for example linking 'community nursing' to /services/community-nursing-care, exactly as the KET specifies.",
+        "rule": "M9"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 136 characters and has no prompt to act, so it falls short of the 150-160 target.",
+        "fix": "Extend it to about 150 characters and add the practical angle, for example travel, lead times and NDIS travel charges.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The H2 promises 'Travel times across the Shire', but the table's 'Typical travel' column gives only vague descriptions such as 'a moderate drive' and no times or distances.",
+        "fix": "Add verified indicative drive times or kilometre ranges per area, marked as a guide only, to deliver real information gain.",
+        "rule": "M14"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The rendered text shows stray spaces before punctuation after links ('St George area ,' and 'disability services .'), which suggests whitespace inside the anchor markup.",
+        "fix": "Remove the trailing whitespace inside or after the anchor elements so the punctuation sits directly after the link text.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The page links up to the Sydney hub with the anchor 'Sydney wide disability services', but it is not confirmed that /locations-nsw links down to this page in its content.",
+        "fix": "Confirm the parent hub carries a contextual down-link such as 'disability services in the Sutherland Shire' to this page, and add it if missing.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The 'Recent support in the Sutherland Shire' section relies on photographs, and nurses on staff make this a potentially regulated health context where testimonials may be restricted.",
+        "fix": "Check the Ahpra advertising rules for any review or story content, and use only real, consented photographs with accurate captions.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ content is not visible in the excerpt, so the six-FAQ floor and answer-first openings cannot be confirmed for 'Sutherland Shire questions'.",
+        "fix": "Make sure there are at least six Shire-specific FAQs, each opening with a direct 40-60 word answer and none duplicated from sibling location pages.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:20:38.598Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
