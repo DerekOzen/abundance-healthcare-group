@@ -1749,5 +1749,398 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-70": {
+    "pageId": "pg-70",
+    "path": "/services/assist-personal-activities-high",
+    "score": 84,
+    "summary": "A strong, answer-first money page with a real comparison table, task-specific detail and appropriate schema; the remaining work is location targeting in the title, cannibalisation checks against close siblings, descriptive in-body anchors, verifying registration and capability claims, and visible clinical E-E-A-T.",
+    "suggestedTitle": "High Intensity Daily Personal Activities Sydney | Abundance",
+    "suggestedMeta": "NDIS high intensity daily personal activities in Sydney and Perth: bowel care, PEG feeding, catheter care and more by nurse-trained workers. Group 0104. Enquire today.",
+    "schemaRecommendation": "Keep Service (serviceType High Intensity Daily Personal Activities, areaServed Sydney and Perth, provider by @id) plus LocalBusiness, BreadcrumbList and FAQPage. Use the most specific truthful LocalBusiness subtype with confirmed sameAs links. Add WebPage. Confirm FAQPage mainEntity mirrors the visible FAQs verbatim, and include openingHours only as confirmed (Mo-Fr 09:00-17:00).",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page leans on the phrase 'high intensity support', which overlaps with /who-we-support/complex-high-intensity ('NDIS Complex Care for High Intensity Needs') and the informational /blog/ndis-high-intensity-support-criteria.",
+        "fix": "Confirm in the KET that this page owns 'high intensity daily personal activities' and its commercial variants, keep the criteria and eligibility questions on the blog, and link to each sibling with its exact anchor instead of competing.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title carries the primary keyword but no location, while nearly every money and location sibling pairs its term with Sydney or Perth.",
+        "fix": "Add the priority market, for example 'High Intensity Daily Personal Activities Sydney | Abundance' (59 chars).",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page states registration for groups 0104 and 0114, but the confirmed facts only say 'NDIS Registered'.",
+        "fix": "Verify the exact registration groups with the client, add them to the Client Fact Register, and show the NDIS registration number once supplied.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Capability statements (six supports delivered, no tracheostomy or ventilator support) and the 'How soon support can start' section may imply timing commitments that are not in the confirmed facts.",
+        "fix": "Verify the capability list and any start-time claims with the client, and make sure they match /clinical-capabilities word for word.",
+        "rule": "2.12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "This clinical content has no visible named registered nurse reviewer or credential byline, and no NDIS registration number is displayed.",
+        "fix": "Add a named clinical reviewer byline with credentials and the registration number once the client confirms them; never invent them.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The in-body anchor 'capabilities page' is generic rather than descriptive.",
+        "fix": "Reword the sentence around the KET's exact anchor, for example 'clinical capabilities', linked to /clinical-capabilities, and style it visibly.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no contextual link to standard personal care (/services/assist-personal-activities) in the paragraph that contrasts it with everyday personal care, and no link to the criteria blog.",
+        "fix": "Weave the KET anchors for /services/assist-personal-activities and /blog/ndis-high-intensity-support-criteria into the paragraphs where those topics come up.",
+        "rule": "M11"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The 'Where we provide high intensity support' section should link down to the Sydney and Perth location hubs in prose; this is not visible in the excerpt.",
+        "fix": "Add contextual links to /locations-nsw and /locations/wa using their KET anchors within that section's copy.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "This is a regulated health-adjacent service where nurses are Ahpra-registered, so testimonials and clinical claims carry advertising law risk.",
+        "fix": "Record the Ahpra and NDIS advertising rules in the Fact Register, keep testimonials off this page unless they are cleared, and evidence each clinical claim.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The stray sentence 'Feeds, flushes and site care follow the written plan for each participant.' sits after the dysphagia section and repeats PEG content out of context.",
+        "fix": "Remove it or move it into the Enteral feeding and PEG care section.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label 'What it is' is reused above the comparison H2, which mislabels that section.",
+        "fix": "Give the comparison section its own label, such as 'Which applies'.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ count is not visible in the excerpt, and the money page floor is 6 or more FAQs, each opening with a 40 to 60 word answer.",
+        "fix": "Confirm at least 6 answer-first FAQs covering cost or funding, start time, area, training and complaints, then regenerate FAQPage from them.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:57:12.862Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-71": {
+    "pageId": "pg-71",
+    "path": "/services/assist-travel-transport",
+    "score": 78,
+    "summary": "A strong, answer-first money page with a real decision table and page-specific headings. It carries a keyword-list sentence, several capability and policy claims to verify with the client, thin visible E-E-A-T, and topic overlap with the transport funding blog that needs clear linking and ownership.",
+    "suggestedMeta": "Door-to-door NDIS transport and travel assistance in Sydney and Perth, driven by support workers who know your clinical and mobility needs. Enquire today.",
+    "schemaRecommendation": "Keep Service (serviceType Assist Travel and Transport, areaServed Sydney and Perth, provider referencing the LocalBusiness @id), LocalBusiness using the confirmed Campbelltown address, BreadcrumbList (Home > Services > Transport and Travel Assistance) and FAQPage. Regenerate FAQPage mainEntity verbatim from the visible 'NDIS transport questions' FAQs, and add Organization sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The sentence 'Some list assist travel transport NDIS funding in the Core budget, older documents say NDIS assist travel, and newer ones refer to NDIS travel and transport' exists only to hold keyword variants.",
+        "fix": "Rewrite it as one plain sentence saying plans may use different wording for the same support, and work any owned supporting terms into sentences that are already about that topic.",
+        "rule": "M22"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The claim that funding for social, economic and community participation supports was reset from 1 October 2026 after the 2026-27 Budget is a dated policy statement with no cited source.",
+        "fix": "Verify this against the current NDIA and Budget source with the client, cite it, or remove it until it is confirmed.",
+        "rule": "2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The service-level promise 'We confirm or decline every request within one business day' is a capability claim that is not in the confirmed client facts.",
+        "fix": "Treat this as to verify with the client and hold it, or soften it, until they confirm it in writing.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Driver claims such as 'our own support workers, not a pool of casual drivers', every driver briefed before the first trip, and delivery under the Assist-Travel/Transport registration group are not in the confirmed facts.",
+        "fix": "Confirm with the client that drivers are employed staff and that Assist-Travel/Transport is on their NDIS registration, then keep the wording or adjust it.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The excerpt shows no visible NDIS Registered status or registration number, no 10 years of experience, and no Google Business Profile reviews.",
+        "fix": "Add a trust block with the confirmed NDIS Registered status (registration number listed as a client input), the 10 years in business, and real GBP review quotes only.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The funding-levels explanation and table overlap with the sibling /blog/ndis-transport-funding-levels ('How NDIS Transport Funding Levels Work'), which risks splitting the funding-level question across two pages.",
+        "fix": "Keep the money page as a short summary, route the funding-levels question to the blog with an in-prose link from 'How NDIS transport is paid for', and have the blog link back with this page's exact anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows no contextual in-prose link to the transport funding blog, the hospital discharge referrer page, or the Sydney and Perth location hubs, even though each topic is discussed.",
+        "fix": "Weave the KET anchors into the relevant sentences: /blog/ndis-transport-funding-levels in the funding section, /for-referrers/hospital-discharge-planners in hospital discharge travel, and /locations-nsw and /locations/wa in the coverage section, with visible link styling.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The Hospital discharge travel subsection ends with 'The worker can stay for the appointment and take notes if you ask', which repeats the appointments point and does not fit a discharge trip.",
+        "fix": "Remove the stray sentence or replace it with a discharge-specific detail, such as carrying medication and equipment home.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Booking times and notice' section does not open with a direct answer on how much notice is needed.",
+        "fix": "Open with a 40 to 60 word answer giving the confirmed notice guidance for regular and one-off trips, then add the detail.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label 'What it is' is reused above the funding-difference H2, and repeated eyebrow chips read as template filler.",
+        "fix": "Give each section its own accurate eyebrow, or remove the repeated labels.",
+        "rule": "M10"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "At about 145 characters the meta description is slightly short and does not mention the trained-driver differentiator.",
+        "fix": "Use the suggested meta of about 154 characters, which leads with door-to-door support-worker transport.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "FAQPage schema is present, but the excerpt cannot confirm that it mirrors the visible 'NDIS transport questions' FAQs verbatim.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ questions and answers, and check there are at least 6.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:57:45.403Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-72": {
+    "pageId": "pg-72",
+    "path": "/services/community-nursing-care",
+    "score": 80,
+    "summary": "A deep, answer-first community nursing money page with a real nurse-vs-support-worker table and fitting schema; its weak points are a keyword-stuffed sentence, a target linked twice, a near-twin title with /nursing-agency and several capability claims that need client confirmation.",
+    "suggestedTitle": "NDIS Community Nursing Care at Home, Sydney | Abundance",
+    "schemaRecommendation": "Keep Service, BreadcrumbList and FAQPage, but swap the generic LocalBusiness for the most specific truthful subtype (for example MedicalBusiness) with the confirmed NAP, areaServed Sydney and Perth and sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Regenerate FAQPage mainEntity verbatim from the visible 'NDIS nursing questions' answers so schema and page match.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The sentence 'People search for this in different ways: NDIS nursing, an NDIS nurse, community nursing NDIS funding' exists only to list keywords.",
+        "fix": "Delete it and work those terms into sentences already about funding and the nurse role.",
+        "rule": "M22"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The title 'NDIS Community Nursing Care at Home' is a near-twin of the sibling /nursing-agency title 'NDIS Nursing Agency for Care at Home', and both target NDIS nursing at home.",
+        "fix": "Confirm in the KET that this page owns 'NDIS community nursing' and /nursing-agency owns 'NDIS nursing agency', and make the titles and H1s clearly distinct.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Clinical capabilities is linked twice, once in the hero ('Learn more about our clinical capabilities') and again in the services section.",
+        "fix": "Link /clinical-capabilities once, in the prose of the services section, and remove the hero duplicate.",
+        "rule": "M9"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The H2 'How quickly a nurse can visit' makes a response-time and availability claim that the confirmed hours (Mo-Fr 09:00-17:00) do not cover.",
+        "fix": "Verify with the client any visit timeframe, weekend or after-hours nursing before keeping it.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page says the provider is registered for group 0114 and that 'we meet both', but the confirmed facts only state 'NDIS Registered'.",
+        "fix": "Verify the registration group and the NDIS Commission registration number with the client, then show the number.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "'Our nurses also hold an NDIS Worker Screening clearance' and 'a small nurse-led team' are not in the confirmed facts.",
+        "fix": "Confirm both statements with the client or remove them.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no named clinical lead or reviewer with an AHPRA registration on a clinical money page, and the confirmed 10 years in business is not shown.",
+        "fix": "Add a nurse-reviewer byline with a verifiable AHPRA registration and the confirmed 10 years of operation.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Nursing is an Ahpra-regulated health service, so testimonials about clinical care are restricted under National Law s133.",
+        "fix": "Record the Ahpra advertising rules in the Client Fact Register and keep any review quotes off this page.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The informational siblings /blog/what-does-a-community-nurse-do and /blog/first-weeks-community-nursing-at-home are not visibly linked from the relevant sections.",
+        "fix": "Add the KET-approved anchors in the 'Who the nurses are' and 'What a first nursing visit involves' prose if the KET lists them.",
+        "rule": "M11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Where our community nurses visit' is generic and does not name the Sydney and Perth service areas, which weakens local relevance.",
+        "fix": "Rewrite it as, for example, 'Community nurses across Sydney and Perth', and link down to the Sydney and Perth location hubs in the section prose.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The line 'Wound reviews include the seating and mattress, not only the dressing.' repeats the wound care paragraph and adds no new information.",
+        "fix": "Remove the repeated sentence or replace it with a new specific, such as how often wound measurements are reviewed.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The section eyebrow label 'What it is' is used on two different H2 sections, which reads as template chrome.",
+        "fix": "Give each section its own label or drop the duplicate eyebrow.",
+        "rule": "M27"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:58:15.828Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-73": {
+    "pageId": "pg-73",
+    "path": "/blog/ndis-high-intensity-support-criteria",
+    "score": 84,
+    "summary": "A strong, answer-first informational guide with a real sourced table and an appropriate schema set. The main gaps are the missing named clinical author, capability and date claims that need client sign-off, and in-body links for the conditions the page names.",
+    "suggestedMeta": "NDIS high intensity support criteria explained: the eight support types, who qualifies, the evidence the NDIA looks for and what a provider must prove.",
+    "schemaRecommendation": "Keep Organization, Article, BreadcrumbList and FAQPage. Add a Person author or reviewer with credentials and sameAs, plus datePublished and dateModified, to Article. Add a WebPage node naming the Article as mainEntity. Regenerate FAQPage mainEntity verbatim from the visible 'High intensity criteria questions' FAQs. Organization should reuse the stable @id and confirmed NAP, logo and sameAs (Facebook, Instagram, LinkedIn). Do not use Service schema on this blog post.",
+    "findings": [
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The byline reads 'By Abundance Healthcare Group' with no named author or clinical reviewer, on a clinical-adjacent informational guide.",
+        "fix": "Add a named registered nurse or clinical lead as author or reviewer, with a short credential byline and Person schema with sameAs, using only details the client confirms.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page says Abundance delivers six of the eight supports and does not offer tracheostomy or ventilator support, but this capability is not in the confirmed client facts.",
+        "fix": "Confirm the exact list of high intensity supports delivered with the client before publishing, and record it in the Client Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page implies Abundance holds registration group 0104 and has been audited against the high intensity module, but the confirmed facts only state 'NDIS Registered'.",
+        "fix": "Verify with the client the registration groups held and the audit status, and add them as visible E-E-A-T only once confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The 'Last updated 19 November 2026' and 'checked 19 November 2026' dates need checking against the real publish and review date.",
+        "fix": "Confirm the actual review date with the client and set the visible date and Article dateModified to match it.",
+        "rule": "M24"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "This is a health-related NDIS guide that makes clinical statements, such as who can insert catheters and who should train workers, and no regulated-advertising check is recorded.",
+        "fix": "Check Ahpra and NDIS Commission advertising rules for the client, record the result in the Fact Register, and keep testimonials off this page if those rules apply.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Who meets the criteria' section names motor neurone disease, spinal cord injury, acquired brain injury, cerebral palsy and multiple sclerosis, but the excerpt shows no contextual links to the matching who-we-support pages.",
+        "fix": "Weave the KET-approved anchors into that sentence so they link to the MND, spinal cord injury, ABI, cerebral palsy and progressive neurological pages, each linked once and visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The registration group 0104 discussion does not visibly link to the existing guide on registered versus non-registered providers, and the plan and pricing section does not visibly link to the complex care plan guide.",
+        "fix": "Add contextual in-prose links to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you and /blog/what-complex-care-means-ndis-plan, where the KET lists them.",
+        "rule": "M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The topic overlaps /who-we-support/complex-high-intensity and /services/assist-personal-activities-high, which risks a commercial high intensity term drifting onto this informational post.",
+        "fix": "Keep this post on the informational 'criteria' term only, and make sure it links to the service page with that page's exact anchor so the money page stays the owner of the commercial term.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The pricing section says the NDIA sets a higher price limit, and any figures in it must be current and sourced.",
+        "fix": "If price limits are quoted, cite the NDIA Pricing Arrangements version with a checked date and a 'guide only' note, and invent nothing.",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "FAQPage schema is present, but the excerpt does not confirm that it matches the visible FAQ questions and answers verbatim.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ section and re-validate it.",
+        "rule": "M24"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "At about 143 characters, the meta description is slightly under the 150 to 160 character target and does not mention the evidence families need.",
+        "fix": "Use the suggested meta, which adds the NDIA evidence angle within 160 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The breadcrumb label 'Guides' does not match the /blog/ path and the blog hub title 'NDIS Insights & Articles'.",
+        "fix": "Align the visible breadcrumb and the BreadcrumbList item name and URL with the actual /blog hub.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-20T08:58:48.181Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
