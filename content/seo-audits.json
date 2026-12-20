@@ -3449,5 +3449,355 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-89": {
+    "pageId": "pg-89",
+    "path": "/contact",
+    "score": 80,
+    "summary": "A clear, answer-first contact page with a confirmed office address, hours and NDIS registration. It omits the confirmed phone number and email, its form lacks phone and suburb fields, and a few service promises need client sign-off.",
+    "schemaRecommendation": "Keep ContactPage, LocalBusiness and BreadcrumbList. Use the most specific truthful LocalBusiness subtype the client approves. Add confirmed telephone, email, openingHours (Mo-Fr 09:00-17:00), geo and a ContactPoint, plus sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles. Reference the site-wide Organization by stable @id rather than redefining it. No FAQPage is needed because no visible FAQ exists.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page says there are only two ways to reach the business (form, or in person or by post) and never shows the confirmed phone number +61 1300 973 556 or the email info@abundancehealthcaregroup.com.au.",
+        "fix": "Add the confirmed phone as a tap-to-call tel: link and the confirmed email as a mailto: link in the Ways to reach us section and the At a glance panel, and reword the two-ways sentence to match.",
+        "rule": "M21"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "The enquiry form collects name, email, role, topic and message only, with no phone or suburb field, even though suburb capacity is a listed topic.",
+        "fix": "Add labelled phone and suburb fields, and confirm the email field is type=email with autocomplete=email and required, with native validation and a privacy note.",
+        "rule": "M43"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The promise that every message receives a reply within one business day appears repeatedly but is not in the confirmed client facts.",
+        "fix": "Confirm the reply commitment with the client and record it in the Fact Register, or soften it to a general reply promise until confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The claims of a nurse-led team, that clinical messages are passed to a nurse, and that there is no call centre are not backed by the confirmed facts.",
+        "fix": "Verify these operational claims with the client before keeping them, and remove any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The LocalBusiness node may be generic and may not carry the confirmed telephone, email, hours, geo and sameAs profiles.",
+        "fix": "Generate the LocalBusiness node from the confirmed facts using the most specific approved subtype, include a ContactPoint, and verify that the visible hours match the schema.",
+        "rule": "M1"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt mentions the referral form, the service areas list and disability services in Campbelltown, but none can be confirmed as styled in-prose links to /referral, /locations and /locations/nsw/macarthur-campbelltown.",
+        "fix": "Make sure each of these mentions is a visibly styled contextual link inside the .wrap column using the exact KET anchors, with no link left only as a button.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "Trust signals are limited to the NDIS registration ID, with no mention of the confirmed 10 years in business.",
+        "fix": "Add the confirmed 10 years of operation next to the Reg ID 4-JCLD6XE line, with a link to About Us.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The Enquiry or referral: which form? section is a decision comparison presented as prose and labelled blocks.",
+        "fix": "Turn it into a small semantic table with columns for who the form is for, what it collects and the next step, with each row linking to its form.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The office section gives the confirmed address but has no embedded map or directions to help a planned visit.",
+        "fix": "Add an embedded map for 39 Chamberlain St, Campbelltown NSW 2560 with a short note on parking or access, if the client supplies those details.",
+        "rule": "M15"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The Make an Enquiry button appears three times, and the line about disability services in Campbelltown and the wider Macarthur region is missing its full stop.",
+        "fix": "Cut the repeated calls to action to two, and fix the punctuation in the Who we support nearby line.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:07:36.984Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-91": {
+    "pageId": "pg-91",
+    "path": "/for-referrers/hospital-discharge-planners",
+    "score": 82,
+    "summary": "A strong, answer-first referrer page with a real checklist table and page-specific headings; the main gaps are unverified response-time and capability claims, one duplicated sentence, the visibility of NDIS Registered status, and confirming that its links and FAQ schema are complete.",
+    "schemaRecommendation": "Keep Service, LocalBusiness, WebPage, BreadcrumbList and FAQPage. The Service node should carry its own name and description, audience set to hospital discharge planners, areaServed Sydney and Perth, and a provider @id pointing to the LocalBusiness. Use the most specific truthful LocalBusiness subtype, such as MedicalBusiness, with sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles. The BreadcrumbList should run Home > For Referrers > Hospital Discharge Planners. Regenerate FAQPage verbatim from the visible Discharge planning questions so the two cannot drift.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The claim 'We reply to a discharge referral within one business day' is a service-level commitment that is not in the confirmed client facts.",
+        "fix": "Confirm the response commitment with the client before publishing, or soften it to wording they approve.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The capability statements are not backed by the confirmed facts: what is excluded (tracheostomy care, ventilator support), what is covered on day one by community nursing, and that nursing is booked for the day of discharge.",
+        "fix": "Verify each inclusion, exclusion and day-one claim with the client and record them in the Client Fact Register.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The H2 'Hospitals and regions we accept referrals from' could imply named hospital relationships that are not in the confirmed facts.",
+        "fix": "List only hospitals the client confirms it already takes referrals from, and otherwise describe regions only.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The excerpt does not visibly show the confirmed NDIS Registered status, the 10 years in business, or who the registered nurses are.",
+        "fix": "Add a short credentials line near the top stating NDIS Registered status and 10 years in business, and add a registration number or named clinical lead only once the client supplies them.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The sentence 'Most assessments before discharge are done by phone or video with the ward' repeats the point already made under the nursing assessment H3.",
+        "fix": "Delete the duplicate sentence, or replace it with new detail such as what the nurse needs from the ward before the call.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The link to the specialist support coordinator guide appears to use a long sentence-fragment anchor rather than a descriptive exact-match anchor, and has a stray space before the full stop.",
+        "fix": "Reword the sentence around a descriptive anchor such as 'Level 3 support coordination' pointing to /blog/level-3-support-coordination, and remove the stray space.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt does not confirm in-prose links to the pages the copy discusses: /services/community-nursing-care, /services/assist-personal-activities-high, the parent /for-referrers hub and /referral.",
+        "fix": "Link 'community nursing care' and 'high intensity supports' to their service pages in the sentences where they appear, link up to /for-referrers, and add the /referral link in the timing section.",
+        "rule": "M11"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "As a child of /for-referrers, this page needs an in-content down-link from that hub, which this audit cannot see.",
+        "fix": "Confirm /for-referrers links to this page in its body prose with a descriptive anchor such as 'hospital discharge planners'.",
+        "rule": "2.15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label 'What it is' is reused above the checklist section, which is actually a readiness checklist rather than a definition.",
+        "fix": "Change the checklist eyebrow to something accurate, such as 'Checklist'.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "FAQPage is present, but the excerpt does not confirm that it mirrors the visible FAQ verbatim or that the FAQ has at least 6 questions.",
+        "fix": "Check that the FAQ has 6 or more answer-first questions and regenerate FAQPage mainEntity from the rendered Q&As.",
+        "rule": "M24"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "At about 147 characters the meta is slightly under the 150 to 160 target and does not include a call to action.",
+        "fix": "Optionally add a short call to action, such as 'Refer early', staying under 160 characters.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:08:41.122Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-92": {
+    "pageId": "pg-92",
+    "path": "/for-referrers/mnd-coordinators",
+    "score": 80,
+    "summary": "A strong, specific and honest referrer page with a real decision table, clear capability limits and good schema coverage, held back by a formula title shared with a sibling referrer page, a meta that overstates overnight support, a vague internal link anchor and thin visible credentials.",
+    "suggestedTitle": "MND Care Provider for Coordinators, Sydney | Abundance",
+    "suggestedMeta": "Nurse-led NDIS MND care in Sydney and Perth for coordinators: personal care, PEG feeding and more hours as needs progress, with clear limits on ventilation.",
+    "schemaRecommendation": "Keep WebPage, Service, LocalBusiness, BreadcrumbList and FAQPage. Regenerate FAQPage mainEntity verbatim from the visible MND coordinator questions. Give Service this page's own name and description with an audience of MND coordinators and advisors. Define the business once by @id, using the most specific truthful LocalBusiness subtype, with sameAs pointing to the confirmed Facebook, Instagram and LinkedIn profiles. Do not add AggregateRating or Review.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title follows the same 'For X | Abundance Healthcare' formula as /for-referrers/specialist-support-coordinators and carries no service term or location.",
+        "fix": "Rewrite it around this page's own primary term plus location, for example 'MND Care Provider for Coordinators, Sydney | Abundance', and confirm it against the KET.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The meta advertises overnight support as a standard offer, but the body table says it is 'Confirmed case by case'.",
+        "fix": "Confirm overnight capability with the client. Until then, take it out of the meta or qualify it there.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The commitment to 'reply to a request for more support within one business day' is a service-level promise that is not in the confirmed facts.",
+        "fix": "Confirm this response time with the client before publishing it. Otherwise use softer wording such as 'we respond promptly'.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The claim that high intensity competency 'is reviewed every year' is not backed by the confirmed client facts.",
+        "fix": "Confirm the yearly review cycle with the client. If it cannot be confirmed, remove the claim.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The PEG feeding paragraph points to 'a separate page' with no descriptive anchor, so the link passes little topical signal.",
+        "fix": "Link the KET's exact anchor, for example 'clinical capabilities', to /clinical-capabilities inside that sentence, and keep it visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The excerpt shows no visible NDIS registration status or number, no 10 years in business, and no named nurse reviewing the clinical content.",
+        "fix": "State NDIS registered status and the registration number once the client supplies it, add the confirmed years in business, and add a named registered nurse reviewer byline.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The body copy shows no contextual link up to the /for-referrers parent, so the page relies on the breadcrumb for hierarchy.",
+        "fix": "If the KET lists it, add an in-prose up-link to /for-referrers with its exact anchor, and confirm /for-referrers links down to this page.",
+        "rule": "2.15"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta is about 140 characters, has no location and no call to action, which undersells the page.",
+        "fix": "Expand it to 150 to 160 characters with Sydney and Perth and a referral prompt, without overstating any capability.",
+        "rule": "M8"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The FAQPage markup cannot be confirmed against the visible 'MND coordinator questions' section, and the generic LocalBusiness type may be inherited from a template.",
+        "fix": "Regenerate the FAQPage from the rendered Q&As word for word, and check that the Service and LocalBusiness nodes are page-specific with no template leftovers.",
+        "rule": "M24"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The topic overlaps /who-we-support/motor-neurone-disease ('MND Support at Home'), so both pages could drift onto the same MND support term.",
+        "fix": "Keep this page on a referrer and provider term ('MND care provider for coordinators'), keep 'MND support at home' off this title and supporting keywords, and keep the existing link to the participant page.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Headings such as 'Response times for urgent changes', 'Communication with advisors' and 'Referral coverage' may repeat across sibling referrer pages with only the audience name swapped.",
+        "fix": "Diff the H2 sets against /for-referrers/specialist-support-coordinators and /for-referrers/hospital-discharge-planners, and rewrite any that only differ by name.",
+        "rule": "2.27"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:09:16.893Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-93": {
+    "pageId": "pg-93",
+    "path": "/for-referrers/specialist-support-coordinators",
+    "score": 80,
+    "summary": "A strong, specific, answer-first referrer page with a real capability table and full schema, held back by a title without a keyword, one capability claim to verify, missing visible registration credentials, and one sentence that reads keyword-inserted.",
+    "suggestedTitle": "Specialist Support Coordinator Referrals, Sydney | Abundance",
+    "suggestedMeta": "Placing a participant with PEG feeding, bowel or wound care? Our nurse-led NDIS team gives a clear capacity answer and regular reports in Sydney and Perth.",
+    "schemaRecommendation": "Keep Service, WebPage and BreadcrumbList (Home > For Referrers > Specialist Support Coordinators). Use the most specific truthful LocalBusiness subtype, such as MedicalBusiness, referenced by a stable @id, with areaServed Sydney and Perth and sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Regenerate FAQPage mainEntity verbatim from the visible 'Coordinator questions' block and confirm the question count matches. Add no AggregateRating or Review.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'For Specialist Support Coordinators | Abundance Healthcare' names the audience but carries no searchable primary keyword or location, and it follows the same 'For X | Abundance' formula as the /for-referrers/mnd-coordinators sibling.",
+        "fix": "Rebuild the title from the page's own primary term plus location, for example 'Specialist Support Coordinator Referrals, Sydney | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'We answer every referral within one business day' is a service-level capability promise that is not in the confirmed client facts.",
+        "fix": "Treat it as to verify with the client, and keep it only if they confirm the one business day turnaround in writing.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page leans on 'nurse-led' and registered nurse assessment, but the excerpt shows no visible NDIS registration number, nurse registration (Ahpra) detail or the confirmed 10 years in business.",
+        "fix": "Add a visible trust line with the NDIS registration number, a statement that care plans are written by Ahpra-registered nurses, and the confirmed 10 years of operation, sourced from the client.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The sentence 'If you are an NDIS support coordinator in Sydney, the suburb matters as much as the task' reads as keyword insertion. It also risks implying the page targets support coordination, which the business states it does not provide.",
+        "fix": "Reword it naturally, for example 'For coordinators placing participants across Sydney, the suburb matters as much as the task'.",
+        "rule": "M22"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The opening phrase 'complex care providers for support coordinators' and the meta's 'Level 3 support coordinators' overlap with the /for-referrers hub title ('Complex Care Provider') and the /blog/level-3-support-coordination guide.",
+        "fix": "Confirm in the KET that this page owns the specialist coordinator referral term only, leaving 'complex care provider' to the hub and 'Level 3 support coordination' to the blog, which this page already links to.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "'There are few complex care providers for support coordinators to call' is an unevidenced market claim.",
+        "fix": "Soften it to a coordinator pain point, for example 'Finding a provider who can cover PEG feeding, complex bowel care or wound care is often the hard part', or verify it with the client.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "FAQPage is present, but the excerpt cannot confirm that its mainEntity matches the visible 'Coordinator questions' Q&As word for word.",
+        "fix": "Regenerate FAQPage from the rendered FAQ text and recheck it whenever the FAQ copy changes.",
+        "rule": "M24"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Contextual anchors such as 'clinical capabilities', 'NDIS complex care' and 'refer a participant' sit in prose, but it is not confirmed that the /for-referrers hub links down to this child in its content or that these anchors are visibly styled.",
+        "fix": "Confirm the /for-referrers hub carries an in-content down-link to this page with a descriptive anchor, and apply a scoped content-link style (colour plus underline) to body links.",
+        "rule": "M9"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 148 characters and abstract ('clear capability, capacity answers'), with no location and no concrete clinical tasks to draw the click.",
+        "fix": "Rewrite it to about 155 characters naming the real tasks (PEG feeding, bowel and wound care) and the Sydney and Perth coverage.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The section answers are specific and lead with the answer, but there is no FAQ or section on coordinator cost questions such as how hours are quoted against the plan budget.",
+        "fix": "Add an answer-first FAQ on how a quote is built against the participant's funded hours and NDIS price limits, using indicative wording only and no invented figures.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:09:48.485Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
