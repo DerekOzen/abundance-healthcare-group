@@ -2976,5 +2976,478 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-84": {
+    "pageId": "pg-84",
+    "path": "/who-we-support/motor-neurone-disease",
+    "score": 84,
+    "summary": "A strong, specific and well structured MND money page with a real decision table and appropriate schema; the main gaps are a missing plain definition of MND near the top, unconfirmed capability and response time claims, thin visible E-E-A-T, and in-body links and FAQ schema that need verification.",
+    "schemaRecommendation": "Keep Service (serviceType MND support at home, areaServed Sydney and Perth) with provider referencing the sitewide LocalBusiness by @id. Use the most specific truthful LocalBusiness subtype, with the confirmed Campbelltown address, phone, Mo-Fr 09:00-17:00 hours and sameAs to the Facebook, Instagram and LinkedIn profiles. Include BreadcrumbList Home > Who We Support > Motor Neurone Disease and a WebPage node. Regenerate FAQPage from the rendered MND care questions verbatim and confirm the question count matches the visible FAQ. Add no AggregateRating or Review unless sourced from the verified ",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page promises that every MND enquiry is answered within one business day and that a nurse can assess on the hospital ward, and neither commitment appears in the confirmed client facts.",
+        "fix": "Confirm both commitments with the client and add them to the Client Fact Register before publishing, or soften them to wording the client approves.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The H3 Overnight and 24 hour care advertises round the clock capability that is not in the confirmed facts, even though the body copy hedges it case by case.",
+        "fix": "Verify overnight and 24 hour rostering capability with the client and keep the heading only if confirmed, for example by renaming it Overnight care where we can staff it.",
+        "rule": "2.12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The top of the page describes the service but never defines motor neurone disease itself in one plain sentence.",
+        "fix": "Add a single sentence near the top defining MND as a progressive condition affecting the nerves that control movement, speech, swallowing and breathing, then lead into how support changes with it.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The excerpt shows no visible NDIS Registered status, no 10 years in business, and no named registered nurse or credential, so trust is claimed rather than shown.",
+        "fix": "Add a short trust block with NDIS Registered status (and the registration number once the client supplies it), 10 years in business, and real reviews from the connected Google Business Profile only.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page advertises a nurse-led clinical service, so Ahpra advertising rules on testimonials and clinical claims may apply, and there is no record that they were checked.",
+        "fix": "Check the Health Practitioner Regulation National Law s133 position with the client and record it in the Fact Register before adding any reviews or patient stories.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The topics of high intensity support, community nursing, hospital discharge and MND coordinators are all discussed, but the excerpt does not show whether descriptive in-body links to their owner pages exist.",
+        "fix": "Weave the KET anchors into the relevant sentences, linking to /services/assist-personal-activities-high, /services/community-nursing-care, /for-referrers/hospital-discharge-planners and /for-referrers/mnd-coordinators, each styled visibly and each linked once.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "There is no visible contextual up-link to the parent hub /who-we-support, and no cross-link to the related /who-we-support/progressive-neurological page, so the hierarchy may rely on breadcrumbs alone.",
+        "fix": "Add an in-prose up-link to the Who We Support hub, and confirm that the hub links down to this page with a descriptive MND anchor.",
+        "rule": "M11"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "FAQPage schema is present, but the visible MND care questions are not listed, so a verbatim match and the 6 FAQ floor cannot be confirmed.",
+        "fix": "Make sure at least 6 visible FAQs exist, each opening with a 40 to 60 word answer, and regenerate FAQPage mainEntity from that rendered text.",
+        "rule": "M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The table has no cost or funding column, and the page does not answer whether the initial home visit or assessment is charged.",
+        "fix": "Using only client confirmed facts, add an answer on how MND supports are funded and whether the assessment visit is charged, with no fabricated prices.",
+        "rule": "M14"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The meta uses personal care, which is the head term of /services/assist-personal-activities (NDIS Personal Care in Sydney and Perth).",
+        "fix": "Optionally swap personal care in the meta for showering and transfers so the personal care term stays with its owner page.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The sibling /for-referrers/mnd-coordinators also targets MND, which risks overlap if its title and H1 drift towards MND support.",
+        "fix": "Keep that page on the referrer term (MND coordinator referrals), and link to it from this page with that exact anchor so roles stay distinct.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label What it is is reused above both How we support people living with MND and the stage table, which reads as a template leftover.",
+        "fix": "Give each section its own eyebrow label, or remove the duplicates.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:05:02.019Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-85": {
+    "pageId": "pg-85",
+    "path": "/who-we-support/progressive-neurological",
+    "score": 82,
+    "summary": "A strong, specific, answer-first page with a real decision table, contextual links and appropriate schema, held back by unverified service promises, thin visible E-E-A-T for health content, and no in-content link up to its parent hub.",
+    "schemaRecommendation": "Keep Service, LocalBusiness, BreadcrumbList and FAQPage. Reference one Organization/LocalBusiness entity by stable @id using the confirmed NAP, hours and sameAs profiles. Give Service its own name, serviceType and areaServed (Sydney and Perth). Confirm the BreadcrumbList runs Home > Who We Support > Progressive Neurological Conditions. Regenerate FAQPage mainEntity verbatim from the visible 'Progressive condition questions' answers, and add no AggregateRating or Review unless sourced from the verified Business Profile.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The promise 'we answer within one business day on whether we can add the hours' is a service-level commitment not backed by the confirmed client facts.",
+        "fix": "Verify this response time with the client and add it to the Fact Register, or reword it without a fixed timeframe until it is confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The planner row offering 'Overnight support, where it can be staffed' advertises an overnight capability that is not in the confirmed facts.",
+        "fix": "Confirm with the client that overnight support is offered and in which areas before keeping it, otherwise remove the row.",
+        "rule": "2.12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "This is health (YMYL) content, yet it shows no visible NDIS registration details, no named registered nurse or clinical reviewer, and no last-reviewed date.",
+        "fix": "Add the NDIS Registered status with its registration number (an open client input), a named nurse reviewer byline with credentials, and a visible 'Last reviewed' date.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The NDIS age 65 access rule and the statements about Core Supports funding are policy claims with no source or date shown.",
+        "fix": "Check each claim against current NDIS guidance, cite the NDIS page, and show the date it was checked so the content stays accurate.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The body copy has no contextual link up to the parent hub /who-we-support, so the child relies only on the breadcrumb for its upward link.",
+        "fix": "Add a sentence early in the page that links up to the Who We Support hub with descriptive anchor text, in line with the KET row.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Nursing, registered nurse reviews and continence assessment are discussed, but there is no link to the community nursing care service page where that topic comes up.",
+        "fix": "If the KET lists it, add the community nursing anchor verbatim inside the 'A team that notices change' or planner prose.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "Nurse-led care is a regulated health service, and it is unclear whether the regulator's rules on testimonials have been checked for this client.",
+        "fix": "Record the Ahpra and NDIS advertising rules in the Fact Register before adding any reviews or participant stories to this page.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The visible FAQ text was not fully available for audit, so it cannot be confirmed that the FAQPage schema matches it word for word.",
+        "fix": "Regenerate the FAQPage mainEntity from the rendered FAQ questions and answers and recheck it after every copy edit.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label 'What it is' sits above both the definition section and the 'What to add to a plan, and when' planner, which reads as template leftover.",
+        "fix": "Rewrite each eyebrow label so it fits its own section, for example 'Plan planner' for the table.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Functional H2s such as 'Starting support' and 'Where we support progressive conditions' may repeat across the condition sibling pages, for example the MND and spinal cord injury pages.",
+        "fix": "Run the sibling heading check against the other who-we-support pages and rewrite any heading that is a name swap outside the declared functional list.",
+        "rule": "M27"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The H1 names the three conditions but never uses the slug's core entity phrase 'progressive neurological conditions', which appears only in an H2.",
+        "fix": "Confirm the primary keyword in the KET and make sure the H1 or first sentence carries it verbatim.",
+        "rule": "M10"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:05:32.797Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-86": {
+    "pageId": "pg-86",
+    "path": "/who-we-support/spinal-cord-injury",
+    "score": 80,
+    "summary": "A strong, well researched money page with answer-first sections, a real decision table and fitting schema, held back by unverified capability claims, missing visible credentials and a clinical reviewer, a keyword-stuffed sentence, and unconfirmed contextual internal links.",
+    "suggestedTitle": "Spinal Cord Injury NDIS Support at Home Sydney | Abundance",
+    "suggestedMeta": "Spinal cord injury NDIS support at home in Sydney and Perth: bowel and bladder routines, pressure care and transfers by trained workers, overseen by a registered nurse.",
+    "schemaRecommendation": "Keep Service, LocalBusiness and BreadcrumbList (Home > Who We Support > Spinal Cord Injury). Use a specific LocalBusiness subtype such as MedicalBusiness if it fits, with confirmed NAP, areaServed Sydney and Perth, and sameAs Facebook, Instagram and LinkedIn. Regenerate FAQPage mainEntity verbatim from the visible 'Spinal cord injury support questions' FAQs. Add WebPage, plus a reviewer Person if a registered nurse reviews the clinical content.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta description advertises 'overnight support', a capability not backed by the confirmed client facts.",
+        "fix": "Confirm with the client that overnight shifts are offered for SCI participants, and remove 'overnight support' from the meta and body until it is confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The body promises 'We reply on capacity within one business day', a service commitment that is not in the confirmed facts.",
+        "fix": "Confirm the response-time commitment with the client and record it in the Fact Register, or soften it to wording such as 'we reply on capacity as quickly as we can'.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page advertises nursing tasks (catheter changes, wound care, autonomic dysreflexia response) and the regulated health advertising rules have not been checked.",
+        "fix": "Check the Ahpra s133 advertising rules for nursing services, ensure no testimonials appear on this page, and confirm every clinical claim has acceptable evidence.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible NDIS registration, registration number or years of experience appears in the body, despite the confirmed facts 'NDIS Registered' and '10 years in business'.",
+        "fix": "Add a short trust line near the top stating NDIS registered provider (with the number once the client supplies it) and 10 years of experience.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The clinical sections on autonomic dysreflexia and pressure care carry no named clinical reviewer.",
+        "fix": "Add a byline naming a registered nurse reviewer with credentials and a last reviewed date, backed by Person schema, once the client supplies the name.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The sentence 'People sometimes search for SCI high intensity support as if it were one service' exists only to hold a keyword.",
+        "fix": "Remove the search reference and work 'SCI high intensity support' naturally into the table explanation, for example 'SCI high intensity support is this mix of trained workers and nursing'.",
+        "rule": "M27"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "'discharge planning support' and the mentions of high intensity support and nurse-delivered catheter and wound care are not confirmed as styled contextual links to their owner pages.",
+        "fix": "Link 'discharge planning support' to /for-referrers/hospital-discharge-planners, high intensity support to /services/assist-personal-activities-high, community nursing to /services/community-nursing-care, and add an up-link to /who-we-support, all in prose with visible link styling.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 'Which tasks need high intensity trained workers?' and its explanation overlap with /blog/ndis-high-intensity-support-criteria and /services/assist-personal-activities-high.",
+        "fix": "Keep this section SCI-specific, summarise the general criteria in one sentence, and link to the high intensity criteria guide so that guide stays the single home for the general question.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title omits the location, while the primary market (Sydney) is confirmed as the priority target area.",
+        "fix": "Add Sydney to the title, for example 'Spinal Cord Injury NDIS Support at Home Sydney | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 143 characters, below the 150 to 160 character target, and carries an unverified claim.",
+        "fix": "Use the suggested 150 to 160 character meta that names the registered nurse oversight.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "Whether the FAQPage schema mirrors the visible FAQ verbatim, and whether there are at least 6 FAQs, cannot be confirmed from the page.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ questions and answers, and make sure the FAQ holds at least 6 SCI commercial questions such as cost, start time and area covered.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The eyebrow label 'What it is' is reused above two different H2 sections, which reads as a template label.",
+        "fix": "Give the table section its own eyebrow, such as 'Training', or drop the duplicate label.",
+        "rule": "M27"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:06:04.423Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-87": {
+    "pageId": "pg-87",
+    "path": "/about-us",
+    "score": 84,
+    "summary": "A strong, answer-first About page with real registration detail, a semantic registration table and contextual links; the main gaps are unnamed accountable people, registration and capability claims that need client confirmation, a years-in-business conflict, and some repeated eyebrow labels.",
+    "schemaRecommendation": "Keep Organization, AboutPage, BreadcrumbList and FAQPage in one @graph. Give Organization a stable @id, the confirmed address, phone, logo, areaServed Sydney and Perth, and sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Add the ABN as an identifier only if the client confirms it. Regenerate FAQPage mainEntity verbatim from every visible About us question and answer. Do not add AggregateRating or Review.",
+    "findings": [
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The H2 'The people accountable for your care' describes roles but names no clinical lead or registered nurse, and gives no AHPRA registration number for anyone.",
+        "fix": "Ask the client for a named clinical lead or director with a short credential line and AHPRA number, add it under this H2, and add a matching Person node linked to the Organization.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page states NDIS Registration ID 4-JCLD6XE, ABN 70 663 749 817, the approved status and five registration group numbers, but the confirmed facts only record 'NDIS Registered'.",
+        "fix": "Have the client check the ID, ABN and each group number against the live NDIS Commission and ABR entries, then add them to the Client Fact Register before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The FAQ cites the ABN as active from 10 November 2022, while clientDetails records 10 years in business, so the two sources disagree.",
+        "fix": "Raise the conflict with the client and agree one wording, for example years of team experience versus company age, before either figure is used anywhere on the site.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page says every worker holds an NDIS Worker Screening clearance, every nurse holds current AHPRA registration, and workers are observed and signed off before working alone, but none of these claims is in the confirmed facts.",
+        "fix": "Have the client confirm each workforce and process claim in writing and record it in the Fact Register, or soften any claim they cannot confirm.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The capability limits (no tracheostomy care, no ventilator support, no behaviour support plans) are not in the confirmed facts and may conflict with /clinical-capabilities.",
+        "fix": "Confirm the excluded services with the client and make sure /clinical-capabilities and the who-we-support pages state the same limits.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "This page advertises nursing and clinical care, which is regulated health advertising, and no Ahpra advertising check is recorded.",
+        "fix": "Record the Ahpra s133 advertising rules in the Fact Register, keep the page free of testimonials, and make sure every clinical claim has supporting evidence.",
+        "rule": "M21"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The same eyebrow label 'Why it matters' sits above four different H2s, and 'Who we are' and 'Where we work' are each rendered twice (eyebrow plus H2).",
+        "fix": "Write a distinct eyebrow for each section, or remove eyebrows that only repeat the H2 text.",
+        "rule": "M27"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The title and the sentence 'We are an NDIS provider in Sydney and Perth' lean on the home page's head term (the home title is 'Nurse-Led NDIS Provider Sydney & Perth').",
+        "fix": "Keep the About page on brand and company-identity terms, and turn that sentence into a contextual link to the home page or the services hub instead of targeting the term.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "In-body anchors such as 'The full list of our services', 'careers with us' and 'the locations pages' are generic rather than descriptive.",
+        "fix": "Use the KET anchors verbatim, for example 'complex care services under the NDIS' to /services and 'NDIS service areas in Sydney and Perth' to /locations, each placed in the sentence that discusses that topic.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The Memberships section says an industry body will be listed once its certificate is held, but it shows no current memberships.",
+        "fix": "Ask the client for any current memberships to verify and list, or fold this section into the registration section so it does not read as a placeholder.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "There is a stray space before the full stop in 'close to our Campbelltown base .'",
+        "fix": "Remove the space so the sentence reads 'close to our Campbelltown base.'",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:06:35.698Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-88": {
+    "pageId": "pg-88",
+    "path": "/careers",
+    "score": 80,
+    "summary": "A strong, specific careers page with a clean title, meta, single H1 and matching schema; the main gaps are unverified service-level claims, two FAQ answers that sidestep the question, a lack of verifiable job detail and thin contextual linking to the relevant service pages.",
+    "schemaRecommendation": "Organization, WebPage, BreadcrumbList and FAQPage suit this page. Confirm that the FAQPage mainEntity matches all six visible questions and answers verbatim, and regenerate it if the 'Is training paid?' and 'Do you offer permanent roles?' answers are rewritten. Add sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles on the Organization node. Do not add JobPosting until real, current vacancies with confirmed pay and employment type are published.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states 'We reply within one business day' three times, but this response commitment is not in the confirmed client facts.",
+        "fix": "Verify the reply time with the client before keeping it, or replace it with neutral wording such as 'we will reply to every enquiry'.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The claims of 'a nurse to call on every clinical shift' and 'a nurse to call when something does not look right' imply round-the-clock clinical on-call cover, which is not confirmed.",
+        "fix": "Confirm with the client that on-call nurse support covers every shift, including nights and weekends, before publishing; otherwise state the actual support hours.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The statements that the NDIS Commission skills descriptors require annual competency review and reassessment after three months are regulatory claims presented without a cited source.",
+        "fix": "Check the wording against the current NDIS Commission High Intensity Support Skills Descriptors, cite the source and date checked, and confirm the client follows this practice.",
+        "rule": "2.36"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The FAQ answers to 'Is training paid?' and 'Do you offer permanent roles?' do not open with a direct answer, so they fail the answer-first test.",
+        "fix": "Ask the client for the real answers, for example whether training time is paid and which employment types are offered, and open each answer with that fact in 40 to 60 words.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page gives no verifiable job detail on pay basis, award, employment types, shift patterns or required qualifications such as a Certificate III or IV, so it adds less information than competing NDIS job listings.",
+        "fix": "Collect the award or pay classification, employment types and minimum qualifications from the client and add them to the role sections without inventing figures.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Topics that have their own pages, including high intensity personal care, registration group 0104 and community nursing, are mentioned in the body without being linked; only the nursing agency and about us pages are linked.",
+        "fix": "Add contextual links in the relevant sentences, for example to /services/assist-personal-activities-high and /services/community-nursing-care, using the exact anchors approved in the KET.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "There is no sign of contextual inbound links to /careers from related content such as /blog/the-shortage-of-nurses-and-carers or /about-us, so the page risks being reachable only through navigation.",
+        "fix": "Add an in-prose link to /careers from at least one relevant sibling page, such as the nurse shortage blog post or the about us page, so the page is not orphaned.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page has no data table, although a role comparison covering duties, registration, required checks and supervision would suit the content.",
+        "fix": "Add a semantic table under a question heading such as 'Which role fits your qualifications?', using verified requirements only.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The NDIS registration ID appears only in a footer-style line, and the confirmed 10 years in business is not mentioned anywhere on the page.",
+        "fix": "Mention the NDIS registration and the 10 years in operation in the body copy near the 'What working here is like' section.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The claim 'Most NDIS nurse jobs are advertised as a list of visits' is an unsupported generalisation about other providers.",
+        "fix": "Reword it as a statement about Abundance's own roles, or remove the comparison with other providers.",
+        "rule": "2.11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The repeated eyebrow labels 'Why it matters' sit above several H2s and read as template filler rather than page-specific headings.",
+        "fix": "Remove the repeated labels or replace each one with wording specific to its section.",
+        "rule": "M27"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page has only one image, which gives little visual evidence of the work for nurse and support worker candidates.",
+        "fix": "Add two or more original, single-use photographs from the /uploads/ folder with alt text and explicit width and height attributes.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:07:05.909Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
