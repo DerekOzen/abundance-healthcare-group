@@ -4,6 +4,10 @@
       {
         "code": 1000286,
         "name": "Sydney, NSW"
+      },
+      {
+        "code": 1000676,
+        "name": "Perth, WA"
       }
     ],
     "location": {
@@ -14,8 +18,8 @@
     "services": [
       "NDIS Support Services"
     ],
-    "source": "Auto-SEO settings",
-    "confirmedAt": "2026-12-20T10:27:21.702Z",
+    "source": "KET v1 import",
+    "confirmedAt": "2026-12-20T11:09:08.270Z",
     "confirmedBy": "derek",
     "keywordLocation": true,
     "market": "au",
@@ -23,7 +27,7 @@
     "competitors": [],
     "exclude": [],
     "notes": "Services not offered: Anything which is not related to NDIS Support. Licence: NDIS Registered. Years in business: 10. Audience: People looking for NDIS service provider. Write in Australian English.",
-    "updatedAt": "2026-12-20T10:27:21.702Z",
+    "updatedAt": "2026-12-20T11:09:08.270Z",
     "updatedBy": "derek"
   },
   "runs": {}
