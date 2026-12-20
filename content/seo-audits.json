@@ -100,467 +100,375 @@
   "pg-100": {
     "pageId": "pg-100",
     "path": "/locations",
-    "score": 78,
-    "summary": "A strong, honest, answer-first service-area hub with a real table, FAQ and layered schema, but the title is formula-like and near-twins sibling hub titles, internal links are card-style rather than woven, and several client claims need verifying.",
-    "suggestedTitle": "NDIS Service Areas: Sydney and Perth Coverage | Abundance",
-    "suggestedMeta": "See every Sydney region and Perth area where Abundance provides nurse-led NDIS complex care at home, plus places we do not yet cover. Check your suburb.",
-    "schemaRecommendation": "Keep CollectionPage, BreadcrumbList and FAQPage, and add ItemList for the region cards. Make sure FAQPage mirrors every visible FAQ verbatim, including the last one (the excerpt cuts off at 'Do you cover the C...'). Check the LocalBusiness address and openingHours match the confirmed Campbelltown office details. Do not list Perth as a physical location, since there is no Perth office.",
+    "score": 81,
+    "summary": "A strong, honest service-area hub with a real coverage table, answer-first sections, correct region down-links and confirmed office details; the main gaps are possible card-style link placement, unverified response-time and process claims, thin visible E-E-A-T, and a meta with no call to action.",
+    "suggestedMeta": "Check if Abundance Healthcare covers your suburb: NDIS complex care across eight Sydney regions, Macarthur to the North Shore, plus metro Perth. Ask today.",
+    "schemaRecommendation": "Keep CollectionPage, BreadcrumbList and FAQPage. Use the most specific truthful LocalBusiness subtype (for example MedicalBusiness) with the confirmed address, phone, Mo-Fr 09:00-17:00 hours, sameAs to the Facebook, Instagram and LinkedIn profiles, and areaServed listing each Sydney region plus Perth. Add an ItemList (or hasPart) of the eight Sydney region pages and the Perth page. Regenerate FAQPage mainEntity verbatim from all visible FAQs, including the truncated 'Do you cover the C...' question.",
     "findings": [
       {
-        "category": "cannibalization",
-        "severity": "medium",
-        "issue": "This hub's primary term (NDIS service areas, Sydney and Perth) overlaps with /locations-nsw ('Disability Services Sydney'), /locations/wa ('NDIS Provider Perth'), /nursing-agency/sydney and /nursing-agency/perth, and the page's body links out to Sydney and Perth pages without clear role separation.",
-        "fix": "Keep this page as the cross-city coverage hub and make sure the title and H1 avoid 'NDIS provider Sydney/Perth' phrasing owned by the city hubs and the home title.",
-        "rule": "M12"
-      },
-      {
         "category": "links",
         "severity": "medium",
-        "issue": "Region links sit in a card grid with generic 'Explore' and 'See Western Sydney' style CTAs, so they do not carry descriptive exact-match anchors at the point the topic is discussed.",
-        "fix": "Weave each region link into the prose with descriptive anchors (for example 'NDIS provider in Western Sydney'), and make sure the card links are not nested inside other anchors.",
-        "rule": "M9/M11"
-      },
-      {
-        "category": "links",
-        "severity": "medium",
-        "issue": "The excerpt shows no visible links from the body to the child suburb pages (Campbelltown, Bankstown, Fairfield, Liverpool, Hurstville, Blacktown, Penrith, Parramatta) from their parent regional cards.",
-        "fix": "Link each region card or its paragraph down to its child suburb page with a descriptive anchor, and make sure each child links back up to this hub.",
-        "rule": "M11/5.4"
+        "issue": "The region links ('See Western Sydney', 'Start with Macarthur' and the others) sit inside region cards next to 'Explore' buttons, so they may be nested inside whole-card anchors or read as a detached link block rather than prose.",
+        "fix": "Confirm by DOM parse that no region anchor has an ancestor <a>, and make sure each KET anchor sits in a descriptive sentence inside .wrap. If a card is the only home for an anchor, move the anchor into adjacent prose.",
+        "rule": "M11"
       },
       {
         "category": "honesty",
         "severity": "medium",
-        "issue": "The page states a street address (39 Chamberlain Street, Campbelltown) with Monday to Friday 9 am to 5 pm hours, a one-business-day reply promise, and a Perth service with no Perth office.",
-        "fix": "Verify with the client that the address and hours are approved for public display, that the one-business-day reply is a real commitment, and that opening hours are only in schema if confirmed.",
-        "rule": "M21/2.12"
-      },
-      {
-        "category": "honesty",
-        "severity": "low",
-        "issue": "Claims such as 'we confirm within one business day', 'nurse-led', 'registered nurse signs off every worker' and 'travel only where NDIA pricing rules allow' are specific commitments.",
-        "fix": "Confirm each one against the client fact register before publishing.",
+        "issue": "The page promises to 'confirm within one business day' and 'reply within one business day', but this response time is not in the confirmed client facts.",
+        "fix": "Verify the one business day response commitment with the client before publishing, or soften the wording until it is confirmed.",
         "rule": "M21"
       },
       {
-        "category": "title",
+        "category": "honesty",
         "severity": "medium",
-        "issue": "The title 'NDIS Service Areas, Sydney and Perth | Abundance Healthcare' is about 62 characters, so it may be truncated, and it uses the shared 'Sydney and Perth' pairing that the home title ('NDIS Provider Sydney & Perth') also carries.",
-        "fix": "Shorten to about 55 characters with a distinct primary term ('NDIS service areas'), and keep 'provider' out of it.",
-        "rule": "M7"
+        "issue": "The process claim that a registered nurse assesses every participant, writes a plan for every clinical task and signs off every worker is not in the confirmed facts.",
+        "fix": "Confirm this nurse-led clinical governance process with the client and add it to the Client Fact Register, or reword the claim to match what they confirm.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Confirmed trust facts, NDIS Registered status and 10 years in business, do not visibly appear on the page.",
+        "fix": "Add a short trust line near the top stating NDIS registered provider status and 10 years of service, and add a registration number only if the client supplies it.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The sentence 'People searching for an NDIS provider near them usually want exactly that answer' exists only to hold a near-me style keyword.",
+        "fix": "Remove or rewrite the sentence so it tells the reader what to send and why. Near-me intent is already served by the area coverage.",
+        "rule": "M27"
       },
       {
         "category": "meta",
         "severity": "low",
-        "issue": "The meta description is accurate but passive ('Where Abundance Healthcare provides...'), has no call to action, and runs roughly 150 characters with 'complex care' repeated from sibling metas.",
-        "fix": "Rewrite to lead with the coverage answer and add a prompt to check a suburb, within 160 characters.",
-        "rule": "M7/M8"
+        "issue": "The meta description is around 147 characters, has no call to action and contains the awkward phrase 'the Macarthur'.",
+        "fix": "Use the suggested meta, which adds a suburb check prompt and a clear next step within 160 characters.",
+        "rule": "M7"
       },
       {
         "category": "content",
         "severity": "low",
-        "issue": "The 'Perth coverage' section is thin, with one paragraph and no named Perth regions or councils, while Sydney gets eight named regions.",
-        "fix": "Name the Perth areas actually served and link to the Perth page and the nursing agency Perth page in the prose, without inventing local facts.",
-        "rule": "M18/M15"
+        "issue": "The 'Overnight rosters' column reads 'Confirmed case by case' in every row, so it adds no decision value across regions.",
+        "fix": "Replace the column with region-specific information the client can verify, such as typical lead time, or merge it into a single note under the table.",
+        "rule": "M14"
       },
       {
-        "category": "content",
+        "category": "cannibalization",
         "severity": "low",
-        "issue": "Several sections open with scene-setting rather than a 40-60 word direct answer, for example 'Two cities, one clinical standard'.",
-        "fix": "Open each H2 with a self-contained answer sentence set that states what is covered and how a suburb is confirmed.",
-        "rule": "M15"
-      },
-      {
-        "category": "eeat",
-        "severity": "low",
-        "issue": "No visible accreditation (NDIS registration number, relevant NDIS Practice Standards or Quality and Safeguards registration) appears in the excerpt, and no named reviewer or clinical lead.",
-        "fix": "Add the verified NDIS registration details and a named clinical lead only if the client supplies them.",
-        "rule": "M16"
+        "issue": "This page and the /locations-nsw Sydney hub both target Sydney-wide NDIS complex care wording, and the H1 leans on 'NDIS Complex Care' next to the home page's 'NDIS Provider Sydney & Perth' framing.",
+        "fix": "Keep this page on 'NDIS service areas' as its primary term, and keep 'disability services Sydney' on /locations-nsw and the brand plus city term on the home page, with no overlap in supporting keywords.",
+        "rule": "M12"
       },
       {
         "category": "technical",
         "severity": "low",
-        "issue": "The page has two images, but the excerpt does not show whether they carry width/height, lazy-loading or a location map.",
-        "fix": "Add explicit width/height, lazy-load below-the-fold images, and give the images descriptive alt text and unique /uploads/ filenames.",
-        "rule": "M17/M3"
+        "issue": "The Sydney hub sits at the flat path /locations-nsw while its children sit under /locations/nsw/, so the breadcrumb and hierarchy may not chain cleanly from this page.",
+        "fix": "Check that the BreadcrumbList and in-content links run Locations, then the Sydney hub, then each region, and record the permalink pattern decision in the architecture.",
+        "rule": "M45"
       },
       {
-        "category": "style",
+        "category": "content",
         "severity": "low",
-        "issue": "The sibling titles use commas as dash substitutes consistently, but the body excerpt should be scanned for em or en dashes before delivery.",
-        "fix": "Run a site-wide check for em and en dashes in headings, tables, meta and schema and replace with hyphens or commas.",
-        "rule": "M26"
+        "issue": "The page carries only two images, which is below the Nifty floor of three for a hub of this depth.",
+        "fix": "Add one more real, single-use photograph with alt text, width and height, or list the slot in missing-images.csv.",
+        "rule": "M17"
       }
     ],
-    "auditedAt": "2026-12-02T00:45:01.229Z",
+    "auditedAt": "2026-12-20T09:13:29.372Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   },
   "pg-101": {
     "pageId": "pg-101",
     "path": "/locations/nsw/eastern-suburbs",
-    "score": 72,
-    "summary": "A strong, locally specific Eastern Suburbs page with a real table, FAQ schema and clear headings, but the title is a near-twin of other location titles, the body links are not verifiably styled, and several claims need client verification.",
-    "suggestedTitle": "NDIS Provider Eastern Suburbs Sydney, High Support Care",
-    "suggestedMeta": "Nurse-led NDIS care at home in Randwick, Maroubra, Bondi and Coogee for people with high physical support needs, including after a spinal injury.",
-    "schemaRecommendation": "Keep LocalBusiness, Service, BreadcrumbList and FAQPage. Check that FAQPage mirrors the visible FAQs word for word. Confirm Service areaServed lists the Eastern Suburbs only and that LocalBusiness carries no street address or opening hours unless the client has confirmed them.",
+    "score": 80,
+    "summary": "A strong, specific and honest location page with answer-first copy, a real checklist table and page-specific schema; the main gaps are a title and H1 that target different head terms, several capability and credential claims to confirm with the client, and possible Ahpra exposure on the local-proof section.",
+    "suggestedTitle": "Disability Services Eastern Suburbs Sydney | Abundance",
+    "schemaRecommendation": "Keep Organization, Service, BreadcrumbList and FAQPage. Set Service areaServed to the Eastern Suburbs (Randwick, Maroubra, Bondi, Coogee) rather than the site-wide 'Sydney & Perth'. Make sure the Service name and description belong to this page, not a sibling location. Reference the Campbelltown Organization by @id. Regenerate FAQPage mainEntity verbatim from the visible 'Eastern Suburbs questions' FAQs. Add no Review or AggregateRating markup.",
     "findings": [
       {
         "category": "cannibalization",
-        "severity": "high",
-        "issue": "The title 'Disability Services Eastern Suburbs Sydney | Abundance' follows the same 'Disability Services {Area}' formula as /locations/nsw/western-sydney, /locations/nsw/south-west-sydney and /locations/nsw/sutherland-shire, and also competes with /locations-nsw ('Disability Services Sydney').",
-        "fix": "Move to an 'NDIS Provider Eastern Suburbs' or high-support angle that is not shared with the sibling titles, and check the head term against live rankings of /locations-nsw.",
-        "rule": "M7"
+        "severity": "medium",
+        "issue": "The title targets 'NDIS Provider Eastern Suburbs' while the H1 targets 'Disability Services in Sydney's Eastern Suburbs', so the page splits its primary term across two head terms.",
+        "fix": "Confirm the single primary keyword in the KET and build both the title and the H1 from it, for example 'Disability Services Eastern Suburbs Sydney'.",
+        "rule": "M7/M12"
       },
       {
         "category": "title",
         "severity": "medium",
-        "issue": "The title carries no differentiator even though the H1 and body focus on high support needs and spinal injury, so it does not signal the page's actual angle.",
-        "fix": "Add the high-support or complex care angle and keep it to about 60 characters.",
+        "issue": "The title follows the shared sibling formula 'NDIS Provider {Area}, {Qualifier}' used by Parramatta, Bankstown, Liverpool, Hurstville and Blacktown, and it is the only location title without the brand.",
+        "fix": "Write a page-specific title from this page's primary keyword and add the brand suffix, staying at or under 60 characters.",
         "rule": "M7"
-      },
-      {
-        "category": "meta",
-        "severity": "medium",
-        "issue": "The meta description is about 140 characters and reads as a restatement of the H1, with no call to action or clear proof point.",
-        "fix": "Rewrite to 150-160 characters with a nurse-led proof point and a soft call to action.",
-        "rule": "M8"
       },
       {
         "category": "honesty",
         "severity": "high",
-        "issue": "The page makes claims that depend on client facts: 'We reply within one business day', 'a registered nurse writes every plan', Registration ID 4-JCLD6XE, 'trained workers who live within reach', and 'overnight repositioning, if needed' (after-hours capability).",
-        "fix": "Flag each for client verification against the Fact Register before publishing, and remove or soften any that are not confirmed.",
+        "issue": "The 'Recent support in the Eastern Suburbs' section may contain participant stories that touch clinical care, which Ahpra advertising rules can treat as testimonials for a regulated health service.",
+        "fix": "Check this section against Ahpra s133 guidance and the Client Fact Register, and use only de-identified, non-testimonial, client-approved case detail.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Registration ID 4-JCLD6XE is not in the confirmed facts, which only state 'NDIS Registered'.",
+        "fix": "Verify the registration ID with the client against the NDIS Commission register before publishing.",
         "rule": "M21"
       },
       {
         "category": "honesty",
         "severity": "medium",
-        "issue": "The 'Recent support in the Eastern Suburbs' section may present job examples that are not real, and the page names Prince of Wales Hospital for geography.",
-        "fix": "Confirm with the client that each example is a real, consented job; if not, remove it. The disclaimer about no formal hospital arrangement is a good safeguard, so keep it.",
-        "rule": "M18"
+        "issue": "Several service capabilities are unconfirmed: PEG feeds, suprapubic catheter changes, wheelchair accessible vehicle transport, overnight repositioning and the 'reply within one business day' promise.",
+        "fix": "Confirm each of these capabilities with the client, then record it in the Fact Register or remove it.",
+        "rule": "2.12/M21"
       },
       {
         "category": "links",
         "severity": "medium",
-        "issue": "Internal links to the spinal cord injury, hospital to home and Sydney overview pages are mentioned in prose, but the service pages (community nursing, high intensity personal activities, transport) that the H3s describe show no verifiable exact-match contextual anchors.",
-        "fix": "Link each H3 topic to its service page using the exact KET anchor inside the sentence, styled visibly, and keep every link inside the .wrap container.",
-        "rule": "M9"
+        "issue": "The H3 service blocks (high intensity daily personal activities, community nursing, personal care, transport) do not appear to link to their money pages in the prose.",
+        "fix": "Weave the KET anchors to /services/assist-personal-activities-high, /services/community-nursing-care, /services/assist-personal-activities and /services/assist-travel-transport into these paragraphs, provided the KET lists them.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The child-to-parent link uses the anchor 'overview of disability services across Sydney', and it is unclear whether this matches the KET anchor and points to /locations-nsw.",
+        "fix": "Confirm the up-link uses the exact KET anchor and target, and that the Sydney hub links down to this page in its content.",
+        "rule": "M9/2.15"
       },
       {
         "category": "content",
         "severity": "medium",
-        "issue": "Several sections open with context rather than a direct 40-60 word answer. 'Capacity in the east' and 'NDIS funding' lead with background before the answer.",
-        "fix": "Start each section with a self-contained 40-60 word answer, then elaborate.",
-        "rule": "M15"
+        "issue": "The page has no evidence of an embedded map or a cost-factor or decision table; the only table is the discharge checklist.",
+        "fix": "Embed a map of the Eastern Suburbs coverage area, and consider adding a funding or support-type decision table under a question heading.",
+        "rule": "M14/M18"
       },
       {
-        "category": "headings",
+        "category": "content",
         "severity": "low",
-        "issue": "Some H2s are short labels ('Capacity in the east', 'Clinical oversight') and omit the question searchers actually use, which weakens answer-first extraction.",
-        "fix": "Rephrase the headings as the searcher's question where it reads naturally, such as 'How quickly can care start in the Eastern Suburbs?'.",
-        "rule": "M10"
+        "issue": "The claim that Eastern Suburbs services are 'plentiful for everyday support, but fewer take on high intensity routines' is an unsourced market comparison.",
+        "fix": "Reword the claim as this provider's own focus, or support it with a verifiable source.",
+        "rule": "2.11"
       },
       {
         "category": "eeat",
-        "severity": "medium",
-        "issue": "The page shows NDIS registration and a clinical oversight section but no named clinical reviewer, author byline or visible last-updated date.",
-        "fix": "Add a named registered nurse reviewer with a credential line only if the client supplies one, plus a real last-updated date.",
+        "severity": "low",
+        "issue": "Clinical oversight is described but the overseeing registered nurse is not named and no AHPRA registration is shown.",
+        "fix": "Add the named clinical lead and credential if the client supplies them, otherwise list both as open inputs.",
         "rule": "M16"
       },
       {
-        "category": "content",
-        "severity": "medium",
-        "issue": "The location sections list Randwick, Maroubra, Bondi and Coogee but the page offers little beyond the spinal unit angle, such as other local services and travel and coverage detail from Campbelltown.",
-        "fix": "Add verified coverage specifics, such as how travel from Campbelltown affects rostering, and confirm them with the client.",
-        "rule": "M18"
-      },
-      {
-        "category": "technical",
+        "category": "schema",
         "severity": "low",
-        "issue": "There are five images, but their width/height, lazy-loading, unique file names and alt text cannot be confirmed from the audit data.",
-        "fix": "Check explicit width and height, lazy-load below the fold, lowercase hyphenated /uploads/ names, and descriptive alt text.",
-        "rule": "M17"
-      },
-      {
-        "category": "style",
-        "severity": "low",
-        "issue": "The page title, headings and body use commas but a dash check is needed. The 'Randwick, Maroubra, Bondi and surrounds' section and the table need confirming that no em or en dashes appear in copy, alt text or schema.",
-        "fix": "Scan all copy, meta, alt text and JSON-LD for em and en dashes and replace them with hyphens or commas.",
-        "rule": "M26"
+        "issue": "The FAQPage markup must match the visible Eastern Suburbs FAQs verbatim, and the Service areaServed may be inherited from the site-wide value.",
+        "fix": "Regenerate FAQPage from the rendered FAQs and set an Eastern Suburbs-specific areaServed.",
+        "rule": "M1/M24"
       }
     ],
-    "auditedAt": "2026-12-02T00:58:51.954Z",
+    "auditedAt": "2026-12-20T09:14:02.954Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5",
-    "applied": [
-      {
-        "field": "seoDescription",
-        "label": "Meta description",
-        "from": "Disability services in Sydney's Eastern Suburbs for high support needs: complex care at home across Randwick, Maroubra, Bondi and Coogee.",
-        "to": "Nurse-led NDIS care at home in Randwick, Maroubra, Bondi and Coogee for people with high physical support needs, including after a spinal injury.",
-        "at": "2026-12-02T01:08:36.794Z",
-        "by": "derek"
-      },
-      {
-        "field": "seoTitle",
-        "label": "SEO title",
-        "from": "Disability Services Eastern Suburbs Sydney | Abundance",
-        "to": "NDIS Provider Eastern Suburbs Sydney, High Support Care",
-        "at": "2026-12-02T01:09:14.409Z",
-        "by": "derek"
-      },
-      {
-        "field": "schema",
-        "label": "Schema",
-        "from": "",
-        "to": "Organization, Service, BreadcrumbList, FAQPage",
-        "at": "2026-12-02T01:09:28.262Z",
-        "by": "derek"
-      },
-      {
-        "field": "schema",
-        "label": "Schema",
-        "from": "Organization, Service, BreadcrumbList, FAQPage",
-        "to": "Organization, Service, BreadcrumbList, FAQPage",
-        "at": "2026-12-02T01:11:18.624Z",
-        "by": "derek"
-      }
-    ],
-    "lastAppliedAt": "2026-12-02T01:11:18.624Z"
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   },
   "pg-102": {
     "pageId": "pg-102",
     "path": "/locations/nsw/inner-west",
-    "score": 72,
-    "summary": "A strong, locally specific Inner West page with a real comparison table, schema and answer-first openings, but weakened by a possible title/H1 near-twin pattern with sibling location pages, a few claims to verify, and a visible dash in the title and several unverified assertions.",
-    "suggestedTitle": "NDIS Provider Inner West Sydney | Nurse-Led Care",
-    "suggestedMeta": "Nurse-led complex NDIS care at home across Sydney's Inner West, from Marrickville to Burwood. Planned around terraces, stairs and narrow halls.",
-    "schemaRecommendation": "LocalBusiness/Service/BreadcrumbList/FAQPage is appropriate. Confirm the FAQPage mirrors the visible Inner West FAQs verbatim, that the Service areaServed lists only the Inner West suburbs, and that LocalBusiness carries no street address or hours that the client has not confirmed (Campbelltown office address should be verified before use in schema).",
+    "score": 78,
+    "summary": "A strong, locally specific Inner West location page with a real barrier table, honest hospital wording and visible registration, held back by a formula title shared with location siblings, a geography-first opening, a keyword-list sentence and a few claims that need client confirmation.",
+    "suggestedTitle": "Inner West NDIS Provider, Complex Care at Home | Abundance",
+    "suggestedMeta": "Nurse-led NDIS complex care in Sydney's Inner West, planned around terraces, walk-ups and narrow halls. Marrickville, Newtown, Ashfield, Burwood and more.",
+    "schemaRecommendation": "Keep Service, LocalBusiness, BreadcrumbList and FAQPage in one @graph. Give Service an areaServed of the Inner West suburbs named on the page. Reference one Organization or LocalBusiness @id (use a more specific type such as MedicalBusiness only if it truthfully fits) carrying the confirmed Campbelltown address, phone, Mo-Fr 09:00-17:00 hours and sameAs to the Facebook, Instagram and LinkedIn profiles. Regenerate FAQPage mainEntity verbatim from the visible 'Inner West questions' block. Make the BreadcrumbList mirror the visible Home > Locations > Sydney > Inner West trail. Omit any AggregateR",
     "findings": [
       {
         "category": "cannibalization",
-        "severity": "high",
-        "issue": "The title follows the same 'NDIS Provider {Area}, {angle} | Abundance' formula as Parramatta, Blacktown, Liverpool, Bankstown, Hurstville and Macarthur, and also uses 'Disability Services {Area}' on other hubs, so the set reads as near-twin formula titles.",
-        "fix": "Rewrite the title around the Inner West's own angle (terraces, stairs, older homes) and run the site-wide 0.80 similarity check against all location titles.",
+        "severity": "medium",
+        "issue": "The title follows the same 'NDIS Provider {Area}, {angle}' formula as the Parramatta, Blacktown, Liverpool, Bankstown, Fairfield, Hurstville and St George sibling titles, which reads as a templated location set.",
+        "fix": "Rewrite the title around this page's own angle, for example 'Inner West NDIS Provider, Complex Care at Home | Abundance', and vary the structure across the location siblings.",
         "rule": "M7"
       },
       {
-        "category": "title",
+        "category": "content",
         "severity": "medium",
-        "issue": "The title ('NDIS Provider Inner West Sydney, Complex Care | Abundance') uses a comma-appended angle shared with sibling pages, and 'Complex Care' appears in several other location titles (Macarthur, St George, Blacktown, Penrith), so it does not carry a unique keyword.",
-        "fix": "Swap the shared 'Complex Care' tail for a page-specific differentiator such as 'Nurse-Led Care' and keep the primary term 'NDIS provider Inner West'.",
-        "rule": "M7"
+        "issue": "The hero and first sentence open on geography ('Terraces, walk-ups and narrow streets') instead of restating the H1's service and location answer-first.",
+        "fix": "Open with a sentence such as 'Abundance Healthcare Group is a nurse-led NDIS provider for Sydney's Inner West...' and follow it with the terrace and walk-up angle.",
+        "rule": "M20"
       },
       {
-        "category": "cannibalization",
+        "category": "content",
         "severity": "medium",
-        "issue": "The body targets 'NDIS provider in Marrickville or Ashfield' and links the broader 'Sydney disability services' overview, while /locations-nsw and /nursing-agency/sydney also compete for Sydney-wide terms; the Inner West hub's supporting suburb terms may overlap other hubs.",
-        "fix": "Confirm in the KET that each suburb keyword has exactly one owning page and that the Sydney hub owns the 'disability services Sydney' term.",
-        "rule": "M12"
-      },
-      {
-        "category": "honesty",
-        "severity": "high",
-        "issue": "The page states 'We reply within one business day' and 'nursing visits can usually start sooner than a full roster', plus a registration ID, with no visible source.",
-        "fix": "Verify the response time, start-time claims and Registration ID 4-JCLD6XE with the client and record them in the Fact Register.",
-        "rule": "M21"
+        "issue": "The sentence 'If you have been looking for an NDIS provider in Marrickville or Ashfield who will take on clinical care, this page explains how we work here' exists mainly to hold keywords.",
+        "fix": "Remove it, and work 'NDIS provider in Marrickville' into a sentence that carries real information, such as which supports are delivered there.",
+        "rule": "M27"
       },
       {
         "category": "honesty",
         "severity": "medium",
-        "issue": "The page references a Campbelltown office and says travel is 'charged only where the NDIA's rules allow'; the office location and travel-charging practice may be unverified, and a street address must not appear for a service-area business.",
-        "fix": "Confirm with the client that the Campbelltown office is public, that travel charging is accurate, and that no street address is shown.",
+        "issue": "The NDIS Registration ID 4-JCLD6XE and the claim that every worker holds an NDIS Worker Screening clearance are specific credentials that are not in the confirmed facts, which list only 'NDIS Registered'.",
+        "fix": "Check the registration ID against the NDIS Commission provider register and confirm the worker screening claim with the client before keeping either.",
         "rule": "M21"
       },
       {
         "category": "eeat",
         "severity": "medium",
-        "issue": "The page names the NDIS registration and worker screening but shows no named clinical lead, nurse credential (e.g. AHPRA registration) or named reviewer for the supervision claims.",
-        "fix": "Add a verified named registered nurse or clinical lead with credential line, only if the client supplies it, and link the NDIS Commission registration.",
+        "issue": "The 'Recent support in the Inner West' section must contain only real jobs, and nursing services may fall under Ahpra advertising rules that restrict testimonials and clinical stories.",
+        "fix": "Confirm with the client that each story is real and consented, and check it against Ahpra s133 testimonial rules before publishing any participant story that mentions clinical detail.",
         "rule": "M16"
       },
       {
-        "category": "content",
+        "category": "honesty",
         "severity": "medium",
-        "issue": "The 'Recent support in the Inner West' section is a local-proof block, but the excerpt does not show whether it contains real jobs; empty or invented case examples would fail the proof requirement.",
-        "fix": "Populate only with real, consented, de-identified jobs, or hold the section back until real material exists.",
+        "issue": "'We reply within one business day' is a service-level commitment that is not in the confirmed facts.",
+        "fix": "Treat this as a claim to verify with the client, and reword or remove it if it is not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 141 characters, mostly a suburb list, and does not mention the home-layout planning that sets this page apart.",
+        "fix": "Expand it to about 150 to 160 characters, leading with nurse-led complex care planned around Inner West terraces and walk-ups.",
+        "rule": "M8"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The excerpt does not show in-prose links from the four support H3 sections to their money pages (high intensity daily personal activities, community nursing, daily personal care, community access and transport).",
+        "fix": "Add the KET-listed exact anchors in each H3's paragraph, for example 'high intensity personal care' linking to /services/assist-personal-activities-high, styled as visible links.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The parent hub /locations-nsw needs a contextual in-content link down to this page, or the page is orphaned apart from the breadcrumb and nav.",
+        "fix": "Confirm that /locations-nsw links to /locations/nsw/inner-west in body prose with a descriptive anchor such as 'NDIS provider for the Inner West'.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The excerpt shows no embedded map, which location pages require.",
+        "fix": "Embed a map of the Inner West service area (not a pin on a street address) in the 'Marrickville to Burwood: where we travel' section.",
         "rule": "M18"
       },
       {
         "category": "headings",
         "severity": "low",
-        "issue": "H2s 'Pricing' and 'When we can begin' are short and generic rather than question-style, answer-engine-friendly headings, and 'Pricing' does not include a local keyword or intent phrase.",
-        "fix": "Rephrase to researched question headings such as 'How much does NDIS complex care cost in the Inner West?' with a 40-60 word direct answer first.",
-        "rule": "M15"
-      },
-      {
-        "category": "links",
-        "severity": "medium",
-        "issue": "Internal links to service pages (high intensity, community nursing, personal care, transport) appear as service mentions in H3 blocks, but the excerpt does not confirm exact-match anchors, visible link styling, or links to the hospital-discharge referrer page.",
-        "fix": "Verify each KET anchor appears verbatim in prose, is styled as a hyperlink, and add a contextual link to the hospital discharge planners page where discharge is discussed.",
-        "rule": "M9"
+        "issue": "'Inner West questions', 'Pricing' and 'When we can begin' risk matching name-swapped or generic headings on sibling location pages.",
+        "fix": "Confirm these are on the KET's approved functional-heading list, or rewrite them for this page, for example 'What Inner West participants ask before care starts'.",
+        "rule": "M27"
       },
       {
         "category": "schema",
-        "severity": "medium",
-        "issue": "FAQPage schema is present but the FAQ answers and schema parity cannot be confirmed, and LocalBusiness schema on a location page risks duplicating the sitewide business entity.",
-        "fix": "Generate FAQPage from the visible Q&A text only and reference the Organization by @id rather than redefining LocalBusiness.",
+        "severity": "low",
+        "issue": "The FAQPage schema can only be valid if it matches the visible Inner West FAQs word for word, and that cannot be confirmed from the audit data.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ block, and set Service areaServed to the named Inner West suburbs rather than 'Sydney & Perth'.",
         "rule": "M24"
-      },
-      {
-        "category": "meta",
-        "severity": "low",
-        "issue": "The meta description is about 145 characters, lists suburbs, and ends without a call to action, so it is slightly under length and less compelling.",
-        "fix": "Extend to about 155 characters with a benefit and prompt, keeping Inner West and nurse-led in the first half.",
-        "rule": "M8"
-      },
-      {
-        "category": "style",
-        "severity": "low",
-        "issue": "Titles on sibling pages use commas as separators, and the page's H1 uses a colon structure; no em or en dashes are visible in the excerpt, but the full body should be scanned.",
-        "fix": "Run the dash scan across body, alt text, schema and meta before delivery.",
-        "rule": "M26"
       }
     ],
-    "auditedAt": "2026-12-02T01:02:18.627Z",
+    "auditedAt": "2026-12-20T09:14:38.874Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5",
-    "applied": [
-      {
-        "field": "seoTitle",
-        "label": "SEO title",
-        "from": "NDIS Provider Inner West Sydney, Complex Care | Abundance",
-        "to": "NDIS Provider Inner West Sydney | Nurse-Led Care",
-        "at": "2026-12-02T01:05:51.468Z",
-        "by": "derek"
-      }
-    ],
-    "lastAppliedAt": "2026-12-02T01:05:51.468Z"
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   },
   "pg-103": {
     "pageId": "pg-103",
     "path": "/locations/nsw/macarthur",
-    "score": 68,
-    "summary": "A substantive, fairly well-structured regional page with a table, multi-type schema and a single H1, but it risks cannibalising the Campbelltown sibling, its title is under-length, and it carries claims that need client verification.",
-    "suggestedTitle": "NDIS Provider Macarthur: Campbelltown, Camden Care | Abundance",
-    "suggestedMeta": "Registered NDIS provider for complex care at home across Macarthur, from our Campbelltown office to Camden and Wollondilly. Nurse-led plans. Make an enquiry.",
-    "schemaRecommendation": "LocalBusiness (or MedicalBusiness) with areaServed for Campbelltown, Camden and Wollondilly, a Service node for the NDIS complex care offered here, BreadcrumbList and FAQPage. Confirm the FAQPage mirrors the visible Macarthur FAQs verbatim, that the LocalBusiness address and opening hours match the confirmed client facts, and that the Service name and description are specific to this page rather than inherited from a sibling.",
+    "score": 72,
+    "summary": "A well-researched, honest Macarthur hub with a real council table, confirmed office details and an up and down hierarchy, held back by title and H1 overlap with the Campbelltown child page, an opening that leads on geography, thin answer-first service subsections and no in-body links to the service money pages.",
+    "suggestedTitle": "NDIS Provider Macarthur, Camden and Wollondilly | Abundance",
+    "suggestedMeta": "Nurse-led NDIS provider for complex care at home across Macarthur, from Camden and Narellan estates to Wollondilly acreage. Meet our local team. Enquire today.",
+    "schemaRecommendation": "Keep BreadcrumbList, Service and FAQPage. Use a specific LocalBusiness subtype such as MedicalBusiness referenced by a stable @id, with the confirmed Campbelltown address and Mo-Fr 09:00-17:00 hours. Set Service areaServed to the Campbelltown, Camden and Wollondilly council areas. Make the BreadcrumbList match the visible breadcrumb. Regenerate FAQPage mainEntity word for word from the visible Macarthur questions, and add WebPage and Organization sameAs links to the confirmed Facebook, Instagram and LinkedIn profiles.",
     "findings": [
       {
         "category": "cannibalization",
         "severity": "high",
-        "issue": "This page and /locations/nsw/macarthur-campbelltown (title 'Disability Services Campbelltown, Complex Care') both target the Campbelltown and Macarthur area, and this page's H1 and copy name Campbelltown, Camden and Wollondilly.",
-        "fix": "Give this page the regional head term (Macarthur) and let the Campbelltown page own the Campbelltown suburb term, then differentiate H1s and keep the link between them as a clear parent-to-child anchor.",
-        "rule": "M12"
+        "issue": "The title and H1 both lead with Campbelltown, which is the head location of the child page /locations/nsw/macarthur-campbelltown (Disability Services Campbelltown, Complex Care), so the hub and child compete for Campbelltown searches.",
+        "fix": "Remove Campbelltown from this hub's title and H1, target Macarthur plus Camden and Wollondilly here, and leave the Campbelltown term to the child page, which this hub already links down to.",
+        "rule": "M7/M12"
       },
       {
         "category": "cannibalization",
         "severity": "medium",
-        "issue": "The title 'NDIS Provider Macarthur Region, Complex Care | Abundance' follows the same formula as sibling titles ('NDIS Provider Parramatta, Nurse-Led Care', 'NDIS Provider Liverpool, Clinical Care at Home', 'NDIS Provider Bankstown, High Intensity Care'), and the Campbelltown sibling title also carries 'Complex Care'.",
-        "fix": "Rewrite the title around Macarthur-specific terms such as Camden and Wollondilly and a distinct differentiator, so it is not a shared template across location pages.",
-        "rule": "M7"
-      },
-      {
-        "category": "honesty",
-        "severity": "high",
-        "issue": "The page states a street address (39 Chamberlain Street, Campbelltown), Monday to Friday 9 am to 5 pm office hours, a 'reply within one business day' promise, and 'visit or call us at the office by arrangement'.",
-        "fix": "Verify with the client that this is a real, public-facing office and that these hours and response times are approved; if it is a service-area business, remove the street address from copy and schema.",
-        "rule": "M21"
-      },
-      {
-        "category": "honesty",
-        "severity": "medium",
-        "issue": "Claims such as 'screened workers, recorded incidents and scheduled plan reviews', 'Registration ID 4-JCLD6XE', 'Rosters are generally easiest for us to staff in Macarthur' and 'our nurses and many shifts already are' here are unsourced operational assertions.",
-        "fix": "Check each against the client fact register (registration number, staffing capacity, hospital-adjacent wording) and remove or soften anything not verified.",
-        "rule": "M21"
-      },
-      {
-        "category": "honesty",
-        "severity": "medium",
-        "issue": "The 'Recent support in Macarthur' section claims photos taken with consent, and the hospital section implies discharge-planning capability with Campbelltown, Camden and Liverpool hospitals.",
-        "fix": "Confirm with the client that consent is actually on file for each image and that the discharge-planning wording is approved, since the page disclaims any formal arrangement.",
-        "rule": "M16"
+        "issue": "The body sentence about disability services in Macarthur, together with the parent /locations/nsw/south-west-sydney (Disability Services South West Sydney), risks blurring which page owns the disability services term in this region.",
+        "fix": "Confirm in the KET that this page's primary is NDIS provider Macarthur, and keep disability services as a supporting phrase that does not duplicate the parent's primary term.",
+        "rule": "M12"
       },
       {
         "category": "title",
-        "severity": "low",
-        "issue": "The current title is roughly 56 characters but leads with generic 'NDIS Provider Macarthur Region' and omits the key towns that carry search demand (Camden, Wollondilly).",
-        "fix": "Use a tighter title with the primary term and one differentiator, such as the suggested title, keeping it within about 60 characters.",
+        "severity": "medium",
+        "issue": "The current title is about 62 characters, slightly over the 60-character target, and the colon-plus-suburb-list pattern packs in a sibling's location term.",
+        "fix": "Use the suggested 59-character title, which keeps the page's own region term and drops the child page's location.",
         "rule": "M7"
       },
       {
-        "category": "meta",
-        "severity": "low",
-        "issue": "The meta description is a single run-on sentence that reads as keyword-led, has no call to action, and also repeats 'minutes from our Chamberlain Street office', which may overlap the Campbelltown page.",
-        "fix": "Rewrite to about 150-160 characters with a clear benefit and a call to action, without leaning on the same address phrase as the sibling page.",
-        "rule": "M8"
-      },
-      {
         "category": "content",
         "severity": "medium",
-        "issue": "Several sections open with scene-setting rather than a direct 40-60 word answer (e.g. 'Our home region: three councils...' and 'Macarthur is our home region...'), and the page does not define the core entity in a crisp opening sentence.",
-        "fix": "Open each H2 and FAQ with a self-contained answer, and add a one-sentence definition of what NDIS complex care at home in Macarthur is near the top.",
-        "rule": "M15"
-      },
-      {
-        "category": "content",
-        "severity": "medium",
-        "issue": "The excerpt shows a bolted-on keyword sentence: 'We are an NDIS provider for Camden and Narellan as much as for Campbelltown, and disability services in Macarthur are the centre of what we do.'",
-        "fix": "Reword into natural prose that serves the reader, and avoid stringing supporting keywords together in a single sentence.",
-        "rule": "M22"
-      },
-      {
-        "category": "headings",
-        "severity": "medium",
-        "issue": "Several H2s are generic or labelled by function ('Costs and travel in Macarthur', 'Starting support in our home region', 'Macarthur questions') and follow the same pattern as sibling location pages; the page also lacks a signs, symptoms or 'which support do I need' section tied to a decision table.",
-        "fix": "Rephrase headings as researched, question-style titles specific to Macarthur, and add a decision table (e.g. which support for which need) beyond the council travel table.",
-        "rule": "M27"
+        "issue": "The opening lines start with geography (three councils, housing estates, acreage) and the office street rather than restating the H1 service and location answer-first.",
+        "fix": "Open with a 40-60 word lead that names Abundance as a nurse-led NDIS provider for complex care in Macarthur and states the core offer, then add the regional angle.",
+        "rule": "M15/M20"
       },
       {
         "category": "links",
         "severity": "medium",
-        "issue": "The excerpt shows 'Make an Enquiry Home Locations Sydney Macarthur' breadcrumb text sitting in body content, and the body's contextual links (Campbelltown page, Sydney disability services, South West Sydney) are few, with no visible links to the four service pages mentioned in the prose.",
-        "fix": "Link each of the four service names in the 'Everything we deliver' prose to its service page with exact-match anchors, and link the Campbelltown page once with a descriptive anchor.",
-        "rule": "M9"
+        "issue": "Each H3 names a service that has its own money page, but none of them links in-body to /services/assist-personal-activities-high, /services/community-nursing-care, /services/assist-personal-activities or /services/assist-travel-transport.",
+        "fix": "If the KET lists these links, weave each service page's exact KET anchor into the sentence that discusses that service, styled as a visible link.",
+        "rule": "M9/M11"
       },
       {
-        "category": "style",
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H3 service subsections are one or two short lines, and Daily personal care opens with a sentence fragment rather than a direct 40-60 word answer.",
+        "fix": "Rewrite each H3 to open with a self-contained answer on what the support covers in Macarthur and who qualifies, then add the local specifics.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Registration ID 4-JCLD6XE and the claim that we reply within one business day are not in the confirmed fact register.",
+        "fix": "Verify the registration number and the response-time commitment with the client and record both as verified claims before publishing, or remove them.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
         "severity": "low",
-        "issue": "The page uses 'NDIS Provider Macarthur Region, Complex Care' style comma titles and the excerpt shows 'Sydney Macarthur' fragments; dashes cannot be confirmed from the excerpt, but the full body and FAQ text should be scanned.",
-        "fix": "Run a sitewide check to confirm no em or en dashes appear in copy, headings, meta, alt text or schema on this page.",
-        "rule": "M26"
+        "issue": "The claims that there is little or no provider travel to charge across most of Macarthur, and that rosters are easiest to staff here, are pricing and capability statements not backed by the fact register.",
+        "fix": "Confirm both statements with the client as verified claims, or soften them to wording the client approves.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The Meet the team section names no nurse or coordinator, and there are no real Google Business Profile reviews, so the local experience is claimed rather than shown.",
+        "fix": "Add named team members with credentials, plus real GBP review quotes if appropriate, once the client supplies them; list both as open inputs until then.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The point about checking access to rural or larger properties before the first early shift is repeated almost word for word in two subsections.",
+        "fix": "Keep the point once and use the second subsection for a different local specific, such as transport options or driver availability.",
+        "rule": "M15"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The FAQ is truncated in the audit view, so it cannot be confirmed that FAQPage mainEntity mirrors the visible Macarthur questions word for word or that the page meets the six-FAQ floor.",
+        "fix": "Regenerate FAQPage from the rendered FAQ and extend the FAQ to at least six local commercial questions, such as cost, timing and Wollondilly coverage.",
+        "rule": "M1/M24"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The only table is a council coverage list rather than a decision table under a question-style heading.",
+        "fix": "Add a question-headed table, for example 'Which support fits your situation in Macarthur', mapping situations to services and linking to each service page.",
+        "rule": "M14"
       }
     ],
-    "auditedAt": "2026-12-02T01:03:55.648Z",
+    "auditedAt": "2026-12-20T09:15:14.699Z",
     "auditedBy": "derek",
-    "model": "claude-sonnet-5-5",
-    "applied": [
-      {
-        "field": "seoTitle",
-        "label": "SEO title",
-        "from": "NDIS Provider Macarthur Region, Complex Care | Abundance",
-        "to": "NDIS Provider Macarthur: Campbelltown, Camden Care | Abundance",
-        "at": "2026-12-02T01:38:37.929Z",
-        "by": "derek"
-      },
-      {
-        "field": "seoDescription",
-        "label": "Meta description",
-        "from": "NDIS provider in the Macarthur region for complex care at home: Campbelltown, Camden and Wollondilly, minutes from our Chamberlain Street office.",
-        "to": "Registered NDIS provider for complex care at home across Macarthur, from our Campbelltown office to Camden and Wollondilly. Nurse-led plans. Make an enquiry.",
-        "at": "2026-12-02T01:38:52.953Z",
-        "by": "derek"
-      },
-      {
-        "field": "schema",
-        "label": "Schema",
-        "from": "",
-        "to": "LocalBusiness, Service, BreadcrumbList, FAQPage",
-        "at": "2026-12-02T01:39:40.571Z",
-        "by": "derek"
-      }
-    ],
-    "lastAppliedAt": "2026-12-02T01:39:40.571Z"
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   },
   "pg-50": {
     "pageId": "pg-50",
@@ -4063,6 +3971,83 @@
       }
     ],
     "auditedAt": "2026-12-20T09:12:30.945Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-99": {
+    "pageId": "pg-99",
+    "path": "/thank-you",
+    "score": 78,
+    "summary": "A clear, honest utility thank-you page with a confirmed-hours note and an emergency safety line; the main gaps are indexing control, thin schema, repeated CTA blocks and a few operational claims to confirm with the client.",
+    "suggestedTitle": "Thank You for Your Enquiry | Abundance Healthcare Group",
+    "schemaRecommendation": "Keep WebPage and add BreadcrumbList (Home > Thank You) to match the visible breadcrumb. Reference the site Organization/LocalBusiness entity by @id rather than redefining it. Do not add Service or FAQPage schema because the page has no service content or visible FAQ.",
+    "findings": [
+      {
+        "category": "technical",
+        "severity": "high",
+        "issue": "A post-submission thank-you page has no search value, and nothing confirms it carries a noindex directive or is excluded from the XML sitemap.",
+        "fix": "Add a meta robots noindex,follow tag, remove the URL from the sitemap and confirm the approved crawler plan covers it.",
+        "rule": "M24"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The schema graph carries only WebPage, although a breadcrumb is visible and the business entity is not referenced.",
+        "fix": "Add a BreadcrumbList that mirrors Home > Thank You and link WebPage.publisher to the site Organization @id.",
+        "rule": "M1"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The NDIS registration number 4-JCLD6XE appears on the page, but the confirmed facts record only 'NDIS Registered' and no registration ID.",
+        "fix": "Verify the registration ID with the client and add it to the Fact Register, or remove it until it is confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page repeats a 'reply within one business day' service commitment that is not in the confirmed client facts.",
+        "fix": "Confirm the response-time promise with the client before keeping it in the copy, meta and the at-a-glance panel.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page claims a 'nurse-led team' and says a nurse reviews all clinical detail, which is a capability claim not listed in the confirmed facts.",
+        "fix": "Verify the nurse-led triage process with the client and record it as a verified claim in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The 'Send a second message' prompt and the 'Make an Enquiry' CTA appear in near-duplicate blocks ('Need to add a detail?' and 'Something to add?').",
+        "fix": "Merge them into a single follow-up prompt with one CTA.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "'Who we are' appears twice as stray heading or label text with no section content beneath it.",
+        "fix": "Remove the empty 'Who we are' labels, or replace them with a short linked line to the about page.",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The only contextual link uses the generic anchor 'home page', and nothing points readers to the services or referral information they may need while waiting.",
+        "fix": "Reword the sentence so it links to the services hub and the referral page with descriptive anchors, keeping each link in prose.",
+        "rule": "M9"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title 'Thank You | Abundance Healthcare Group' is generic and short, though acceptable for a noindexed utility page.",
+        "fix": "Optionally use 'Thank You for Your Enquiry | Abundance Healthcare Group' so it describes the page.",
+        "rule": "M7"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:12:54.186Z",
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
