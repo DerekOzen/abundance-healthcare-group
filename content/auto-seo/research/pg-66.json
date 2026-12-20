@@ -40,28 +40,39 @@
       "domain": "athomecare.au",
       "title": "In-Home Disability Nursing Care Services Perth",
       "position": 6
-    },
-    {
-      "url": "https://apollocareservices.com.au/",
-      "domain": "apollocareservices.com.au",
-      "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
-      "position": 7
-    },
-    {
-      "url": "https://kinnex.com.au/directory",
-      "domain": "kinnex.com.au",
-      "title": "NDIS Provider Directory - Kinnex",
-      "position": 9
-    },
-    {
-      "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
-      "domain": "blog.ellesoncare.com.au",
-      "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
-      "position": 10
     }
   ],
-  "keywords": [],
-  "costUsd": 0.018,
+  "keywords": [
+    {
+      "keyword": "reliable nursing agency",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "private home nurse",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney home nursing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reliable nursing agency pty ltd",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0545,
   "engine": "dataforseo",
   "market": "au",
   "language": "en",
@@ -218,5 +229,247 @@
       "ai_overview"
     ],
     "checkUrl": "https://www.google.com.au/search?q=nurse-led%20ndis%20provider%20sydney%20%26%20perth&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
-  }
+  },
+  "chosen": [
+    "https://www.goodnurse.com.au/",
+    "https://kangaroocare.com.au/home-version-2/",
+    "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
+    "https://hopevalleycare.com.au/care.html",
+    "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/"
+  ],
+  "chosenAt": "2026-12-20T10:17:32.703Z",
+  "chosenBy": "derek",
+  "ours": {
+    "url": "/",
+    "ok": true,
+    "title": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
+    "meta": "Nurse-led NDIS provider in Sydney and Perth for complex and clinical care: high intensity supports, community nursing and overnight care. Enquire today.",
+    "h1": "NDIS Provider in Sydney and Perth for Complex and Clinical Care",
+    "headings": [
+      "H1: NDIS Provider in Sydney and Perth for Complex and Clinical Care",
+      "H2: A nurse-led NDIS provider for people with high and complex needs",
+      "H2: Complex and clinical supports we deliver",
+      "H3: High intensity daily personal activities",
+      "H3: Community nursing in the home",
+      "H3: Daily personal care with clinical backup",
+      "H3: Community access and transport",
+      "H2: Who we support",
+      "H2: Which NDIS support do you need?",
+      "H2: Why families and coordinators choose a nurse-led provider",
+      "H3: Registered with the NDIS Commission",
+      "H3: A registered nurse behind every complex plan",
+      "H3: A straight answer on capacity",
+      "H2: For support coordinators and hospital discharge planners",
+      "H2: Where we deliver care across Sydney and Perth",
+      "H2: What clients and referrers say on Google",
+      "H2: Questions people ask before choosing an NDIS provider"
+    ],
+    "words": 1563,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.goodnurse.com.au/",
+      "ok": true,
+      "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care Westmead",
+      "meta": "Registered NDIS provider in Westmead. Nurse-led disability support, community nursing, wound care and Support at Home aged care across Western Sydney.",
+      "h1": "Nurse-Led NDIS & Home Care in Western Sydney",
+      "headings": [
+        "H1: Nurse-Led NDIS & Home Care in Western Sydney",
+        "H2: The Best Personalised Home Care Services",
+        "H2: Our Services",
+        "H4: Home Support",
+        "H4: Lifestyle Support",
+        "H4: Complex Health Services",
+        "H3: How to get started",
+        "H2: About Us",
+        "H2: Common questions",
+        "H2: Contact Us",
+        "H2: Follow us on social media"
+      ],
+      "words": 850,
+      "faqs": 6,
+      "schemaTypes": [
+        "WebSite",
+        "MedicalBusiness",
+        "PostalAddress",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://kangaroocare.com.au/home-version-2/",
+      "ok": true,
+      "title": "Kangaroo Care | Registered NDIS",
+      "meta": "Kangaroo care is Registered NDIS provider in Brisbane and melbourne offering personalised support to help participants live independently.",
+      "h1": "",
+      "headings": [
+        "H2: Doctor driven NDIS services",
+        "H2: Quick Connect",
+        "H2: Quality Care by Clinical Experts – Registered NDIS Provider",
+        "H2: What We Do",
+        "H2: Disabilities for Which Kangaroo Care Provide Supports",
+        "H3: Have questions? Call us:",
+        "H2: Kangaroo Care’s NIISQ-Aligned Holistic Recovery for Motor Vehicle Accident Victims",
+        "H2: Our specialties include",
+        "H3: Ventilator Support",
+        "H3: Catheter Management",
+        "H3: Tracheostomy Care",
+        "H3: Seizure Management",
+        "H3: Stoma Care",
+        "H3: Complex Bowel Care",
+        "H3: Wound Care",
+        "H3: Enteral Feeding (PEG/NG)",
+        "H2: Services",
+        "H3: End to End NDIS services",
+        "H3: High Intensity Supports",
+        "H3: SIL Homes",
+        "H3: Complex Mental Health Care",
+        "H3: Clinical Nursing Care",
+        "H3: Clinical Training Program",
+        "H2: Gallery",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H2: Service Recipient Says"
+      ],
+      "words": 610,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
+      "ok": true,
+      "title": "NDIS Disability Support Services | Nurse Next Door Australia in Perth North",
+      "meta": "Nurse Next Door provides comprehensive NDIS disability support services. We support Self-Managed and Plan-Managed participants with flexible, personalised care. | Nurse Next Door in Perth North",
+      "h1": "NDIS Disability Support in Perth North",
+      "headings": [
+        "H1: NDIS Disability Support in Perth North",
+        "H2: Personalised NDIS Support for People with Disabilities",
+        "H2: Personalised NDIS Support for People with Disabilities",
+        "H2: NDIS support services, tailored to you",
+        "H3: Assistance with daily life",
+        "H3: Improved daily living",
+        "H3: Social & community participation",
+        "H3: High intensity support",
+        "H3: In-home nursing",
+        "H3: Respite & overnight support",
+        "H2: NDIS support right across Perth North",
+        "H3: Book a free Caring Consult in Perth North",
+        "H2: NDIS support in Perth North : How we can help",
+        "H3: Are you a registered NDIS provider?",
+        "H3: What NDIS support categories do you cover?",
+        "H3: Can I choose my own support worker?",
+        "H3: Can you provide 24/7 support for complex needs?",
+        "H3: Do I need to sign a lock-in contract?",
+        "H2: Delivering a WOW Customer Experience",
+        "H4: Neil Akerstrom",
+        "H4: Brayden Hulett",
+        "H4: Abdul kareem",
+        "H4: Jess Hay",
+        "H4: Lisa Mackie",
+        "H4: Kerry Elms",
+        "H4: Margaret Azzopardi",
+        "H4: Comrade",
+        "H4: Lisa Withers",
+        "H4: Michelle Hindley",
+        "H4: Wilson DMJC",
+        "H4: sameena begum",
+        "H4: Leanne Smith",
+        "H4: yong cheng",
+        "H4: Zaklina Todorovic",
+        "H4: Sameena Begum",
+        "H4: Debbie Jones",
+        "H4: Yvonne Elvish",
+        "H4: Abdul Kareem baasashwan",
+        "H4: HEATHER KAPA",
+        "H4: Lynley Hill"
+      ],
+      "words": 4259,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ContactPoint",
+        "AdministrativeArea",
+        "Person",
+        "Service",
+        "LocalBusiness",
+        "Place",
+        "ServiceChannel"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hopevalleycare.com.au/care.html",
+      "ok": true,
+      "title": "NDIS and home care | Hope Valley Care",
+      "meta": "Nurse-led NDIS home care and Starlink installation support across Perth metro. Hope Valley Care Pty. Ltd.",
+      "h1": "Nurse-led NDIS support in Perth",
+      "headings": [
+        "H1: Nurse-led NDIS support in Perth",
+        "H2: Community nursing",
+        "H2: High-intensity personal care",
+        "H2: Complex care",
+        "H2: Supported Independent Living",
+        "H2: Daily living and household",
+        "H2: Community and transport",
+        "H2: Who this is for"
+      ],
+      "words": 217,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+      "ok": true,
+      "title": "In-Home Disability Nursing Care Services Perth| NDIS Registered",
+      "meta": "At Home Care is a registered NDIS service provider that offers Perth in-home nursing services for adults &amp; children with complex disabilities across WA.",
+      "h1": "In Home Disability Nursing Care Services Perth",
+      "headings": [
+        "H1: In Home Disability Nursing Care Services Perth",
+        "H2: In-home nursing Perth",
+        "H2: Our Perth disability nursing services include:",
+        "H2: Home nursing from locals in your area",
+        "H2: Strong relationships with specialist services",
+        "H3: Service with heart",
+        "H2: Get in touch with us today",
+        "H2: How can we help you?"
+      ],
+      "words": 914,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "QuantitativeValue",
+        "Person"
+      ],
+      "tables": 0
+    }
+  ]
 }
