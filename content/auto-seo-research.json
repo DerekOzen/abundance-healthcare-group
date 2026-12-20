@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "locations": [
+      {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      }
+    ],
+    "location": {
+      "code": 1000286,
+      "name": "Sydney, NSW"
+    },
+    "business": "Abundance Healthcare Group",
+    "services": [
+      "NDIS Support Services"
+    ],
+    "source": "Auto-SEO settings",
+    "confirmedAt": "2026-12-20T08:47:48.925Z",
+    "confirmedBy": "derek",
+    "keywordLocation": true,
+    "market": "au",
+    "service": "NDIS",
+    "competitors": [],
+    "exclude": [],
+    "notes": "Services not offered: Anything which is not related to NDIS Support. Licence: NDIS Registered. Years in business: 10. Audience: People looking for NDIS service provider. Write in Australian English.",
+    "updatedAt": "2026-12-20T08:47:48.925Z",
+    "updatedBy": "derek"
+  },
+  "runs": {}
+}
