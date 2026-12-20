@@ -471,5 +471,411 @@
       ],
       "tables": 0
     }
-  ]
+  ],
+  "report": {
+    "summary": "The home page already out-covers most ranking competitors on depth, structure and FAQs, with 1,563 words, 7 FAQs, a support-type table and a published NDIS Registration ID, while no competitor has a table or more than 6 FAQs. Its biggest gaps are the lack of any schema (4 of 5 competitors have it), no named clinical tasks beyond the core four such as tracheostomy, ventilator, seizure and stoma care (covered by kangaroocare.com.au), no on-page review proof, and the exact primary phrase appearing only in the title.",
+    "scoreNow": 71,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 20,
+        "max": 25,
+        "reason": "The page covers 4 support groups, 6 condition groups, referrers and 2 locations, but competitors also name up to 8 specific clinical tasks (kangaroocare.com.au) and a dedicated respite and overnight section (nursenextdoor.com.au)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Nurse-led NDIS provider' and 'Sydney and Perth' both appear, but never together in one sentence or heading, and 'sydney home nursing' (70/mo) does not appear as a phrase or close variant."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 7 FAQs against a competitor maximum of 6 (goodnurse.com.au), though it does not cover choosing a worker or contract terms, which nursenextdoor.com.au answers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 8,
+        "max": 10,
+        "reason": "At 1,563 words the page beats 4 of 5 competitors (217 to 914 words) but is well short of nursenextdoor.com.au at 4,259 words, much of which is review content."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "The page has a clear H2/H3 tree and 1 decision table, where all 5 competitors have 0, but no step-by-step 'how to get started' block for families like goodnurse.com.au."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors carry Organization, MedicalBusiness, LocalBusiness or Service markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "Registration ID 4-JCLD6XE and the RN oversight are strong, but the page shows no reviews (nursenextdoor.com.au shows 21 named reviewers) and does not state the 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Nurse-led positioning",
+        "evidence": "H2: A nurse-led NDIS provider for people with high and complex needs"
+      },
+      {
+        "topic": "High intensity daily personal activities",
+        "evidence": "H3: High intensity daily personal activities (complex bowel care, PEG feeds, catheter care)"
+      },
+      {
+        "topic": "Community nursing at home",
+        "evidence": "H3: Community nursing in the home (wound care, catheter changes, medication management)"
+      },
+      {
+        "topic": "Support selector table with registration groups",
+        "evidence": "H2: Which NDIS support do you need? table listing 0104, 0114, 0107 and 0108"
+      },
+      {
+        "topic": "NDIS Commission registration",
+        "evidence": "H3: Registered with the NDIS Commission, Registration ID 4-JCLD6XE"
+      },
+      {
+        "topic": "Conditions supported",
+        "evidence": "H2: Who we support (MND, MS, Parkinson's, Huntington's, spinal cord injury, ABI, psychosocial disability, cerebral palsy)"
+      },
+      {
+        "topic": "Referrer and discharge planner pathway",
+        "evidence": "H2: For support coordinators and hospital discharge planners"
+      },
+      {
+        "topic": "Capacity response time",
+        "evidence": "H3: A straight answer on capacity, reply within one business day"
+      },
+      {
+        "topic": "Sydney and Perth coverage",
+        "evidence": "H2: Where we deliver care across Sydney and Perth, office at 39 Chamberlain St, Campbelltown"
+      },
+      {
+        "topic": "Pre-enquiry FAQs",
+        "evidence": "H2: Questions people ask before choosing an NDIS provider (7 questions)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the organisation, services and FAQs",
+        "why": "4 of 5 competitors carry schema and this page has none; FAQPage should mirror the 7 visible questions verbatim",
+        "keywords": [
+          "nurse-led ndis provider sydney & perth"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Primary phrase in body copy and H1",
+        "why": "The exact head term sits only in the title; the H1 and opening sentence never put nurse-led, NDIS provider, Sydney and Perth together",
+        "keywords": [
+          "nurse-led ndis provider sydney & perth",
+          "nurse-led ndis provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Home nursing in Sydney phrasing",
+        "why": "'sydney home nursing' has 70 searches a month and the page never uses the phrase or a close variant",
+        "keywords": [
+          "sydney home nursing"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Overnight and respite support section",
+        "why": "nursenextdoor.com.au has a dedicated respite and overnight H3 plus a 24/7 FAQ; our page mentions overnight only in the meta, the capacity H3 and one FAQ",
+        "keywords": [
+          "overnight ndis support",
+          "24/7 complex care"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Named clinical tasks beyond the core list",
+        "why": "kangaroocare.com.au gives ventilator, tracheostomy, seizure, stoma and enteral feeding their own H3s; only list the ones the client confirms it is registered and trained for",
+        "keywords": [
+          "tracheostomy care ndis",
+          "seizure management ndis",
+          "stoma care ndis"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "On-page review proof",
+        "why": "nursenextdoor.com.au shows 21 named Google reviewers; our page only links out to the Business Profile",
+        "keywords": [
+          "ndis provider reviews"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Years of experience",
+        "why": "The client has 10 years in business, but the page never states it, which weakens trust next to competitor About sections",
+        "keywords": [
+          "experienced ndis provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How to get started steps for families",
+        "why": "goodnurse.com.au has a 'How to get started' block; our steps are written only for referrers",
+        "keywords": [
+          "how to start with an ndis provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Perth coverage detail",
+        "why": "3 of 5 ranking pages are Perth specific; our Perth section is two sentences",
+        "keywords": [
+          "ndis provider perth",
+          "nurse-led ndis perth"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choice of worker and contract terms FAQ",
+        "why": "nursenextdoor.com.au answers 'Can I choose my own support worker?' and 'Do I need to sign a lock-in contract?'",
+        "keywords": [
+          "choose my own support worker"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "SIL and complex mental health care",
+        "why": "kangaroocare.com.au and hopevalleycare.com.au list Supported Independent Living; add only if the client confirms it offers it",
+        "keywords": [
+          "supported independent living sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "nurse-led ndis provider sydney & perth",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title now; add to the H1 and the opening sentence"
+      },
+      {
+        "keyword": "nurse-led ndis provider",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2 'A nurse-led NDIS provider for people with high and complex needs'"
+      },
+      {
+        "keyword": "registered ndis provider sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H3 Registered with the NDIS Commission"
+      },
+      {
+        "keyword": "ndis provider perth",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "H2 Where we deliver care across Sydney and Perth, Perth subsection"
+      },
+      {
+        "keyword": "sydney home nursing",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H3 Community nursing in the home, first sentence"
+      },
+      {
+        "keyword": "complex care provider",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "FAQ on complex care versus general providers"
+      },
+      {
+        "keyword": "high intensity supports",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H3 High intensity daily personal activities"
+      },
+      {
+        "keyword": "community nursing care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "table and H3 Community nursing in the home"
+      },
+      {
+        "keyword": "overnight ndis support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 for overnight and round the clock care"
+      },
+      {
+        "keyword": "ndis provider near me",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "served by area coverage in the locations section"
+      },
+      {
+        "keyword": "private home nurse",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "not for the home page; a blog article linking to the community nursing page"
+      }
+    ],
+    "recommended": {
+      "title": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
+      "meta": "Nurse-led NDIS provider in Sydney and Perth. Registered nurses plan high intensity supports, community nursing and personal care. Reply in one business day.",
+      "h1": "Nurse-Led NDIS Provider in Sydney and Perth for Complex Care"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "NDIS Provider in Sydney and Perth for Complex and Clinical Care",
+        "what": "Rewrite the H1 to the recommended version. Open with one sentence that defines Abundance as a nurse-led NDIS provider in Sydney and Perth for complex and clinical care."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Organization or MedicalBusiness with areaServed Sydney and Perth, Service entries for the four support groups, BreadcrumbList, and FAQPage mirroring the visible FAQs word for word. Leave out any review or rating properties."
+      },
+      {
+        "action": "improve",
+        "section": "Community nursing in the home",
+        "what": "Work in 'home nursing in Sydney' naturally, for example registered nurses providing home nursing in Sydney and Perth for wound care, catheter changes and medication management."
+      },
+      {
+        "action": "add",
+        "section": "Overnight and round the clock care for complex needs",
+        "what": "Explain in a short section that overnight and 24 hour rosters are confirmed case by case, because they need several trained workers living near the participant, and link to the enquiry form."
+      },
+      {
+        "action": "improve",
+        "section": "High intensity daily personal activities",
+        "what": "List the specific clinical tasks the client confirms it is registered and trained for, such as PEG feeds and complex bowel care. Add tracheostomy, ventilator, seizure or stoma care only if confirmed."
+      },
+      {
+        "action": "add",
+        "section": "How families get started",
+        "what": "Give a four step path for families: enquire, receive a capacity answer within one business day, RN assessment and plan, then the first shift. Keep it distinct from the referrer steps."
+      },
+      {
+        "action": "improve",
+        "section": "Why families and coordinators choose a nurse-led provider",
+        "what": "Add the 10 years in business as a plain trust line beside the Registration ID."
+      },
+      {
+        "action": "improve",
+        "section": "What clients and referrers say on Google",
+        "what": "Embed real reviews pulled from the connected Google Business Profile, never written or edited by hand, so proof is visible on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Where we deliver care across Sydney and Perth",
+        "what": "Expand the Perth subsection with the metro areas actually served and how Perth participants enquire, then link down to the Perth hub."
+      },
+      {
+        "action": "improve",
+        "section": "Questions people ask before choosing an NDIS provider",
+        "what": "Add questions on choosing or keeping the same workers and on overnight care, answering only what the client confirms."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Abundance Healthcare Group a registered NDIS provider?",
+        "a": "Yes. Abundance Healthcare Group is registered with the NDIS Quality and Safeguards Commission, Registration ID 4-JCLD6XE. Our registration groups include high intensity personal activities and community nursing care, and anyone can confirm them on the Commission's public register before choosing a provider in Sydney or Perth."
+      },
+      {
+        "q": "What does a nurse-led NDIS provider mean?",
+        "a": "A registered nurse assesses each participant, writes a plan for every clinical task, trains the support workers and reviews the plan after any hospital stay or change in health. This means someone clinically qualified is accountable for the plan, and tasks are done the same way every shift."
+      },
+      {
+        "q": "Which clinical tasks do your support workers carry out?",
+        "a": "Trained support workers deliver high intensity personal care such as complex bowel care, PEG feeds and catheter care, under a nurse's plan. Registered nurses handle wound dressings, catheter changes, nurse-only medication and care planning. Everyday showering, dressing, meals and transfers are delivered by workers who know the clinical plan."
+      },
+      {
+        "q": "Do you provide overnight or round the clock care?",
+        "a": "Yes, where we can staff it safely. Overnight and round the clock rosters are confirmed case by case, because they need several trained workers living near the participant. We answer every enquiry within one business day with a yes, a no or a start date, and we do not accept referrals we cannot staff."
+      },
+      {
+        "q": "Do you provide nursing at home in Sydney and Perth?",
+        "a": "Yes. Registered nurses provide community nursing in participants' homes across Greater Sydney and the Perth metropolitan area, including wound care, catheter changes, medication management and clinical assessment. Our Sydney teams work from our Campbelltown office. Tell us the suburb and we will confirm whether trained staff are available."
+      },
+      {
+        "q": "How quickly will you respond to a referral?",
+        "a": "We confirm capacity within one business day. After that, a registered nurse assesses the participant, and support coordinators or discharge planners receive written updates after each review. We publish what we deliver and put our answers in writing, so you know early whether we can take the placement on."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "goodnurse.com.au",
+        "note": "Uses 'Nurse-Led NDIS' in the H1 with MedicalBusiness schema and a simple 'How to get started' block for families."
+      },
+      {
+        "domain": "kangaroocare.com.au",
+        "note": "Gives each clinical specialty (ventilator, tracheostomy, seizure, stoma, enteral feeding) its own H3, signalling depth on complex tasks."
+      },
+      {
+        "domain": "nursenextdoor.com.au",
+        "note": "Shows 21 named Google reviews on the page and uses LocalBusiness, Service and AdministrativeArea schema for Perth North."
+      },
+      {
+        "domain": "hopevalleycare.com.au",
+        "note": "Puts the exact 'Nurse-led NDIS support in Perth' phrase in the H1, despite only 217 words."
+      },
+      {
+        "domain": "athomecare.au",
+        "note": "Targets 'disability nursing care Perth' with a location-specific URL and an H1 that matches it."
+      }
+    ]
+  },
+  "aiUsd": 0.3175,
+  "reportAt": "2026-12-20T10:18:56.816Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
 }
