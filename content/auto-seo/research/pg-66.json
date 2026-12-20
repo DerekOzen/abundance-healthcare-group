@@ -2,9 +2,9 @@
   "pageId": "pg-66",
   "path": "/",
   "keyword": "nurse-led ndis provider sydney & perth",
-  "createdAt": "2026-12-20T10:06:21.440Z",
+  "createdAt": "2026-12-20T10:13:58.440Z",
   "by": "derek",
-  "serpTaskId": "se:249572062",
+  "serpTaskId": "dfs-live:mxvov0ed",
   "serpDone": false,
   "location": {
     "code": 1000286,
@@ -13,12 +13,8 @@
   "competitors": [],
   "keywords": [],
   "costUsd": 0.012,
-  "engine": "seranking",
+  "engine": "dataforseo",
   "market": "au",
   "language": "en",
-  "device": "desktop",
-  "seTaskId": "249572062",
-  "seDone": false,
-  "seCityUsed": true,
-  "seCredits": 10
+  "device": "desktop"
 }
