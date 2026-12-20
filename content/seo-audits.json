@@ -4626,5 +4626,369 @@
     "auditedBy": "derek",
     "model": "claude-opus-5-5",
     "brainVersion": "v4.29"
+  },
+  "pg-115": {
+    "pageId": "pg-115",
+    "path": "/locations/wa",
+    "score": 80,
+    "summary": "A strong, specific and honest Perth location page with a clear entity definition, a real data table and matching schema types; the main gaps are possible keyword overlap with the home and Perth nursing agency pages, unverified service promises, a client-story section that needs a regulatory check, and missing visible credentials.",
+    "suggestedMeta": "Registered NDIS provider for complex care and nursing at home in Perth: PEG feeds, catheter and wound care, and nurse-supervised personal care. Refer today.",
+    "schemaRecommendation": "Keep LocalBusiness (or the more specific MedicalBusiness subtype if it fits), Service, BreadcrumbList and FAQPage in one @graph. Set Service areaServed to Perth metro rather than the sitewide 'Sydney & Perth'. Reference the Campbelltown LocalBusiness by @id as the provider, not as a Perth location. Confirm that FAQPage mainEntity matches the visible 'Perth NDIS questions' verbatim. Confirm the breadcrumb chain is Home > Locations > Perth.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H1 and title target 'NDIS provider Perth ... nursing', which overlaps the home page title 'Nurse-Led NDIS Provider Sydney & Perth' and the /nursing-agency/perth page that owns Perth home nursing.",
+        "fix": "Confirm in the KET that this page owns 'NDIS provider Perth', remove Perth from the home title, and keep 'home nursing Perth' terms exclusively on /nursing-agency/perth with an exact-match link to it from this page.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The 'Recent support in Perth' section likely contains participant stories about clinical care, which may count as testimonials under regulated health advertising rules for nursing services.",
+        "fix": "Check the section against Ahpra and NDIS advertising rules before publishing, and verify that every story is real, consented and de-identified.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Service promises are stated as fact but are not in the confirmed facts: an intake team that answers within one business day, written updates after every review, overnight support in Perth, and an RN writing every clinical plan.",
+        "fix": "Mark each of these as to verify with the client and keep only those the client confirms.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "NDIS registration is confirmed, but the page shows no registration number, years in business or named nurse credentials to support the clinical claims.",
+        "fix": "Add the NDIS registration number, the confirmed 10 years in business and the clinical lead's credentials once the client supplies them.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows only one clearly contextual anchor ('complex care at home'), and there is no visible in-prose link to the service pages, /nursing-agency/perth or the parent /locations hub.",
+        "fix": "Weave the KET anchors for each service H3, the Perth nursing agency page and the locations hub into the relevant sentences, and confirm the /locations hub links down to this page.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Sentences such as 'disability services in Perth' and 'disability support services in Perth' read as if they were added to place keywords.",
+        "fix": "Rework these into the paragraph's real point, or move terms this page does not own to the pages that own them.",
+        "rule": "M22"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Headings such as 'Supports we deliver in Perth', 'Perth suburbs we travel to' and 'Perth NDIS questions' may be name-swapped versions of the NSW location page headings.",
+        "fix": "Run the sibling heading mask check against the NSW location pages and rewrite any heading not on the approved functional list.",
+        "rule": "M27"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The only table maps hospitals to health services and does not help the reader choose a service or understand cost.",
+        "fix": "Add a question-headed 'which support do I need' or cost factors table using indicative NDIS pricing, with a 'guide only, not a quote' note.",
+        "rule": "M14"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 147 characters, has no call to action and lists service names rather than concrete clinical tasks.",
+        "fix": "Use the suggested meta, which names specific tasks and ends with a referral prompt.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The sitewide areaServed value 'Sydney & Perth' may have been copied into this page's Service schema instead of being written for Perth.",
+        "fix": "Generate the Service node for this page with Perth metro as areaServed and a Perth-specific description.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:22:29.282Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-118": {
+    "pageId": "pg-118",
+    "path": "/blog/ndis-transport-funding-levels",
+    "score": 70,
+    "summary": "A clear, answer-first NDIS transport guide with sound structure, but it repeats the H1 as an H2, its title runs over length, it has no comparison table or FAQ, and it lacks a named author, a last-updated date and sourced, dated funding figures.",
+    "suggestedTitle": "NDIS Transport Funding Levels Explained | Abundance",
+    "schemaRecommendation": "Keep BlogPosting and BreadcrumbList. Add a named Person author or reviewer with credentials and sameAs, a publisher Organization (@id) with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles, and datePublished and dateModified that match a visible date. Add FAQPage only if a visible FAQ is added, mirroring its questions and answers verbatim.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 'How NDIS Transport Funding Levels Work' repeats the H1 word for word, which wastes a heading slot and reads as a template leftover.",
+        "fix": "Remove that H2 or replace it with a researched question heading such as 'Which NDIS Transport Funding Level Applies to You?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The three funding levels and the transport funding vs activity-based transport vs provider travel comparison are written as prose and lists, with no semantic table.",
+        "fix": "Add an HTML <table> under a question heading comparing Level 1, 2 and 3 by weekly activity, yearly amount and typical use, and a second table comparing the three travel cost types by budget, who claims it and examples.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states specific dollar amounts ($1,784, $2,676 and $3,456 a year) and the 'above Level 3 in exceptional circumstances' rule without naming a source or the date they were checked.",
+        "fix": "Verify each figure and rule against the current NDIS Pricing Arrangements or NDIS transport guidance, cite the source with the financial year, and keep the note that amounts are indexed yearly.",
+        "rule": "2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The article has no named author or clinical reviewer byline, only 'Guidance from Abundance Healthcare Group'.",
+        "fix": "Add a named author or reviewer with a short credential line, such as a registered nurse or support coordinator supplied by the client, and add matching Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows no 'Last updated' date, although its funding figures change with yearly indexation.",
+        "fix": "Show a visible 'Last updated' date near the top and add a matching dateModified in the BlogPosting schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The current title is about 67 characters and will be truncated in search results.",
+        "fix": "Shorten it to about 50 to 60 characters, for example 'NDIS Transport Funding Levels Explained | Abundance'.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no FAQ, so common questions such as using funding for rideshare or fuel, unspent funds and changing levels mid-plan are not answered.",
+        "fix": "Add 4 to 6 answer-first FAQs drawn from live PAA and question research, each opening with a 40 to 60 word answer, and mirror them in FAQPage schema.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The activity-based transport section talks about a support worker driving a participant but does not link to the money page that owns this service.",
+        "fix": "Add a descriptive contextual link to /services/assist-travel-transport in that sentence, using the KET anchor such as 'NDIS transport services', and to /services/participate-in-community where community participation budgets are mentioned.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The informational post sits close to /services/assist-travel-transport ('NDIS Transport Services and Travel Assistance'), which risks drift onto commercial transport terms.",
+        "fix": "Keep this post on the informational 'ndis transport funding levels' term, keep commercial phrases such as 'NDIS transport services' out of its title and headings, and send commercial intent to the service page.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The post carries only one image.",
+        "fix": "Add one or two relevant images from /uploads/ with descriptive alt text and explicit width and height, ideally a real photo of a support worker assisting with travel.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:22:53.320Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-119": {
+    "pageId": "pg-119",
+    "path": "/blog/what-complex-care-means-ndis-plan",
+    "score": 70,
+    "summary": "A well-structured, answer-first guide that defines complex care clearly, but the title runs long, the H2s repeat the H1, there is no comparison table, the cited NDIS rules have no sources or date, and authorship and topic overlap with the high intensity pages need attention.",
+    "suggestedTitle": "What Complex Care Means in an NDIS Plan | Abundance",
+    "schemaRecommendation": "Keep BlogPosting and BreadcrumbList, and add to the BlogPosting a named Person author or clinical reviewer with credentials and sameAs, a publisher reference to the Organization @id (logo, sameAs to the Facebook, Instagram and LinkedIn profiles), and datePublished and dateModified that match a visible Last updated date. Add FAQPage only if a visible FAQ section is added, mirroring it word for word.",
+    "findings": [
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, and the second H2 'What Complex Care Means in the NDIS' is a near-twin of both, which wastes heading signal and reads as templated.",
+        "fix": "Remove the duplicate H2 or rename it to a distinct researched heading such as 'Complex Care vs Everyday Personal Care', and keep 'What Complex Care Means in the NDIS' as the definition section.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title is about 68 characters, so the brand suffix is likely to be truncated in results.",
+        "fix": "Shorten the suffix to '| Abundance' to give a 51-character title, as most sibling titles already do.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The guide has no real data table even though the topic implies comparisons, such as everyday personal care vs complex care, or support worker vs nurse roles.",
+        "fix": "Add a semantic <table> under a question heading such as 'Who delivers which complex care task?', listing each high intensity activity, who can deliver it, and who must train the worker.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Claims about NDIS rules (the higher personal care price level, the NDIS Commission skills descriptors, dysphagia training only by a qualified health practitioner) are stated without a cited source or check date.",
+        "fix": "Add inline citations to the NDIS Pricing Arrangements and the NDIS Commission High Intensity Support Skills Descriptors, and show a visible Last updated date so readers can confirm the rules are current.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no visible named author or clinical reviewer byline, and no Last updated date, on an informational health and disability guide.",
+        "fix": "Add a named registered nurse or clinical lead as author or reviewer with a short credential line, plus a visible Last updated date, and reflect both in schema.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The eight high intensity activities list overlaps with sibling /blog/ndis-high-intensity-support-criteria, and the complex care framing overlaps with the money page /who-we-support/complex-high-intensity ('NDIS Complex Care for High Intensity Needs').",
+        "fix": "Keep this post on the informational 'complex care in an NDIS plan' term, summarise the eight activities briefly, and link out rather than restate them, so the criteria blog and the money page keep their own terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows only one in-prose link (to the high intensity activities guide), and no visible contextual link to the money pages this guide should feed.",
+        "fix": "Weave descriptive, visibly styled anchors into the relevant sentences: 'NDIS complex care for high intensity needs' to /who-we-support/complex-high-intensity, 'community nursing care' to /services/community-nursing-care, and 'Level 3 support coordination' to /blog/level-3-support-coordination.",
+        "rule": "M11"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The BlogPosting schema has no confirmed author Person, publisher Organization sameAs, or dateModified.",
+        "fix": "Extend the graph with Person author, an Organization publisher by @id with the confirmed sameAs profiles, and dateModified that matches the visible date.",
+        "rule": "M1"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The guide has no FAQ section, although common questions are left unanswered (does the NDIS fund nurses for complex care, what happens if needs become acute, how often plans are reviewed).",
+        "fix": "Add a short answer-first FAQ of informational questions, each with a 40 to 60 word answer, and mark it up with a FAQPage that matches it verbatim.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The 'nurse-led' positioning and any future patient stories touch a regulated health service, where Ahpra advertising rules restrict testimonials.",
+        "fix": "Keep the guide free of patient testimonials, confirm the nurse-led claim with the client for the Fact Register, and check any clinical claim against the Ahpra advertising guidance.",
+        "rule": "M21"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The closing H2 'Making Complex Care Work for You' is a generic wrap-up heading that adds no searchable topic.",
+        "fix": "Replace it with a researched question heading, for example 'What to Do If Your Plan Does Not Cover Your Complex Care Needs', covering plan reassessment.",
+        "rule": "M27"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page has only one image, which limits visual explanation for a 1,400-word guide.",
+        "fix": "Add one or two original /uploads/ images with alt text, width and height, for example a nurse reviewing a care plan with a support worker, without reusing photos from elsewhere on the site.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:23:23.538Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  },
+  "pg-120": {
+    "pageId": "pg-120",
+    "path": "/blog/first-weeks-community-nursing-at-home",
+    "score": 68,
+    "summary": "A useful, well-structured informational guide with good internal linking. Its main gaps are an over-length title, a duplicated H1 heading, no named clinical author or visible date on health content, no table or FAQ, and a delayed answer-first opening.",
+    "suggestedTitle": "First Weeks of Community Nursing at Home: What to Expect",
+    "schemaRecommendation": "Keep BlogPosting and BreadcrumbList (Home > Blog > this post). Add a named Person author or clinical reviewer with credentials and sameAs, datePublished and dateModified matching a visible date, and publisher referencing the Organization @id with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Add FAQPage only if a visible FAQ is added, mirroring its questions and answers verbatim.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title is about 84 characters, so it will truncate well past the 50-60 character target.",
+        "fix": "Use 'First Weeks of Community Nursing at Home: What to Expect' (56 characters) and drop the long brand suffix.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "high",
+        "issue": "The first H2 repeats the H1 word for word, which wastes a heading and reads as a template leftover.",
+        "fix": "Remove the duplicate H2, or replace it with a researched question heading such as 'How Long Does It Take to Settle Into Nursing Care at Home?'.",
+        "rule": "M10"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "This is health (YMYL) guidance but it carries only a company byline, with no named registered nurse author or reviewer and no credential line.",
+        "fix": "Add a visible byline for a named RN author or clinical reviewer, with a short credential, supplied by the client and mirrored as Person schema with sameAs. Do not invent the name.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible 'Last updated' date appears on the informational page.",
+        "fix": "Show a real 'Last updated' date near the byline and match it in dateModified in the BlogPosting schema.",
+        "rule": "M17"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The direct answer about what happens in the first weeks sits in the third sentence, and the page never defines community nursing in one plain sentence near the top.",
+        "fix": "Open with a 40-60 word answer that defines community nursing at home and summarises the first weeks (assessment, care plan, visit schedule, adjustments), then add the context.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page has no data table, although the topic suits a simple first-weeks timeline.",
+        "fix": "Add a semantic table under a question heading such as 'What Happens in Each of the First Weeks?' with rows for before the visit, visit one, week one and weeks two to four, using no invented figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "There is no FAQ, so common related questions are not answered (who pays under the NDIS, how long visits last, whether family can attend, what happens after a hospital readmission).",
+        "fix": "Add an answer-first FAQ built from live PAA and keyword question research, and mark it up as FAQPage mirroring the visible text exactly.",
+        "rule": "M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The phrase 'community nursing at home' sits close to the money page /services/community-nursing-care ('NDIS Community Nursing Care at Home'), and the topic overlaps /blog/what-does-a-community-nurse-do.",
+        "fix": "Keep this post's primary term on the 'first weeks' informational angle, keep 'community nursing care' out of its title and supporting list, and link to the service page with its KET anchor so ownership stays clear.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Clinical process claims, such as the nurse training support workers and checking their competence, and care plan review practices, are regulated health advertising content that needs checking.",
+        "fix": "Confirm these practices with the client and check the copy against Ahpra and NDIS advertising rules before publishing. Record them in the Client Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The excerpt shows a stray space before the comma after the 'typical visit' anchor, which suggests the link markup is leaking whitespace, and link styling cannot be confirmed.",
+        "fix": "Remove the trailing space inside or after the anchor, and confirm both in-body links are styled with a colour and an underline and sit inside .wrap.",
+        "rule": "M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Hospital discharge and the NDIS service agreement are discussed but not linked to the relevant hospital-to-home referrer page or the NDIS first-timer guide.",
+        "fix": "If the KET lists them, weave links to /for-referrers/hospital-discharge-planners and /blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney into the sentences where those topics come up.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Only one image supports a 1,346-word guide.",
+        "fix": "Add one or two real, uniquely named /uploads/ images, such as an assessment visit or a care plan document, with alt text and width and height attributes.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-20T09:23:55.846Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
