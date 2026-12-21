@@ -1,0 +1,1290 @@
+{
+  "pageId": "pg-67",
+  "path": "/locations-nsw",
+  "keyword": "disability services sydney complex care",
+  "createdAt": "2026-12-21T23:00:51.571Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585898",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
+      "domain": "unitedforcare.com.au",
+      "title": "NDIS Complex Care in Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://www.conceptcare.com.au/what-is-complex-care-support-a-guide-for-families-in-sydney/",
+      "domain": "conceptcare.com.au",
+      "title": "What is Complex Care Support? A Sydney Family Guide",
+      "position": 2
+    },
+    {
+      "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/",
+      "domain": "athomecare.au",
+      "title": "Medically Complex Care & High Intensity Support Services",
+      "position": 4
+    },
+    {
+      "url": "https://servicedirectory.cesphn.org.au/service_category/intellectual-disability-disability/",
+      "domain": "servicedirectory.cesphn.org.au",
+      "title": "Intellectual Disability",
+      "position": 6
+    },
+    {
+      "url": "https://montessoricare.com.au/disability-care/complex-care/",
+      "domain": "montessoricare.com.au",
+      "title": "Complex Care NDIS Support Sydney",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ndis provider sydney",
+      "volume": 480,
+      "difficulty": 29,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis service sydney",
+      "volume": 70,
+      "difficulty": 38,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis support services sydney",
+      "volume": 70,
+      "difficulty": 26,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0484,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585898",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:05:57.268Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
+        "domain": "unitedforcare.com.au",
+        "title": "NDIS Complex Care in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.conceptcare.com.au/what-is-complex-care-support-a-guide-for-families-in-sydney/",
+        "domain": "conceptcare.com.au",
+        "title": "What is Complex Care Support? A Sydney Family Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://slhd.health.nsw.gov.au/community-health/services/community-health-disability",
+        "domain": "slhd.health.nsw.gov.au",
+        "title": "Community Health Disability Services",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/",
+        "domain": "athomecare.au",
+        "title": "Medically Complex Care & High Intensity Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.disabilitygateway.gov.au/taxonomy/term/32186",
+        "domain": "disabilitygateway.gov.au",
+        "title": "Complex Care Service",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://servicedirectory.cesphn.org.au/service_category/intellectual-disability-disability/",
+        "domain": "servicedirectory.cesphn.org.au",
+        "title": "Intellectual Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://montessoricare.com.au/disability-care/complex-care/",
+        "domain": "montessoricare.com.au",
+        "title": "Complex Care NDIS Support Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://cds.org.au/clinical-services/our-clinical-services/complex-care-service/",
+        "domain": "cds.org.au",
+        "title": "About Our Complex Care Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.svhs.org.au/our-services/list-of-services/chronic-complex-care-ccc",
+        "domain": "svhs.org.au",
+        "title": "Chronic & Complex Care (CCC)",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.svhs.org.au/our-services/list-of-services/chronic-complex-care-ccc",
+        "domain": "svhs.org.au",
+        "title": "Chronic & Complex Care (CCC)",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/complex-care-support-services-pty-ltd",
+        "domain": "ndiscommission.gov.au",
+        "title": "COMPLEX CARE & SUPPORT SERVICES PTY LTD",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
+        "domain": "independenceaustralia.com.au",
+        "title": "What is complex care and SIL?",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://kuremara.com.au/ndis-provider-in-sydney/complex-care-sydney/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Sydney | High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://focuscare.com.au/services/disability-support/complex-and-high-needs",
+        "domain": "focuscare.com.au",
+        "title": "Disability Support for Complex and High Needs - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://totalqualitydisabilitycare.com.au/complex-care/",
+        "domain": "totalqualitydisabilitycare.com.au",
+        "title": "Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://abundancehealthcaregroup.com.au/blog/what-complex-care-means-ndis-plan/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "What Complex Care Means in an NDIS Plan",
+        "kind": "own"
+      },
+      {
+        "position": 20,
+        "url": "https://you-connect.com.au/understanding-complex-care-supports/",
+        "domain": "you-connect.com.au",
+        "title": "Understanding Complex Care Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.ghca.com.au/disability-services/complex-care/",
+        "domain": "ghca.com.au",
+        "title": "Complex Care Support for NDIS Participants | GHCA",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://unidexhealthcare.com.au/articles/complex-disability-care/",
+        "domain": "unidexhealthcare.com.au",
+        "title": "What Is Classed as Complex Disability Care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://carevo.com.au/services/complex-care/sydney",
+        "domain": "carevo.com.au",
+        "title": "Sydney NDIS Complex Care Providers - 10 Listed",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://maplecommunity.com.au/core-supports/complex-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Care Support for High Intensity Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://steadway.com.au/complex-needs/",
+        "domain": "steadway.com.au",
+        "title": "Complex Needs Disability Support - Registered NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://corenurses.com.au/articles/",
+        "domain": "corenurses.com.au",
+        "title": "Unlock Knowledge to Empower Your Disability Journey with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/research/centre-chronic-complex-care",
+        "domain": "nsw.gov.au",
+        "title": "Western Sydney LHD Centre for Chronic and Complex Care",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://claro.com.au/blog/complex-disability-support-in-australia-what-it-is-who-provides-it-and-how-claro-approaches-it/",
+        "domain": "claro.com.au",
+        "title": "Complex Disability Support in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.carechoice.com.au/complex-care/",
+        "domain": "carechoice.com.au",
+        "title": "Complex Care and High-Intensity Support - CareChoice",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.osanability.com.au/ndis/understanding-complex-care-needs-in-the-ndis/",
+        "domain": "osanability.com.au",
+        "title": "Understanding Complex Care Needs in the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.homecaring.com.au/complex-care/",
+        "domain": "homecaring.com.au",
+        "title": "Complex care at home for NDIS and aged care",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://anchoredcare.com.au/service/complex-support-needs-physical-psychosocial/",
+        "domain": "anchoredcare.com.au",
+        "title": "Complex Care | NDIS Disability Service Providers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://handsforcommunity.com.au/complex-nursing-care-sydney-nsw/",
+        "domain": "handsforcommunity.com.au",
+        "title": "Complex Nursing Care Sydney | High-Care NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://aptos.com.au/what-is-complex-care-in-the-ndis-and-who-is-it-for/",
+        "domain": "aptos.com.au",
+        "title": "What Is Complex Care in the NDIS—and Who Is It For? - Aptos",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://therapycare.com.au/daily-living/complex-care/",
+        "domain": "therapycare.com.au",
+        "title": "NDIS Complex Care and High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://hikmahouse.com.au/complex-care/",
+        "domain": "hikmahouse.com.au",
+        "title": "Complex Care Specialists | Hikma House NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.regalhealth.com.au/our-services/ndis/complex-support/",
+        "domain": "regalhealth.com.au",
+        "title": "NDIS Complex Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://coreassist.com.au/ndis-provider-parramatta/",
+        "domain": "coreassist.com.au",
+        "title": "NDIS Provider Parramatta | 24/7 & Complex Care | Core Assist",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://interactionservices.org/",
+        "domain": "interactionservices.org",
+        "title": "Interaction Disability Services: Disability Support Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://centralcoastcare.com.au/articles/complex-care-meaning.html",
+        "domain": "centralcoastcare.com.au",
+        "title": "Complex Care: What It Really Means and Why It Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://assistabilityaustralia.com.au/ndis-services/complex-care/",
+        "domain": "assistabilityaustralia.com.au",
+        "title": "Complex Care Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://carecircle.com.au/sydney-disability-support-comprehensive-care",
+        "domain": "carecircle.com.au",
+        "title": "Sydney Disability Support – Comprehensive Care by Carecircle",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://legacycare.com.au/disability-support-services-in-sydney/",
+        "domain": "legacycare.com.au",
+        "title": "Disability Support Services Archives - Legacy Care Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.conceptcare.com.au/",
+        "domain": "conceptcare.com.au",
+        "title": "Concept Care: NDIS Disability Service Provider in Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://athomecare.au/locations/new-south-wales/",
+        "domain": "athomecare.au",
+        "title": "Disability Support Services NSW | Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.edpartners.com.au/in-home-care/ndis-complex-care-in-sydney",
+        "domain": "edpartners.com.au",
+        "title": "NDIS Complex Care in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://ndis-provider.com.au/ndis-complex-care-sydney/",
+        "domain": "ndis-provider.com.au",
+        "title": "NDIS Complex Care Services Sydney, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://prime1care.com.au/disability-support-sydney/",
+        "domain": "prime1care.com.au",
+        "title": "Disability support in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://servicedirectory.cesphn.org.au/service_category/disability/",
+        "domain": "servicedirectory.cesphn.org.au",
+        "title": "Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.nslhd.health.nsw.gov.au/pach/Pages/CCCare.aspx",
+        "domain": "nslhd.health.nsw.gov.au",
+        "title": "Chronic and Complex Care Coordinators",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://claro.com.au/247complexcare/",
+        "domain": "claro.com.au",
+        "title": "24/7 Complex Care | Specialist Disability Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://helpathandsupport.com.au/complex-care-and-high-intensity-support-explained/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Don't Go It Alone: Complex Care and High Intensity ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://advancedqualitycare.com.au/disability-care-ndis-registered-sydney/",
+        "domain": "advancedqualitycare.com.au",
+        "title": "Disability Care NDIS Registered Sydney - Get Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.advancedisabilitymanagement.com.au/complex-care-support/",
+        "domain": "advancedisabilitymanagement.com.au",
+        "title": "Complex Care Support - Advanced Disability Management",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.globaldisability.com.au/service/complex-care-clinical-supports/",
+        "domain": "globaldisability.com.au",
+        "title": "Complex Care & Specialist Disability Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.catholiccare.org/disability-services",
+        "domain": "catholiccare.org",
+        "title": "Disability Services Sydney | CatholicCare NDIS & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.beyondhealthservices.com.au/pages/ndis-complex-care",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Complex Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://ndis.contractcare.com.au/services/disability-support-services",
+        "domain": "ndis.contractcare.com.au",
+        "title": "Disability Support Services in Sydney | Contract Care NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://ksdisabilitycare.com.au/complex-care/",
+        "domain": "ksdisabilitycare.com.au",
+        "title": "Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://ndaac.com.au/ndis-support-coordination/support-for-complex-needs/",
+        "domain": "ndaac.com.au",
+        "title": "Get Expert Support for Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://handsforcommunity.com.au/complex-nursing-care-blacktown-nsw/",
+        "domain": "handsforcommunity.com.au",
+        "title": "Complex Nursing Care Blacktown | Expert Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.facebook.com/CatholicCareSydney/videos/catholiccare-sydney-disability-services-is-here-to-bring-confidence-and-independ/715131240404362/",
+        "domain": "facebook.com",
+        "title": "CatholicCare Sydney #Disability Services is here to bring ...",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://enrichmentcare.com.au/disability-support/complex-needs-support/",
+        "domain": "enrichmentcare.com.au",
+        "title": "Complex Needs NDIS Support Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://caregroupcs.com.au/complex-disability-support",
+        "domain": "caregroupcs.com.au",
+        "title": "Complex Disability Support & Challenging Behaviours",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://diversitysupportcare.com.au/complex-care/",
+        "domain": "diversitysupportcare.com.au",
+        "title": "Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.genovation.org.au/complex-care---ndis-support-for-your-child-in-narellan-town",
+        "domain": "genovation.org.au",
+        "title": "Complex Care & NDIS Support for Your Child in Narellan Town",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.triconnectdisability.com.au/complex-care",
+        "domain": "triconnectdisability.com.au",
+        "title": "Complex Care - TriConnect Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://vserveaustralia.com.au/complex-care/",
+        "domain": "vserveaustralia.com.au",
+        "title": "High Intensity Supports and Complex Care Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://complexhighcare.com.au/",
+        "domain": "complexhighcare.com.au",
+        "title": "Complex High Care Disability Services – Just another ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://hexacare.com.au/ndis-dementia-support-complex-care-western-sydney/",
+        "domain": "hexacare.com.au",
+        "title": "NDIS Dementia & Complex Care Support in Sydney - HexaCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Support Needs Pathway Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.disabilitygateway.gov.au/taxonomy/term/20701",
+        "domain": "disabilitygateway.gov.au",
+        "title": "complex needs",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.empowernursingservices.com.au/complex-disability-related-health-management",
+        "domain": "empowernursingservices.com.au",
+        "title": "Complex Disability Related Health Management",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://innergrowthhub.com.au/service/comprehensive-complex-care.html",
+        "domain": "innergrowthhub.com.au",
+        "title": "Comprehensive Complex Care — NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://alliswell.com.au/services/specialised-support-coordination/",
+        "domain": "alliswell.com.au",
+        "title": "Specialised Support Coordination Western Sydney | All is ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=bBjMXCxT0yc",
+        "domain": "youtube.com",
+        "title": "Supporting children and young people with disabilities in out-of ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.conceptcare.com.au/services/complex-care/",
+        "domain": "conceptcare.com.au",
+        "title": "Complex Care Service Provider | High Care Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://complexss.com.au/",
+        "domain": "complexss.com.au",
+        "title": "Complex Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.amoscare.com.au/ndis-complex-support-a-participants-guide-to-high-needs-care/",
+        "domain": "amoscare.com.au",
+        "title": "NDIS Complex Support: a participant's guide to high-needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.disabilitysupportguide.com.au/profile/complex-client-coordination-service",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "Complex Client Coordination Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.health.nsw.gov.au/disability/Pages/statewide-intellectual-disability-health-service.aspx",
+        "domain": "health.nsw.gov.au",
+        "title": "Statewide Intellectual Disability Health Service - NSW Health",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://sdchappyhealth.com.au/disability-care.html",
+        "domain": "sdchappyhealth.com.au",
+        "title": "Disability Care Services Sydney | NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.sydneyccs.com.au/service-areas/",
+        "domain": "sydneyccs.com.au",
+        "title": "Service Areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://ndicare.com.au/",
+        "domain": "ndicare.com.au",
+        "title": "NDiCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.complexcss.com.au/services",
+        "domain": "complexcss.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://helpathandsupport.com.au/disability-services/complex-care-support-24-7/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Complex Care Support 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://sydneycaresupport.com.au/resources/",
+        "domain": "sydneycaresupport.com.au",
+        "title": "NDIS & Aged Care Resources Sydney | Free Guides ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://servicedirectory.cesphn.org.au/service_category/nursing-care-disability/#!",
+        "domain": "servicedirectory.cesphn.org.au",
+        "title": "Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://aci.health.nsw.gov.au/networks/intellectual-disability/resources/improving-the-experience-of-hospitalisation",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Improving the experience of hospitalisation for people with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.facebook.com/100086586131256/videos/this-is-what-million-dollars-buys-you-in-campbelltown-ndis-version-this-is-the-s/1075305348794414/",
+        "domain": "facebook.com",
+        "title": "NDIS Version! This is the Superior Care Solutions NEW ...",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://ccarehome.org/ndis-disability-service-providers-sydney/",
+        "domain": "ccarehome.org",
+        "title": "NDIS Disability Service Providers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://kindheartshomecare.com.au/disability-services/",
+        "domain": "kindheartshomecare.com.au",
+        "title": "Disability Support Services in Sydney - Kind Hearts Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://slhd.health.nsw.gov.au/sydneyconnect/2024-news/dementia-everyones-business",
+        "domain": "slhd.health.nsw.gov.au",
+        "title": "Dementia is everyone's business",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.conceptcare.com.au/guide-to-private-disability-care-in-sydney/",
+        "domain": "conceptcare.com.au",
+        "title": "Navigating Private Disability Care Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=a52iNQQNL5Q",
+        "domain": "youtube.com",
+        "title": "Models of Healthcare for Australians with Intellectual Disability",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://complexss.com.au/About",
+        "domain": "complexss.com.au",
+        "title": "About Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://sdaconsulting.com.au/introduction-to-specialist-disability-accommodation-video/",
+        "domain": "sdaconsulting.com.au",
+        "title": "Introduction to Specialist Disability Accommodation Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://findmyprovider.com.au/provider/complexability-support-pty-ltd",
+        "domain": "findmyprovider.com.au",
+        "title": "Complexability Support Pty Ltd - NDIS Registered Provider ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.complexcss.com.au/contactus",
+        "domain": "complexcss.com.au",
+        "title": "Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://sadcdisabilityservices.com.au/services/",
+        "domain": "sadcdisabilityservices.com.au",
+        "title": "NDIS Disability Support Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://www.youtube.com/watch?v=krSMzGNPsjY",
+        "domain": "youtube.com",
+        "title": "Healthcare for people with an intellectual disability remains ...",
+        "kind": "directory"
+      },
+      {
+        "position": 102,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/complexability-support-pty-ltd",
+        "domain": "ndiscommission.gov.au",
+        "title": "COMPLEXABILITY SUPPORT PTY LTD",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 19
+  },
+  "chosen": [
+    "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
+    "https://www.conceptcare.com.au/what-is-complex-care-support-a-guide-for-families-in-sydney/",
+    "https://athomecare.au/services/medically-complex-care-high-intensity-support/",
+    "https://servicedirectory.cesphn.org.au/service_category/intellectual-disability-disability/",
+    "https://montessoricare.com.au/disability-care/complex-care/"
+  ],
+  "chosenAt": "2026-12-21T23:05:57.787Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/locations-nsw",
+    "ok": true,
+    "title": "Disability Services Sydney, Complex Care | Abundance",
+    "meta": "Disability services in Sydney for complex and clinical needs: high intensity support, community nursing and overnight care across every Sydney region.",
+    "h1": "Disability Services in Sydney for Complex and Clinical Needs",
+    "headings": [
+      "H1: Disability Services in Sydney for Complex and Clinical Needs",
+      "H2: Sydney disability services from a nurse-led NDIS provider",
+      "H2: Supports available across Greater Sydney",
+      "H3: High intensity daily personal activities",
+      "H3: Community nursing at home",
+      "H3: Daily personal care",
+      "H3: Community access and transport",
+      "H2: Sydney regions and council areas we cover",
+      "H3: Western Sydney",
+      "H3: South West Sydney and Macarthur",
+      "H3: St George and Sutherland",
+      "H3: Inner West and Eastern Suburbs",
+      "H3: Northern Sydney",
+      "H2: Which Sydney health district are you in, and why it matters for discharge",
+      "H2: What disability support costs in Sydney",
+      "H2: Capacity across Sydney right now",
+      "H2: How to start with us in Sydney",
+      "H2: Registered with the NDIS Commission and based in Campbelltown",
+      "H2: Recent support in Sydney",
+      "H2: Sydney disability services questions"
+    ],
+    "words": 1727,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
+      "ok": true,
+      "title": "NDIS Complex Care in Sydney | NDIS Home Care Service Provider",
+      "meta": "United For Care provides NDIS Complex Care services in Sydney to people with disabilities. We are a registered NDIS Approved Provider in Sydney",
+      "h1": "NDIS Complex Care in Sydney",
+      "headings": [
+        "H1: NDIS Complex Care in Sydney",
+        "H3: Specialised Support for Complex Needs",
+        "H2: Expert Clinical Care",
+        "H3: Our Approach",
+        "H3: A team that truly cares",
+        "H3: Community connections",
+        "H3: Commitment to quality",
+        "H3: Our Home and Community Care Team",
+        "H2: Complex Care Needs (NDIS) in Sydney",
+        "H3: What Are Complex Support Needs?",
+        "H3: Our Approach to Complex Care",
+        "H3: Where We Deliver Care",
+        "H3: Start a Conversation With Us",
+        "H3: We help NDIS participants all over Australia",
+        "H3: Frequently Asked Questions",
+        "H3: Reviews",
+        "H4: Carissa",
+        "H4: Lee Wilson",
+        "H4: Kim",
+        "H3: Enquire Now",
+        "H3: Our Friendly Team Is Here To Help",
+        "H3: Suburbs",
+        "H3: no result found!",
+        "H3: no result found!",
+        "H3: no result found!",
+        "H3: no result found!"
+      ],
+      "words": 814,
+      "faqs": 1,
+      "schemaTypes": [
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.conceptcare.com.au/what-is-complex-care-support-a-guide-for-families-in-sydney/",
+      "ok": true,
+      "title": "What is Complex Care Support? A Sydney Family Guide | Concept Care",
+      "meta": "Feeling unsure about complex care? Learn what complex care support means, who it helps, and how families in Sydney can access quality NDIS and home care services for their loved ones.",
+      "h1": "What is Complex Care Support? A Guide for Families in Sydney",
+      "headings": [
+        "H1: What is Complex Care Support? A Guide for Families in Sydney",
+        "H2: What is Complex Care Support? A Guide for Families in Sydney",
+        "H2: What is Complex Care Support?",
+        "H2: Who Needs Complex Care Support?",
+        "H3: How Does Complex Care Support Work?",
+        "H2: The Role of NDIS in Complex Care",
+        "H2: How Can Families Access Complex Care in Sydney?",
+        "H2: Local Support for Complex Care Needs in Sydney",
+        "H2: Feedback and Complaints"
+      ],
+      "words": 1049,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/",
+      "ok": true,
+      "title": "Complex Care and High Intensity Support | At Home Care",
+      "meta": "We provide specialised in-home disability care and nursing services for individuals with complex care needs. Get in touch with At Home Care today.",
+      "h1": "Medically Complex Care & High Intensity Support Services",
+      "headings": [
+        "H1: Medically Complex Care & High Intensity Support Services",
+        "H2: Complex disability care and nursing services for children and adults",
+        "H2: Nurse-led complex care and high-intensity supports for adults",
+        "H2: Clinically-backed complex care for children",
+        "H2: Complex care capabilities",
+        "H4: Our 24/7 complex care home and nursing team offer extensive expertise in complex disability support, including the f",
+        "H2: High-intensity support services",
+        "H3: Acquired Brain Injuries",
+        "H3: Spinal Cord Injuries",
+        "H3: Paediatric Complex Care",
+        "H3: Neurological Conditions",
+        "H2: Our company values (C.A.R.E.)",
+        "H2: What our valued clients say",
+        "H2: Get in touch with us today",
+        "H2: How can we help you?"
+      ],
+      "words": 1386,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "QuantitativeValue"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://servicedirectory.cesphn.org.au/service_category/intellectual-disability-disability/",
+      "ok": false,
+      "error": "The site answered 404"
+    },
+    {
+      "url": "https://montessoricare.com.au/disability-care/complex-care/",
+      "ok": true,
+      "title": "Complex Care NDIS Support Sydney | Montessori Care",
+      "meta": "Complex care across Sydney — high-needs NDIS support including clinical, overnight &amp; 24/7 care from a family-owned team. Call 1300 918 000.",
+      "h1": "Complex disability care with clinical oversight",
+      "headings": [
+        "H1: Complex disability care with clinical oversight",
+        "H2: Supports we deliver",
+        "H3: High Intensity Daily Personal Activities",
+        "H3: 24/7 Care",
+        "H3: Medication Management",
+        "H3: Wound Care",
+        "H3: Enteral Feeding",
+        "H3: Catheter & Continence Support",
+        "H3: Behaviour Support Collaboration",
+        "H2: Changing NDIS providers, the simple way.",
+        "H2: Clinical governance you can trust",
+        "H3: RN Oversight",
+        "H3: Risk Assessments",
+        "H3: Incident Management",
+        "H3: Escalation Pathways",
+        "H2: Speak with our complex care team today"
+      ],
+      "words": 273,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is already the deepest local page in this set, with 1,727 words against 273 to 1,386 for competitors, plus 6 FAQs, a health district table and a pricing explanation that no competitor matches. It falls behind on structured data (none, while all 4 competitors carry schema), on the three Sydney NDIS keywords in the research data (none appear verbatim), and on visible proof (no reviews or years of experience shown).",
+    "scoreNow": 68,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "The page covers 4 support types, 5 regions, discharge districts, cost and onboarding, but it lacks a clinical governance breakdown (Montessori Care has 4 H3s on it), a plain definition of complex support needs (2 of 4 competitors) and guidance on changing providers (1 of 4)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The primary phrase appears only in the title and meta, not as one sentence or heading in the body, and none of the 3 researched terms (ndis provider sydney 480, ndis service sydney 70, ndis support services sydney 70) appear verbatim in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 visible FAQs against a competitor best of 1 (United For Care), but it has no FAQ on cost, clinical tasks or registration, which are core commercial questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "At 1,727 words the page is longer than every competitor (273, 814, 1,049 and 1,386 words) and adds Sydney specifics none of them carry."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "13 H2s and 1 table (local health districts) beat all 4 competitors, who have 0 tables, but the page has no decision table matching a situation to a support."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while all 4 competitors use at least one type: FAQPage, BreadcrumbList, Organization or BlogPosting."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows its Registration ID, registration groups, worker screening and complaints pathway, but it has no reviews (United For Care shows 3 named reviews) and does not state the 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Nurse-led complex care positioning",
+        "evidence": "H2: Sydney disability services from a nurse-led NDIS provider"
+      },
+      {
+        "topic": "High intensity supports such as enteral feeding, bowel and catheter care",
+        "evidence": "H3: High intensity daily personal activities"
+      },
+      {
+        "topic": "Community nursing at home",
+        "evidence": "H3: Community nursing at home"
+      },
+      {
+        "topic": "Coverage of Sydney regions with links to local pages",
+        "evidence": "H2: Sydney regions and council areas we cover"
+      },
+      {
+        "topic": "Hospital discharge and local health districts table",
+        "evidence": "H2: Which Sydney health district are you in, and why it matters for discharge"
+      },
+      {
+        "topic": "How NDIS pricing works in Sydney",
+        "evidence": "H2: What disability support costs in Sydney"
+      },
+      {
+        "topic": "Capacity and overnight honesty",
+        "evidence": "H2: Capacity across Sydney right now"
+      },
+      {
+        "topic": "Four-step onboarding process",
+        "evidence": "H2: How to start with us in Sydney"
+      },
+      {
+        "topic": "NDIS registration and worker screening",
+        "evidence": "Registration ID 4-JCLD6XE, registration groups include Assist Personal Activities High and Community Nursing Care"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "H2: Sydney disability services questions (6 questions)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary and Sydney NDIS keywords written into body copy",
+        "why": "ndis provider sydney has 480 searches and ndis service sydney and ndis support services sydney have 70 each, but none appear verbatim; the primary phrase is missing from the body",
+        "keywords": [
+          "disability services sydney complex care",
+          "ndis support services sydney",
+          "ndis service sydney",
+          "ndis provider sydney"
+        ],
+        "volume": 480,
+        "intent": "navigational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Clinical governance: RN oversight, risk assessments, incident management, escalation",
+        "why": "Montessori Care builds a full section on it, and At Home Care stresses nurse-led clinical backing; our page only mentions it in passing",
+        "keywords": [
+          "complex care clinical oversight sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Plain definition of complex support needs",
+        "why": "United For Care and Concept Care both open with what complex support needs are, which is answer-first decision support",
+        "keywords": [
+          "complex support needs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which support do I need table",
+        "why": "No competitor has a table, so a situation to support table is clear information gain and meets the money page table rule",
+        "keywords": [
+          "ndis support services sydney"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Changing NDIS providers",
+        "why": "Montessori Care has a dedicated H2; coordinators and families switching providers are a key audience",
+        "keywords": [
+          "changing ndis provider sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Real reviews from Sydney participants or families",
+        "why": "United For Care shows 3 named reviews and At Home Care has a client testimonials section; our Recent support section has no reviews",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Conditions and participant groups supported",
+        "why": "At Home Care lists acquired brain injury, spinal cord injury, paediatric and neurological care; we should mention this briefly and link to the page that owns it",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Experience statement",
+        "why": "Competitors lean on team experience; the 10 years in business from the client notes is not shown",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "disability services sydney complex care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, H1 and the opening sentence"
+      },
+      {
+        "keyword": "ndis support services sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2: Supports available across Greater Sydney, opening sentence and meta"
+      },
+      {
+        "keyword": "ndis service sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2: How to start with us in Sydney, first sentence"
+      },
+      {
+        "keyword": "ndis provider sydney",
+        "volume": 480,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "body copy once in the registration section; not in title or H1, because the home page leads on provider terms"
+      }
+    ],
+    "recommended": {
+      "title": "Disability Services Sydney, Complex Care | Abundance",
+      "meta": "Nurse-led disability services in Sydney for complex care: high intensity support, community nursing and NDIS support services. NDIS registered, Campbelltown.",
+      "h1": "Disability Services in Sydney for Complex Care and Clinical Needs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Sydney disability services from a nurse-led NDIS provider",
+        "what": "Open with one sentence that defines complex care and contains the exact phrase disability services sydney complex care. Then summarise in one line what complex support needs are and link to /blog/what-complex-care-means-ndis-plan, rather than explaining it in full here."
+      },
+      {
+        "action": "improve",
+        "section": "Supports available across Greater Sydney",
+        "what": "Work ndis support services sydney into the answer-first lead sentence. Keep the existing links to the high intensity and nursing pages, and mention the full task list briefly with a link to /clinical-capabilities."
+      },
+      {
+        "action": "add",
+        "section": "Which support fits your situation?",
+        "what": "Add a semantic table that matches each situation to a support, for example coming home from hospital with a feeding tube, a daily bowel routine, wound care or appointments. List the support, who delivers it (nurse or trained worker) and the page that owns it. Include no prices."
+      },
+      {
+        "action": "add",
+        "section": "How a registered nurse keeps complex care safe",
+        "what": "Add H3s for nurse oversight, risk assessment, incident recording and escalation, using only the facts on the page: nurse assessment, written care plans, worker training, and incidents recorded and reviewed."
+      },
+      {
+        "action": "add",
+        "section": "Switching to us from another provider",
+        "what": "Explain in 2 to 3 sentences how a participant or coordinator moves an existing roster to us, using the existing four-step process and the one business day capacity answer."
+      },
+      {
+        "action": "improve",
+        "section": "Registered with the NDIS Commission and based in Campbelltown",
+        "what": "Add the 10 years in business from the client notes. Use ndis provider sydney naturally once in this section."
+      },
+      {
+        "action": "improve",
+        "section": "How to start with us in Sydney",
+        "what": "Lead with a sentence that uses ndis service sydney. Mention referrals briefly and link to /referral and /for-referrers."
+      },
+      {
+        "action": "improve",
+        "section": "Recent support in Sydney",
+        "what": "Add real Google Business Profile reviews from Sydney participants or families once the client supplies them. Never write placeholder or invented reviews."
+      },
+      {
+        "action": "add",
+        "section": "Who we support in Sydney",
+        "what": "Mention the participant groups briefly and link to /who-we-support/complex-high-intensity. Do not list conditions the client has not confirmed."
+      },
+      {
+        "action": "improve",
+        "section": "Sydney disability services questions",
+        "what": "Add FAQs on registration, clinical tasks and cost. Mark up all visible FAQs verbatim with FAQPage, and add Service or MedicalBusiness, Organization and BreadcrumbList schema with areaServed Sydney."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are you a registered NDIS provider in Sydney?",
+        "a": "Yes. Abundance Healthcare Group is a registered NDIS provider, Registration ID 4-JCLD6XE. The NDIS Commission's public register lists our registration groups, which include Assist Personal Activities High and Community Nursing Care. Our office is in Campbelltown, and our teams support participants in their homes across Greater Sydney."
+      },
+      {
+        "q": "What clinical tasks can your workers do at home?",
+        "a": "Our workers support tasks such as enteral feeding, complex bowel care, catheter care, set injections and mealtime support for severe swallowing difficulty. A registered nurse assesses each person, writes the care plans and trains the workers before the first shift, so these tasks are done safely at home."
+      },
+      {
+        "q": "How quickly will I know if you can take a Sydney referral?",
+        "a": "We answer every enquiry within one business day. We will tell you whether we can take the referral and the likely start date. If we cannot staff a roster safely, we say so at the start, and where it helps we may suggest a partial start, such as mornings first."
+      },
+      {
+        "q": "What does complex care cost in Sydney?",
+        "a": "Supports are charged at or below the national price limits the NDIA sets, and Sydney attracts no remote area loading. The cost depends on the type of support, the time of day, the day of the week and whether one or two workers are needed. We set this out in writing before the first shift."
+      },
+      {
+        "q": "Do you provide overnight support in Sydney?",
+        "a": "We provide overnight support where we can staff it safely. Each overnight or round the clock roster is confirmed case by case. It depends on the supports required and how many trained workers live near the participant. Daytime personal care and nursing visits are the easiest to start."
+      },
+      {
+        "q": "Which parts of Sydney do you cover?",
+        "a": "We cover all of Greater Sydney. Our base is in Campbelltown in the south west, and we take referrals from Western Sydney, the St George area, the Sutherland Shire, the Inner West, the Eastern Suburbs and Northern Sydney. Give us the suburb and we will confirm availability."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "unitedforcare.com.au",
+        "note": "Uses NDIS Complex Care in Sydney as its H1, explains what complex support needs are, and shows 3 named reviews with FAQPage schema."
+      },
+      {
+        "domain": "conceptcare.com.au",
+        "note": "Answers the family's first question, what complex care support is, with BlogPosting, Person and BreadcrumbList schema for authorship and context."
+      },
+      {
+        "domain": "athomecare.au",
+        "note": "Groups complex care by participant type (acquired brain injury, spinal cord injury, paediatric, neurological) and carries Organization schema plus a client testimonials section."
+      },
+      {
+        "domain": "montessoricare.com.au",
+        "note": "Gives clinical governance its own H2, with RN oversight, risk assessments, incident management and escalation as H3s, and adds a section on changing providers."
+      }
+    ]
+  },
+  "aiUsd": 0.3146,
+  "reportAt": "2026-12-21T23:07:04.957Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
