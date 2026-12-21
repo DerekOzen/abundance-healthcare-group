@@ -1,0 +1,1567 @@
+{
+  "pageId": "pg-70",
+  "path": "/services/assist-personal-activities-high",
+  "keyword": "high intensity daily personal activities",
+  "createdAt": "2026-12-21T23:07:12.821Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585928",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.csbs.com.au/services/high-intensity-daily-personal-activities-ndis-support/",
+      "domain": "csbs.com.au",
+      "title": "High Intensity Daily Personal Activities – NDIS Support",
+      "position": 2
+    },
+    {
+      "url": "https://www.lwb.org.au/ctfassets/2EJNd1Bgz0m6VYWCENnRnT/",
+      "domain": "lwb.org.au",
+      "title": "NDIS LWB 5700 High Intensity Daily Personal Activities ( ...",
+      "position": 3
+    },
+    {
+      "url": "https://careau.com.au/high-intensity-daily-personal-ndis/",
+      "domain": "careau.com.au",
+      "title": "High Intensity Daily Personal Activities | NDIS Support ...",
+      "position": 5
+    },
+    {
+      "url": "https://magnumsupports.com.au/blog/high-intensity-daily-personal-activities-support-worker-training",
+      "domain": "magnumsupports.com.au",
+      "title": "High Intensity Daily Personal Activities: Support Worker ...",
+      "position": 6
+    },
+    {
+      "url": "https://www.ausmed.com.au/learn/training-modules/ndis-high-intensity-daily-personal-activities",
+      "domain": "ausmed.com.au",
+      "title": "NDIS Practice Standards: High Intensity Daily Personal ...",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ndis price guide for support workers pdf",
+      "volume": 720,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis price guide 2026 pdf free download",
+      "volume": 590,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "intensity care",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity supports ndis",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis price guide 2027 pdf free download",
+      "volume": 260,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis price guide 2026 for support workers",
+      "volume": 260,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis high intensity support",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis price guide for support workers pdf free download",
+      "volume": 140,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "hidpa",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity supports",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity support",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity daily personal activities",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "seed"
+    },
+    {
+      "keyword": "ndis high intensity support rates",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis support catalogue 2026",
+      "volume": 70,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity skill descriptors",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis price guide 23 24 pdf download",
+      "volume": 50,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "assistance with daily personal activities ndis",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis high intensity skills descriptors",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "module 1 ndis",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis module 1",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis skill descriptors",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity support worker",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis high intensity support criteria",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity support skills descriptors",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity daily personal activities ndis",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity daily personal activities module",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity daily personal activities pdf",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity daily personal activities examples",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity daily personal activities ndis practice",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "104 high intensity daily personal activities",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ndis high intensity support rates pdf",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity supports pdf",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity supports ndis practice",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high intensity support worker rates",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0535,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585928",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:11:02.776Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndiscommission.gov.au/rules-and-standards/ndis-practice-standards/supplementary-module-high-intensity-daily-personal",
+        "domain": "ndiscommission.gov.au",
+        "title": "High intensity daily personal activities",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.csbs.com.au/services/high-intensity-daily-personal-activities-ndis-support/",
+        "domain": "csbs.com.au",
+        "title": "High Intensity Daily Personal Activities – NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.lwb.org.au/ctfassets/2EJNd1Bgz0m6VYWCENnRnT/",
+        "domain": "lwb.org.au",
+        "title": "NDIS LWB 5700 High Intensity Daily Personal Activities ( ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.ndiscommission.gov.au/sites/default/files/2024-09/High%20Intensity%20support%20skills%20descriptors.pdf",
+        "domain": "ndiscommission.gov.au",
+        "title": "High intensity support skills descriptors",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://careau.com.au/high-intensity-daily-personal-ndis/",
+        "domain": "careau.com.au",
+        "title": "High Intensity Daily Personal Activities | NDIS Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://magnumsupports.com.au/blog/high-intensity-daily-personal-activities-support-worker-training",
+        "domain": "magnumsupports.com.au",
+        "title": "High Intensity Daily Personal Activities: Support Worker ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.ausmed.com.au/learn/training-modules/ndis-high-intensity-daily-personal-activities",
+        "domain": "ausmed.com.au",
+        "title": "NDIS Practice Standards: High Intensity Daily Personal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://disabilityconnection.com.au/high-intensity-daily-personal-activities-hidpa/",
+        "domain": "disabilityconnection.com.au",
+        "title": "NDIS High Intensity Daily Personal Activities Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.upretyhomecare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "upretyhomecare.com.au",
+        "title": "High-Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://bluetail.com.au/community/high-intensity-daily-personal-activities",
+        "domain": "bluetail.com.au",
+        "title": "High intensity daily personal activities: NDIS Module 1 guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://healthcareheroes.com.au/understanding-high-intensity-daily-personal-activities-under-the-ndis/",
+        "domain": "healthcareheroes.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://gracequalitycare.com.au/blog/high-intensity-daily-personal-activities-ndis/",
+        "domain": "gracequalitycare.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS | Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://abundancehealthcaregroup.com.au/services/assist-personal-activities-high/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "High Intensity Daily Personal Activities | Abundance",
+        "kind": "own"
+      },
+      {
+        "position": 14,
+        "url": "https://coraworkforce.com.au/glossary/high-intensity-daily-personal-activities.html",
+        "domain": "coraworkforce.com.au",
+        "title": "High intensity daily personal activities - CORA Workforce",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.admirecare.net.au/blog/high-intensity-daily-personal-activities-ndis",
+        "domain": "admirecare.net.au",
+        "title": "High Intensity Daily Personal Activities Support in NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://complexcarecontinuum.com.au/high-intensity-daily-personal-activities-ndis-explained/",
+        "domain": "complexcarecontinuum.com.au",
+        "title": "High Intensity Daily Personal Activities (HIDPA) | NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.diligentcareservices.com.au/high-intensity-daily-personal-activities/",
+        "domain": "diligentcareservices.com.au",
+        "title": "High Intensity Daily Personal Activities - Diligent Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://roseagedcareservice.com.au/ndis/0104-high-intensity-daily-personal-activities/",
+        "domain": "roseagedcareservice.com.au",
+        "title": "High Intensity Daily Personal Activities Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://morangcommunitycare.com.au/service-high-intensity-2/",
+        "domain": "morangcommunitycare.com.au",
+        "title": "High-Intensity Daily Personal Activities Adelaide | NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://elba.net.au/what-are-high-intensity-daily-personal-activities-under-the-ndis/",
+        "domain": "elba.net.au",
+        "title": "What Are High-Intensity Daily Personal Activities Under the ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://compasscare.net.au/high-intensity-daily-personal-activities/",
+        "domain": "compasscare.net.au",
+        "title": "NDIS High Intensity Daily Personal Activities Support in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.caringhumanity.com.au/a-complete-guide-to-high-intensity-daily-personal-activities/",
+        "domain": "caringhumanity.com.au",
+        "title": "High-Intensity Daily Personal Activities – NDIS Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://a2zcareplus.com.au/high-intensity-daily-personal-activities/",
+        "domain": "a2zcareplus.com.au",
+        "title": "High Intensity Daily Personal Activities: The 8 Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://magnumsupports.com.au/blog/tag/high-intensity-daily-personal-activities",
+        "domain": "magnumsupports.com.au",
+        "title": "High Intensity Daily Personal Activities - Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://healthcareheroes.com.au/understanding-high-intensity-daily-personal-activities-under-the-ndis-2/",
+        "domain": "healthcareheroes.com.au",
+        "title": "Understanding High Intensity Daily Personal Activities Under ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://nccsupport.com.au/high-intensity-daily-personal-activities/",
+        "domain": "nccsupport.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.swancaringhands.com.au/how-support-for-ndis-high-intensity-daily-personal-activities-improve-quality-of-life-for-participants/",
+        "domain": "swancaringhands.com.au",
+        "title": "How Support for NDIS High Intensity Daily Personal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://ndhs.au/services/high-intensity-daily-personal-activities",
+        "domain": "ndhs.au",
+        "title": "High Intensity Daily Personal Activities Victoria | NDHS",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://carehavensupports.com.au/what-are-high-intensity-daily-personal-activities/",
+        "domain": "carehavensupports.com.au",
+        "title": "What Are High Intensity Daily Personal Activities?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://ndisprovidergroup.com/ndis-high-intensity-daily-personal-activities-sydney/",
+        "domain": "ndisprovidergroup.com",
+        "title": "NDIS High Intensity Daily Personal Activities in Sydney, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "http://www.ndsprovider.com.au/services/high-intensity-daily-personal-activities",
+        "domain": "ndsprovider.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://actualcare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "actualcare.com.au",
+        "title": "High Intensity Daily Personal Activities At Actual Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://24kare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "24kare.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.ngoservicesonline.com.au/blog/tag/high-intensity-daily-activities/",
+        "domain": "ngoservicesonline.com.au",
+        "title": "Tag: High intensity daily activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://atzcare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "atzcare.com.au",
+        "title": "Top 7 Support Provisions for High-Intensity Daily Personal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.carexaustralia.com.au/high-intensity-daily-personal-activities-compassionate-support-for-your-everyday-life",
+        "domain": "carexaustralia.com.au",
+        "title": "High Intensity Daily Personal Activities - CareX Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://belovednursingcare.com.au/high-intensity-daily-personal-activities-perth/",
+        "domain": "belovednursingcare.com.au",
+        "title": "High-Intensity Daily Personal Activities Assistance in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://greencommunitycare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "greencommunitycare.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://ndhs.net.au/services/high-intensity-daily-personal-activities/",
+        "domain": "ndhs.net.au",
+        "title": "High Intensity Daily Personal Activities | NDHS",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://right2care.com.au/high-intensity-daily-personal-activities/",
+        "domain": "right2care.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.novida.com.au/guides/participants/high-intensity-daily-personal-activities-ndis",
+        "domain": "novida.com.au",
+        "title": "Find NDIS Providers, Coordinators, Housing & Jobs - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.firstaidpro.com.au/blog/high-intensity-daily-personal-activities-essential-training-for-ndis-support-providers/",
+        "domain": "firstaidpro.com.au",
+        "title": "High Intensity Daily Personal Activities Training Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://empathynursecareservices.com.au/high-intensity-daily-personal-activities/",
+        "domain": "empathynursecareservices.com.au",
+        "title": "High Intensity Daily Personal Activities Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://uppercare.com.au/high-intensity-daily-personal-activities-scoresby/",
+        "domain": "uppercare.com.au",
+        "title": "NDIS High-intensity Daily Personal Activities Scoresby",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://yellowbird.au/hidpa",
+        "domain": "yellowbird.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.beyondhealthservices.com.au/blogs/understanding-the-ndis/what-are-high-intensity-supports-and-who-needs-them",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS High-Intensity Supports: Examples & Worker Skills",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.lifestyleexperts.com.au/high-intensity-daily-personal-activities.php",
+        "domain": "lifestyleexperts.com.au",
+        "title": "NDIS High Intensity Support | Lifestyle Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://healingability.com.au/high-intensity-daily-personal-activities/",
+        "domain": "healingability.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://idealcareservices.com.au/high-intensity-daily-personal-activities-ndis/",
+        "domain": "idealcareservices.com.au",
+        "title": "High-Intensity Daily Personal Activities in the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://equitysupportgroup.com.au/services/assist-personal-activities-high-intensity",
+        "domain": "equitysupportgroup.com.au",
+        "title": "Assist Personal Activities - High Intensity",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://refinedcare.com.au/understanding-high-intensity-daily-personal-activities-support/",
+        "domain": "refinedcare.com.au",
+        "title": "Understanding Daily Personal Activities Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://allcaregroupaustralia.com.au/high-intensity-daily-personal-activities/",
+        "domain": "allcaregroupaustralia.com.au",
+        "title": "High Intensity Daily Personal Activities | All Care Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://carmelcare.au/high-intensity-daily-personal-activities/",
+        "domain": "carmelcare.au",
+        "title": "High Intensity Daily Personal Activities - Carmel Disability Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://wellnessdisabilityservices.com.au/high-intensity-daily-personal-activities/",
+        "domain": "wellnessdisabilityservices.com.au",
+        "title": "NDIS High Intensity Daily Personal Activities Perth WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "http://accessabilitysupportservices.com/high-intensity-daily-personal-activities/",
+        "domain": "accessabilitysupportservices.com",
+        "title": "High Intensity Daily Personal Activities | AccessAbility",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://lifecarein.com.au/services/high-intensity-daily-personal-activities/",
+        "domain": "lifecarein.com.au",
+        "title": "High Intensity Daily Personal Activities - Life Care International",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://goodworksdisabilityservices.com.au/services/high-intensity-daily-personal-activities",
+        "domain": "goodworksdisabilityservices.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://carecenter.com.au/high-intensity-daily-personal-activities-with-ndis-complex-care-made-clear/",
+        "domain": "carecenter.com.au",
+        "title": "High-Intensity Daily Personal Activities with NDIS - Care Center",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.thynkcare.com.au/high-intensity-daily-personal-activities-and-ndis-funding/",
+        "domain": "thynkcare.com.au",
+        "title": "High intensity daily personal activities and NDIS funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.enable24seven.com.au/high-intensity-daily-personal-activities/",
+        "domain": "enable24seven.com.au",
+        "title": "High-Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://healthcare4you.com.au/services/high-intensity-daily-personal-activities/",
+        "domain": "healthcare4you.com.au",
+        "title": "High-Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://diverseaccesscare.com.au/services/high-intensity-daily-personal-activities/",
+        "domain": "diverseaccesscare.com.au",
+        "title": "High Intensity Daily Personal Activities | DiverseAccessCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.purposecareservices.com.au/high-intensity-daily-personal-activities/",
+        "domain": "purposecareservices.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://carenestprovider.com.au/high-intensity-daily-personal-activities/",
+        "domain": "carenestprovider.com.au",
+        "title": "High Intensity Daily Personal Activities - Carenest Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://moonahcare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "moonahcare.com.au",
+        "title": "High Intensity Daily Personal Activities - Medical",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://countrysupportservices.com.au/services/high-intensity-daily-personal-activities/",
+        "domain": "countrysupportservices.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://effectiveresponsecare.com.au/daily-personal-activities-high-intensity/",
+        "domain": "effectiveresponsecare.com.au",
+        "title": "Daily Personal Activities High Intensity",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://australianfamilysupport.com.au/blog/how-high-intensity-daily-personal-activities-boost-a-healthier-lifestyle/",
+        "domain": "australianfamilysupport.com.au",
+        "title": "How High Intensity Daily Personal Activities Boost A ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://proactivecommunityservices.com.au/services/assistance-with-daily-personal-activities-high-intensity/",
+        "domain": "proactivecommunityservices.com.au",
+        "title": "Assistance with Daily Personal Activities (High Intensity)",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://supportpoint.au/high-intensity-daily-personal-activities/",
+        "domain": "supportpoint.au",
+        "title": "High-Intensity Daily Personal Activities - supportpoint",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.carecircles.com.au/services/assist-personal-activities-high",
+        "domain": "carecircles.com.au",
+        "title": "High-intensity personal activities - Care Circles",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://assistance4you.com.au/services/high-intensity-daily-personal-activities/",
+        "domain": "assistance4you.com.au",
+        "title": "High-intensity daily personal activities | NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://diligentsupportservices.com.au/high-intensity-daily-personal-activities-melbourne/",
+        "domain": "diligentsupportservices.com.au",
+        "title": "high-intensity personal care NDIS in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.wellcaresupport.com.au/post/personalised-care-plans-why-one-size-fits-all-doesn-t-work-in-disability-support",
+        "domain": "wellcaresupport.com.au",
+        "title": "High-Intensity Daily Personal Activities: What Care Does That ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://lscs.net.au/high-intensity-daily-personal-activities/",
+        "domain": "lscs.net.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://lifefocuscare.com.au/assistance-with-daily-personal-activities-high-intensity/",
+        "domain": "lifefocuscare.com.au",
+        "title": "High-intensity daily personal activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://dandilioncare.com.au/ndis-high-intensity-daily-personal-activities/",
+        "domain": "dandilioncare.com.au",
+        "title": "What Are NDIS High Intensity Daily Personal Activities?",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.abilitycare.com.au/personal-activities-high",
+        "domain": "abilitycare.com.au",
+        "title": "High Intensity Personal Activities | Ability Care NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://care24seven.com.au/high-intensity-daily-personal-activities/",
+        "domain": "care24seven.com.au",
+        "title": "High Intensity Daily Personal Activities - Care 24",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://nursehandsvic.com.au/dailypersonalactivitieshighintensity/",
+        "domain": "nursehandsvic.com.au",
+        "title": "NDIS Assistance & Personal Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://k-onecommunityservices.com/high-intensity-daily-personal-activities/",
+        "domain": "k-onecommunityservices.com",
+        "title": "High Intensity Daily Personal Activities - NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.caringhumanity.com.au/high-intensity-daily-personal-activities-ndis/",
+        "domain": "caringhumanity.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://carecenter.com.au/high-intensity-daily-personal-activities/",
+        "domain": "carecenter.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS - Care Center",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://delightfulhomecareservice.com.au/high-intensity-daily-personal-activities/",
+        "domain": "delightfulhomecareservice.com.au",
+        "title": "High-Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.advancedisabilitymanagement.com.au/article/high-intensity-daily-personal-activities-nids/",
+        "domain": "advancedisabilitymanagement.com.au",
+        "title": "NDIS High-Intensity Support: Medical Procedures Covered",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://restorecareservices.com.au/high-intensity-daily-personal-activities/",
+        "domain": "restorecareservices.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://benigncare.com.au/high-intensity-personal-activities/",
+        "domain": "benigncare.com.au",
+        "title": "High Intensity Personal Activities Sydney | NDIS Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://affablecommunitycare.com.au/service/high-intensity-personal-activities",
+        "domain": "affablecommunitycare.com.au",
+        "title": "High Intensity Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.infiniteabilityhomecare.com.au/high-intensity-personal-daily-activity-supports/",
+        "domain": "infiniteabilityhomecare.com.au",
+        "title": "High intensity personal daily activity supports NDIS Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://fortissupport.com.au/services/high-intensity-personal-activities/",
+        "domain": "fortissupport.com.au",
+        "title": "High-Intensity Personal Activities | 2026 - Fortis Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://lifecaremission.com.au/high-intensity-daily-personal-activities/",
+        "domain": "lifecaremission.com.au",
+        "title": "High Intensity Daily Personal Activities - Life Care Mission",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://healthcareheroes.com.au/high-intensity-daily-personal-activities/",
+        "domain": "healthcareheroes.com.au",
+        "title": "High Intensity Daily Personal Activities NDIS | QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://diligentsupportservices.com.au/blog/high-intensity-daily-personal-activities-in-ndis/",
+        "domain": "diligentsupportservices.com.au",
+        "title": "What Are High-Intensity Daily Personal Activities in NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=xG_AkoRmpjI",
+        "domain": "youtube.com",
+        "title": "NDIS High Intensity Support Training | First Aid Pro RTO 31124",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://valuesupportcare.com.au/high-intensity-daily-personal-activities/",
+        "domain": "valuesupportcare.com.au",
+        "title": "High-Intensity Daily Personal Activities Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://beyondboundariescare.com.au/ndis-services/high-intensity-daily-personal-activities/",
+        "domain": "beyondboundariescare.com.au",
+        "title": "High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 13
+  },
+  "chosen": [
+    "https://www.csbs.com.au/services/high-intensity-daily-personal-activities-ndis-support/",
+    "https://www.lwb.org.au/ctfassets/2EJNd1Bgz0m6VYWCENnRnT/",
+    "https://careau.com.au/high-intensity-daily-personal-ndis/",
+    "https://magnumsupports.com.au/blog/high-intensity-daily-personal-activities-support-worker-training",
+    "https://www.ausmed.com.au/learn/training-modules/ndis-high-intensity-daily-personal-activities"
+  ],
+  "chosenAt": "2026-12-21T23:11:03.259Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/services/assist-personal-activities-high",
+    "ok": true,
+    "title": "High Intensity Daily Personal Activities | Abundance",
+    "meta": "High intensity daily personal activities delivered by trained workers under registered nurse oversight in Sydney and Perth. Registration group 0104.",
+    "h1": "High Intensity Daily Personal Activities",
+    "headings": [
+      "H1: High Intensity Daily Personal Activities",
+      "H2: What high intensity daily personal activities are",
+      "H2: The high intensity supports we deliver",
+      "H3: Complex bowel care",
+      "H3: Enteral feeding and PEG care",
+      "H3: Urinary catheter care",
+      "H3: Subcutaneous injections",
+      "H3: Complex wound care",
+      "H3: Severe dysphagia support",
+      "H2: High intensity support or community nursing: which applies?",
+      "H2: Who delivers high intensity support, and how they are trained",
+      "H3: Registered nurse assessment and care plan",
+      "H3: Task specific training and competency sign off",
+      "H2: How high intensity supports are funded in an NDIS plan",
+      "H2: How soon support can start",
+      "H2: What happens from referral to first shift",
+      "H2: Safeguards: incidents, changes in condition and complaints",
+      "H2: Reviewing the plan as needs change",
+      "H2: Where we provide high intensity support",
+      "H2: High intensity support questions"
+    ],
+    "words": 2313,
+    "faqs": 8,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.csbs.com.au/services/high-intensity-daily-personal-activities-ndis-support/",
+      "ok": true,
+      "title": "High Intensity Daily Personal Activities – NDIS Support - CSBS Disability Supports.",
+      "meta": "",
+      "h1": "High Intensity Daily Personal Activities (HIDPA)",
+      "headings": [
+        "H1: High Intensity Daily Personal Activities (HIDPA)",
+        "H2: Supporting people to live more independently in their own home",
+        "H1: NDIS SUPPORTS: High Intensity Daily Personal Activities (HIDPA) Supports",
+        "H2: What are NDIS high intensity daily personal activities?",
+        "H2: What types of supports are included in HIDPA?",
+        "H2: Who is eligible for HIDPA?",
+        "H2: What are the high intensity support skills descriptors?",
+        "H2: Can CSBS offer HIDPA supports?",
+        "H2: What are the revised High Intensity Support Skills Descriptors (HISSD)?",
+        "H2: What are the costs associated with HIDPA?",
+        "H2: Can I transition from one HIDPA provider to another?",
+        "H2: How can we help with HIDPA Supports?",
+        "H2: Contact Us",
+        "H2: Supports We Offer",
+        "H3: Supported Independent Living",
+        "H3: Complex Care & Support",
+        "H3: Hospital to Home Support",
+        "H3: HIDPA",
+        "H3: Community Supports",
+        "H3: In Home Supports",
+        "H3: Community Nursing",
+        "H3: Caloundra Community Hub",
+        "H2: Getting Started Is Easy",
+        "H3: Connect",
+        "H3: Talk",
+        "H3: Plan"
+      ],
+      "words": 1067,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.lwb.org.au/ctfassets/2EJNd1Bgz0m6VYWCENnRnT/",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 2492,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://careau.com.au/high-intensity-daily-personal-ndis/",
+      "ok": true,
+      "title": "High Intensity Daily Personal Activities | NDIS Support Explained",
+      "meta": "Understand NDIS High Intensity Daily Personal Activities—what’s included, who qualifies, and how support is delivered. Get expert guidance .",
+      "h1": "High Intensity Daily Personal Activities Explained Under the NDIS",
+      "headings": [
+        "H5: Table of Contents",
+        "H1: High Intensity Daily Personal Activities Explained Under the NDIS",
+        "H2: What is NDIS?",
+        "H2: What Is High Intensity Daily Personal Activities?",
+        "H2: Types of High Intensity Support Under the NDIS",
+        "H2: NDIS How High Intensity Supports Are Funded in Your NDIS Plan",
+        "H3: This means:",
+        "H3: What to bring to your NDIS planning meeting:",
+        "H2: Levels of High Intensity Support",
+        "H2: How High Intensity Support Changes Lives",
+        "H2: How to Access High Intensity Supports in Your NDIS Plan",
+        "H2: The Role of Support Coordinators",
+        "H2: Who Delivers High Intensity Daily Personal Activities?",
+        "H2: Why Choose Care Au?",
+        "H2: Additional Services from Care Au",
+        "H2: Conclusion",
+        "H2: Frequently Asked Questions",
+        "H3: What is NDIS high intensity support and who is it for?",
+        "H3: How is high intensity daily personal activities support different from regular personal care?",
+        "H3: Is high intensity daily personal activities support available in Melbourne?",
+        "H3: How do I get high intensity support included in my NDIS plan?",
+        "H3: What qualifications do high intensity support workers need?",
+        "H3: Can I choose my own support worker for high intensity daily personal activities?",
+        "H3: Does Care AU provide high intensity support overnight or on weekends?",
+        "H3: What happens if my high intensity support needs change over time?",
+        "H3: Leave a Comment Cancel Reply",
+        "H5: Find Blog",
+        "H5: Social share"
+      ],
+      "words": 2681,
+      "faqs": 1,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://magnumsupports.com.au/blog/high-intensity-daily-personal-activities-support-worker-training",
+      "ok": true,
+      "title": "NDIS Registered Provider Australia | Magnum Support Services",
+      "meta": "Magnum Support Services, NDIS Registered Provider 4050046544. Plan management, support coordination, home mods and household help Australia-wide.",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.ausmed.com.au/learn/training-modules/ndis-high-intensity-daily-personal-activities",
+      "ok": true,
+      "title": "Ausmed | Online CPD Education + Personal Portfolio",
+      "meta": "Ausmed – Greater Knowledge, Greater Care. Start a subscription now to access 1,000+ evidence-based resources and personal portfolio in our all-in-one platform.",
+      "h1": "You are using an outdated browser",
+      "headings": [
+        "H1: You are using an outdated browser"
+      ],
+      "words": 27,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already outperforms the ranking competitors on clinical depth. It has 2,313 words, six named supports, a high intensity versus community nursing comparison table and 8 FAQs, while csbs.com.au has 1,067 words, no table and no FAQs. Its main gaps are zero schema, no target keywords in the opening (high intensity supports ndis 320, ndis high intensity support 210), and missing sections competitors use on switching providers, skills descriptors detail, price levels and choosing workers.",
+    "scoreNow": 70,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 20,
+        "max": 25,
+        "reason": "The page covers the definition, 6 supports, funding, start times, the referral process, safeguards and plan review. It lacks 4 topics competitors use: switching providers (csbs), support levels (careau), choosing your worker (careau) and a full skills descriptors section (csbs)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The page uses the head term, HIDPA (140), high intensity supports (110) and high intensity support (110). It does not use the exact phrases high intensity supports ndis (320), ndis high intensity support (210), ndis high intensity support rates (70) or high intensity support worker (40)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 8 FAQs, matching careau.com.au's 8 FAQ headings and ahead of csbs.com.au's 0, but none answer choosing your own worker or switching providers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 2,313 words against 2,681 (careau), 2,492 (lwb PDF) and 1,067 (csbs), and it is more specific on nurse oversight, competency intervals and task limits than any competitor."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "The page has 13 H2s, 8 H3s and 1 comparison table, while no competitor has a table. There is no cost factors or support levels table for the rates query."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while careau.com.au carries FAQPage, Organization and Person, and csbs.com.au carries BreadcrumbList and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows NDIS registration groups 0104 and 0114, registered nurse sign off and Commission guidance, but it does not mention the 10 years in business, show reviews or carry Organization schema."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Plain definition of HIDPA and registration group 0104",
+        "evidence": "H2: What high intensity daily personal activities are"
+      },
+      {
+        "topic": "Six named high intensity supports",
+        "evidence": "H2: The high intensity supports we deliver, with H3s for bowel care, PEG care, catheter care, injections, wound care and dysphagia"
+      },
+      {
+        "topic": "Comparison with community nursing in a table",
+        "evidence": "H2: High intensity support or community nursing: which applies?"
+      },
+      {
+        "topic": "Nurse assessment and worker competency",
+        "evidence": "H3: Registered nurse assessment and care plan; H3: Task specific training and competency sign off"
+      },
+      {
+        "topic": "Funding within Core Supports",
+        "evidence": "H2: How high intensity supports are funded in an NDIS plan"
+      },
+      {
+        "topic": "Start times and capacity answer within one business day",
+        "evidence": "H2: How soon support can start"
+      },
+      {
+        "topic": "Referral to first shift process",
+        "evidence": "H2: What happens from referral to first shift"
+      },
+      {
+        "topic": "Safeguards and escalation",
+        "evidence": "H2: Safeguards: incidents, changes in condition and complaints"
+      },
+      {
+        "topic": "Honest exclusions",
+        "evidence": "We do not currently take on tracheostomy or ventilator support"
+      },
+      {
+        "topic": "Service areas Sydney and Perth",
+        "evidence": "H2: Where we provide high intensity support"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the service and FAQs",
+        "why": "There is no schema on the page, while careau.com.au uses FAQPage and Organization and csbs.com.au uses BreadcrumbList and Organization.",
+        "keywords": [
+          "high intensity daily personal activities"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "NDIS high intensity support named in the opening and headings",
+        "why": "The two biggest relevant terms are missing as exact phrases: high intensity supports ndis (320) and ndis high intensity support (210).",
+        "keywords": [
+          "high intensity supports ndis",
+          "ndis high intensity support"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How high intensity support rates are set",
+        "why": "ndis high intensity support rates has 70 searches, and csbs and careau both have cost or funding level sections. Our page states no figures and has no rates explainer.",
+        "keywords": [
+          "ndis high intensity support rates",
+          "high intensity support worker rates"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Switching from another HIDPA provider",
+        "why": "csbs.com.au has a dedicated H2 on transitioning providers. This is a commercial provider selection question.",
+        "keywords": [
+          "hidpa"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "High intensity support skills descriptors in more depth",
+        "why": "high intensity skill descriptors has 70 searches and ndis high intensity skills descriptors has 50. csbs has 2 H2s on the descriptors, and our page mentions them in one paragraph.",
+        "keywords": [
+          "high intensity skill descriptors",
+          "high intensity support skills descriptors"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Who our high intensity support workers are",
+        "why": "high intensity support worker has 40 searches. careau has an H2 on who delivers HIDPA and an FAQ on worker qualifications.",
+        "keywords": [
+          "high intensity support worker"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choosing or keeping consistent workers",
+        "why": "careau has an FAQ on whether participants can choose their own high intensity worker. This is a decision support question we do not answer.",
+        "keywords": [
+          "high intensity support"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Support coordinator role in arranging high intensity support",
+        "why": "careau has an H2 on the role of support coordinators. Our page mentions coordinators only in passing.",
+        "keywords": [
+          "high intensity daily personal activities ndis"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Levels of high intensity support",
+        "why": "careau has an H2 on levels of high intensity support. Our funding section does not explain how intensity affects the price level.",
+        "keywords": [
+          "high intensity supports"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Registration group 104 reference",
+        "why": "Searchers use the shorter form 104 high intensity daily personal activities (volume not reported), and our page only writes 0104.",
+        "keywords": [
+          "104 high intensity daily personal activities"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "high intensity daily personal activities",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "high intensity supports ndis",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph and the section What high intensity daily personal activities are"
+      },
+      {
+        "keyword": "ndis high intensity support",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "meta description and the section The high intensity supports we deliver"
+      },
+      {
+        "keyword": "hidpa",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "definition section and the new switching providers section"
+      },
+      {
+        "keyword": "high intensity supports",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "definition section"
+      },
+      {
+        "keyword": "high intensity support",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "comparison table heading and FAQ"
+      },
+      {
+        "keyword": "ndis high intensity support rates",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "funding section H3 on how rates are set"
+      },
+      {
+        "keyword": "high intensity skill descriptors",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "training and competency section"
+      },
+      {
+        "keyword": "ndis high intensity skills descriptors",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "training and competency section"
+      },
+      {
+        "keyword": "high intensity support skills descriptors",
+        "volume": 30,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Task specific training and competency sign off"
+      },
+      {
+        "keyword": "high intensity support worker",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "the section Who delivers high intensity support"
+      },
+      {
+        "keyword": "high intensity daily personal activities ndis",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "funding section opening sentence"
+      },
+      {
+        "keyword": "104 high intensity daily personal activities",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "definition section next to group 0104"
+      },
+      {
+        "keyword": "high intensity support worker rates",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "funding section H3 on how rates are set"
+      }
+    ],
+    "recommended": {
+      "title": "High Intensity Daily Personal Activities Sydney | Abundance",
+      "meta": "NDIS high intensity supports (HIDPA) in Sydney and Perth: bowel care, PEG feeding and catheter care by trained workers under registered nurse plans. Group 0104.",
+      "h1": "High Intensity Daily Personal Activities in Sydney and Perth"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "What high intensity daily personal activities are",
+        "what": "Open with a sentence using high intensity supports ndis and NDIS registration group 0104 (also written 104). Then state that Abundance is NDIS registered and has been providing support for 10 years."
+      },
+      {
+        "action": "improve",
+        "section": "The high intensity supports we deliver",
+        "what": "Add the phrase ndis high intensity support to the answer-first lead. For who qualifies, add one sentence that mentions eligibility briefly and links to /blog/ndis-high-intensity-support-criteria."
+      },
+      {
+        "action": "add",
+        "section": "How NDIS high intensity support rates are set",
+        "what": "Add this as an H3 under the funding section, with a table of the cost factors already stated on the page: day and time of shift, two workers, overnight shifts and the yearly change in price limits. Include a guide only note and no dollar figures."
+      },
+      {
+        "action": "improve",
+        "section": "Task specific training and competency sign off",
+        "what": "Expand the paragraph on the high intensity support skills descriptors, using high intensity skill descriptors naturally. Explain how each descriptor maps to the nurse sign off and the annual and three month reviews already described."
+      },
+      {
+        "action": "add",
+        "section": "Switching to us from another HIDPA provider",
+        "what": "Explain how a participant or coordinator moves high intensity support to Abundance, using the existing referral steps, the nurse assessment and the capacity answer within one business day."
+      },
+      {
+        "action": "improve",
+        "section": "Who delivers high intensity support, and how they are trained",
+        "what": "Use the phrase high intensity support worker. Add whether participants can request consistent workers, only if the client confirms the policy."
+      },
+      {
+        "action": "improve",
+        "section": "High intensity support or community nursing: which applies?",
+        "what": "Keep the table and add a contextual link to /services/community-nursing-care at the point where nurse tasks are named, linking it once only."
+      },
+      {
+        "action": "improve",
+        "section": "Where we provide high intensity support",
+        "what": "Mention Sydney and Perth briefly and link to /locations rather than listing suburbs. For complex care needs, link to /who-we-support/complex-high-intensity."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add Service schema (provider Abundance Healthcare Group, areaServed Sydney and Perth, no street address), BreadcrumbList, and FAQPage mirroring the 8 visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "High intensity support questions",
+        "what": "Add FAQs on switching providers and choosing workers. Keep every answer answer-first at 40 to 60 words, with commercial decision support only."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are high intensity daily personal activities under the NDIS?",
+        "a": "They are NDIS personal care supports that carry clinical risk, such as bowel care, tube feeding and catheter care, where a mistake could cause harm. A provider must be registered for group 0104, Assist Personal Activities High. Abundance delivers them in Sydney and Perth, with a registered nurse writing every care plan."
+      },
+      {
+        "q": "Which high intensity supports does Abundance deliver?",
+        "a": "We deliver six: complex bowel care, enteral feeding and PEG care, urinary catheter care, subcutaneous injections, complex wound care and severe dysphagia support. Each is delivered by a support worker trained for that task and that participant, under a registered nurse's plan. We do not currently take on tracheostomy or ventilator support."
+      },
+      {
+        "q": "Who delivers high intensity support, nurses or support workers?",
+        "a": "Disability support workers deliver it, not nurses. A registered nurse assesses the participant and writes the plan. Each worker is trained on that plan and signed off on each task before working alone. Competency is reviewed every year, and again after three months without delivering the support or when the plan changes."
+      },
+      {
+        "q": "How is high intensity support funded in an NDIS plan?",
+        "a": "It is usually paid from Core Supports, under Assistance with Daily Life, at a higher price limit than standard personal care. It is a price level inside an existing budget, not a separate budget. We charge within the current NDIS pricing schedule, and your service agreement lists every item and rate before the first shift."
+      },
+      {
+        "q": "How quickly can high intensity support start?",
+        "a": "For a stable participant with a current care plan, we can usually confirm capacity within one business day and start once workers are trained on the plan. Start times are longer when a new plan must be written, two workers are needed or shifts are overnight. If we cannot staff a roster safely, we say so."
+      },
+      {
+        "q": "What is the difference between high intensity support and community nursing?",
+        "a": "High intensity support is delivered by a trained support worker following a nurse's plan for stable, repeated daily tasks. Community nursing is delivered by a registered or enrolled nurse and covers assessment, wound dressings, catheter changes, training and review. We are registered for both groups 0104 and 0114, so one team can cover the plan."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "careau.com.au",
+        "note": "It carries FAQPage, BlogPosting and Person schema, and has dedicated sections on support levels, the support coordinator role and choosing your own worker."
+      },
+      {
+        "domain": "csbs.com.au",
+        "note": "It uses HIDPA in the H1 and has separate H2s on eligibility, the revised skills descriptors, costs and switching from another HIDPA provider."
+      },
+      {
+        "domain": "lwb.org.au",
+        "note": "Its 2,492 word PDF ranks on depth alone, which shows that a detailed explainer of tasks and practice standards earns visibility even without structure."
+      },
+      {
+        "domain": "magnumsupports.com.au",
+        "note": "It ranks with a training focused URL on HIDPA support worker training, a sign that worker skills content is relevant to this search."
+      },
+      {
+        "domain": "ausmed.com.au",
+        "note": "Its training module ranks on topical authority for the HIDPA practice standards, not on page content (only 27 words rendered)."
+      }
+    ]
+  },
+  "aiUsd": 0.2031,
+  "reportAt": "2026-12-21T23:12:15.599Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
