@@ -1,0 +1,1346 @@
+{
+  "pageId": "pg-60",
+  "path": "/blog/why-is-the-demand-for-nursing-care-services-increasing",
+  "keyword": "why is the demand for nursing care services increasing",
+  "createdAt": "2026-12-21T22:50:51.723Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585823",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://online.federation.edu.au/why-are-nurses-in-high-demand-now-more-than-ever/",
+      "domain": "online.federation.edu.au",
+      "title": "Why Are Nurses in High Demand Now More Than Ever?",
+      "position": 2
+    },
+    {
+      "url": "https://www.acn.edu.au/media-release/rising-chronic-disease-gp-care-out-of-reach-nurses-are-the-solution",
+      "domain": "acn.edu.au",
+      "title": "Rising chronic disease, GP care out of reach",
+      "position": 4
+    },
+    {
+      "url": "https://www.unitekcollege.edu/blog/reasons-why-the-demand-for-nurses-is-growing/",
+      "domain": "unitekcollege.edu",
+      "title": "12 Reasons Why the Demand for Nurses Is Growing",
+      "position": 6
+    },
+    {
+      "url": "https://austnursing.edu.au/why-aged-care-is-australias-fastest-growing-career/",
+      "domain": "austnursing.edu.au",
+      "title": "Why Aged Care is Australia's Fastest Growing Career",
+      "position": 7
+    },
+    {
+      "url": "https://evaranhomecare.com.au/home-care-demand/",
+      "domain": "evaranhomecare.com.au",
+      "title": "The surge in demand for home care services in Australia",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "is registered nurse a good career",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "is an rn a good career",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "is nurse a good career",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "is nursing a good career",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "is rn a good career",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing profession",
+      "volume": 50,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0487,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585823",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:55:55.552Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hwd.health.gov.au/resources/primary/nursing-supply-and-demand-study-2023-2035.pdf",
+        "domain": "hwd.health.gov.au",
+        "title": "Nursing Supply and Demand Study 2023-2035",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://online.federation.edu.au/why-are-nurses-in-high-demand-now-more-than-ever/",
+        "domain": "online.federation.edu.au",
+        "title": "Why Are Nurses in High Demand Now More Than Ever?",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://abundancehealthcaregroup.com.au/why-is-the-demand-for-nursing-care-services-increasing/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Why Is The Demand For Nursing Care Services Increasing?",
+        "kind": "own"
+      },
+      {
+        "position": 4,
+        "url": "https://www.acn.edu.au/media-release/rising-chronic-disease-gp-care-out-of-reach-nurses-are-the-solution",
+        "domain": "acn.edu.au",
+        "title": "Rising chronic disease, GP care out of reach",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.health.gov.au/resources/publications/national-nursing-workforce-strategyintroduction/nursing-supply-and-demand-study?language=en",
+        "domain": "health.gov.au",
+        "title": "Nursing Supply and Demand Study",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.unitekcollege.edu/blog/reasons-why-the-demand-for-nurses-is-growing/",
+        "domain": "unitekcollege.edu",
+        "title": "12 Reasons Why the Demand for Nurses Is Growing",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://austnursing.edu.au/why-aged-care-is-australias-fastest-growing-career/",
+        "domain": "austnursing.edu.au",
+        "title": "Why Aged Care is Australia's Fastest Growing Career",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://evaranhomecare.com.au/home-care-demand/",
+        "domain": "evaranhomecare.com.au",
+        "title": "The surge in demand for home care services in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://abundancehealthcaregroup.com.au/blog/the-shortage-of-nurses-and-carers/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "The Shortage Of Nurses And Carers",
+        "kind": "own"
+      },
+      {
+        "position": 10,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/aged-care-reforms-create-new-demand-for-skilled-nurses",
+        "domain": "wolterskluwer.com",
+        "title": "Aged care reforms create new demand for skilled nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.facebook.com/anmfvic/posts/aged-care-is-not-fixed-nurses-and-personal-care-workers-are-telling-us-we-need-r/1604495548374278/",
+        "domain": "facebook.com",
+        "title": "Aged care is not fixed. Nurses and personal care workers are ...",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.svcs.org.au/people/reason-nurses-choose-aged-care",
+        "domain": "svcs.org.au",
+        "title": "6 Reasons Nurses Choose to Work in Aged Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://medtree.com.au/blogs/nursing-shortage-in-australia",
+        "domain": "medtree.com.au",
+        "title": "Nursing Shortage in Australia: Causes, Impact, Statistics ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://kpmg.com/au/en/insights/industry/aged-care-market-analysis.html",
+        "domain": "kpmg.com",
+        "title": "Aged care sector analysis and report 2026 | KPMG Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://online.jcu.edu.au/blog/demand-for-nurses-in-australia",
+        "domain": "online.jcu.edu.au",
+        "title": "Demand for nurses in Australia in 2023 - JCU Online",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.facebook.com/100088388225062/posts/solutions-addressing-the-nursing-shortage-in-aged-care-healthcare-and-aged-care/507361362220134/",
+        "domain": "facebook.com",
+        "title": "Solutions Addressing the Nursing Shortage in Aged Care ...",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://lens.monash.edu/carers-in-need-of-care-wellbeing-in-australias-aged-care-workforce/",
+        "domain": "lens.monash.edu",
+        "title": "Carers in need of care: Wellbeing in Australia's aged care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://anmj.org.au/new-models-of-nursing-care-would-provide-solutions-to-ageing-population-peaks-argue/",
+        "domain": "anmj.org.au",
+        "title": "New models of nursing care would provide solutions to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://nursewatch.com.au/nursewatch-providing-quality-nursing-care-despite-the-nurse-shortage/",
+        "domain": "nursewatch.com.au",
+        "title": "Providing Quality Nursing Care Despite the Nurse Shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.agedcarecrisis.com/resources/staffing/nurses-in-aged-care",
+        "domain": "agedcarecrisis.com",
+        "title": "Nurses in Aged Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.crana.org.au/media/2023/new-models-of-nursing-care-will-provide-solutions-to-the-ageing-population/",
+        "domain": "crana.org.au",
+        "title": "New models of nursing care will provide solutions to the ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://vitalhomehealth.com.au/demand-for-clinical-nursing-2026/",
+        "domain": "vitalhomehealth.com.au",
+        "title": "Why Clinical Nursing Demand Is Rising Fast in 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.themigrationagency.com.au/nursing-shortage-impacting-healthcare-service/",
+        "domain": "themigrationagency.com.au",
+        "title": "Nursing Shortage Impacting Healthcare Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://ihm.edu.au/blog/understanding-the-nursing-shortage-in-australia/",
+        "domain": "ihm.edu.au",
+        "title": "Understanding the Nursing Shortage in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://grattan.edu.au/news/were-wasting-the-skills-of-our-nurses/",
+        "domain": "grattan.edu.au",
+        "title": "We're wasting the skills of our nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/BlairBoyerMP/posts/we-are-currently-in-an-aged-care-crisis-the-amount-of-people-that-are-projected/1473536971247348/",
+        "domain": "facebook.com",
+        "title": "We are currently in an aged care crisis - the amount of people ...",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://crewesharp.com.au/workforce-challenges-in-australian-aged-care-and-the-role-of-nursing-agencies/",
+        "domain": "crewesharp.com.au",
+        "title": "Workforce Challenges in Australian Aged Care and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.health.gov.au/resources/publications/national-nursing-workforce-strategythe-national-nursing-workforce-strategy/priority-2-enabling-nursing-innovation?language=en",
+        "domain": "health.gov.au",
+        "title": "Priority 2: Enabling nursing innovation",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.online.uc.edu/blog/why-is-nursing-in-demand.html",
+        "domain": "online.uc.edu",
+        "title": "Why Is Nursing in Demand in 2026? Trends Driving the Need ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.superiorcare.com.au/blog/exploring-nursing-specialties-high-demand-job-opportunities-in-australia/",
+        "domain": "superiorcare.com.au",
+        "title": "Nursing Jobs in Australia 2026-27: Demand, Pay ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://nursingagency.nurselinkhealthcare.com.au/emerging-trends-in-healthcare-their-impact-on-nurses/",
+        "domain": "nursingagency.nurselinkhealthcare.com.au",
+        "title": "Emerging Trends in Healthcare & Their Impact on Nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://anmf.org.au/priorities/aged-care-reform/",
+        "domain": "anmf.org.au",
+        "title": "Aged Care Reform",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://zoomrecruitment.com.au/110000-more-care-workers-needed-where-will-they-come-from/",
+        "domain": "zoomrecruitment.com.au",
+        "title": "110000 More Care Workers Needed. Where Will They ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.theaustralian.com.au/nation/aged-care-workers-find-reward-in-booming-industry/news-story/a3b44547bd94a03e0507aefc724ce3a7",
+        "domain": "theaustralian.com.au",
+        "title": "Aged care workers find reward in booming industry",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.nestrecruitment.com.au/blogs/the-rising-demand-for-nurses-in-general-practice-what-it-means-for-healthcare-facilities",
+        "domain": "nestrecruitment.com.au",
+        "title": "The rising demand for nurses in general practice",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://medirec.com.au/australias-nursing-shortage-causes-impact-and-what-needs-to-change/",
+        "domain": "medirec.com.au",
+        "title": "Australia's Nursing Shortage: Causes, Impact, and ... - MediRec",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.youtube.com/watch?v=nF5g7AaX76Q",
+        "domain": "youtube.com",
+        "title": "Australia's nursing crisis as young workers flee profession",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.theweeklysource.com.au/government-announces-nurse-workforce-strategy-in-face-of-18k-aged-care-shortage/",
+        "domain": "theweeklysource.com.au",
+        "title": "Govt unveils nursing strategy as aged care faces 18K ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://jobsquare.com.au/blogs/nursing-job-market-in-australia/",
+        "domain": "jobsquare.com.au",
+        "title": "Emerging Nursing Job Market Trends in Australia 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.firstchoicecare.com.au/6-nursing-trends-we-should-expect-to-see-in-2022",
+        "domain": "firstchoicecare.com.au",
+        "title": "6 nursing trends we should expect to see in 2022",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://studyonline.uts.edu.au/blog/nurses-are-shaping-what-healthcare-becomes-next",
+        "domain": "studyonline.uts.edu.au",
+        "title": "Nurses are shaping what healthcare becomes next",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://anmj.org.au/the-economic-power-of-nursing-care/",
+        "domain": "anmj.org.au",
+        "title": "The economic power of nursing care",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://pjrecruitment.au/the-urgent-need-for-registered-nurses-in-support-at-home/",
+        "domain": "pjrecruitment.au",
+        "title": "The Urgent Need for Registered Nurses in Support at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/making-nurses-the-architects-of-innovative-models-of-care",
+        "domain": "wolterskluwer.com",
+        "title": "Making nurses the architects of innovative models of care",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://thenursingpartners.com.au/demand-for-nurses-in-australia/",
+        "domain": "thenursingpartners.com.au",
+        "title": "Growing Demand for Nurses in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.healthservicesdaily.com.au/its-time-to-invest-in-nursing-australias-health-depends-on-it/40626",
+        "domain": "healthservicesdaily.com.au",
+        "title": "It's time to invest in nursing – Australia's health depends on it",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://thelamp.com.au/pay-conditions/national-aged-care-survey-reveals-staffing-shortages-escalating-workplace-violence-and-cost-cutting-by-providers/",
+        "domain": "thelamp.com.au",
+        "title": "National aged care survey reveals staffing shortages ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.nursingcareersaustralia.com/aged-care-is-the-most-in-demand-nursing-opportunity-2/",
+        "domain": "nursingcareersaustralia.com",
+        "title": "Aged Care is the most in-demand nursing Opportunity.",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://bsnaustralia.com.au/the-growing-demand-for-aged-care-nurses-in-remote-australian-communities/",
+        "domain": "bsnaustralia.com.au",
+        "title": "The Growing Demand for Aged Care Nurses in Remote ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://theageingagenda.com.au/contributors/the-case-for-more-nurses-in-aged-care/",
+        "domain": "theageingagenda.com.au",
+        "title": "The case for more nurses in aged care - The Ageing Agenda",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.youtube.com/watch?v=h-mAeLlFo0s",
+        "domain": "youtube.com",
+        "title": "Fears aged care residents could face two-tiered system under ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://www.holmwood.com.au/heres-why-aged-care-nursing-homes-are-growing-in-popularity/",
+        "domain": "holmwood.com.au",
+        "title": "Why Aged Care Nursing Homes Are Growing | Holmwood",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.juniper.org.au/news/400000-aged-care-workers-needed-in-australia-by-2050",
+        "domain": "juniper.org.au",
+        "title": "400,000 aged care workers needed in Australia by 2050",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.dptraining.com.au/demand-for-health-care-workers-in-australia-why-is-it-increasing/",
+        "domain": "dptraining.com.au",
+        "title": "Demand for Health Care Workers in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://aice.edu.au/why-the-aged-care-and-disability-sector-in-australia-has-growing-demand-and-what-it-means-for-your-career/",
+        "domain": "aice.edu.au",
+        "title": "Why Aged Care & Disability Sector Australia Has Growing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.healthoncall.com.au/post/how-rapid-response-nursing-teams-are-revolutionising-aged-care-nursing-shortages",
+        "domain": "healthoncall.com.au",
+        "title": "How rapid response nursing teams are revolutionising Aged ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.facebook.com/7NEWSCentralWest/posts/older-residents-are-struggling-to-find-the-care-they-need-facing-limited-aged-ca/1671637294896354/",
+        "domain": "facebook.com",
+        "title": "Older residents are struggling to find the care they need",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://www.agedcaremadeeasy.com.au/australias-aged-care-workforce-crisis-challenges-and-whats-being-done/",
+        "domain": "agedcaremadeeasy.com.au",
+        "title": "Australia's Aged Care Workforce Crisis: Staffing Reforms ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.aippen.net/2024/02/06/the-increasing-demand-for-registered-nurse-aged-care-jobs/",
+        "domain": "aippen.net",
+        "title": "The increasing demand for registered nurse aged care jobs",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.monash.edu/medicine/news/latest/2023-articles/rising-demand-by-older-australians-seeking-care-in-their-homes",
+        "domain": "monash.edu",
+        "title": "Rising demand by older Australians seeking care in their ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://ihm.edu.au/blog/demand-for-nurses-in-australia-keeps-growing-at-a-steady-pace/",
+        "domain": "ihm.edu.au",
+        "title": "Demand for Nurses in Australia Keeps Growing Steadily",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.nursenextdoorfranchise.com.au/home-care-franchise-blog/why-the-home-care-industry-is-booming/",
+        "domain": "nursenextdoorfranchise.com.au",
+        "title": "Why The Home Care Industry Is Booming | Nurse Next Door",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.health.gov.au/resources/publications/national-nursing-workforce-strategyintroduction/the-value-of-nurses?language=en",
+        "domain": "health.gov.au",
+        "title": "The value of nurses",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://nursingeta.com/blog-detail/future-of-nursing-in-australia-key-trends",
+        "domain": "nursingeta.com",
+        "title": "Future of Nursing in Australia: Key Trends Nurses Must Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://nationalseniors.com.au/news/latest-news/aged-care-under-pressure",
+        "domain": "nationalseniors.com.au",
+        "title": "Aged care under pressure",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.acn.edu.au/media-release/government-needs-to-invest-in-nurses-to-solve-australias-healthcare-crisis",
+        "domain": "acn.edu.au",
+        "title": "Government needs to invest in nurses to solve Australia's ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://seroinstitute.com.au/aged-care-industry-in-australia-5-reasons-why-aged-care-is-in-demand/",
+        "domain": "seroinstitute.com.au",
+        "title": "5 Trends And Reasons Why Aged Care Is In Demand In ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://nursingagency.nurselinkhealthcare.com.au/australias-healthcare-workforce-shortage-in-2026/",
+        "domain": "nursingagency.nurselinkhealthcare.com.au",
+        "title": "Australia's Aged Care & NDIS Workforce Crisis 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.agedcareguide.com.au/talking-aged-care/fears-of-personal-care-workers-replacing-nurses-rise-as-nursing-role-cuts-are-announced",
+        "domain": "agedcareguide.com.au",
+        "title": "Fears of personal care workers replacing nurses rise as ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://accessableagency.com.au/why-more-nurses-carers-are-choosing-agency-work-for-2025/",
+        "domain": "accessableagency.com.au",
+        "title": "Why More Nurses & Carers are choosing Agency work for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://agedcareonline.com.au/2025/12/Why-Australia-can-t-keep-up-with-demand-for-residential-aged-care-beds",
+        "domain": "agedcareonline.com.au",
+        "title": "Why Australia can't keep up with demand for residential ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://mumcentral.com.au/nursing-careers-australia/",
+        "domain": "mumcentral.com.au",
+        "title": "7 Ways That Nursing Has Changed Over the Years",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.healthstaff.au/the-growing-demand-for-care-workers-in-australia",
+        "domain": "healthstaff.au",
+        "title": "The Growing Demand for Care Workers in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://abundancehealthcaregroup.com.au/from-hospitals-to-community-health-why-community-nursing-is-growing-in-australia/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Why Community Nursing Is Growing in Australia",
+        "kind": "own"
+      },
+      {
+        "position": 75,
+        "url": "https://healthcareaustralia.com.au/news/the-national-nursing-workforce-strategy/",
+        "domain": "healthcareaustralia.com.au",
+        "title": "National Nursing Workforce Strategy",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.cxcglobal.com/blog/industry-resources-and-trends/addressing-the-nursing-shortage/",
+        "domain": "cxcglobal.com",
+        "title": "The Future of Nursing in Australia | CXC Global",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://altruisticnursing.com.au/how-nursing-care-changes-lives-every-day/",
+        "domain": "altruisticnursing.com.au",
+        "title": "How Nursing Care Changes Lives Every Day.",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.theweeklysource.com.au/aged-care-on-track-for-17500-nurse-shortage-within-12-years/",
+        "domain": "theweeklysource.com.au",
+        "title": "Government's own modelling: aged care short of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://healthmetrics.com.au/the-future-of-aged-care-5-key-trends-to-watch/",
+        "domain": "healthmetrics.com.au",
+        "title": "The Future of Aged Care: 5 Key Trends to Watch",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://online.jcu.edu.au/blog/trends-in-nursing-and-how-nurses-can-stay-ahead",
+        "domain": "online.jcu.edu.au",
+        "title": "Trends In Nursing: How Nurses Can Stay Ahead | JCU Online",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=pGzl89kUJro",
+        "domain": "youtube.com",
+        "title": "Aged care crisis deepens as workers retire | 7NEWS",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://bsnaustralia.com.au/the-role-of-nursing-agencies-in-australias-aged-care-crisis/",
+        "domain": "bsnaustralia.com.au",
+        "title": "The Role of Nursing Agencies in Australia's Aged Care Crisis",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/the-role-of-nurse-leaders-in-helping-to-build-australias-specialist-nursing-workforce",
+        "domain": "wolterskluwer.com",
+        "title": "Demand grows for specialist nurses amid healthcare ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://recruitmate.au/blog-single.php?id=7",
+        "domain": "recruitmate.au",
+        "title": "Aged care nurses underutilised despite workforce shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://theageingagenda.com.au/sponsored_content/navigating-the-nurse-shortage-unlocking-an-acc-funding-with-expert-aged-care-consulting/",
+        "domain": "theageingagenda.com.au",
+        "title": "Navigating the nurse shortage - Australian Ageing Agenda",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://grattan.edu.au/news/demand-for-aged-care-will-only-grow/",
+        "domain": "grattan.edu.au",
+        "title": "Demand for aged care will only grow",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.nursingreview.com.au/opinion-the-top-5-areas-of-demand-for-nurses/",
+        "domain": "nursingreview.com.au",
+        "title": "Opinion: the top 5 areas of demand for nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.facebook.com/iwakeupwithtoday/posts/now-to-a-major-crisis-facing-australias-health-system-with-reports-emergency-dep/1699130498436837/",
+        "domain": "facebook.com",
+        "title": "Now to a major crisis facing Australia's health system, with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.monash.edu/medicine/news/latest/2026-articles/carers-in-need-of-care-wellbeing-in-australias-aged-care-workforce",
+        "domain": "monash.edu",
+        "title": "Carers in need of care: Wellbeing in Australia's aged care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://evaranhomecare.com.au/predicted-growth-of-nursing-shortfall/",
+        "domain": "evaranhomecare.com.au",
+        "title": "Predicted growth of Australian nursing shortfall",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/7NEWSToowoomba/videos/nursing-is-a-high-pressure-and-crucial-job-and-new-research-has-found-its-even-m/1011509001934387/",
+        "domain": "facebook.com",
+        "title": "Nursing is a high-pressure and crucial job, and new research ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://mwtbulletin.com/job-placement/why-australia-is-planning-for-a-larger-care-and-support-workforce/",
+        "domain": "mwtbulletin.com",
+        "title": "Why Australia Is Planning for a Larger Care and Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=2Vi2D1AJVS4",
+        "domain": "youtube.com",
+        "title": "Concerns about rising prices as aged care overhaul comes into ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://anmf.org.au/media/news/anmf-calls-for-mandated-staffing-ratios-to-finally-fix-aged-care/",
+        "domain": "anmf.org.au",
+        "title": "ANMF calls for mandated staffing ratios to 'finally fix' aged ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://healthcareaustralia.com.au/news/2026-registered-nursing-trends/",
+        "domain": "healthcareaustralia.com.au",
+        "title": "2026 Registered Nursing Trends: Need to know",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://summithealthsolutions.com.au/blogs/news/insert-blog-cover-the-growing-demand-for-in-home-care-services-in-australia",
+        "domain": "summithealthsolutions.com.au",
+        "title": "The Growing Demand for In-Home Care Services in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://melbourneresumewriters.com.au/whats-behind-the-growth-of-the-australian-care-economy/",
+        "domain": "melbourneresumewriters.com.au",
+        "title": "What's behind the growth of the Australian care economy",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.facebook.com/9News/posts/health-ministers-nationwide-have-put-the-commonwealth-on-notice-declaring-the-go/1554247496730974/",
+        "domain": "facebook.com",
+        "title": "Health ministers nationwide have put the Commonwealth on ...",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://bsnaustralia.com.au/the-future-of-aged-care-nursing-2025-trends-and-innovations/",
+        "domain": "bsnaustralia.com.au",
+        "title": "The Future of Aged Care Nursing: 2025 Trends and ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 3
+  },
+  "chosen": [
+    "https://online.federation.edu.au/why-are-nurses-in-high-demand-now-more-than-ever/",
+    "https://www.acn.edu.au/media-release/rising-chronic-disease-gp-care-out-of-reach-nurses-are-the-solution",
+    "https://www.unitekcollege.edu/blog/reasons-why-the-demand-for-nurses-is-growing/",
+    "https://austnursing.edu.au/why-aged-care-is-australias-fastest-growing-career/",
+    "https://evaranhomecare.com.au/home-care-demand/"
+  ],
+  "chosenAt": "2026-12-21T22:55:56.083Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/why-is-the-demand-for-nursing-care-services-increasing",
+    "ok": true,
+    "title": "Why Is The Demand For Nursing Care Services Increasing? | Abundance Healthcare Group",
+    "meta": "Why demand for nursing care services keeps rising, and what it means for participants. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "Why Is The Demand For Nursing Care Services Increasing?",
+    "headings": [
+      "H1: Why Is The Demand For Nursing Care Services Increasing?",
+      "H2: Why Is The Demand For Nursing Care Services Increasing?",
+      "H2: What are Nursing Care Services?",
+      "H2: What factors are contributing to the growing need for nursing care services?",
+      "H3: Conclusion",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1237,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://online.federation.edu.au/why-are-nurses-in-high-demand-now-more-than-ever/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.acn.edu.au/media-release/rising-chronic-disease-gp-care-out-of-reach-nurses-are-the-solution",
+      "ok": true,
+      "title": "Rising chronic disease, GP care out of reach: Nurses are the solution &#8211; Australian College of Nursing",
+      "meta": "New data underscores the need for significant primary health care reform, with the burden of chronic disease continuing to grow while Australians are delaying or skipping GP visits due to cost.",
+      "h1": "Rising chronic disease, GP care out of reach: Nurses are the solution",
+      "headings": [
+        "H1: Rising chronic disease, GP care out of reach: Nurses are the solution",
+        "H3: Related posts"
+      ],
+      "words": 1044,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.unitekcollege.edu/blog/reasons-why-the-demand-for-nurses-is-growing/",
+      "ok": true,
+      "title": "12 Reasons Why the Demand for Nurses Is Growing | Unitek",
+      "meta": "By Brookline, this article lays out 12 main factors driving the demand for nurses, as well as a job outlook for individuals interested in becoming a nurse.",
+      "h1": "12 Reasons Why the Demand for Nurses is Growing",
+      "headings": [
+        "H2: What can we help you find?",
+        "H1: 12 Reasons Why the Demand for Nurses is Growing",
+        "H2: Opportunities to build and expand the nursing workforce of the future",
+        "H2: Nurse Job Outlook",
+        "H3: What is the Job Outlook for Nurses?",
+        "H2: Why is the Demand for Nurses Growing?",
+        "H3: 1. Aging Population",
+        "H3: 2. Nursing Shortages",
+        "H3: 3. Increased Healthcare Access",
+        "H3: 4. Technological Advancements",
+        "H3: 5. Complex Care Needs",
+        "H3: 6. Preventive Care and Health Promotion",
+        "H3: 7. Nurse-to-Patient Ratios",
+        "H3: 8. Retirement of Baby Boomers",
+        "H3: 9. Global Health Challenges",
+        "H3: 10. Advancing Scope of Practice",
+        "H3: 11. Increased Focus on Mental Health",
+        "H3: 12. Rural Healthcare Needs",
+        "H2: Start Your Career as a Nurse",
+        "H3: Share this entry.",
+        "H2: Get started today!",
+        "H2: Related Posts",
+        "H3: How to Become a Psychiatric Nurse Practitioner",
+        "H3: ASVN: A Flexible &#038; Affordable Way to Achieve Your BSN",
+        "H3: How to Become a Certified Oncology Nurse"
+      ],
+      "words": 3398,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austnursing.edu.au/why-aged-care-is-australias-fastest-growing-career/",
+      "ok": true,
+      "title": "Why Aged Care is Australia’s Fastest Growing Career - Australian Nursing & Training Services",
+      "meta": "Why Aged Care is Australia’s Fastest Growing Career Just as Australia&#039;s population ages rapidly, your opportunity to build a rewarding and secure career in aged care grows. You will find increasing demand for workers due to rising numbers of older Australians needing support, combined with stro",
+      "h1": "Why Aged Care is Australia’s Fastest Growing Career",
+      "headings": [
+        "H1: Why Aged Care is Australia’s Fastest Growing Career",
+        "H2: Why Aged Care is Australia’s Fastest Growing Career",
+        "H2: Unpacking Australia’s Ageing Demographic Shift",
+        "H3: The demographic imperative driving demand",
+        "H3: Implications for the workforce",
+        "H2: The Aged Care Career Surge: Numbers You Need to Know",
+        "H3: Statistics from the ABS &#038; Job Outlook",
+        "H3: Urban vs. rural demand for aged care professionals",
+        "H2: Navigating Your Path: Roles Within Aged Care",
+        "H3: Key roles: Aged Care Worker, Personal Care Assistant, Home Support Worker",
+        "H3: Distinguishing between entry-level positions and leadership opportunities",
+        "H2: Essential Qualifications: Your Ticket to the Industry",
+        "H3: A closer look at the CHC33021 Certificate III in Individual Support (Ageing)",
+        "H3: Advancing to Certificate IV in Aged Care and leadership roles",
+        "H2: The Rewarding Landscape of Aged Care Careers",
+        "H3: Transformative personal stories from the industry",
+        "H3: Understanding the job security and emotional fulfilment",
+        "H2: Summing up",
+        "H2: FAQS",
+        "H3: Want to know more about which course is right for you?",
+        "H5: Categories",
+        "H5: Recent Posts",
+        "H3: Want to know more about which course is right for you?"
+      ],
+      "words": 3254,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://evaranhomecare.com.au/home-care-demand/",
+      "ok": true,
+      "title": "The surge in demand for home care services in Australia",
+      "meta": "Australians living with disabilities, illness or old age are demanding the option of a home care package.",
+      "h1": "The surge in demand for home care services in Australia",
+      "headings": [
+        "H1: The surge in demand for home care services in Australia",
+        "H2: The benefits of a bespoke all-in-one home care management software: What do our Australian customers say?",
+        "H2: Balancing outcomes and processes in aged care: Navigating the complex landscape of quality measurement",
+        "H2: Ageing Australia National Conference 2025",
+        "H2: Scaling for impact: Evaran Home Care prepares for 1st November 2025 Aged Care Act"
+      ],
+      "words": 670,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the question with 10 demand drivers in 1,237 words, but they sit in paragraphs rather than headings, the framing is generic and partly overseas (baby boomers, private insurance), and the page carries no schema, no table and no author or date. Competitors are longer (3,398 and 3,254 words), structure their reasons as numbered H3s, ground the topic in Australian context, and all four mark up Article or BlogPosting schema.",
+    "scoreNow": 51,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "Covers 10 drivers against Unitek's 12, but misses mental health, rural need and scope of practice, and never links demand to NDIS participants as the Australian competitors (acn.edu.au, austnursing.edu.au, evaranhomecare.com.au) do for their own audiences."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The primary keyword is verbatim in the title, H1 and body. 'Nursing professionals' is a close variant of 'nursing profession' (50). None of the 5 career-question keywords (110 to 140 each) appear."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "Has 1 FAQ against 0 on all 4 competitors, but it is a referral question unrelated to the topic, and its answer contains a dash that must be removed."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,237 words it beats evaranhomecare (670) and acn.edu.au (1,044) but is about 37% of Unitek (3,398) and austnursing (3,254), and each driver gets only 3 to 4 generic sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "Has 6 headings, but the H2 duplicates the H1, Conclusion is an H3, the 10 drivers are not headings, and there are 0 tables, while Unitek uses 12 numbered H3s and austnursing uses 9 H3s."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while all 4 competitors carry Article or BlogPosting, and 3 also carry BreadcrumbList and Person."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows the NDIS registration (Reg ID 4-JCLD6XE) and nurse-led oversight, but has no author byline, no date and no cited sources, and it claims 'state-of-the-art facilities' that the brief does not support."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of nursing care services",
+        "evidence": "H2: What are Nursing Care Services? with a list covering medical, personal, emotional, wound and palliative care"
+      },
+      {
+        "topic": "Ageing population as a driver",
+        "evidence": "Aging Population paragraph under H2: What factors are contributing to the growing need for nursing care services?"
+      },
+      {
+        "topic": "Chronic health conditions",
+        "evidence": "Chronic Health Conditions paragraph (diabetes, heart disease, arthritis)"
+      },
+      {
+        "topic": "Technology in nursing",
+        "evidence": "Technological Advancements paragraph (telemedicine, remote monitoring, electronic health records)"
+      },
+      {
+        "topic": "Shift to home-based care and ageing in place",
+        "evidence": "Shift Towards Home-Based Care and Cultural Shift Towards Aging in Place paragraphs"
+      },
+      {
+        "topic": "Nurse workforce shortage",
+        "evidence": "Shortage of Skilled Nurses paragraph"
+      },
+      {
+        "topic": "Complex healthcare needs",
+        "evidence": "Complex Healthcare Needs paragraph"
+      },
+      {
+        "topic": "Support for family caregivers",
+        "evidence": "Support for Family Caregivers paragraph"
+      },
+      {
+        "topic": "Preventive care",
+        "evidence": "Increased Focus on Preventative Care paragraph"
+      },
+      {
+        "topic": "NDIS registration and nurse-led model",
+        "evidence": "Registered NDIS provider · Reg ID 4-JCLD6XE; Nurse-led: plans designed and overseen by registered nurses"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What rising demand means for NDIS participants with complex needs",
+        "why": "The page never links the trend to its audience (NDIS participants and referrers). 3 of 4 competitors frame demand for their own Australian audience.",
+        "keywords": [
+          "why is the demand for nursing care services increasing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Australian context and cited sources",
+        "why": "acn.edu.au and austnursing.edu.au ground the topic in Australian data (austnursing cites ABS and Job Outlook). Our page uses US framing (baby boomers, private insurance) and cites nothing.",
+        "keywords": [
+          "demand for nursing care services australia"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Each driver as its own heading",
+        "why": "Unitek structures 12 reasons as numbered H3s and austnursing uses 9 H3s. Our 10 drivers are plain paragraphs, which is weaker for extraction.",
+        "keywords": [
+          "reasons demand for nursing care is increasing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Article schema, author byline and last updated date",
+        "why": "All 4 competitors carry Article or BlogPosting schema and 3 name a Person. Our page has 0 schema types.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Summary table of demand drivers",
+        "why": "No competitor has a table (0 of 4), so a driver, effect and care-at-home table is an information gain opportunity.",
+        "keywords": [
+          "why is the demand for nursing care services increasing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Mental health and psychosocial needs",
+        "why": "Unitek lists increased focus on mental health as its own reason. Our page does not cover it.",
+        "keywords": [
+          "mental health nursing demand"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Rural and regional access to nursing care",
+        "why": "Unitek (rural healthcare needs) and austnursing (urban vs rural demand) both cover it. Our page does not.",
+        "keywords": [
+          "rural nursing care demand"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Nurses filling gaps in GP and primary care access",
+        "why": "The ACN page centres on GP care being out of reach and nurses as the solution, an Australian angle our page lacks.",
+        "keywords": [
+          "nurses chronic disease care"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Topic-relevant FAQs",
+        "why": "Our only FAQ is about referrals. Answer-first questions on the topic itself are missing, and no competitor has any (0 of 4), so this is an open gap.",
+        "keywords": [
+          "why is the demand for nursing care services increasing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Scope of practice and nurse-to-patient ratios",
+        "why": "Unitek covers advancing scope of practice and nurse-to-patient ratios as separate reasons.",
+        "keywords": [
+          "nurse to patient ratios"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Nursing as a career in a growing sector",
+        "why": "Unitek and austnursing frame rising demand as a career opportunity. The career-question keywords carry 110 to 140 searches each, but this is a side intent for an NDIS provider blog.",
+        "keywords": [
+          "is nursing a good career",
+          "is registered nurse a good career",
+          "nursing profession"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "why is the demand for nursing care services increasing",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "nursing care services",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "definition section and driver headings"
+      },
+      {
+        "keyword": "demand for nursing care services",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "opening paragraph and key takeaways"
+      },
+      {
+        "keyword": "nursing profession",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": true,
+        "where": "workforce section (currently only the close variant 'nursing professionals')"
+      },
+      {
+        "keyword": "is nursing a good career",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "one sentence in the workforce section"
+      },
+      {
+        "keyword": "is registered nurse a good career",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "one FAQ, only if the career angle is approved"
+      }
+    ],
+    "recommended": {
+      "title": "Nursing Care Demand in Sydney | Abundance Healthcare Group",
+      "meta": "Why is the demand for nursing care services increasing? Ageing, chronic conditions and care at home explained by a nurse-led registered NDIS provider.",
+      "h1": "Why Is the Demand for Nursing Care Services Increasing in Australia?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Why Is The Demand For Nursing Care Services Increasing?",
+        "what": "Replace the duplicate H2 with a 40 to 60 word answer-first summary naming the main drivers, then add a short Key takeaways list. Rewrite in Australian English (ageing, not aging)."
+      },
+      {
+        "action": "improve",
+        "section": "What factors are contributing to the growing need for nursing care services?",
+        "what": "Turn each of the 10 drivers into its own H3. Remove US framing (baby boomers, private insurance) and cite Australian sources by name, without inventing figures."
+      },
+      {
+        "action": "add",
+        "section": "Which drivers matter most for care at home?",
+        "what": "Add a semantic table with three columns: driver, what it changes, what it means for care at home. Place it under this question-style heading, with no invented statistics."
+      },
+      {
+        "action": "add",
+        "section": "What rising demand means for NDIS participants with complex needs",
+        "what": "Explain how complex and high-intensity needs connect to nurse-led NDIS supports. Mention it briefly and link to /blog/what-complex-care-means-ndis-plan for the full explanation."
+      },
+      {
+        "action": "improve",
+        "section": "Shortage of Skilled Nurses",
+        "what": "Keep a two-sentence summary of the workforce gap, then mention it briefly and link to /blog/the-shortage-of-nurses-and-carers instead of expanding it here."
+      },
+      {
+        "action": "improve",
+        "section": "Technological Advancements",
+        "what": "Keep a short summary, then mention it briefly and link to /blog/the-role-of-technology-in-disability-services."
+      },
+      {
+        "action": "add",
+        "section": "Mental health, rural access and gaps in GP care",
+        "what": "Cover the three drivers competitors include that we lack, focused on how each increases the need for nursing support at home."
+      },
+      {
+        "action": "improve",
+        "section": "Conclusion",
+        "what": "Promote it to an H2 and remove the unsupported 'state-of-the-art facilities' claim. Mention home nursing briefly and link to /services/community-nursing-care."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Add topic FAQs with answer-first answers, remove the dash from the existing referral answer, and mirror the visible FAQs verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Article schema, author and date",
+        "what": "Add Article and BreadcrumbList schema, a named registered nurse reviewer byline (client to supply), and a visible Last updated date with dateModified."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is the demand for nursing care services increasing?",
+        "a": "Demand is rising because the population is ageing, chronic health conditions are more common, and healthcare needs are becoming more complex. More people also prefer care at home and ageing in place. At the same time, a shortage of skilled nurses means the services that exist are stretched further, which adds to the pressure."
+      },
+      {
+        "q": "What are nursing care services?",
+        "a": "Nursing care services are medical and non-medical assistance provided by trained professionals. They include administering medications, monitoring vital signs, wound care, personal care such as bathing and dressing, emotional support, and palliative care. These services can be delivered in hospitals, in nursing homes, or in the comfort of a person's own home."
+      },
+      {
+        "q": "How does an ageing population affect demand for nursing care?",
+        "a": "Older people often need specialised care to manage chronic conditions, stay independent and keep a good quality of life. As the population ages, more people need this support at the same time, which places significant pressure on the healthcare system to provide comprehensive nursing assistance, both in facilities and at home."
+      },
+      {
+        "q": "Why do more people want nursing care at home?",
+        "a": "Many people prefer to receive nursing assistance at home rather than in a hospital or nursing home. Home-based care is convenient and often more cost-effective, and it supports the wish to age in place. Community nursing care lets people stay in their homes while receiving the care they need."
+      },
+      {
+        "q": "How does the shortage of skilled nurses affect nursing care?",
+        "a": "While demand keeps rising, there is a shortage of skilled nurses, partly because the nursing workforce is itself ageing. Healthcare facilities and agencies compete to recruit and retain qualified nurses, and that competition intensifies as demand grows. The result is more pressure on the nurses who are available."
+      },
+      {
+        "q": "Do you take referrals for complex NDIS participants?",
+        "a": "Yes. Abundance Healthcare Group takes referrals from coordinators, discharge planners and families for complex and high-intensity NDIS care. We are a nurse-led registered NDIS provider (Reg ID 4-JCLD6XE). Submit an enquiry and we will respond, usually the same business day, and say honestly what we can do and when."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "unitekcollege.edu",
+        "note": "Breaks the answer into 12 numbered H3 reasons, including mental health, rural need and scope of practice, across 3,398 words with Article and Person schema."
+      },
+      {
+        "domain": "austnursing.edu.au",
+        "note": "Grounds the topic in Australia's ageing demographic with ABS and Job Outlook statistics, an urban vs rural comparison and a deep H2/H3 structure."
+      },
+      {
+        "domain": "acn.edu.au",
+        "note": "Takes an authoritative Australian angle on chronic disease and limited GP access, with nurses positioned as the solution and a named author."
+      },
+      {
+        "domain": "evaranhomecare.com.au",
+        "note": "Focuses specifically on the surge in home care demand in Australia and carries BlogPosting, Organization and Person schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2042,
+  "reportAt": "2026-12-21T22:57:11.122Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
