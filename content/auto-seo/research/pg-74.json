@@ -1,0 +1,1424 @@
+{
+  "pageId": "pg-74",
+  "path": "/blog/what-does-a-community-nurse-do",
+  "keyword": "what does a community nurse do ndis guide",
+  "createdAt": "2026-12-21T23:12:47.222Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585940",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://starrcare.com.au/what-does-an-ndis-community-nurse-do/",
+      "domain": "starrcare.com.au",
+      "title": "What Does an NDIS Community Nurse Do?",
+      "position": 2
+    },
+    {
+      "url": "https://healthproviderassist.com.au/wp-content/uploads/2022/05/NDIS-Handbook-Nursing.pdf",
+      "domain": "healthproviderassist.com.au",
+      "title": "NDIS Handbook Nursing",
+      "position": 3
+    },
+    {
+      "url": "https://accessiblecare.com.au/ndis-community-nursing-care-plan-a-compassionate-guide-to-clinical-support-in-2026/",
+      "domain": "accessiblecare.com.au",
+      "title": "NDIS Community Nursing Care Plan: A Compassionate ...",
+      "position": 4
+    },
+    {
+      "url": "https://royaltyhealthcare.com.au/blog/ndis-community-nursing-when-its-funded-and-what-supports-you-can-request/",
+      "domain": "royaltyhealthcare.com.au",
+      "title": "NDIS Community Nursing: When It's Funded and What ...",
+      "position": 5
+    },
+    {
+      "url": "https://solvecare.com.au/ndis-community-nursing-what-is-covered-and-how-can-it-support-you-at-home/",
+      "domain": "solvecare.com.au",
+      "title": "NDIS Community Nursing: A Guide to Nursing Care at Home",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ndis nurse",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis nurses",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis nursing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care nursing plan",
+      "volume": 210,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care plan in nursing",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care plan nurse",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care plan nursing",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care planning in nursing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care planning nursing",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "care plans nursing",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing care planning",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered nurse",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing care model",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing plan",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is nursing care plan",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0498,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585940",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:17:34.321Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://abundancehealthcaregroup.com.au/blog/what-does-a-community-nurse-do/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "What Does a Community Nurse Do? NDIS Guide",
+        "kind": "own"
+      },
+      {
+        "position": 2,
+        "url": "https://starrcare.com.au/what-does-an-ndis-community-nurse-do/",
+        "domain": "starrcare.com.au",
+        "title": "What Does an NDIS Community Nurse Do?",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://healthproviderassist.com.au/wp-content/uploads/2022/05/NDIS-Handbook-Nursing.pdf",
+        "domain": "healthproviderassist.com.au",
+        "title": "NDIS Handbook Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://accessiblecare.com.au/ndis-community-nursing-care-plan-a-compassionate-guide-to-clinical-support-in-2026/",
+        "domain": "accessiblecare.com.au",
+        "title": "NDIS Community Nursing Care Plan: A Compassionate ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://royaltyhealthcare.com.au/blog/ndis-community-nursing-when-its-funded-and-what-supports-you-can-request/",
+        "domain": "royaltyhealthcare.com.au",
+        "title": "NDIS Community Nursing: When It's Funded and What ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://solvecare.com.au/ndis-community-nursing-what-is-covered-and-how-can-it-support-you-at-home/",
+        "domain": "solvecare.com.au",
+        "title": "NDIS Community Nursing: A Guide to Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://vanacare.com.au/blog/what-is-community-nursing",
+        "domain": "vanacare.com.au",
+        "title": "Community nursing and support worker roles",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://homecareexperts.com.au/community-participation/",
+        "domain": "homecareexperts.com.au",
+        "title": "Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.anchoraim.com.au/community-nursing",
+        "domain": "anchoraim.com.au",
+        "title": "NDIS Community Nursing Melbourne | Anchor & Aim",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.csbs.com.au/services/ndis-community-nursing/",
+        "domain": "csbs.com.au",
+        "title": "NDIS Community Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://alpinecaregroup.com.au/what-is-ndis-community-nursing-care-guide-wa-perth/",
+        "domain": "alpinecaregroup.com.au",
+        "title": "What Is NDIS Community Nursing Care? A Simple Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://enablingcommunities.com.au/what-is-community-nursing/",
+        "domain": "enablingcommunities.com.au",
+        "title": "What Is Community Nursing? An NDIS Participant's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://complexcarecontinuum.com.au/ndis-community-nursing-explained/",
+        "domain": "complexcarecontinuum.com.au",
+        "title": "NDIS Community Nursing Explained | Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://helpalong.com.au/service/community-nursing/",
+        "domain": "helpalong.com.au",
+        "title": "Community Nursing NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://wekaredisability.com.au/blogs/what-does-ndis-community-nursing-involve/",
+        "domain": "wekaredisability.com.au",
+        "title": "What Does NDIS Community Nursing Involve? Support for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.abledcareservices.com.au/community-nursing-care-ndis/",
+        "domain": "abledcareservices.com.au",
+        "title": "Community Nursing Care NDIS | NDIS High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://myremarkablecare.com.au/blog/ndis-community-nursing-care/",
+        "domain": "myremarkablecare.com.au",
+        "title": "NDIS Community Nursing Care Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.newdawnss.com.au/services/community-nursing/",
+        "domain": "newdawnss.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "own"
+      },
+      {
+        "position": 20,
+        "url": "https://elmur.com.au/community-nursing-ndis-perth-guide-eligibility-pricing/",
+        "domain": "elmur.com.au",
+        "title": "Community Nursing NDIS Perth | Eligibility, Funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://bestcareservices.com.au/resources/ndis-registered-nurses-full-breakdown-of-services/",
+        "domain": "bestcareservices.com.au",
+        "title": "NDIS Registered Nurses: Full Breakdown of Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.newdawnss.com.au/services/community-nursing/",
+        "domain": "newdawnss.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://anotidahealthcare.com.au/blog/community-nursing-ndis-brisbane/",
+        "domain": "anotidahealthcare.com.au",
+        "title": "Community Nursing Through the NDIS Explained |",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://medihealthconnect.au/blog",
+        "domain": "medihealthconnect.au",
+        "title": "NDIS Blog & Guides",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.marblecare.com.au/blogs/ndis-community-nursing-in-melbourne",
+        "domain": "marblecare.com.au",
+        "title": "Understand NDIS Community Nursing In Melbourne In ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://a2zcareplus.com.au/ndis-community-nursing-care/",
+        "domain": "a2zcareplus.com.au",
+        "title": "NDIS Community Nursing Care: 7 Things to Know (Easy ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://studynext.com/au/resources/community-nursing",
+        "domain": "studynext.com",
+        "title": "Your Guide to a Rewarding Role as a Community Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.sensiblehealth.net.au/blog/complete-guide-to-community-nursing-under-ndis-navigating-funding-eligibility-care-plans/",
+        "domain": "sensiblehealth.net.au",
+        "title": "Complete Guide to Community Nursing Under NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://healathome.com.au/what-does-a-community-nursing-assessment-cover-under-the-ndis/",
+        "domain": "healathome.com.au",
+        "title": "Community Nursing Assessment NDIS: What Does It Cover?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.beyondhealthservices.com.au/pages/ndis-community-nursing",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Community Nursing: Comprehensive Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/254414-registered-nurses-community-health",
+        "domain": "jobsandskills.gov.au",
+        "title": "Registered Nurses (Community Health)",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://touchingheartsdisability.com.au/empowering-communities-a-comprehensive-guide-to-community-nursing-care/",
+        "domain": "touchingheartsdisability.com.au",
+        "title": "A Comprehensive Guide to Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://careau.com.au/community-nursing-for-participant-independence/",
+        "domain": "careau.com.au",
+        "title": "How Community Nursing Support Helps Participants Stay ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://easability.com.au/blog/community-nursing-how-it-works/",
+        "domain": "easability.com.au",
+        "title": "Community Nursing Australia | NDIS Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://venuswa.com.au/registered-nurses-for-community-care/",
+        "domain": "venuswa.com.au",
+        "title": "NDIS Registered Nurses for Community Care Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://benitycare.com.au/blog/what-is-community-nursing-care-ndis/",
+        "domain": "benitycare.com.au",
+        "title": "What Is NDIS Community Nursing Care? | Melbourne Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://disabilitynursing.au/what-is-ndis-community-nursing",
+        "domain": "disabilitynursing.au",
+        "title": "What is NDIS community nursing care? | disabilitynursing. ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://nursedcare.com.au/how-to-become-a-community-nurse-in-australia/",
+        "domain": "nursedcare.com.au",
+        "title": "The Community Nurse Role in Australia: 2026 Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://greaternortherncs.com.au/services/community-nursing-melbourne/",
+        "domain": "greaternortherncs.com.au",
+        "title": "Community Nursing Melbourne — safe, skilled care at home",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://careofaustralia.com.au/community-nursing-care/",
+        "domain": "careofaustralia.com.au",
+        "title": "Community Nursing Care - Care of Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://scarlethomecare.com.au/what-is-community-nursing/",
+        "domain": "scarlethomecare.com.au",
+        "title": "What is Community Nursing?",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.osanability.com.au/aged-care/a-guide-to-community-nursing-what-they-do-how-they-help-more/",
+        "domain": "osanability.com.au",
+        "title": "A Guide to Community Nursing: What They Do, How ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://caretoexcel.com.au/ndis-nursing-services-guide",
+        "domain": "caretoexcel.com.au",
+        "title": "NDIS Nursing Services Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.comforcare.com.au/community-nursing-care",
+        "domain": "comforcare.com.au",
+        "title": "Community Nursing care | Comforcare.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://aptos.com.au/how-community-nursing-supports-health-and-independence-under-the-ndis/",
+        "domain": "aptos.com.au",
+        "title": "NDIS Community Nursing | In-Home Nursing Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://enablingcommunities.com.au/ndis-community-nursing-care-what-it-is-who-qualifies-how-to-access-it/",
+        "domain": "enablingcommunities.com.au",
+        "title": "Ultimate Guide to NDIS Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://onevisionsupportservices.com.au/understanding-ndis-community-nursing/",
+        "domain": "onevisionsupportservices.com.au",
+        "title": "Understanding NDIS Community Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://guardiansupportservices.com.au/services/community-nursing/",
+        "domain": "guardiansupportservices.com.au",
+        "title": "NDIS Community Nursing Care | Guardian Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://hellocaptaink.com.au/what-should-you-expect-from-a-qualified-ndis-community-nurse/",
+        "domain": "hellocaptaink.com.au",
+        "title": "What Should You Expect from a Qualified NDIS Community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.westernsupportservices.com.au/ndis-community-nursing-care-melbourne/",
+        "domain": "westernsupportservices.com.au",
+        "title": "NDIS Community Nursing Care Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://holisticcarensw.com.au/ndis-community-nursing-care-sydney/",
+        "domain": "holisticcarensw.com.au",
+        "title": "NDIS Community Nursing Care Sydney | Holistic Care NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://networkofcare.com.au/ndis-community-nursing-care/",
+        "domain": "networkofcare.com.au",
+        "title": "NDIS Community Nursing Care Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://safelane.com.au/blog/ndis-community-nursing-care/",
+        "domain": "safelane.com.au",
+        "title": "NDIS Community Nursing Care: Your Highly Informative ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://safepathdisability.com.au/services/community-nursing-care/",
+        "domain": "safepathdisability.com.au",
+        "title": "NDIS Community Nursing Care | Safe Path Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.admirecare.net.au/blog/maximizing-ndis-plan-include-community-nursing-care-supports",
+        "domain": "admirecare.net.au",
+        "title": "Adding Community Nursing to Your NDIS Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://weempowerdisability.com.au/ndis-community-nursing-mpowering-participants/",
+        "domain": "weempowerdisability.com.au",
+        "title": "NDIS Community Nursing: Empowering Participants ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://bettercapacity.com.au/community-nursing/",
+        "domain": "bettercapacity.com.au",
+        "title": "Community Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://medihealthconnect.au/ndis-community-nursing-first-visit",
+        "domain": "medihealthconnect.au",
+        "title": "NDIS Community Nursing: What to Expect at Your First Visit",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://aussiebridgecare.com.au/community-nursing-care",
+        "domain": "aussiebridgecare.com.au",
+        "title": "NDIS Community Nursing Brisbane | Nurse Home Visits",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.beyondhealthservices.com.au/blogs/understanding-the-ndis/the-vital-role-of-registered-nurses-in-ndis-support-plans",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Nursing Support: What May Be Funded?",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://simplybettercare.com.au/ndis-community-nursing/",
+        "domain": "simplybettercare.com.au",
+        "title": "NDIS Nursing & Registered Nurses Logan",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.providerplus.com.au/post/ndis-community-nursing-high-intensity-daily-personal-activities",
+        "domain": "providerplus.com.au",
+        "title": "NDIS Community Nursing vs High Intensity Daily Personal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://valuecare.org.au/community-participation-services/community-nursing-services/",
+        "domain": "valuecare.org.au",
+        "title": "Community Nursing Services - Value Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://vitalhomehealth.com.au/what-is-community-nursing/",
+        "domain": "vitalhomehealth.com.au",
+        "title": "What is Community Nursing Care Service & Who Is Eligible?",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.stjohnvic.com.au/seniors-community-care/services/community-nursing-service/",
+        "domain": "stjohnvic.com.au",
+        "title": "Community Nursing Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://universalcarers.com.au/resources/ndis-community-nursing-guide",
+        "domain": "universalcarers.com.au",
+        "title": "NDIS Community Nursing: What It Is and Who Needs It",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://acmesupportservices.com.au/blog/what-is-ndis-community-nursing",
+        "domain": "acmesupportservices.com.au",
+        "title": "What is NDIS community nursing and who is it for",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.carerz.com.au/understanding-community-nursing-care-and-its-benefits-for-ndis-participants/",
+        "domain": "carerz.com.au",
+        "title": "Understanding Community Nursing Care and Its Benefits ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "http://www.ndsprovider.com.au/services/community-nursing-care",
+        "domain": "ndsprovider.com.au",
+        "title": "NDIS Community Nursing Care - Support That Fits Your Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://msrcare.com.au/complete-guide-to-ndis-community-nursing-care-australia/",
+        "domain": "msrcare.com.au",
+        "title": "Complete Guide to NDIS Community Nursing Care Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.newaydisability.com.au/ndis-community-nursing-care-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://proactivecommunityservices.com.au/services/community-nursing-care/",
+        "domain": "proactivecommunityservices.com.au",
+        "title": "Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://qhacs.com.au/community-nursing/",
+        "domain": "qhacs.com.au",
+        "title": "Community Nursing | Disability Home Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.tendercareaustralia.com.au/blog/faqs-about-community-nursing-services",
+        "domain": "tendercareaustralia.com.au",
+        "title": "FAQs About Community Nursing Services : Everything You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://careindisability.com.au/service/community-nursing-care",
+        "domain": "careindisability.com.au",
+        "title": "Community Nursing Care | NDIS Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://kuremara.com.au/latest-news/a-participants-guide-to-accessing-community-nursing-in-your-ndis-plan/",
+        "domain": "kuremara.com.au",
+        "title": "A Participant's Guide to Accessing Community Nursing in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://handsforcommunity.com.au/blogs/how-ndis-community-nurses-work-to-bridge-healthcare-gaps/",
+        "domain": "handsforcommunity.com.au",
+        "title": "How NDIS Community Nurses Work to Bridge Healthcare ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://adorehealthcare.com.au/ndis-community-nursing-services-and-eligibility/",
+        "domain": "adorehealthcare.com.au",
+        "title": "NDIS Community Nursing: Services & Eligibility Guide 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://au.indeed.com/career-advice/finding-a-job/what-does-a-community-nurse-do",
+        "domain": "au.indeed.com",
+        "title": "What Does a Community Nurse Do? (Career Duties and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://apollocare24.com.au/ndis-community-nursing-care/",
+        "domain": "apollocare24.com.au",
+        "title": "NDIS Community Nursing Care: Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.cikzhealthcare.com.au/community-nursing",
+        "domain": "cikzhealthcare.com.au",
+        "title": "Community Nursing - CIKZ Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://mercydisabilitycare.com.au/blog/ndis-community-nursing-care-explained-a-2027-guide/",
+        "domain": "mercydisabilitycare.com.au",
+        "title": "NDIS Community Nursing Care Explained: A 2027 Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://refinedcare.com.au/understanding-community-nursing-care-under-the-ndis-what-you-need-to-know/",
+        "domain": "refinedcare.com.au",
+        "title": "Understanding Community Nursing Care Under the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://nepevecareservices.com.au/our-services/community-nursing-services/",
+        "domain": "nepevecareservices.com.au",
+        "title": "NDIS Community Nursing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://easability.com.au/blog/discover-ndis-community-nursing-services-eligibility-requirements-funding/",
+        "domain": "easability.com.au",
+        "title": "NDIS Community Nursing: Eligibility and Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://disabilitynursing.au/guides",
+        "domain": "disabilitynursing.au",
+        "title": "NDIS community nursing guides | disabilitynursing. ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://aeondisabilityservices.com.au/what-is-community-nursing-care-and-how-can-it-benefit-individuals-with-disabilities/",
+        "domain": "aeondisabilityservices.com.au",
+        "title": "What is Community Nursing Care How it Benefit Individuals",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.beyondhealthservices.com.au/blogs/understanding-the-ndis/how-community-nursing-care-under-the-ndis-can-support-you",
+        "domain": "beyondhealthservices.com.au",
+        "title": "Does the NDIS Fund Community Nursing?",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.pnyx.com.au/blogs/what-is-ndis-community-nursing-care",
+        "domain": "pnyx.com.au",
+        "title": "What is NDIS community nursing care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.apna.asn.au/profession/what-is-primary-health-care-nursing/community-health-nursing",
+        "domain": "apna.asn.au",
+        "title": "Community health nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://medihealthconnect.au/what-ndis-community-nurse-does",
+        "domain": "medihealthconnect.au",
+        "title": "What an NDIS Community Nurse Does Each Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://neemanursing.com.au/blog/what-falls-under-ndis-community-nursing-care/",
+        "domain": "neemanursing.com.au",
+        "title": "What Falls Under NDIS Community Nursing Care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://nursedcare.com.au/ndis-community-nursing-care-compassionate-in-home-health-support/",
+        "domain": "nursedcare.com.au",
+        "title": "NDIS Community Nursing Care: Expert Home Health Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://nationaldisabilitysolutions.com.au/community-nursing/",
+        "domain": "nationaldisabilitysolutions.com.au",
+        "title": "Community Participation NDIS Sydney | Social Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://advicecare.com.au/understanding-community-nursing-supports",
+        "domain": "advicecare.com.au",
+        "title": "Understanding Community Nursing Supports | NDIS Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://nationaldisabilityservicesaustralia.au/community-nursing-care.php",
+        "domain": "nationaldisabilityservicesaustralia.au",
+        "title": "Community Nursing Care for NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://onevisionsupportservices.com.au/ndis-community-nursing-care/",
+        "domain": "onevisionsupportservices.com.au",
+        "title": "NDIS Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://nursebychoice.com.au/blog/ndis-community-nursing",
+        "domain": "nursebychoice.com.au",
+        "title": "NDIS Community Nursing: What's Covered, Costs & Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://adorehealthcare.com.au/ndis-community-nursing-services/",
+        "domain": "adorehealthcare.com.au",
+        "title": "NDIS Community Nursing: Services, Eligibility & How to Get ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 1
+  },
+  "chosen": [
+    "https://starrcare.com.au/what-does-an-ndis-community-nurse-do/",
+    "https://healthproviderassist.com.au/wp-content/uploads/2022/05/NDIS-Handbook-Nursing.pdf",
+    "https://accessiblecare.com.au/ndis-community-nursing-care-plan-a-compassionate-guide-to-clinical-support-in-2026/",
+    "https://royaltyhealthcare.com.au/blog/ndis-community-nursing-when-its-funded-and-what-supports-you-can-request/",
+    "https://solvecare.com.au/ndis-community-nursing-what-is-covered-and-how-can-it-support-you-at-home/"
+  ],
+  "chosenAt": "2026-12-21T23:17:34.437Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/what-does-a-community-nurse-do",
+    "ok": true,
+    "title": "What Does a Community Nurse Do? NDIS Guide | Abundance",
+    "meta": "What does a community nurse do? The clinical tasks an NDIS community nurse covers at home, how the role differs from a support worker and who pays.",
+    "h1": "What Does a Community Nurse Do? Clinical Care at Home Under the NDIS",
+    "headings": [
+      "H1: What Does a Community Nurse Do? Clinical Care at Home Under the NDIS",
+      "H2: What a community nurse does",
+      "H2: A typical home visit, step by step",
+      "H2: Community nurse or support worker: where the line sits",
+      "H2: Tasks that need a nurse",
+      "H3: Wounds",
+      "H3: Catheters and continence",
+      "H3: Medication and injections",
+      "H2: How community nursing is funded in an NDIS plan",
+      "H2: Signs a nurse should be involved and is not",
+      "H2: What you can do between visits",
+      "H2: Community nurse questions"
+    ],
+    "words": 1674,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://starrcare.com.au/what-does-an-ndis-community-nurse-do/",
+      "ok": false,
+      "error": "The site answered 500"
+    },
+    {
+      "url": "https://healthproviderassist.com.au/wp-content/uploads/2022/05/NDIS-Handbook-Nursing.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 9161,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://accessiblecare.com.au/ndis-community-nursing-care-plan-a-compassionate-guide-to-clinical-support-in-2026/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://royaltyhealthcare.com.au/blog/ndis-community-nursing-when-its-funded-and-what-supports-you-can-request/",
+      "ok": true,
+      "title": "NDIS Community Nursing: When It&#039;s Funded and What Supports You Can Request",
+      "meta": "Learn when the NDIS funds community nursing, which nursing supports you can request in your plan, and how to get funding approved. A practical guide by Royalty Healthcare, Brisbane.",
+      "h1": "NDIS Community Nursing: When It&#8217;s Funded and What Supports You Can Request",
+      "headings": [
+        "H2: What are you looking for?",
+        "H1: NDIS Community Nursing: When It&#8217;s Funded and What Supports You Can Request",
+        "H3: NDIS Community Nursing: When It&#8217;s Funded and What Supports You Can Request",
+        "H2: What Is NDIS Community Nursing?",
+        "H2: When Does the NDIS Fund Community Nursing?",
+        "H3: 1. The nursing need must be directly related to your disability",
+        "H3: 2. The support must not be the responsibility of the health system",
+        "H3: 3. The support must be reasonable and necessary",
+        "H3: 4. You need clinical evidence to support the request",
+        "H3: 5. The right level of clinical delivery is not always funded with a nurse for every task",
+        "H3: 6. Where the funding sits in your plan",
+        "H2: What Community Nursing Supports Can You Request?",
+        "H3: 1. Medication management",
+        "H3: 2. Wound and pressure care",
+        "H3: 3. Continence assessment and support",
+        "H3: 4. Catheter care",
+        "H3: 5. Complex bowel care",
+        "H3: 6. Enteral (PEG) feeding and dysphagia support",
+        "H3: 7. Diabetes management",
+        "H3: 8. Respiratory and tracheostomy support",
+        "H3: 9. Seizure management",
+        "H3: 10. Health monitoring and nursing assessments",
+        "H3: 11. Training and delegation for your support team",
+        "H2: What the NDIS Will Not Fund",
+        "H2: How to Request Community Nursing in Your Plan: 5 Practical Steps",
+        "H2: Community Nursing with Royalty Healthcare",
+        "H4: NDIS Life Skills Development: Everyday Supports That Make Daily Living Easier",
+        "H4: Complex Care Under the NDIS: A Family Guide to High-Intensity Supports",
+        "H3: Leave a Reply",
+        "H2: Recent Posts",
+        "H3: Our Latest Post",
+        "H3: Your First NDIS STA Stay in",
+        "H3: SIL Commissioning Explained: What a Possible",
+        "H3: NDIS Plan Renewals Replace Rollovers in",
+        "H3: The NDIS 90-Day Claims Rule: What",
+        "H3: Preparing for Your NDIS Plan Review"
+      ],
+      "words": 2249,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://solvecare.com.au/ndis-community-nursing-what-is-covered-and-how-can-it-support-you-at-home/",
+      "ok": true,
+      "title": "NDIS Community Nursing: A Guide to Nursing Care at Home",
+      "meta": "Discover how NDIS Community Nursing supports disability-related health needs at home, what funding may cover and how to access personalised nursing care.",
+      "h1": "NDIS Community Nursing: What Is Covered and How Can It Support You at Home?",
+      "headings": [
+        "H1: NDIS Community Nursing: What Is Covered and How Can It Support You at Home?",
+        "H2: What Is NDIS Community Nursing?",
+        "H2: What Services Does NDIS Community Nursing Include?",
+        "H3: Wound and Pressure Care",
+        "H3: Medication Management",
+        "H3: Continence Care",
+        "H3: Catheter, Stoma and PEG Care",
+        "H3: Health Assessments and Care Planning",
+        "H3: Support Worker Training",
+        "H2: Does the NDIS Cover Community Nursing?",
+        "H2: What Is the Difference Between a Community Nurse and a Support Worker?",
+        "H2: How Can Community Nursing Support You at Home?",
+        "H2: How to Access NDIS Community Nursing",
+        "H2: Frequently Asked Questions",
+        "H3: Can an NDIS nurse visit me at home?",
+        "H3: Do I need nursing funding in my NDIS plan?",
+        "H3: Can a community nurse train my support workers?",
+        "H3: Where does Solve Care provide Community Nursing?",
+        "H2: Personalised Community Nursing With Solve Care",
+        "H3: References",
+        "H2: High Physical Support SDA in Tarneit VIC",
+        "H2: NDIS Plan Reassessment Changes 2026: What Participants Need to Know",
+        "H2: NDIS Changes Are Coming: What This Means for Solve Care Participants and Families",
+        "H2: How to Become an NDIS Support Coordinator",
+        "H2: What is the Eligibility Criteria Required to Access NDIS Supports?",
+        "H2: NDIS Accommodation Explained: SDA, SIL, and Everything In Between",
+        "H2: How Support Coordination Helps Build Independence",
+        "H2: How to Build a Strong Support Network as a Carer or Person with a Disability",
+        "H2: The Importance of Social Connections for People with Disabilities",
+        "H2: Breaking Down Disability Stereotypes: How Awareness Creates Inclusivity"
+      ],
+      "words": 1507,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "WebPage",
+        "Organization",
+        "Person",
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "WebPageElement",
+        "SearchAction"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a well-structured, answer-first guide with a nurse versus support worker table and 6 FAQs, which neither ranking blog competitor has. It trails on breadth of clinical tasks (royaltyhealthcare.com.au lists 11 supports), on NDIS funding criteria and request steps, on care-planning terms worth 210 searches each, and it carries no schema at all.",
+    "scoreNow": 61,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 3 task groups (wounds, catheters and continence, medication) plus PEG in its table, while royaltyhealthcare.com.au covers 11 supports, including diabetes, tracheostomy, seizures and bowel care, and both blog competitors explain how to access funding."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The page uses the core question phrases verbatim, but none of the 8 care-planning variants (210 searches each), 'ndis nursing' (260) or 'nursing plan' (70) appear as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 answer-first FAQs against 4 on solvecare.com.au and 0 on royaltyhealthcare.com.au, but it does not cover questions on what the NDIS will not fund or how to get nursing added to a plan."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 1,674 words against 2,249 on royaltyhealthcare.com.au, 1,507 on solvecare.com.au and 9,161 in the healthproviderassist PDF handbook."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "The page has 9 H2s, 3 H3s, 1 comparison table, step lists and key takeaways, while competitors have 0 tables, but royaltyhealthcare.com.au gives every supported task its own H3 (11 in total)."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while both blog competitors carry Article or BlogPosting, Person and WebPage markup, and solvecare.com.au also has BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a last-updated date, an organisation byline and AHPRA registration facts, but it has no named nurse author or reviewer and does not state the business's NDIS registration or its 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of the community nurse role",
+        "evidence": "H2: What a community nurse does, 'A community nurse is a registered or enrolled nurse who provides clinical care outside hospital'"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block under the opening section"
+      },
+      {
+        "topic": "Typical home visit process",
+        "evidence": "H2: A typical home visit, step by step (catch up, assess, provide care, teach, record and report)"
+      },
+      {
+        "topic": "Nurse versus support worker comparison",
+        "evidence": "H2: Community nurse or support worker: where the line sits, with a 9-row task table"
+      },
+      {
+        "topic": "Wound care",
+        "evidence": "H3: Wounds"
+      },
+      {
+        "topic": "Catheter and continence care",
+        "evidence": "H3: Catheters and continence"
+      },
+      {
+        "topic": "Medication and injections",
+        "evidence": "H3: Medication and injections"
+      },
+      {
+        "topic": "How NDIS funds nursing",
+        "evidence": "H2: How community nursing is funded in an NDIS plan, 'usually paid from the Core Supports budget'"
+      },
+      {
+        "topic": "Warning signs that nursing oversight is missing",
+        "evidence": "H2: Signs a nurse should be involved and is not"
+      },
+      {
+        "topic": "Qualifications, prescribing and district nurse questions",
+        "evidence": "H2: Community nurse questions (6 FAQs)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "How a community nurse writes and reviews the care plan",
+        "why": "The care-planning cluster has 8 variants at 210 searches each, all informational. The page mentions 'the care plan' only in passing, and no competitor covers it in depth.",
+        "keywords": [
+          "nursing care planning",
+          "care plan in nursing",
+          "care planning in nursing",
+          "care plan nurse",
+          "what is nursing care plan",
+          "nursing plan"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "NDIS funding criteria for nursing (disability related, not the health system's responsibility, reasonable and necessary, clinical evidence)",
+        "why": "royaltyhealthcare.com.au gives this 6 H3s and solvecare.com.au has a dedicated H2. Our page covers it in a single paragraph.",
+        "keywords": [
+          "ndis nursing"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "What the NDIS will not fund",
+        "why": "royaltyhealthcare.com.au has a dedicated H2. Our page has one sentence on post-operative care.",
+        "keywords": [
+          "ndis nursing"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How to get community nursing into an NDIS plan, step by step",
+        "why": "Both blog competitors have a how-to-access section (royaltyhealthcare.com.au uses 5 practical steps).",
+        "keywords": [
+          "ndis nursing"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Enteral (PEG) feeding and swallowing (dysphagia) support as a nursing task",
+        "why": "Both blog competitors give PEG its own heading. Our page mentions it only in a table row and a warning sign.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bowel care and stoma care",
+        "why": "royaltyhealthcare.com.au covers complex bowel care and solvecare.com.au covers stoma care. Our page mentions a bowel care plan in one line.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Diabetes management",
+        "why": "royaltyhealthcare.com.au has a dedicated H3. Our page mentions insulin only as an example of a delegated injection.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Respiratory and tracheostomy support",
+        "why": "royaltyhealthcare.com.au has a dedicated H3. It is not covered on our page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Seizure management",
+        "why": "royaltyhealthcare.com.au has a dedicated H3. It is not covered on our page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Health monitoring and nursing assessments as a stand-alone service",
+        "why": "Both blog competitors give assessments their own H3. Our page covers assessment only inside the visit steps.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "what does a community nurse do ndis guide",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and opening paragraph"
+      },
+      {
+        "keyword": "what does a community nurse do",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and opening sentence"
+      },
+      {
+        "keyword": "nursing care planning",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on how the nurse writes the care plan"
+      },
+      {
+        "keyword": "care plan in nursing",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening answer of the new care plan section"
+      },
+      {
+        "keyword": "care planning in nursing",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new care plan section body"
+      },
+      {
+        "keyword": "care plan nurse",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new care plan section, close variant in a sentence"
+      },
+      {
+        "keyword": "care plans nursing",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new care plan section body"
+      },
+      {
+        "keyword": "what is nursing care plan",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new FAQ"
+      },
+      {
+        "keyword": "nursing plan",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "funding section, where the nursing assessment is described"
+      },
+      {
+        "keyword": "ndis nursing",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "funding section H2 or its opening answer"
+      },
+      {
+        "keyword": "what is community nursing",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "What a community nurse does section"
+      },
+      {
+        "keyword": "community nurse responsibilities",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Tasks that need a nurse section"
+      },
+      {
+        "keyword": "what do community nurses do",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "closing paragraph"
+      },
+      {
+        "keyword": "district nurse",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "What Does a Community Nurse Do? NDIS Guide | Abundance",
+      "meta": "What does a community nurse do under the NDIS? Clinical tasks at home, nursing care planning, how the role differs from a support worker and how funding works.",
+      "h1": "What Does a Community Nurse Do? Clinical Care at Home Under the NDIS"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "How a community nurse writes and reviews the care plan",
+        "what": "Open with a 40 to 60 word answer on what a care plan in nursing is (the assessment, goals, tasks, frequency, who may do each task and when it is reviewed). Then explain nursing care planning for a participant and how the plan lets trained workers follow set routines."
+      },
+      {
+        "action": "improve",
+        "section": "How community nursing is funded in an NDIS plan",
+        "what": "Expand this into the NDIS nursing criteria as H3s: disability related need, not the health system's responsibility, reasonable and necessary, and clinical evidence from a nursing plan. Mention high intensity supports in one line and link to /blog/ndis-high-intensity-support-criteria."
+      },
+      {
+        "action": "add",
+        "section": "What the NDIS does not pay for",
+        "what": "Add a short table with two columns, 'NDIS funds' and 'Health system funds', using only the facts already on the page (ongoing disability-related nursing versus post-operative and acute care)."
+      },
+      {
+        "action": "add",
+        "section": "Getting nursing added to an NDIS plan",
+        "what": "Add numbered steps: get a nursing assessment that names each task and its frequency, share it with the planner or support coordinator, and review it at plan reassessment. Mention briefly and link to /blog/what-complex-care-means-ndis-plan for wider complex care funding."
+      },
+      {
+        "action": "improve",
+        "section": "Tasks that need a nurse",
+        "what": "Add H3s for PEG feeding and swallowing, bowel and stoma care, diabetes management, respiratory and tracheostomy care, and seizure management. Explain what the nurse does in each and which parts a trained worker may do. Only describe tasks the client confirms it delivers, and link the task list to /clinical-capabilities."
+      },
+      {
+        "action": "improve",
+        "section": "A typical home visit, step by step",
+        "what": "Add a one-line link to /blog/first-weeks-community-nursing-at-home for readers who want to know what the first weeks look like, instead of expanding onboarding detail here."
+      },
+      {
+        "action": "improve",
+        "section": "Community nurse questions",
+        "what": "Add FAQs on what a nursing care plan is and what the NDIS does not cover. Keep every answer answer-first and mirror all FAQs verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Byline and reviewer",
+        "what": "Add a named registered nurse reviewer with a short credential line, plus the business's NDIS registration and 10 years of experience. The reviewer name and credentials are a client input and must not be invented."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article (with dateModified), Person for the reviewer, BreadcrumbList (Home, Guides, this page) and FAQPage matching the visible questions."
+      },
+      {
+        "action": "improve",
+        "section": "Closing paragraph",
+        "what": "Keep the closing line informational. Mention the Sydney nursing agency briefly and link to /nursing-agency/sydney, and link the service to /services/community-nursing-care, without targeting either page's keyword here."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a community nurse do?",
+        "a": "A community nurse is a registered or enrolled nurse who provides clinical care outside hospital, most often in the person's home. The work includes assessing health needs, carrying out nursing procedures, managing medication, teaching the person and their carers, and coordinating with the GP and specialists so health needs are managed at home."
+      },
+      {
+        "q": "Does the NDIS pay for a community nurse?",
+        "a": "Yes, when the nursing need is ongoing and directly related to the participant's disability. It is funded as a disability-related health support, usually from the Core Supports budget. The NDIS does not pay for nursing that treats a separate health condition, such as care after an operation, which stays with the health system."
+      },
+      {
+        "q": "What is the difference between a community nurse and a support worker?",
+        "a": "The line sits at clinical judgement. A nurse decides what care is needed and carries out restricted or unpredictable tasks, such as assessing a wound or changing a catheter. A support worker helps with daily living and can follow a set clinical routine once a nurse has written the plan and confirmed the worker is competent."
+      },
+      {
+        "q": "Can a community nurse train my support workers?",
+        "a": "Yes. Training support workers is a recognised part of the role, and the NDIS can fund it. The nurse teaches the task, watches the worker do it and confirms they are competent before they work alone. This covers stable routines such as catheter care, bowel care plans and set subcutaneous injections."
+      },
+      {
+        "q": "How long is a community nurse visit?",
+        "a": "It depends on the care. A routine visit for a dressing or a catheter check is often under an hour. A first assessment or a complex review takes longer, because the nurse needs the full history and time to write the care plan that workers and family will follow between visits."
+      },
+      {
+        "q": "How do I get community nursing added to an NDIS plan?",
+        "a": "Start with a nursing assessment that names each clinical task the person needs and how often it is needed. That assessment is the evidence a planner needs to fund nursing as a disability-related health support. The need must be ongoing and come from the person's disability, not from a separate health condition."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "royaltyhealthcare.com.au",
+        "note": "It covers 11 nursing supports as separate H3s, sets out 6 NDIS funding criteria, and adds a 'What the NDIS will not fund' section and 5 practical steps to request nursing, all backed by BlogPosting and Person schema."
+      },
+      {
+        "domain": "solvecare.com.au",
+        "note": "It gives stoma and PEG care, health assessments and support worker training their own headings, adds a 'How to access' section, and carries Article, Person and BreadcrumbList schema."
+      },
+      {
+        "domain": "healthproviderassist.com.au",
+        "note": "Its 9,161-word NDIS nursing handbook PDF ranks on sheer depth of funding and task detail, even with no headings or schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1973,
+  "reportAt": "2026-12-21T23:18:43.288Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
