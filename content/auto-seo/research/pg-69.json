@@ -1,0 +1,1375 @@
+{
+  "pageId": "pg-69",
+  "path": "/locations/nsw/parramatta",
+  "keyword": "ndis provider parramatta nurse led care",
+  "createdAt": "2026-12-21T23:07:11.461Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585925",
+  "serpDone": true,
+  "location": {
+    "code": 9198766,
+    "name": "Parramatta, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://1careconnect.com.au/ndis-home-care-parramatta/",
+      "domain": "1careconnect.com.au",
+      "title": "NDIS Home Care Parramatta | Nurse-Led",
+      "position": 1
+    },
+    {
+      "url": "https://www.goodnurse.com.au/in-home-nursing-parramatta",
+      "domain": "goodnurse.com.au",
+      "title": "NDIS & In-Home Nursing Parramatta | Nurse-Led Care",
+      "position": 2
+    },
+    {
+      "url": "https://kangaroocare.com.au/home-version-2/",
+      "domain": "kangaroocare.com.au",
+      "title": "Registered NDIS - Kangaroo Care",
+      "position": 3
+    },
+    {
+      "url": "https://hexacare.com.au/ndis-support-in-merrylands-parramatta/",
+      "domain": "hexacare.com.au",
+      "title": "NDIS Support in Merrylands & Parramatta - HexaCare",
+      "position": 4
+    },
+    {
+      "url": "https://advancecareagency.com.au/ndis-provider-parramatta/",
+      "domain": "advancecareagency.com.au",
+      "title": "NDIS Provider Parramatta I Disability Support Services ...",
+      "position": 5
+    }
+  ],
+  "keywords": [],
+  "costUsd": 0.036,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585925",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:11:21.679Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://1careconnect.com.au/ndis-home-care-parramatta/",
+        "domain": "1careconnect.com.au",
+        "title": "NDIS Home Care Parramatta | Nurse-Led",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.goodnurse.com.au/in-home-nursing-parramatta",
+        "domain": "goodnurse.com.au",
+        "title": "NDIS & In-Home Nursing Parramatta | Nurse-Led Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://kangaroocare.com.au/home-version-2/",
+        "domain": "kangaroocare.com.au",
+        "title": "Registered NDIS - Kangaroo Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://hexacare.com.au/ndis-support-in-merrylands-parramatta/",
+        "domain": "hexacare.com.au",
+        "title": "NDIS Support in Merrylands & Parramatta - HexaCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://advancecareagency.com.au/ndis-provider-parramatta/",
+        "domain": "advancecareagency.com.au",
+        "title": "NDIS Provider Parramatta I Disability Support Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.synergycarelink.com/ndis-provider-nsw",
+        "domain": "synergycarelink.com",
+        "title": "Registered NDIS Provider Sydney & NSW - Synergy Care Link",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.trinitycarenursing.com.au/ndis-provider-western-sydney",
+        "domain": "trinitycarenursing.com.au",
+        "title": "Western Sydney & Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.phomecare.com.au/ndis-provider-parramatta/",
+        "domain": "phomecare.com.au",
+        "title": "NDIS Provider Parramatta | 24*7 | P Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.mmtcare.com.au/ndis-provider-sydney/parramatta",
+        "domain": "mmtcare.com.au",
+        "title": "NDIS Provider Parramatta | SIL & Daily Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://dmscare.com.au/ndis-provider-parramatta/",
+        "domain": "dmscare.com.au",
+        "title": "Professional NDIS Provider in Parramatta - DMS Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.wyndhamelitesupportservices.com.au/complex-care/nsw/parramatta/",
+        "domain": "wyndhamelitesupportservices.com.au",
+        "title": "Complex Care 24/7 in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://allarasupportservices.com.au/nursing/",
+        "domain": "allarasupportservices.com.au",
+        "title": "NDIS Community Nursing Provider Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://montessoricare.com.au/nsw/ndis-provider-parramatta/",
+        "domain": "montessoricare.com.au",
+        "title": "NDIS Provider Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.goodnurse.com.au/in-home-nursing-north-parramatta",
+        "domain": "goodnurse.com.au",
+        "title": "NDIS & In-Home Nursing North Parramatta | Nurse-Led Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://ekaacare.com.au/ndis-providers-parramatta/",
+        "domain": "ekaacare.com.au",
+        "title": "Registered NDIS Provider Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://enableu.com.au/locations/ndis-provider-parramatta/",
+        "domain": "enableu.com.au",
+        "title": "Local NDIS Provider Parramatta | Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.livaracare.com.au/ndis-provider-parramatta",
+        "domain": "livaracare.com.au",
+        "title": "NDIS Provider Parramatta NSW 2150",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://holisticcarensw.com.au/ndis-community-nursing-care-sydney/",
+        "domain": "holisticcarensw.com.au",
+        "title": "NDIS Community Nursing Care Sydney | Holistic Care NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://kuremara.com.au/ndis-provider-in-sydney/ndis-provider-in-parramatta-nsw/",
+        "domain": "kuremara.com.au",
+        "title": "NDIS Provider Parramatta | SIL, ILO, STA & Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.facebook.com/61566916141503/reels/",
+        "domain": "facebook.com",
+        "title": "Kind Touch Care Provider",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://abundancehealthcaregroup.com.au/locations/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Service Areas, Sydney and Perth",
+        "kind": "own"
+      },
+      {
+        "position": 22,
+        "url": "https://www.crosscarendis.com.au/cross-care-parramatta-2150-ndis-medicare-sydney-book-refer-home-visit-clinic-reports-allied-hea",
+        "domain": "crosscarendis.com.au",
+        "title": "Cross Care Parramatta | NDIS | Medicare | Book/Refer",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.buildkarendis.com.au/ndis-provider-parramatta",
+        "domain": "buildkarendis.com.au",
+        "title": "NDIS Provider Parramatta | Local Office",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.infoqore.com.au/directory.html?controller=search&categoryId=833&categorySearch=833&orderBy=distance%20asc&radius=100&start=260",
+        "domain": "infoqore.com.au",
+        "title": "NDIS Community Nursing Care - Business Listings",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://serenelife.com.au/locations/nsw/parramatta/",
+        "domain": "serenelife.com.au",
+        "title": "NDIS Provider In Parramatta - Serene Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://carevo.com.au/providers/ndis/nsw/parramatta/nurse-next-door-parramatta",
+        "domain": "carevo.com.au",
+        "title": "Nurse Next Door Parramatta - NDIS Care in Parramatta, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.abilityculturecare.com.au/community-home-nursing-care-parramatta/",
+        "domain": "abilityculturecare.com.au",
+        "title": "Community Home Nursing Care Services in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://safepathdisability.com.au/services/community-nursing-care/",
+        "domain": "safepathdisability.com.au",
+        "title": "NDIS Community Nursing Care | Safe Path Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://guardiannursingagency.com/locations/ndis-provider-sydney",
+        "domain": "guardiannursingagency.com",
+        "title": "Leading NDIS Provider Sydney | Trusted Home Care Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://holdhandservices.com.au/ndis-provider-parramatta/",
+        "domain": "holdhandservices.com.au",
+        "title": "NDIS Provider Parramatta | Registered NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://beyondservices.com.au/ndis-service-providers-parramatta/",
+        "domain": "beyondservices.com.au",
+        "title": "NDIS Registered Service Providers in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.liftandlive.com.au/services/community-nursing-care",
+        "domain": "liftandlive.com.au",
+        "title": "NDIS Community Nursing Care | Western Sydney & Central ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://mercihealth.com.au/ndis-nursing-services-parramatta/",
+        "domain": "mercihealth.com.au",
+        "title": "NDIS Nursing Services in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://ndis.registeredprovider.com.au/dil-se-care",
+        "domain": "ndis.registeredprovider.com.au",
+        "title": "Dil Se Care - NDIS Registered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://prime1care.com.au/ndis-provider-parramatta/",
+        "domain": "prime1care.com.au",
+        "title": "NDIS & Disability Support Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/new-south-wales-nsw/greater-metropolitan-outer-sydney/",
+        "domain": "ndisprovider.nurselinkhealthcare.com.au",
+        "title": "24/7 Registered NDIS Provider in Greater Sydney (NSW)",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://findmyprovider.com.au/services/community-nursing-care/parramatta-nsw",
+        "domain": "findmyprovider.com.au",
+        "title": "NDIS Community Nursing Care providers in Parramatta, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.cndservices.com.au/",
+        "domain": "cndservices.com.au",
+        "title": "Compassionate Nursing & Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://adcs.au/ndis-provider-parramatta/",
+        "domain": "adcs.au",
+        "title": "NDIS Provider Parramatta | Disability Support Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://whitebream.com.au/ndis/",
+        "domain": "whitebream.com.au",
+        "title": "NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://moonlightcare.com.au/community-nursing-care/",
+        "domain": "moonlightcare.com.au",
+        "title": "NDIS Community Nursing | Professional Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://hexacare.com.au/",
+        "domain": "hexacare.com.au",
+        "title": "HexaCare: Nurse-Led NDIS & Disability Support in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.allitycare.com.au/assist-personal-activities-high/",
+        "domain": "allitycare.com.au",
+        "title": "NDIS Assist Personal Activities High Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://tlkcare.com.au/locations/",
+        "domain": "tlkcare.com.au",
+        "title": "NDIS Provider Parramatta & Greater Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://gkhomecare.com.au/community-nursing/",
+        "domain": "gkhomecare.com.au",
+        "title": "NDIS Community Nursing Care Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.novida.com.au/locations/parramatta-nsw",
+        "domain": "novida.com.au",
+        "title": "NDIS Providers in Parramatta, NSW | Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://tqn.care/in-home-care/parramatta/",
+        "domain": "tqn.care",
+        "title": "Disability Home Care Parramatta - TQN Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://inspirehealthcare.com.au/ndis-services/parramatta/",
+        "domain": "inspirehealthcare.com.au",
+        "title": "NDIS Services Parramatta - Inspire Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.healthoncall.com.au/ndis-overview/community-nursing-complex-care",
+        "domain": "healthoncall.com.au",
+        "title": "NDIS Community Nursing - Health On Call",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.healthoncall.com.au/ndis-overview/community-nursing-complex-care",
+        "domain": "healthoncall.com.au",
+        "title": "NDIS Community Nursing - Health On Call",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://nursedcare.com.au/",
+        "domain": "nursedcare.com.au",
+        "title": "Nursed Care - Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://kinshipunitingservices.com/ndis-provider-parramatta/",
+        "domain": "kinshipunitingservices.com",
+        "title": "NDIS Provider Parramatta | Same Support Worker",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://ndisprovider.review/community-nursing/nsw/sydney/parramatta",
+        "domain": "ndisprovider.review",
+        "title": "Community Nursing & In-Home Clinical Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.goodnurse.com.au/services",
+        "domain": "goodnurse.com.au",
+        "title": "Our Services | NDIS Nursing & Home Care Westmead",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tegrityservices.com.au/ndis-provider-western-sydney",
+        "domain": "tegrityservices.com.au",
+        "title": "NDIS Provider Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.norella.com.au/ndis-provider-parramatta",
+        "domain": "norella.com.au",
+        "title": "NDIS Provider in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://compassionatelifecare.com.au/locations/sydney/",
+        "domain": "compassionatelifecare.com.au",
+        "title": "NDIS Provider Sydney — Eastern Suburbs & Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://triniticare.com.au/",
+        "domain": "triniticare.com.au",
+        "title": "Registered NDIS Provider in Central Coast, NSW | Triniticare",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.pinkcomfort.com.au/",
+        "domain": "pinkcomfort.com.au",
+        "title": "Pink Comfort",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.balforcare.com.au/ndis-providers-parramatta/",
+        "domain": "balforcare.com.au",
+        "title": "NDIS Provider Parramatta | Disability Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://mydisabilityprovider.com.au/location/parramatta/",
+        "domain": "mydisabilityprovider.com.au",
+        "title": "NDIS Provider Parramatta, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://phcndis.com.au/",
+        "domain": "phcndis.com.au",
+        "title": "Professional Health Care - NDIS Services in Sydney: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://mycarefinders.com.au/nsw/parramatta",
+        "domain": "mycarefinders.com.au",
+        "title": "NDIS providers in Parramatta, NSW | MyCareFinders",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://care2youhealthcare.com.au/ndis-provider-parramatta/",
+        "domain": "care2youhealthcare.com.au",
+        "title": "Trusted NDIS Provider in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://networkofcare.com.au/areas-we-serve/ndis-provider-in-parramatta/",
+        "domain": "networkofcare.com.au",
+        "title": "Registered NDIS Provider in Parramatta - Network of Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://mysunnyhealth.org/ndis-support",
+        "domain": "mysunnyhealth.org",
+        "title": "NDIS Support Services - My Sunny Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.navauracare.com.au/ndis-provider-parramatta.html",
+        "domain": "navauracare.com.au",
+        "title": "NDIS Provider Parramatta | Disability Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://lumincare.com.au/ndis/parramatta",
+        "domain": "lumincare.com.au",
+        "title": "NDIS Support in Parramatta: Behaviour Support & SIL",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://abundancehealthcaregroup.com.au/services/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Complex Care Services Under the NDIS",
+        "kind": "own"
+      },
+      {
+        "position": 70,
+        "url": "https://www.prestigecaresolutions.com.au/locations/parramatta.html",
+        "domain": "prestigecaresolutions.com.au",
+        "title": "NDIS Provider Parramatta | Disability Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://enableu.com.au/locations/enableu-parramatta/",
+        "domain": "enableu.com.au",
+        "title": "EnableU Parramatta - Local Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.supportinghandssyd.com.au/locations/parramatta",
+        "domain": "supportinghandssyd.com.au",
+        "title": "NDIS provider in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://serenelife.com.au/locations/nsw/western-sydney/",
+        "domain": "serenelife.com.au",
+        "title": "NDIS Provider In Western Sydney - Serene Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.mycarelinkau.com/provider/disability-care-and-support-pty-ltd",
+        "domain": "mycarelinkau.com",
+        "title": "My Care Link Australia | NDIS Provider Directory Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://ablewings.com.au/community-nursing-care-parramatta/",
+        "domain": "ablewings.com.au",
+        "title": "Community Nursing Care Parramatta | NDIS Nurse | Ablewings",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://comdisabilitycare.com.au/locations/parramatta",
+        "domain": "comdisabilitycare.com.au",
+        "title": "NDIS Provider in Parramatta | CDC",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.bluebirdagedcareanddisabilityservices.com.au/ndis-provider-parramatta/",
+        "domain": "bluebirdagedcareanddisabilityservices.com.au",
+        "title": "NDIS Provider Parramatta | Blue Bird Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://prtcas.com.au/ndis-provider-parramatta",
+        "domain": "prtcas.com.au",
+        "title": "NDIS Provider Parramatta | Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://tqn.care/ndis-provider/parramatta/",
+        "domain": "tqn.care",
+        "title": "NDIS Providers in Parramatta - TQN Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://medelacare.com.au/registered-ndis-provider-parramatta/",
+        "domain": "medelacare.com.au",
+        "title": "Registered NDIS Provider Parramatta - Medela Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://starletcareservices.com.au/ndis-provider-parramatta-1",
+        "domain": "starletcareservices.com.au",
+        "title": "Trusted NDIS Provider in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://hexacare.com.au/services/",
+        "domain": "hexacare.com.au",
+        "title": "NDIS Support Services in Sydney | Nurse-Led - HexaCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/new-south-wales-nsw/sydney-inner-metropolitan/city-of-sydney/",
+        "domain": "ndisprovider.nurselinkhealthcare.com.au",
+        "title": "Registered NDIS Provider in the City of Sydney Council",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://benigncare.com.au/locations/",
+        "domain": "benigncare.com.au",
+        "title": "NDIS Support Services Across Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.intromarket.com.au/australia/parramatta/ndis-provider",
+        "domain": "intromarket.com.au",
+        "title": "Find NDIS Providers in Parramatta, Australia - intromarket",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://benigncare.com.au/locations/",
+        "domain": "benigncare.com.au",
+        "title": "NDIS Support Services Across Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.intromarket.com.au/australia/parramatta/ndis-provider",
+        "domain": "intromarket.com.au",
+        "title": "Find NDIS Providers in Parramatta, Australia - intromarket",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.liftandlive.com.au/locations/parramatta",
+        "domain": "liftandlive.com.au",
+        "title": "NDIS Disability Support Parramatta NSW | Lift & Live",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://nursedcare.com.au/contact-us/",
+        "domain": "nursedcare.com.au",
+        "title": "Contact Us | NDIS Support & Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.inspirationalcare.com.au/services",
+        "domain": "inspirationalcare.com.au",
+        "title": "Our NDIS Services | Nurse-Led Disability Care Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.ndishub.au/provider.php?id=4888&loc=7322",
+        "domain": "ndishub.au",
+        "title": "Help And Care | NDIS Hub",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.upreachcareservices.com.au/parramatta",
+        "domain": "upreachcareservices.com.au",
+        "title": "NDIS disability support in Parramatta | Upreach Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://ndisprovidersaustralia.com.au/contact/",
+        "domain": "ndisprovidersaustralia.com.au",
+        "title": "Contact - NDIS Providers Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://serenelife.com.au/locations/nsw/",
+        "domain": "serenelife.com.au",
+        "title": "NDIS Provider In Greater Sydney - Serene Life",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 21
+  },
+  "chosen": [
+    "https://1careconnect.com.au/ndis-home-care-parramatta/",
+    "https://www.goodnurse.com.au/in-home-nursing-parramatta",
+    "https://kangaroocare.com.au/home-version-2/",
+    "https://hexacare.com.au/ndis-support-in-merrylands-parramatta/",
+    "https://advancecareagency.com.au/ndis-provider-parramatta/"
+  ],
+  "chosenAt": "2026-12-21T23:11:22.191Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/locations/nsw/parramatta",
+    "ok": true,
+    "title": "NDIS Provider Parramatta, Nurse-Led Care | Abundance",
+    "meta": "Parramatta NDIS provider with nurse-led complex care at home: high intensity supports, nursing visits and personal care near Westmead and beyond.",
+    "h1": "Parramatta NDIS Provider with Nurse-Led Complex Care",
+    "headings": [
+      "H1: Parramatta NDIS Provider with Nurse-Led Complex Care",
+      "H2: Complex NDIS care in Parramatta, overseen by nurses",
+      "H2: Supports for Parramatta participants",
+      "H3: High intensity daily personal activities",
+      "H3: Community nursing at home",
+      "H3: Daily personal care",
+      "H3: Community access and transport",
+      "H2: Close to Westmead: support after specialist treatment",
+      "H2: Apartment living and care at home: what changes",
+      "H2: Funding and service agreements",
+      "H2: Starting in Parramatta: steps and timing",
+      "H2: Registration, training and review",
+      "H2: Recent support in Parramatta",
+      "H2: From Westmead to Wentworth Point: where we go",
+      "H2: Parramatta NDIS questions"
+    ],
+    "words": 1564,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://1careconnect.com.au/ndis-home-care-parramatta/",
+      "ok": true,
+      "title": "NDIS Home Care Parramatta: In-Home Support | 1 Care Connect",
+      "meta": "NDIS in-home support in Parramatta: personal care, household help and meals from a nurse-led team with staff in the area. Call 1300 264 942.",
+      "h1": "NDIS home care Parramatta families can count on",
+      "headings": [
+        "H1: NDIS home care Parramatta families can count on",
+        "H2: What NDIS home care Parramatta support actually covers",
+        "H2: The Parramatta area we work across",
+        "H3: Why local matters",
+        "H3: A nurse-led team",
+        "H3: Culture and language",
+        "H2: Home care should help you live your life, not just get through the day.",
+        "H2: Which part of your plan pays for it",
+        "H3: Assistance with daily life",
+        "H3: Social and community participation",
+        "H3: Flexible within core",
+        "H2: How to start, in three steps",
+        "H3: Have a chat",
+        "H3: Plan at home",
+        "H3: Support begins",
+        "H2: Six questions worth asking any provider",
+        "H3: Where are your workers based?",
+        "H3: Will I see the same faces?",
+        "H3: What happens if a shift is missed?",
+        "H3: Who handles health needs?",
+        "H3: Can support change as I do?",
+        "H3: Are you registered?",
+        "H2: NDIS home care Parramatta questions, answered",
+        "H2: Let us talk about your week"
+      ],
+      "words": 1302,
+      "faqs": 7,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "AdministrativeArea"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.goodnurse.com.au/in-home-nursing-parramatta",
+      "ok": true,
+      "title": "NDIS & In-Home Nursing Parramatta | Nurse-Led Care &mdash; Good Nurse",
+      "meta": "Nurse-led NDIS support, community nursing, wound care and Support at Home aged care in Parramatta. Registered Nurses based in Westmead. Call 1300 457 557.",
+      "h1": "NDIS & In-Home Nursing in Parramatta",
+      "headings": [
+        "H1: NDIS & In-Home Nursing in Parramatta",
+        "H2: Services we provide in Parramatta",
+        "H2: Local care, local knowledge",
+        "H2: NDIS and Support at Home in Parramatta",
+        "H2: How to get started",
+        "H2: Questions from Parramatta families",
+        "H2: Also nearby",
+        "H2: Talk to a nurse",
+        "H2: Areas we cover"
+      ],
+      "words": 582,
+      "faqs": 5,
+      "schemaTypes": [
+        "WebSite",
+        "Service",
+        "MedicalBusiness",
+        "PostalAddress",
+        "Place",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://kangaroocare.com.au/home-version-2/",
+      "ok": true,
+      "title": "Kangaroo Care | Registered NDIS",
+      "meta": "Kangaroo care is Registered NDIS provider in Brisbane and melbourne offering personalised support to help participants live independently.",
+      "h1": "",
+      "headings": [
+        "H2: Doctor driven NDIS services",
+        "H2: Quick Connect",
+        "H2: Quality Care by Clinical Experts – Registered NDIS Provider",
+        "H2: What We Do",
+        "H2: Disabilities for Which Kangaroo Care Provide Supports",
+        "H3: Have questions? Call us:",
+        "H2: Kangaroo Care’s NIISQ-Aligned Holistic Recovery for Motor Vehicle Accident Victims",
+        "H2: Our specialties include",
+        "H3: Ventilator Support",
+        "H3: Catheter Management",
+        "H3: Tracheostomy Care",
+        "H3: Seizure Management",
+        "H3: Stoma Care",
+        "H3: Complex Bowel Care",
+        "H3: Wound Care",
+        "H3: Enteral Feeding (PEG/NG)",
+        "H2: Services",
+        "H3: End to End NDIS services",
+        "H3: High Intensity Supports",
+        "H3: SIL Homes",
+        "H3: Complex Mental Health Care",
+        "H3: Clinical Nursing Care",
+        "H3: Clinical Training Program",
+        "H2: Gallery",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H3: Online Medicine",
+        "H2: Service Recipient Says"
+      ],
+      "words": 610,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hexacare.com.au/ndis-support-in-merrylands-parramatta/",
+      "ok": true,
+      "title": "NDIS Support in Merrylands & Parramatta | HexaCare",
+      "meta": "Registered, nurse-led NDIS support in Merrylands and Parramatta: personal care, dementia and complex care, and community access. Call 02 9538 7546.",
+      "h1": "",
+      "headings": [
+        "H2: Nurse-Led NDIS Support, Close to Home",
+        "H2: Who We Support",
+        "H2: Our NDIS Supports in Merrylands and Parramatta",
+        "H2: Areas We Service",
+        "H2: Why Families Choose HexaCare",
+        "H2: Frequently Asked Questions",
+        "H3: Do I need to be with a registered NDIS provider to use HexaCare?",
+        "H3: What areas does HexaCare cover?",
+        "H3: Does HexaCare provide nursing-level care?",
+        "H2: Start Your NDIS Support Journey"
+      ],
+      "words": 438,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "Article",
+        "City",
+        "AdministrativeArea",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://advancecareagency.com.au/ndis-provider-parramatta/",
+      "ok": true,
+      "title": "NDIS Provider Parramatta I Disability Support Services Parramatta I Advance Care",
+      "meta": "Registered NDIS provider in Parramatta offering personal care, transport, hospital transition care, community nursing and more, tailored to you and your family .",
+      "h1": "",
+      "headings": [
+        "H2: NDIS Provider and Disability Support services in Parramatta",
+        "H2: NDIS Disability Support Services Parramatta",
+        "H3: NDIS Personal Care Paramatta",
+        "H3: NDIS Household task Paramatta",
+        "H3: NDIS Travel/ Transport Provider Paramatta",
+        "H3: Hospital discharge transition care NDIS parramatta",
+        "H3: Community nursing care Parramatta",
+        "H3: Supported Independent Living in Parramatta",
+        "H3: NDIS Life Stage Transition Support in Parramatta",
+        "H3: Innovative Community Participation in Parramatta",
+        "H3: NDIS Assist Access/Maintain Employment in Parramatta",
+        "H2: NDIS High Intensity & Complex Care Service Parramatta",
+        "H3: High Intensity Daily Personal Activities Parramatta",
+        "H3: PEG Feeding",
+        "H3: Urinary Catheter Care",
+        "H3: Complex Bowel Care",
+        "H3: Wound Care",
+        "H3: Forensic Mental Health Support",
+        "H3: NDIS Dementia Care in Parramatta",
+        "H3: NDIS Psychosocial Disability Support",
+        "H2: Local Healthcare & Community Access Around Parramatta",
+        "H3: Healthcare & Hospital Access",
+        "H3: Education & Training",
+        "H3: Getting Around Parramatta",
+        "H3: Community & Shopping",
+        "H3: Employment & Volunteering",
+        "H2: Why Choose Us as a NDIS service provider in Parramatta",
+        "H3: Local NDIS Team",
+        "H3: Consistent & Reliable Care",
+        "H3: Experienced Care Team",
+        "H3: Multilingual & Inclusive",
+        "H3: Support That Grows With You",
+        "H3: Transparent & Flexible Care",
+        "H2: Real Reviews From Parramatta families and Support Coordinators",
+        "H2: Area We Serve in and Around Parramatta",
+        "H2: Getting Started is Simple",
+        "H3: Reach Out",
+        "H3: We Listen",
+        "H3: Support Begins",
+        "H2: Frequently Asked Questions (FAQ's)"
+      ],
+      "words": 1780,
+      "faqs": 7,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Service",
+        "Offer"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Parramatta page is the deepest of the six pages compared on local specifics (1,564 words, 6 FAQs and the only comparison table), with unique Westmead discharge and apartment-living sections that no competitor has. It falls behind on structured data (no schema, while all 5 competitors carry some), visible reviews and clinical tasks shown as headings, which Advance Care and Kangaroo Care both list.",
+    "scoreNow": 68,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers 4 supports plus hospital discharge, apartments, funding, onboarding and registration, but it does not give clinical tasks (PEG, catheter, bowel, wound care) their own headings as Advance Care and Kangaroo Care do (8 or more each), and it has no section on choosing a provider like 1 C"
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "The title, H1 and opening carry 'NDIS provider', 'Parramatta' and 'nurse-led', but competitor variants such as 'NDIS home care Parramatta', 'disability support services Parramatta' and 'registered NDIS provider Parramatta' are missing or appear only once in body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 7 on 1 Care Connect and Advance Care and 5 on Good Nurse, but it has no question on registration status, worker consistency or which plan budget pays."
+      },
+      {
+        "area": "Depth and length",
+        "points": 8,
+        "max": 10,
+        "reason": "At 1,564 words it is second only to Advance Care (1,780) and well above the competitor average of about 940, with more local specifics than any of them."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "It has 15 headings and 1 real table (apartment planning), where no competitor has a table, but Advance Care uses 40 headings to break out services and clinical tasks, and the page lacks a decision table on supports and funding."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema was detected, while all 5 competitors carry some: Good Nurse has Service, MedicalBusiness and FAQPage, Advance Care has Service and Organization, and 3 have BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows the NDIS Registration ID 4-JCLD6XE, worker screening and the complaints pathway, but it has no reviews (Advance Care shows reviews and HexaCare has AggregateRating) and does not state the 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Nurse-led care model",
+        "evidence": "H2: Complex NDIS care in Parramatta, overseen by nurses (a registered nurse writes every care plan and signs off each worker)"
+      },
+      {
+        "topic": "Four Parramatta supports",
+        "evidence": "H2: Supports for Parramatta participants, with H3s for high intensity, community nursing, personal care and community access"
+      },
+      {
+        "topic": "Hospital discharge from Westmead",
+        "evidence": "H2: Close to Westmead: support after specialist treatment"
+      },
+      {
+        "topic": "Apartment and high rise care planning",
+        "evidence": "H2: Apartment living and care at home: what changes (7 row table)"
+      },
+      {
+        "topic": "Funding and service agreements",
+        "evidence": "H2: Funding and service agreements (Core Supports, NDIA managed, plan managed and self managed)"
+      },
+      {
+        "topic": "Onboarding steps and timing",
+        "evidence": "H2: Starting in Parramatta: steps and timing (reply within one business day, 5 steps)"
+      },
+      {
+        "topic": "Registration and worker screening",
+        "evidence": "H2: Registration, training and review (Registration ID 4-JCLD6XE, NDIS Worker Screening)"
+      },
+      {
+        "topic": "Suburb coverage",
+        "evidence": "H2: From Westmead to Wentworth Point: where we go (14 suburbs listed)"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "H2: Parramatta NDIS questions (6 questions on apartments, Westmead, Epping, weekends, clinics, changing providers)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Clinical tasks shown as headings",
+        "why": "Advance Care and Kangaroo Care give PEG feeding, catheter care, bowel care and wound care their own H3s. Our page names these tasks only in body text.",
+        "keywords": [
+          "peg feeding support parramatta",
+          "catheter care parramatta",
+          "complex bowel care parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Structured data for the location service",
+        "why": "All 5 competitors carry schema and Good Nurse has Service, MedicalBusiness and FAQPage. Our page has none.",
+        "keywords": [
+          "ndis provider parramatta"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Real reviews from Parramatta participants and coordinators",
+        "why": "Advance Care has a review section and HexaCare marks up AggregateRating. Our page has no reviews.",
+        "keywords": [
+          "ndis provider parramatta reviews"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How to choose a Parramatta NDIS provider",
+        "why": "1 Care Connect uses six provider-selection questions (same workers, missed shifts, registered, health needs) and Advance Care has a 'why choose us' block. Both are commercial decision support.",
+        "keywords": [
+          "ndis provider parramatta",
+          "nurse led care parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "NDIS home care in Parramatta wording",
+        "why": "1 Care Connect targets 'NDIS home care Parramatta' in its title and H1, and Good Nurse targets in-home care. Our page says 'care at home' but never uses the home care phrase.",
+        "keywords": [
+          "ndis home care parramatta",
+          "in home ndis support parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which part of the plan pays",
+        "why": "1 Care Connect breaks out Core budget categories under H3s. Our funding section is one paragraph with no table.",
+        "keywords": [
+          "ndis core supports parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and team stability",
+        "why": "Advance Care has 'Experienced Care Team' and 'Consistent and Reliable Care' headings. Our page does not state the 10 years in business.",
+        "keywords": [
+          "registered ndis provider parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Who we support in Parramatta",
+        "why": "HexaCare and Kangaroo Care list who and which conditions they support. Our page mentions brain and spinal injury only in passing.",
+        "keywords": [
+          "complex care parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Disability support services wording",
+        "why": "Advance Care's title and H2 target 'Disability Support Services Parramatta'. Our page uses the phrase once.",
+        "keywords": [
+          "disability support services parramatta"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis provider parramatta nurse led care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and opening paragraph"
+      },
+      {
+        "keyword": "ndis provider parramatta",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "opening paragraph and the provider-choice section"
+      },
+      {
+        "keyword": "nurse led care parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Complex NDIS care in Parramatta, overseen by nurses"
+      },
+      {
+        "keyword": "registered ndis provider parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Registration, training and review"
+      },
+      {
+        "keyword": "ndis home care parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Supports for Parramatta participants intro"
+      },
+      {
+        "keyword": "complex care parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new clinical tasks section"
+      },
+      {
+        "keyword": "high intensity supports parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: High intensity daily personal activities"
+      },
+      {
+        "keyword": "peg feeding support parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under the clinical tasks section"
+      },
+      {
+        "keyword": "catheter care parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under the clinical tasks section"
+      },
+      {
+        "keyword": "disability support services parramatta",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening section, replacing 'disability services in Parramatta'"
+      },
+      {
+        "keyword": "ndis provider westmead",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H2: Close to Westmead"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Provider Parramatta, Nurse-Led Care | Abundance",
+      "meta": "Registered NDIS provider in Parramatta with nurse-led care at home: high intensity supports, nursing visits and personal care from Westmead to Wentworth Point.",
+      "h1": "Parramatta NDIS Provider with Nurse-Led Complex Care"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Clinical tasks our Parramatta team carries out",
+        "what": "Add H3s for PEG feeding, catheter care, complex bowel care and pressure injury prevention, covering only the tasks the page already names. Under each, explain how the nurse trains and signs off the worker in the participant's own home. Mention the full task list briefly and link to /clinical-capabilities."
+      },
+      {
+        "action": "add",
+        "section": "Choosing an NDIS provider in Parramatta",
+        "what": "Answer-first decision support built around a short table: registered or not, who writes the plan, who trains workers, how fast they reply. Use only verified facts (Registration ID, nurse-written plans, one business day reply). Mention the registration difference briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you."
+      },
+      {
+        "action": "improve",
+        "section": "Registration, training and review",
+        "what": "State the 10 years in business and work in 'registered NDIS provider Parramatta' naturally. Ask the client whether worker consistency and missed-shift cover can be stated, and add them only once confirmed."
+      },
+      {
+        "action": "add",
+        "section": "What Parramatta families and coordinators say",
+        "what": "Show real reviews pulled from the connected Google Business Profile only. If none are available yet, list this as a client input and do not write placeholder testimonials."
+      },
+      {
+        "action": "improve",
+        "section": "Funding and service agreements",
+        "what": "Add a small table showing which plan budget usually funds each of the four supports and how each management type pays, without quoting prices."
+      },
+      {
+        "action": "improve",
+        "section": "Supports for Parramatta participants",
+        "what": "Open with one answer-first sentence using 'NDIS home care in Parramatta'. In the existing H3s, mention briefly and link to /services/community-nursing-care, /services/assist-personal-activities, /services/assist-travel-transport and /who-we-support/complex-high-intensity, and do not expand those topics here."
+      },
+      {
+        "action": "improve",
+        "section": "Close to Westmead: support after specialist treatment",
+        "what": "Keep this section local. Mention the discharge process briefly and link to /for-referrers/hospital-discharge-planners, and keep the existing link to /who-we-support/spinal-cord-injury. Add a link to /who-we-support/acquired-brain-injury where brain injury rehabilitation is mentioned."
+      },
+      {
+        "action": "improve",
+        "section": "Recent support in Parramatta",
+        "what": "Add short written job descriptions of real, consented Parramatta support, such as the type of building and the clinical task, so the section is not photos only. Hold the section until the client supplies them."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add LocalBusiness and Service schema with areaServed set to City of Parramatta suburbs and no street address unless the client confirms one. Add BreadcrumbList (Home, Locations, Sydney, Parramatta) and FAQPage mirroring the 6 visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Parramatta NDIS questions",
+        "what": "Add a seventh FAQ asking whether Abundance is a registered NDIS provider, answered from the Registration ID and registration groups already on the page."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Abundance Healthcare Group a registered NDIS provider in Parramatta?",
+        "a": "Yes. Abundance Healthcare Group is a registered NDIS provider, Registration ID 4-JCLD6XE, with registration groups that include high intensity personal activities and community nursing care. Workers hold an NDIS Worker Screening clearance, and complaints can be made to us or directly to the NDIS Commission."
+      },
+      {
+        "q": "What does nurse-led care mean for Parramatta participants?",
+        "a": "A registered nurse assesses the participant, writes the care plan and signs off each support worker before they work alone. The nurse stays responsible for the plan after the first week, and plans are reviewed after any hospital admission and whenever the participant's needs change."
+      },
+      {
+        "q": "Can you start care after a Westmead admission?",
+        "a": "Yes. Tell us the expected discharge date as early as possible. A nurse can assess on the ward where the hospital permits, and we aim to have the plan, trained workers and supplies in place for the day the participant goes home. We accept referrals from Westmead discharge planners."
+      },
+      {
+        "q": "How is nurse-led care paid for under the NDIS?",
+        "a": "Our supports are paid from the participant's NDIS plan, mostly from the Core Supports budget, at or below the NDIA's current price limits. We work with NDIA managed, plan managed and self managed funding. The service agreement lists every support item, the roster and any travel."
+      },
+      {
+        "q": "How quickly can support start in Parramatta?",
+        "a": "We reply on capacity within one business day. A registered nurse then assesses the participant, the service agreement is signed and workers are trained in the home. A stable routine can start quickly. A new discharge with several clinical tasks takes longer, because each worker must be signed off on each task."
+      },
+      {
+        "q": "Do you provide care in Parramatta high rise apartments?",
+        "a": "Yes. Before the first shift we record building access, lift size, visitor parking and where supplies will be stored. We also write a personal evacuation plan for the participant, because lifts cannot be used during a fire. Lift and doorway widths are measured before a hospital bed or hoist is ordered."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "advancecareagency.com.au",
+        "note": "Breaks every service and clinical task (PEG, catheter, bowel, wound care) into its own Parramatta-named H3 across 40 headings, and shows reviews from families and support coordinators."
+      },
+      {
+        "domain": "goodnurse.com.au",
+        "note": "Carries Service, MedicalBusiness and FAQPage schema, and puts 'nurse-led care' directly in its title."
+      },
+      {
+        "domain": "1careconnect.com.au",
+        "note": "Answers six provider-selection questions (same workers, missed shifts, registration) and explains which Core budget category pays."
+      },
+      {
+        "domain": "kangaroocare.com.au",
+        "note": "Lists clinical specialties under their own headings and has a dedicated testimonial section."
+      },
+      {
+        "domain": "hexacare.com.au",
+        "note": "Leads with 'Nurse-Led NDIS Support' as its first heading and marks up an AggregateRating."
+      }
+    ]
+  },
+  "aiUsd": 0.1942,
+  "reportAt": "2026-12-21T23:12:28.363Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
