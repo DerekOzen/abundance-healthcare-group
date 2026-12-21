@@ -1,0 +1,1820 @@
+{
+  "pageId": "pg-68",
+  "path": "/locations/nsw/western-sydney",
+  "keyword": "disability services western sydney",
+  "createdAt": "2026-12-21T23:00:51.577Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585901",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service",
+      "domain": "westernsydney.edu.au",
+      "title": "Disability Service",
+      "position": 1
+    },
+    {
+      "url": "https://woodville.org.au/for-families/disability-services/",
+      "domain": "woodville.org.au",
+      "title": "Disability Support Services In Western Sydney",
+      "position": 4
+    },
+    {
+      "url": "http://westerndisabilityservices.com.au/about-us.html",
+      "domain": "westerndisabilityservices.com.au",
+      "title": "About Us - Western Disability Services",
+      "position": 5
+    },
+    {
+      "url": "https://www.afford.com.au/disability-support-services-western-sydney/",
+      "domain": "afford.com.au",
+      "title": "Disability support services in Western Sydney | Contact us",
+      "position": 7
+    },
+    {
+      "url": "https://www.westernsydneyservices.com.au/services",
+      "domain": "westernsydneyservices.com.au",
+      "title": "Disability Support Services in Sydney",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "disability and support",
+      "volume": 2400,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "services for the disabled",
+      "volume": 2400,
+      "difficulty": 29,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services",
+      "volume": 1900,
+      "difficulty": 40,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability agencies near me",
+      "volume": 1600,
+      "difficulty": 26,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disabilities support services",
+      "volume": 1300,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services near me",
+      "volume": 1300,
+      "difficulty": 27,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support services for disabilities",
+      "volume": 1300,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "individual supports",
+      "volume": 880,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disabled near me",
+      "volume": 720,
+      "difficulty": 39,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "thorndale foundation",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability company near me",
+      "volume": 480,
+      "difficulty": 42,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "interaction disability",
+      "volume": 480,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "north west disability services australia limited",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support squad",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services usyd",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "usyd disability services",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability day program",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability support services near me",
+      "volume": 390,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "north west disability",
+      "volume": 390,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "north west disability services",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability support near me",
+      "volume": 320,
+      "difficulty": 21,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mccall services",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability assist",
+      "volume": 260,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability agencies",
+      "volume": 260,
+      "difficulty": 44,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "you me and the community",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "uniaccess",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability south west",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney assist",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability care near me",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability groups",
+      "volume": 170,
+      "difficulty": 23,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dsw disability services",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "outwest care",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sheltered workshops",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "your story community supports",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "able to thrive",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "acl disability services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disabilities center",
+      "volume": 140,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability day programs near me",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability organisations",
+      "volume": 140,
+      "difficulty": 45,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability service sydney",
+      "volume": 140,
+      "difficulty": 31,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services in sydney",
+      "volume": 140,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability south west ltd",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disabled care near me",
+      "volume": 140,
+      "difficulty": 25,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability centres near me",
+      "volume": 110,
+      "difficulty": 26,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hands for community",
+      "volume": 110,
+      "difficulty": 27,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what ability sydney",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "beyond fun casula",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disabilities programs",
+      "volume": 90,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability centre",
+      "volume": 90,
+      "difficulty": 23,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability centres",
+      "volume": 90,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability support agency near me",
+      "volume": 90,
+      "difficulty": 23,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability support centre",
+      "volume": 90,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability support companies near me",
+      "volume": 90,
+      "difficulty": 26,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "help on wheels",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "list of support services for disability",
+      "volume": 90,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "programs for disability",
+      "volume": 90,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "programs for people with disabilities",
+      "volume": 90,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sunnyfield chatswood",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support networks for disabilities",
+      "volume": 90,
+      "difficulty": 45,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sylvanvale disability",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tree of goals",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "warrior centre",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability center near me",
+      "volume": 70,
+      "difficulty": 33,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "student disability",
+      "volume": 70,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "adult with disabilities day program near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "adults with disabilities day programs near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "afford marrickville",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "usyd inclusion and disability services",
+      "volume": 50,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "western sydney developmental disability service",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services western sydney",
+      "volume": 20,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0564,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585901",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:05:57.265Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service",
+        "domain": "westernsydney.edu.au",
+        "title": "Disability Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.westernsydney.edu.au/future/student-life/disability-service",
+        "domain": "westernsydney.edu.au",
+        "title": "Disability Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/developmental-disability",
+        "domain": "nsw.gov.au",
+        "title": "Developmental disability services in Western Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://woodville.org.au/for-families/disability-services/",
+        "domain": "woodville.org.au",
+        "title": "Disability Support Services In Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "http://westerndisabilityservices.com.au/about-us.html",
+        "domain": "westerndisabilityservices.com.au",
+        "title": "About Us - Western Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service/services-and-facilities",
+        "domain": "westernsydney.edu.au",
+        "title": "Disability services and facilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.afford.com.au/disability-support-services-western-sydney/",
+        "domain": "afford.com.au",
+        "title": "Disability support services in Western Sydney | Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.westernsydneyservices.com.au/services",
+        "domain": "westernsydneyservices.com.au",
+        "title": "Disability Support Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.reddit.com/r/UWS/comments/1v8pgwd/disability_services/",
+        "domain": "reddit.com",
+        "title": "Disability Services? : r/UWS",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://goodcaredisability.com.au/services",
+        "domain": "goodcaredisability.com.au",
+        "title": "NDIS Disability Support Western Sydney | GoodCare Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://mccall.org.au/services/",
+        "domain": "mccall.org.au",
+        "title": "Disability Support Services | NDIS Provider in Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.chosen.family/finding-the-right-disability-support-in-western-sydney",
+        "domain": "chosen.family",
+        "title": "Finding the Right Disability Support in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.thorndale.com.au/",
+        "domain": "thorndale.com.au",
+        "title": "Thorndale Foundation | Disability Support Services Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/disability-services",
+        "domain": "nsw.gov.au",
+        "title": "Disability Services",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://abundancehealthcaregroup.com.au/locations/nsw/western-sydney/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Disability Services Western Sydney",
+        "kind": "own"
+      },
+      {
+        "position": 19,
+        "url": "https://www.evolutiondisability.com.au/",
+        "domain": "evolutiondisability.com.au",
+        "title": "Evolution Disability Services, Support Coordination in Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://skillwisedisability.com.au/locations/",
+        "domain": "skillwisedisability.com.au",
+        "title": "NDIS Provider Locations in Western Sydney | Skillwise",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://m.yelp.com/biz/western-sydney-developmental-disability-service-rydalmere",
+        "domain": "m.yelp.com",
+        "title": "Western Sydney Developmental Disability Service",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://wsbestcare.com/",
+        "domain": "wsbestcare.com",
+        "title": "Western Sydney Best Care – Best Disability Support Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.uniting.org/services/disability",
+        "domain": "uniting.org",
+        "title": "Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.betterlifecareservices.com.au/ndis-provider-locations/southwestern-sydney-ndis-support",
+        "domain": "betterlifecareservices.com.au",
+        "title": "NDIS Provider South West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://lavendersupport.com.au/disability-support",
+        "domain": "lavendersupport.com.au",
+        "title": "Disability Support Services | NDIS Support Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://accessaccom.com.au/finding-specialist-disability-accommodation-in-western-sydney-a-participants-guide/",
+        "domain": "accessaccom.com.au",
+        "title": "Finding Specialist Disability Accommodation in Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service/need-help/resources-and-publications",
+        "domain": "westernsydney.edu.au",
+        "title": "Talking to a Disability Advisor",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.nationalredress.gov.au/institutions/western-sydney-developmental-disability-service",
+        "domain": "nationalredress.gov.au",
+        "title": "Western Sydney Developmental Disability Service",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://sydwestms.org.au/",
+        "domain": "sydwestms.org.au",
+        "title": "SydWest Multicultural Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.facebook.com/Southwesterndisability/",
+        "domain": "facebook.com",
+        "title": "South Western Disability Services - SWDS",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.carexaustralia.com.au/high-quality-disability-care-in-western-sydney-carex-care",
+        "domain": "carexaustralia.com.au",
+        "title": "High Quality Disability Care in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.livaracare.com.au/blog/best-ndis-providers-western-sydney-disability-support",
+        "domain": "livaracare.com.au",
+        "title": "Best NDIS Providers in Western Sydney 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.instagram.com/reel/DgD1HGwjVuB/",
+        "domain": "instagram.com",
+        "title": "Caring for someone with disability? Tell us what support you ...",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.liftandlive.com.au/locations/western-sydney",
+        "domain": "liftandlive.com.au",
+        "title": "Disability Support Western Sydney — NDIS Registered Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.ndis.gov.au/participants/working-providers/finding-providers/provider-finder",
+        "domain": "ndis.gov.au",
+        "title": "Provider finder",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.nwds.org.au/",
+        "domain": "nwds.org.au",
+        "title": "North West Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.daymigo.com.au/listing/10131-western-sydney-university-disability-service-parramatta-camp",
+        "domain": "daymigo.com.au",
+        "title": "Western Sydney University Disability Service (Parramatta ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.zerolimitsdisabilityservices.com.au/",
+        "domain": "zerolimitsdisabilityservices.com.au",
+        "title": "Zero Limits Disability Services Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://westerndisabilityservices.com.au/services.html",
+        "domain": "westerndisabilityservices.com.au",
+        "title": "Our Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://kinshipunitingservices.com/ndis-disability-services/",
+        "domain": "kinshipunitingservices.com",
+        "title": "NDIS Disability Services Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.instagram.com/westernsydcss/",
+        "domain": "instagram.com",
+        "title": "Westernsydcss - Sydney, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://dsupportservices.com.au/",
+        "domain": "dsupportservices.com.au",
+        "title": "Disability Support Services Sydney | NDIS Provider NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://interactionservices.org/",
+        "domain": "interactionservices.org",
+        "title": "Interaction Disability Services: Disability Support Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/western-sydney-community-support-services-pty-ltd",
+        "domain": "ndiscommission.gov.au",
+        "title": "WESTERN SYDNEY COMMUNITY SUPPORT SERVICES ...",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://ndiswesternydney.com.au/",
+        "domain": "ndiswesternydney.com.au",
+        "title": "NDIS Support Services in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://wscss.com.au/about-us/",
+        "domain": "wscss.com.au",
+        "title": "About Western Sydney Community Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.localsearch.com.au/profile/western-sydney-services-ndis-service-provider-and-support/cmttc9pir010c02l2hv2l32is",
+        "domain": "localsearch.com.au",
+        "title": "Western Sydney Services - NDIS Service Provider & Support",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://idealcommunityservice.com.au/ndis-disability-support-sydney/",
+        "domain": "idealcommunityservice.com.au",
+        "title": "NDIS Disability Support Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://livingmyway.org.au/",
+        "domain": "livingmyway.org.au",
+        "title": "Living My Way: Empowering Disability Support Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://caretank.com.au/provider/western-disability-services-greenacre",
+        "domain": "caretank.com.au",
+        "title": "Western Disability Services, NDIS Provider in Greenacre NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://enableu.com.au/locations/enableu-western-sydney/",
+        "domain": "enableu.com.au",
+        "title": "EnableU Western Sydney - Local Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://dswdisability.com.au/",
+        "domain": "dswdisability.com.au",
+        "title": "DSW Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.quora.com/Where-can-we-find-the-best-NDIS-services",
+        "domain": "quora.com",
+        "title": "Where can we find the best NDIS services?",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.thejunctionworks.org/",
+        "domain": "thejunctionworks.org",
+        "title": "The Junction Works | NDIS Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.wesleymission.org.au/get-support/disability-services/",
+        "domain": "wesleymission.org.au",
+        "title": "Disability Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://adcs.au/ndis-provider-blacktown/",
+        "domain": "adcs.au",
+        "title": "NDIS Provider Blacktown | Disability Support Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.mapquest.com/au/new-south-wales/western-sydney-developmental-disability-service-795304746",
+        "domain": "mapquest.com",
+        "title": "Western Sydney Developmental Disability Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.westernsydneyservice.com.au/",
+        "domain": "westernsydneyservice.com.au",
+        "title": "Western Sydney Services | Registered NDIS Provider ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.disabilitysouthwest.org.au/",
+        "domain": "disabilitysouthwest.org.au",
+        "title": "DSW Disability Services (Disability South West LTD)",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://mccall.org.au/",
+        "domain": "mccall.org.au",
+        "title": "McCall Services: Disability Support Provider in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.edenability.com.au/ndis-provider-western-sydney/",
+        "domain": "edenability.com.au",
+        "title": "NDIS provider Western Sydney: Bossley Park and Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.chosen.family/disability-support-services-western-sydney",
+        "domain": "chosen.family",
+        "title": "Disability Support Services Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.facebook.com/WINNewsIllawarra/videos/over-11000-ndis-participants-across-our-region-are-about-to-have-their-social-an/2328306671078587/",
+        "domain": "facebook.com",
+        "title": "Over 11000 NDIS participants across our region are about to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.osanability.com.au/ndis/provider/western-sydney/",
+        "domain": "osanability.com.au",
+        "title": "NDIS Provider Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.westernsydneyservices.com.au/",
+        "domain": "westernsydneyservices.com.au",
+        "title": "Western Sydney Services | NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.westdisabilityhub.com.au/",
+        "domain": "westdisabilityhub.com.au",
+        "title": "westdisabilityhub.com.au NDIS Service Provider | Trusted ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://woodville.org.au/disability-hub-locations/",
+        "domain": "woodville.org.au",
+        "title": "Your Local Disability Support Hubs in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.pursueability.com/areas-we-service/western-sydney/",
+        "domain": "pursueability.com",
+        "title": "NDIS Support in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.afford.com.au/region-service/disability-support-services-western-sydney/des-iea-western-sydney/",
+        "domain": "afford.com.au",
+        "title": "Disability employment services Western Sydney | Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://a2zcareplus.com.au/specialist-disability-accommodation-western-sydney/",
+        "domain": "a2zcareplus.com.au",
+        "title": "Specialist Disability Accommodation Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/wnswlhd/services/disability",
+        "domain": "nsw.gov.au",
+        "title": "People with disability in Western NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://unifiedsteps.com.au/service-areas/",
+        "domain": "unifiedsteps.com.au",
+        "title": "NDIS service areas in Western Sydney - Unified Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.heartstead.com.au/best-providers-in/nsw/sydney/western-sydney/support",
+        "domain": "heartstead.com.au",
+        "title": "Best-rated disability support providers in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://dsx.org.au/providers/cmnnzd4dq0kiq13urgic06chb",
+        "domain": "dsx.org.au",
+        "title": "NDIS Provider in 2144 | DSX",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://withability.com.au/locations/nsw/",
+        "domain": "withability.com.au",
+        "title": "NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.disabilitysupportguide.com.au/profile/western-sydney-community-centre",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "Western Sydney Community Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://findmyprovider.com.au/provider/western-sydney-services",
+        "domain": "findmyprovider.com.au",
+        "title": "Western Sydney Services - NDIS Registered Provider in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://westerndisabilityservices.com.au/",
+        "domain": "westerndisabilityservices.com.au",
+        "title": "Western Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://enablehub.com.au/blog/how-to-find-the-right-disability-support-worker-in-western-sydney/",
+        "domain": "enablehub.com.au",
+        "title": "Finding a Disability Support Worker in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.westerncareenterprise.com.au/ndis-in-home-supports/",
+        "domain": "westerncareenterprise.com.au",
+        "title": "NDIS In-Home Support Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.facebook.com/p/Western-Sydney-Community-Support-Services-61557209308166/",
+        "domain": "facebook.com",
+        "title": "Western Sydney Community Support Services",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://adaptiveservice.com.au/locations/sydney",
+        "domain": "adaptiveservice.com.au",
+        "title": "NDIS Provider in Sydney NSW | Adaptive Service Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://ndmhs.com.au/ndis-sydney/western-suburbs/",
+        "domain": "ndmhs.com.au",
+        "title": "NDIS Provider Western Sydney, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.ndishub.au/provider.php?id=8758",
+        "domain": "ndishub.au",
+        "title": "Western Disability Support Pty Ltd - NDIS Hub",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.servicesaustralia.gov.au/disability-support-pension",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Disability Support Pension",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.westernsydney.edu.au/equity-inclusion-and-belonging/disabilities",
+        "domain": "westernsydney.edu.au",
+        "title": "Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://rosevillecare.com.au/western-sydney-support-services/",
+        "domain": "rosevillecare.com.au",
+        "title": "Our NDIS Support That Feels Like Family in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://wscss.com.au/",
+        "domain": "wscss.com.au",
+        "title": "NDIS Provider Western Sydney | Registered Supports | WSCSS",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://s3.fr-par.scw.cloud/ndis-providers-sydney-near-me/disability-services-sydney.html",
+        "domain": "s3.fr-par.scw.cloud",
+        "title": "Disability Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.miragenews.com/investing-in-solutions-to-ease-life-for-unpaid-1798731/",
+        "domain": "miragenews.com",
+        "title": "Investing in Solutions to Ease Life for Unpaid Carers",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://hireup.com.au/",
+        "domain": "hireup.com.au",
+        "title": "Hireup: Find Local Support Workers | Disability & Aged Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=vtaHqtHYCH8",
+        "domain": "youtube.com",
+        "title": "Supported Independent Living and the SDA - What you need to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://cg.maptons.com/p/703316910",
+        "domain": "cg.maptons.com",
+        "title": "Western Sydney Developmental Disability Service, carte ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://m.yelp.com/biz/western-sydney-developmental-disability-service-westmead",
+        "domain": "m.yelp.com",
+        "title": "WESTERN SYDNEY DEVELOPMENTAL DISABILITY ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://calso.com.au/directory/nsw/sydney/disability-support/western-sydney-community-support-services-pendle-hill-0e4becb",
+        "domain": "calso.com.au",
+        "title": "Western Sydney Community Support Services, Pendle Hill NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search",
+        "domain": "myagedcare.gov.au",
+        "title": "Find a Provider",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.nwds.org.au/locations",
+        "domain": "nwds.org.au",
+        "title": "Locations",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://ndiswesternydney.com.au/contact/",
+        "domain": "ndiswesternydney.com.au",
+        "title": "Contact - NDIS Western Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 18
+  },
+  "chosen": [
+    "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service",
+    "https://woodville.org.au/for-families/disability-services/",
+    "http://westerndisabilityservices.com.au/about-us.html",
+    "https://www.afford.com.au/disability-support-services-western-sydney/",
+    "https://www.westernsydneyservices.com.au/services"
+  ],
+  "chosenAt": "2026-12-21T23:05:57.799Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/locations/nsw/western-sydney",
+    "ok": true,
+    "title": "Disability Services Western Sydney | Abundance Healthcare",
+    "meta": "Disability services in Western Sydney for complex needs: high intensity support and nursing across Blacktown, Parramatta, Penrith and the Hills.",
+    "h1": "Disability Services in Western Sydney: Complex Care from Parramatta to Penrith",
+    "headings": [
+      "H1: Disability Services in Western Sydney: Complex Care from Parramatta to Penrith",
+      "H2: Complex disability support across Western Sydney",
+      "H2: What we provide west of Parramatta",
+      "H3: High intensity daily personal activities",
+      "H3: Community nursing at home",
+      "H3: Daily personal care",
+      "H3: Community access and transport",
+      "H2: Two health districts, two discharge pathways",
+      "H2: Western Sydney councils and how far we travel",
+      "H2: Paying for support: plan budgets we work with",
+      "H2: From enquiry to roster in Western Sydney",
+      "H2: Who checks the care",
+      "H2: Recent support in Western Sydney",
+      "H2: Western Sydney questions"
+    ],
+    "words": 1549,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.westernsydney.edu.au/students/services-and-facilities/disability-service",
+      "ok": false,
+      "error": "The site answered 406"
+    },
+    {
+      "url": "https://woodville.org.au/for-families/disability-services/",
+      "ok": true,
+      "title": "Disability Support Services In Western Sydney",
+      "meta": "Registered NDIS disability support in Western Sydney. Build your independence and live a life you love with our tailored services. Contact us today.",
+      "h1": "Disability Support Services in Western Sydney",
+      "headings": [
+        "H1: Disability Support Services in Western Sydney",
+        "H2: Supporting Disability Independence",
+        "H2: Our Disability Support Services",
+        "H4: Social Programs &#038; Events",
+        "H4: Community Hubs",
+        "H4: In Home and Individualised Support",
+        "H4: Support Coordination",
+        "H4: Supported Independent Living",
+        "H4: School Leaver Employment Supports",
+        "H4: Transport",
+        "H2: Preparing for the Workforce? Discover Our New SLES Module",
+        "H2: Create Lasting Memories with Our New Social Programs",
+        "H2: Disability Support for you to enjoy a life, you love!",
+        "H2: Disability Day Programs",
+        "H2: Social &#038; Community Participation",
+        "H2: Creating Connection, Building Independence",
+        "H2: Explore Our Disability Services Hubs",
+        "H2: Hear From Our Community",
+        "H2: Disability Programs that Foster Personal Connection and Potential",
+        "H3: Community &#038; Lifestyle Programs",
+        "H3: Pathway to Employment Program",
+        "H3: Transition from School Program",
+        "H2: Get In Touch With Woodville Alliance",
+        "H2: Current Events For You",
+        "H3: Healthy Cooking",
+        "H3: Harris Park Heritage Trail",
+        "H3: Campbelltown Arts Centre Outing",
+        "H3: New Year&#8217;s Decoration and Art and Craft at Canley Vale",
+        "H3: Mt Annan Botanical Gardens Visit",
+        "H3: Christmas and New Year&#8217;s Movie at Canley Vale",
+        "H3: Dumaresq St Cinema Outing",
+        "H3: Train Ride to the City",
+        "H3: Hey Caddy Mini Golf",
+        "H3: Healthy Cooking at Canley Vale Hub",
+        "H3: BBQ &#038; Social Gathering at Canley Vale Hub",
+        "H3: Mt Annan Botanical Gardens Visit",
+        "H4: Let&#8217;s keep in touch. Select what you are interested in and leave us your email address below and get informati",
+        "H2: Newsletter",
+        "H4: Enquire Now",
+        "H3: Independence with the care you need"
+      ],
+      "words": 4085,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "http://westerndisabilityservices.com.au/about-us.html",
+      "ok": true,
+      "title": "",
+      "meta": "Western Disability Services delivers personalised NDIS support across Sydney. Our compassionate team helps participants achieve independence, wellbeing, and community connection through tailored care plans.",
+      "h1": "About Us",
+      "headings": [
+        "H1: About Us",
+        "H2: Vision",
+        "H2: Mission"
+      ],
+      "words": 218,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.afford.com.au/disability-support-services-western-sydney/",
+      "ok": true,
+      "title": "Disability support services in Western Sydney | Contact us",
+      "meta": "Discover our disability support services in Western Sydney. Find homes, daily living support and inclusive community programs made for you. Learn more.",
+      "h1": "Disability support services Western Sydney",
+      "headings": [
+        "H1: Disability support services Western Sydney",
+        "H3: Let’s start exploring",
+        "H2: On This Page",
+        "H2: Unsure where to get started?",
+        "H4: I am a person with disability",
+        "H4: I am a family member/carer",
+        "H4: I am a support coordinator",
+        "H2: How we support you in Western Sydney",
+        "H4: Helping you live independently in Western Sydney",
+        "H2: Our services",
+        "H4: We offer supports that fit around you and your goals. That might mean helping with daily routines, joining community",
+        "H3: Accommodation",
+        "H4: Supported independent living (SIL) Western Sydney",
+        "H4: Specialist disability accommodation (SDA) Western Sydney",
+        "H4: Short term respite and medium term accommodation (STR/MTA)",
+        "H4: Individualised living options NDIS",
+        "H3: Community and lifestyle support",
+        "H4: Explore community activity program",
+        "H4: Drop-in community support",
+        "H3: Employment",
+        "H4: Inclusive Employment Australia in Western Sydney",
+        "H4: Youth employment coaching",
+        "H4: Australian disability enterprise employment",
+        "H3: In-home support",
+        "H4: In-home support in Western Sydney",
+        "H3: Support coordination",
+        "H4: NDIS support coordination in Western Sydney",
+        "H2: Why choose Afford",
+        "H2: Client stories",
+        "H4: Jean and Stephen’s happy SIL home",
+        "H4: – Jean, SIL client",
+        "H4: Jean and Stephen’s happy SIL home",
+        "H4: – Jean, SIL client",
+        "H4: In-home support",
+        "H4: – Samantha, In-home support client",
+        "H4: In-home support",
+        "H4: – Samantha, In-home support client",
+        "H4: Inclusive employment Australia",
+        "H4: – Marites, IEA client",
+        "H4: Inclusive employment Australia"
+      ],
+      "words": 1742,
+      "faqs": 0,
+      "schemaTypes": [
+        "CollectionPage",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.westernsydneyservices.com.au/services",
+      "ok": true,
+      "title": "Disability Support Services in Sydney | Western Sydney Services",
+      "meta": "Eleven NDIS-registered services, from supported independent living to daily living, cleaning and transport, each shaped around the person.",
+      "h1": "Support, shaped around you.",
+      "headings": [
+        "H1: Support, shaped around you.",
+        "H2: Supported Independent Living",
+        "H2: Eleven ways we show up.",
+        "H3: Support Coordination",
+        "H3: Assistance with Daily Living",
+        "H3: Community Participation",
+        "H3: Domestic Assistance",
+        "H3: Cleaning",
+        "H3: Transport",
+        "H3: Personal Care",
+        "H3: Capacity Building",
+        "H3: Lawn & Garden",
+        "H3: Supported Independent Living",
+        "H3: Respite",
+        "H2: We&#x27;ll help you figure out what fits."
+      ],
+      "words": 275,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is the deepest commercial page in this set for disability services in Western Sydney, with 1,549 words, 6 FAQs and the only table among the five pages, against competitors that carry no FAQs and no tables. It falls behind on schema (none, while 3 of 4 competitors carry BreadcrumbList or Organization markup), audience pathways, client stories and the broader 'disability support services' wording that 2 competitor H1s use.",
+    "scoreNow": 68,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 4 supports (high intensity, community nursing, personal care, community access and transport), while competitors list up to 11, including supported independent living (3 of 4), support coordination (3 of 4) and respite (2 of 4), none of which this page addresses, even to say whether "
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The primary keyword appears in the title, H1 and body, but 'disability support services' (the phrase in 2 of 4 competitor H1s, related to 'disabilities support services' at 1,300 and 'support services for disabilities' at 1,300) is not used as a phrase anywhere."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 6 commercial FAQs covering councils, nursing reach, hospital referrals, overnight support and travel charges, while 0 of 4 competitors have any FAQ. Questions on registration and funding types are answered in the body but not in the FAQ."
+      },
+      {
+        "area": "Depth and length",
+        "points": 8,
+        "max": 10,
+        "reason": "At 1,549 words the page sits close to Afford (1,742) and well above two competitors (218 and 275), but below Woodville (4,085), whose extra length comes mostly from event listings."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "The page has 9 H2s, 4 H3s and 1 council table, while competitors have 0 tables. There is no decision table showing which support fits which situation."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while 3 of 4 competitors carry BreadcrumbList and Woodville also carries Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page shows its NDIS Registration ID 4-JCLD6XE, NDIS Worker Screening and registered nurse oversight, but has no client stories (Afford shows 3 named stories and Woodville has a 'Hear From Our Community' section) and does not state the 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Disability Services Western Sydney | Abundance Healthcare; H1: Disability Services in Western Sydney: Complex Care from Parramatta to Penrith"
+      },
+      {
+        "topic": "High intensity disability support",
+        "evidence": "H3: High intensity daily personal activities (bowel care, PEG feeds, catheter care, set injections)"
+      },
+      {
+        "topic": "Nursing at home",
+        "evidence": "H3: Community nursing at home"
+      },
+      {
+        "topic": "Personal care",
+        "evidence": "H3: Daily personal care"
+      },
+      {
+        "topic": "Community access and transport",
+        "evidence": "H3: Community access and transport"
+      },
+      {
+        "topic": "Council coverage table",
+        "evidence": "H2: Western Sydney councils and how far we travel (table of 5 councils, example suburbs and hospitals)"
+      },
+      {
+        "topic": "Hospital discharge pathways",
+        "evidence": "H2: Two health districts, two discharge pathways (Westmead and Nepean)"
+      },
+      {
+        "topic": "NDIS funding and plan management",
+        "evidence": "H2: Paying for support: plan budgets we work with (Core Supports, NDIA managed, plan managed, self managed)"
+      },
+      {
+        "topic": "Enquiry to roster process",
+        "evidence": "H2: From enquiry to roster in Western Sydney (answer on capacity within one business day)"
+      },
+      {
+        "topic": "Registration and clinical oversight",
+        "evidence": "H2: Who checks the care (Registration ID 4-JCLD6XE, NDIS Worker Screening, registered nurse checks)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the page",
+        "why": "3 of 4 competitors carry BreadcrumbList and the page has none. LocalBusiness with areaServed and FAQPage matching the 6 visible FAQs are also absent.",
+        "keywords": [
+          "disability services western sydney"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "'Disability support services' wording",
+        "why": "2 of 4 competitor H1s use 'Disability Support Services in Western Sydney'. Related terms 'disabilities support services' and 'support services for disabilities' each have 1,300 searches, and the phrase is absent from the page.",
+        "keywords": [
+          "disabilities support services",
+          "support services for disabilities",
+          "disability support services near me"
+        ],
+        "volume": 1300,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Client stories and reviews",
+        "why": "Afford shows 3 client stories and Woodville has a community testimonials section. This page has a 'Recent support' heading but no real stories in its text.",
+        "keywords": [
+          "disability care near me"
+        ],
+        "volume": 170,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Pathways by audience (participant, family, support coordinator, hospital)",
+        "why": "Afford opens with 'I am a person with disability / family member / support coordinator'. This page mentions relatives and professionals only inside the process steps.",
+        "keywords": [
+          "disability services near me",
+          "disability support near me"
+        ],
+        "volume": 1300,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which support do I need: situation to service table",
+        "why": "No competitor has a decision table, so this is information gain. The page has only a geography table and no situation to service comparison.",
+        "keywords": [
+          "support services for disabilities"
+        ],
+        "volume": 1300,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Supported independent living and accommodation",
+        "why": "3 of 4 competitors list SIL, and Afford also lists SDA and respite. The page is silent, so searchers cannot tell whether it is offered. Confirm with the client before writing anything.",
+        "keywords": [
+          "disability services"
+        ],
+        "volume": 1900,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Support coordination",
+        "why": "3 of 4 competitors list support coordination. The page should state the client's position and link to the existing guide rather than claim a service.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Respite and short term support",
+        "why": "2 of 4 competitors list respite or short term accommodation. Confirm whether this is offered before adding it.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Years of experience",
+        "why": "The client has 10 years in business, which is not on the page. Competitors lean on community history in 'Why choose' sections.",
+        "keywords": [
+          "disability company near me"
+        ],
+        "volume": 480,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Day programs and group activities",
+        "why": "Woodville builds much of its page around day programs and events. 'disability day program' has 390 searches but is informational, so mention it only if the client offers it.",
+        "keywords": [
+          "disability day program"
+        ],
+        "volume": 390,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "disability services western sydney",
+        "volume": 20,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "disability support services western sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Complex disability support across Western Sydney (opening sentence)"
+      },
+      {
+        "keyword": "disabilities support services",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What we provide section, close variant in one sentence"
+      },
+      {
+        "keyword": "support services for disabilities",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new which support do I need table heading or intro"
+      },
+      {
+        "keyword": "disability services",
+        "volume": 1900,
+        "intent": "informational",
+        "inPage": true,
+        "where": "body, already present"
+      },
+      {
+        "keyword": "disability services near me",
+        "volume": 1300,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage (council table and service area), never written as 'near me'"
+      },
+      {
+        "keyword": "disability agencies near me",
+        "volume": 1600,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage and LocalBusiness areaServed schema"
+      },
+      {
+        "keyword": "disability support services near me",
+        "volume": 390,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage"
+      },
+      {
+        "keyword": "disability support near me",
+        "volume": 320,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage"
+      },
+      {
+        "keyword": "disability company near me",
+        "volume": 480,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage, plus trust section naming the provider"
+      },
+      {
+        "keyword": "disability care near me",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage"
+      },
+      {
+        "keyword": "disability support companies near me",
+        "volume": 90,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage"
+      }
+    ],
+    "recommended": {
+      "title": "Disability Services Western Sydney, NDIS Care | Abundance",
+      "meta": "Registered NDIS provider for disability services in Western Sydney: nurse-led high intensity support, home nursing, personal care and community access.",
+      "h1": "Disability Services in Western Sydney: Nurse-Led Complex Care at Home"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Complex disability support across Western Sydney",
+        "what": "Open with a one sentence, answer-first definition that uses 'disability support services in Western Sydney' as a phrase, then name the four supports and the registered NDIS status."
+      },
+      {
+        "action": "add",
+        "section": "Who we work with in Western Sydney",
+        "what": "Add short labelled paths for participants, family members, support coordinators and hospital discharge planners, each saying what to send and what happens next, using the referral details already on the page."
+      },
+      {
+        "action": "add",
+        "section": "Which support fits your situation?",
+        "what": "Add a semantic table that maps each situation to its support and NDIS budget: clinical tasks at home, nurse-only tasks, everyday personal care and getting to appointments. Use only the supports and budgets already named on the page."
+      },
+      {
+        "action": "improve",
+        "section": "What we provide west of Parramatta",
+        "what": "Add one sentence that states plainly whether supported independent living, respite and support coordination are offered, once the client confirms. For support coordination, mention it briefly and link to /blog/level-3-support-coordination. For clinical detail, mention it briefly and link to /clinical-capabilities."
+      },
+      {
+        "action": "improve",
+        "section": "Who checks the care",
+        "what": "Add the client's 10 years in business next to the Registration ID and worker screening line. Mention registration briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you."
+      },
+      {
+        "action": "improve",
+        "section": "Recent support in Western Sydney",
+        "what": "Fill this section with real, consented support examples or Google Business Profile reviews from Western Sydney clients. If none exist yet, list it as a client input rather than writing placeholder stories."
+      },
+      {
+        "action": "improve",
+        "section": "Western Sydney councils and how far we travel",
+        "what": "Keep the table, and keep the existing down-links to the Blacktown, Parramatta and Penrith child pages as in-prose anchors, without targeting those places' keywords here."
+      },
+      {
+        "action": "improve",
+        "section": "Western Sydney questions",
+        "what": "Add FAQs on registration and funding types, leading each answer with a direct reply. Keep the FAQ set commercial."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add BreadcrumbList (Home, Locations, Sydney, Western Sydney), a LocalBusiness or Service node with areaServed listing the five councils and no street address, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are you a registered NDIS provider in Western Sydney?",
+        "a": "Yes. Abundance Healthcare Group is a registered NDIS provider, Registration ID 4-JCLD6XE, and all workers hold an NDIS Worker Screening clearance. The register entry is public and shows which registration groups we hold, so you can check it before comparing providers in Western Sydney."
+      },
+      {
+        "q": "What disability services do you provide in Western Sydney?",
+        "a": "We provide four supports: high intensity daily personal activities, community nursing at home, daily personal care, and community access and transport. They can be combined on one roster, which suits people who need clinical care in the morning and ordinary support for the rest of the day."
+      },
+      {
+        "q": "Which NDIS funding types do you accept?",
+        "a": "We work with NDIA managed, plan managed and self managed funding. Most support is paid from the Core Supports budget, with nursing as a disability-related health support. Prices follow the NDIA's current pricing schedule, and the service agreement lists each support item before the first shift."
+      },
+      {
+        "q": "Who writes and checks the care plans?",
+        "a": "A registered nurse writes each plan, trains and signs off each worker on every task, and reviews the participant on a set schedule and after any hospital stay. The nurse is also the person workers call when something changes, so clinical oversight stays with one person."
+      },
+      {
+        "q": "How quickly will you tell me if you can help?",
+        "a": "We answer on capacity within one business day. Send the suburb, the supports needed and the hours. A nurse then assesses at home or on the ward, the service agreement is signed and workers are trained, with timing set mainly by how much clinical training the roster needs."
+      },
+      {
+        "q": "Do you take referrals from Westmead or Nepean hospitals?",
+        "a": "Yes. We accept referrals from discharge planners and social workers at any hospital, including Westmead and Nepean. A nurse can assess the participant on the ward where the hospital permits, so supports are ready for the discharge date. Neither district has a formal arrangement with us."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "woodville.org.au",
+        "note": "Woodville covers more ground, with 4,085 words, 7 listed services, day programs, community hubs, a testimonials section and Organization plus BreadcrumbList schema."
+      },
+      {
+        "domain": "westerndisabilityservices.com.au",
+        "note": "This domain gets exact match relevance from its name, but its ranking page is a 218 word About page with no services detail, so it is weak on content."
+      },
+      {
+        "domain": "afford.com.au",
+        "note": "Afford uses the exact 'Disability support services Western Sydney' H1, opens with audience pathways (participant, family, support coordinator), shows 3 client stories and carries BreadcrumbList schema."
+      },
+      {
+        "domain": "westernsydneyservices.com.au",
+        "note": "This site lists 11 NDIS supports, including SIL, respite and support coordination, in a compact format with BreadcrumbList schema, though in only 275 words."
+      }
+    ]
+  },
+  "aiUsd": 0.3252,
+  "reportAt": "2026-12-21T23:07:04.067Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
