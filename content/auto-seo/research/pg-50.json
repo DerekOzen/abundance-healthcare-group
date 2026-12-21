@@ -1,0 +1,1372 @@
+{
+  "pageId": "pg-50",
+  "path": "/blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis",
+  "keyword": "from goal setting to progress tracking making the most of your first 12 months on the ndis",
+  "createdAt": "2026-12-21T22:21:19.697Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585715",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.kiind.com.au/setting-goals-for-your-childs-ndis-plan/",
+      "domain": "kiind.com.au",
+      "title": "Setting NDIS goals for your child",
+      "position": 3
+    },
+    {
+      "url": "https://www.leapin.com.au/news/how-to-set-and-achieve-your-goals/",
+      "domain": "leapin.com.au",
+      "title": "NDIS Goals: How To Set And Achieve Your Goals",
+      "position": 4
+    },
+    {
+      "url": "https://raisingchildren.net.au/disability/services-support/ndis/how-to-set-your-childs-ndis-goals",
+      "domain": "raisingchildren.net.au",
+      "title": "NDIS goals for your child: what they are and how to set them",
+      "position": 5
+    },
+    {
+      "url": "https://fleethealthcare.com/ndis-goal-examples/",
+      "domain": "fleethealthcare.com",
+      "title": "NDIS Goals Examples: How to Set Meaningful ...",
+      "position": 7
+    },
+    {
+      "url": "https://myplanmanager.com.au/set-ndis-goals-with-greater-scope/",
+      "domain": "myplanmanager.com.au",
+      "title": "Set NDIS goals with greater SCOPE",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ndis goal",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis goals",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis goals examples",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.049,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585715",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:25:52.721Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://abundancehealthcaregroup.com.au/blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Making the Most of Your First 12 Months on the NDIS",
+        "kind": "own"
+      },
+      {
+        "position": 2,
+        "url": "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan",
+        "domain": "ndis.gov.au",
+        "title": "Creating your first plan",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.kiind.com.au/setting-goals-for-your-childs-ndis-plan/",
+        "domain": "kiind.com.au",
+        "title": "Setting NDIS goals for your child",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.leapin.com.au/news/how-to-set-and-achieve-your-goals/",
+        "domain": "leapin.com.au",
+        "title": "NDIS Goals: How To Set And Achieve Your Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://raisingchildren.net.au/disability/services-support/ndis/how-to-set-your-childs-ndis-goals",
+        "domain": "raisingchildren.net.au",
+        "title": "NDIS goals for your child: what they are and how to set them",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://abundancehealthcaregroup.com.au/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Making the Most of Your First 12 Months on the NDIS",
+        "kind": "own"
+      },
+      {
+        "position": 7,
+        "url": "https://fleethealthcare.com/ndis-goal-examples/",
+        "domain": "fleethealthcare.com",
+        "title": "NDIS Goals Examples: How to Set Meaningful ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://myplanmanager.com.au/set-ndis-goals-with-greater-scope/",
+        "domain": "myplanmanager.com.au",
+        "title": "Set NDIS goals with greater SCOPE",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.ndis.gov.au/participants/creating-plan/preparing-your-plan-meeting/how-set-goals",
+        "domain": "ndis.gov.au",
+        "title": "How to set goals",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.facebook.com/groups/197639763170166/posts/842142598719876/",
+        "domain": "facebook.com",
+        "title": "Tip #1 🎯 Keep track of your NDIS goals and review them ...",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.pursueability.com/how-to-prepare-for-your-first-ndis-plan-by-covering-daily-life-supports-and-goals/",
+        "domain": "pursueability.com",
+        "title": "How to prepare for your first NDIS plan by covering daily ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://alldisability.com.au/setting-ndis-goals-what-they-are-and-why-they-matter.html",
+        "domain": "alldisability.com.au",
+        "title": "Setting Ndis Goals What They Are And Why They Matter",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://empowerandshine.com.au/blog/ndis-progress-tracking-guide-goals-plan-reviews-cranbourne/",
+        "domain": "empowerandshine.com.au",
+        "title": "NDIS Plan Review: How to Track Progress & Goals (2026 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://acd.org.au/setting-your-childs-ndis-goals/",
+        "domain": "acd.org.au",
+        "title": "Setting your child's NDIS goals - ACD",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.astris-pme.com.au/blogs/all/the-importance-of-goal-setting-in-your-ndis-plan",
+        "domain": "astris-pme.com.au",
+        "title": "The Importance of Goal Setting in your NDIS Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://helpalliance.com.au/ndis-goal-examples",
+        "domain": "helpalliance.com.au",
+        "title": "100+ NDIS Goal Examples (2026) for Your Planning Meeting",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.care2empower.com.au/goals.html",
+        "domain": "care2empower.com.au",
+        "title": "Goals - Care2Empower",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://aptos.com.au/what-does-a-good-ndis-goal-look-like-writing-goals-that-get-funded/",
+        "domain": "aptos.com.au",
+        "title": "How to Write Strong NDIS Goals | A Practical Guide - Aptos",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://thesaltfoundation.org.au/ndis-blog/ndis-lifestyle-support/ndis-goal-setting/",
+        "domain": "thesaltfoundation.org.au",
+        "title": "NDIS Goal Setting: Building a Life Beyond the Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.ndis.gov.au/providers/working-provider/reporting-and-recording-keeping/guide-report-writing",
+        "domain": "ndis.gov.au",
+        "title": "Guide to report writing",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://focusedhealthcare.com.au/news/ndis-tips-for-goal-setting/",
+        "domain": "focusedhealthcare.com.au",
+        "title": "NDIS: Tips for Goal Setting",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.safepathdisability.com.au/blog/make-the-most-of-your-ndis-plan/",
+        "domain": "safepathdisability.com.au",
+        "title": "7 Ways to Make the Most of Your NDIS Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://gooddoers.com.au/blog/track-your-ndis-goals/",
+        "domain": "gooddoers.com.au",
+        "title": "How to Track Your NDIS Goals in Health and Wellbeing Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.holisticare.com.au/ndis-capacity-building-goals-how-to-measure-progress-towards-greater-independence/",
+        "domain": "holisticare.com.au",
+        "title": "NDIS Capacity Building Goals: Measuring Progress ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://fbacare.com.au/maximising-ndis-plan-success-through-goal-setting/",
+        "domain": "fbacare.com.au",
+        "title": "Maximising NDIS Plan Success Through Goal Setting",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://claro.com.au/blog/turning-goals-into-daily-life-how-ndis-planning-drives-independence/",
+        "domain": "claro.com.au",
+        "title": "NDIS Goal Planning: Turning Goals Into Daily Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.alignability.com.au/articles/a-guide-to-setting-ndis-goals",
+        "domain": "alignability.com.au",
+        "title": "A Guide to Setting NDIS Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://disabilityplanservices.com.au/blog/ndis-experts-goal-setting-tips/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "NDIS Plan Manager's Tips on Goal Setting",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://centreofhope.com.au/ndis-goals-examples-2026/",
+        "domain": "centreofhope.com.au",
+        "title": "NDIS Goals Examples: How to Write Goals for Your Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://myintegra.com.au/blog/ndis-goal-planner-setting-your-goals/",
+        "domain": "myintegra.com.au",
+        "title": "NDIS goal planner: setting your goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://astalty.com.au/features/ndis-goals",
+        "domain": "astalty.com.au",
+        "title": "NDIS Goals Tracking",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://vanacare.com.au/blog/ndis-goals-examples",
+        "domain": "vanacare.com.au",
+        "title": "NDIS goal examples you can make your own",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.instagram.com/p/DgooMTEhz0U/",
+        "domain": "instagram.com",
+        "title": "Your Goals. Your Starting Point. 🎯📝 Achieving big ...",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan/guide-your-first-plan",
+        "domain": "ndis.gov.au",
+        "title": "Guide to your first plan",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://supportd.com.au/glossary/ndis-progress-report",
+        "domain": "supportd.com.au",
+        "title": "NDIS Progress Report: what to include and when | Supportd",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://ariseservices.com.au/ndis-goal-setting/",
+        "domain": "ariseservices.com.au",
+        "title": "NDIS Goal Setting Made Simple",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://mycarespace.com.au/goal-setting",
+        "domain": "mycarespace.com.au",
+        "title": "NDIS Goal Setting and its Connection to your Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.bluebadgeinsurance.com.au/blog/tips-for-setting-ndis-goals-first-time/",
+        "domain": "bluebadgeinsurance.com.au",
+        "title": "Setting NDIS Goals for the First Time – Top Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://carevo.com.au/blog/ndis-goals-examples-smart-planning-guide",
+        "domain": "carevo.com.au",
+        "title": "NDIS Goals Examples 2026: 50+ SMART Goal Ideas for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.potentialme.com.au/setting-ndis-goals-that-actually-matter",
+        "domain": "potentialme.com.au",
+        "title": "NDIS Goal Setting: Making Your Plan Work for You",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.monarchcommunityhealthservices.com.au/setting-goals-in-an-ndis-plan-with-confidence.aspx",
+        "domain": "monarchcommunityhealthservices.com.au",
+        "title": "Setting Goals in an NDIS Plan With Confidence",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://myplanmanager.com.au/number-one-goal-funding/",
+        "domain": "myplanmanager.com.au",
+        "title": "Number one goal: funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://goodcompanyds.com.au/resources/ndis-progress-report-guide/",
+        "domain": "goodcompanyds.com.au",
+        "title": "How to write an NDIS provider report",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://planhero.com.au/blog-ndis/",
+        "domain": "planhero.com.au",
+        "title": "NDIS Resources",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.empowrd.com.au/how-to-set-and-achieve-your-ndis-goals-a-step-by-step-guide",
+        "domain": "empowrd.com.au",
+        "title": "How to Set and Achieve Your NDIS Goals: A Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.facebook.com/MecuraPtyLd/posts/starting-your-day-by-remembering-your-goals-can-make-a-powerful-difference-in-th/122210015474295024/",
+        "domain": "facebook.com",
+        "title": "Starting your day by remembering your goals can make a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://www.realcommunityservices.com.au/post/setting-goals-that-matter-how-to-make-the-most-of-your-ndis-plan",
+        "domain": "realcommunityservices.com.au",
+        "title": "How to Make the Most of Your NDIS Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.autism360.com/thriving-kids-ndis-changes/",
+        "domain": "autism360.com",
+        "title": "Will NDIS Changes Affect Your Child's Plan? Thriving Kids",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://handsforcommunity.com.au/a-guide-to-setting-achievable-ndis-milestones/",
+        "domain": "handsforcommunity.com.au",
+        "title": "A Guide to Setting Achievable NDIS Milestones",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://mcpm.net.au/identifying-and-setting-goals-to-your-ndis-plan/",
+        "domain": "mcpm.net.au",
+        "title": "Identifying And Setting Goals To Your NDIS Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://mycareliving.com.au/ndis-resources/how-do-we-set-goals-for-the-plan/",
+        "domain": "mycareliving.com.au",
+        "title": "How do we set goals for the plan?",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.ndis.gov.au/providers/working-participants/support-coordinators/what-are-support-coordinator-reporting-requirements",
+        "domain": "ndis.gov.au",
+        "title": "What are support coordinator reporting requirements",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.plantracker.com.au/a-quick-guide-to-setting-good-ndis-goals/",
+        "domain": "plantracker.com.au",
+        "title": "A quick guide to setting good NDIS goals - Plan Tracker",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://planpartners.com.au/knowledge/articles/good-ndis-goals",
+        "domain": "planpartners.com.au",
+        "title": "Setting good NDIS goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://mypcorp.com.au/blog/track-set-ndis-goals/",
+        "domain": "mypcorp.com.au",
+        "title": "How To Set And Track NDIS Goals As An NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://acd.org.au/wp-content/uploads/2020/10/Setting-your-childs-NDIS-goals-140125.pdf",
+        "domain": "acd.org.au",
+        "title": "Setting your child's NDIS goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://fivestarcommunitycare.com.au/2026-ndis-goal-planning-your-guide-to-setting-meaningful-goals/",
+        "domain": "fivestarcommunitycare.com.au",
+        "title": "2026 NDIS Goal Planning Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://helpinghandcare.com.au/setting-ndis-goals-you-can-actually-track/",
+        "domain": "helpinghandcare.com.au",
+        "title": "Setting NDIS Goals You Can Actually Track",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://freshpm.com.au/blog/ndis-goal-setting-guide.html",
+        "domain": "freshpm.com.au",
+        "title": "NDIS Goal Setting: How to Write Goals Your Plan Will Actually ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.ascendhealthgroup.com.au/news/effective-goal-setting-for-ndis-participants",
+        "domain": "ascendhealthgroup.com.au",
+        "title": "Effective Goal Setting for NDIS participants - Ascend Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://helpinghandcare.com.au/setting-ndis-goals-you-can-actually-track/",
+        "domain": "helpinghandcare.com.au",
+        "title": "Setting NDIS Goals You Can Actually Track",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://empowerandshine.com.au/blog/maximise-ndis-funding-young-adults-cranbourne/",
+        "domain": "empowerandshine.com.au",
+        "title": "How to Maximise Your NDIS Funding (2026 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://capitalguardians.com/ndis-goal-examples-and-planning-for-success/",
+        "domain": "capitalguardians.com",
+        "title": "Planning for Success - NDIS Goal Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://helpathandsupport.com.au/how-do-i-set-ndis-goals-this-year/",
+        "domain": "helpathandsupport.com.au",
+        "title": "How do I set NDIS goals this year?",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://slcn.com.au/how-to-develop-ndis-goals-for-your-child/",
+        "domain": "slcn.com.au",
+        "title": "How To Develop NDIS Goals For Your Child",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://ndaac.com.au/ndis-support-coordination/ndis-goals-setting/",
+        "domain": "ndaac.com.au",
+        "title": "NDIS Goals Setting - Disability Support Coordination Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.secondshift.com.au/guides/how-to-write-ndis-progress-report",
+        "domain": "secondshift.com.au",
+        "title": "How to Write an NDIS Progress Report - SecondShift",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://carebound.com.au/first-ndis-plan-easy-30-day-guide-for-families/",
+        "domain": "carebound.com.au",
+        "title": "First NDIS Plan? Your Easy 30-Day Guide to a Great Start",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.forwardplanningplus.com.au/guides/ndis-goals-and-progress-tracking",
+        "domain": "forwardplanningplus.com.au",
+        "title": "NDIS Goals & Progress Tracking",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.brevity.com.au/blog/ndis-goals/",
+        "domain": "brevity.com.au",
+        "title": "NDIS Participant Goals: What are they and why ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://thesaltfoundation.org.au/ndis-blog/ndis-lifestyle-support/achieving-ndis-capacity-building-goals/",
+        "domain": "thesaltfoundation.org.au",
+        "title": "Achieving NDIS Capacity Building Goals: My Journey and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneycaresupport.com.au/ndis-goals-examples/",
+        "domain": "sydneycaresupport.com.au",
+        "title": "How to Write Strong Goals for Your NDIS Plan (2026 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://wwhealthservices.au/news/maximising-your-ndis-plan-tips-for-achieving-your-goals",
+        "domain": "wwhealthservices.au",
+        "title": "Maximising your NDIS plan: tips for achieving your goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.manosupport.com.au/ndis-tips/start-the-year-strong",
+        "domain": "manosupport.com.au",
+        "title": "Start the Year Strong!",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://aiderra.com.au/ndis-progress-notes-software/",
+        "domain": "aiderra.com.au",
+        "title": "NDIS Progress Notes & Goal Tracking Software | Aiderra Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://stride.com.au/articles/setting-your-ndis-goals-objectives/",
+        "domain": "stride.com.au",
+        "title": "Setting your NDIS Goals & Objectives - Stride",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.ndismadeclear.com/first-90-days",
+        "domain": "ndismadeclear.com",
+        "title": "Your first 90 days with a new plan - NDIS Made Clear",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://trinityplanmanagement.com.au/ourblogs/ndis-goal-setting/",
+        "domain": "trinityplanmanagement.com.au",
+        "title": "Your Guide to Setting Personalised NDIS goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://myplanmanager.com.au/what-is-an-ndis-goal/",
+        "domain": "myplanmanager.com.au",
+        "title": "What are NDIS goals (and why do you need them)?",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.facebook.com/groups/3222684721370816/posts/3987428814896399/",
+        "domain": "facebook.com",
+        "title": "NDIS Tip: Keep track of your progress throughout the year.",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.noteable.com.au/features/goal-tracking",
+        "domain": "noteable.com.au",
+        "title": "Goal Progress Monitoring for NDIS Providers - Noteable",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://carryoverkids.com.au/ndis",
+        "domain": "carryoverkids.com.au",
+        "title": "Home practice and NDIS progress reports - Carryover Kids",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://mymobileplanmanager.com.au/blogs/set-ndis-plan-goals/",
+        "domain": "mymobileplanmanager.com.au",
+        "title": "How to Set NDIS Plan Goals: A Simple Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://centreofhope.com.au/your-participant-journey-with-ndis-from-application-to-ongoing-plan-use/",
+        "domain": "centreofhope.com.au",
+        "title": "NDIS Participant Journey: Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://mycarespace.com.au/resources/ndis-goal-setting-your-child",
+        "domain": "mycarespace.com.au",
+        "title": "NDIS Goal Setting for your child",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://carenhelp.com.au/blog/ndis-new-way-of-planning-explained",
+        "domain": "carenhelp.com.au",
+        "title": "The NDIS 'New Way of Planning'",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://blog.daar.com.au/blog/ndis-goals-that-work-speech-behaviour-examples-by-age",
+        "domain": "blog.daar.com.au",
+        "title": "ndis goals that work: behaviour examples by age - daar",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://stjudes.com.au/news/ndis-goals-examples",
+        "domain": "stjudes.com.au",
+        "title": "NDIS Goals Examples for Long-term and Short-term Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://maxpilot.com/features/goals-care-planning/",
+        "domain": "maxpilot.com",
+        "title": "NDIS Care Planning & Goals Software",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.circlesc.com.au/resources/guide-to-writing-an-effective-ndis-report-keys-for-success",
+        "domain": "circlesc.com.au",
+        "title": "Guide to Writing an Effective NDIS Report: Keys for Success",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://rebeccaturleamilliondreams.org/keeping-track-ndis/",
+        "domain": "rebeccaturleamilliondreams.org",
+        "title": "Keeping Track – NDIS - A Million Dreams",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://ariseservices.com.au/how-should-you-set-good-ndis-goals/",
+        "domain": "ariseservices.com.au",
+        "title": "How Should You Set Good NDIS Goals?",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://getnotescribe.com/blog/ndis-goal-writing-guide",
+        "domain": "getnotescribe.com",
+        "title": "NDIS Goal Writing Guide 2026 — SMART Goals with Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://permalink.com.au/ndis-goal-setting-in-2025-how-to-achieve-more-every-day/",
+        "domain": "permalink.com.au",
+        "title": "NDIS Goal Setting in 2025: How to Achieve More Every Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://mubakescareservices.com.au/articles/tracking-progress-towards-ndis-goals/",
+        "domain": "mubakescareservices.com.au",
+        "title": "How to Track Progress Towards NDIS Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.healthjourneypartner.com.au/library/tips-for-ndis-goal-setting/",
+        "domain": "healthjourneypartner.com.au",
+        "title": "Top 10 Tips For NDIS Goal Setting",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.ypcoordination.com.au/blog/pause-refelct-review",
+        "domain": "ypcoordination.com.au",
+        "title": "Why Now Is the Perfect Time to Review Your NDIS Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://myplanmanager.com.au/making-your-ndis-goals-work-for-you/",
+        "domain": "myplanmanager.com.au",
+        "title": "Making your NDIS goals work for you",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://ndisinsider.com/ndis-goals-examples",
+        "domain": "ndisinsider.com",
+        "title": "10+ NDIS Goals Examples That Actually Get Funded ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 1
+  },
+  "chosen": [
+    "https://www.kiind.com.au/setting-goals-for-your-childs-ndis-plan/",
+    "https://www.leapin.com.au/news/how-to-set-and-achieve-your-goals/",
+    "https://raisingchildren.net.au/disability/services-support/ndis/how-to-set-your-childs-ndis-goals",
+    "https://fleethealthcare.com/ndis-goal-examples/",
+    "https://myplanmanager.com.au/set-ndis-goals-with-greater-scope/"
+  ],
+  "chosenAt": "2026-12-21T22:25:52.843Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis",
+    "ok": true,
+    "title": "From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS | Abundance Healthcare Group",
+    "meta": "From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS",
+    "headings": [
+      "H1: From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS",
+      "H2: From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS",
+      "H2: 1. Why the First 12 Months Matter More Than You Think",
+      "H2: 2. Setting Goals You Can Actually Measure",
+      "H3: 2.1 Translate Aspirations Into Funding Language",
+      "H3: 2.2 Collect Baseline Evidence",
+      "H2: 3. Turning Goals Into Funded Supports",
+      "H3: Self-Managed",
+      "H3: Plan-Managed",
+      "H3: NDIA-Managed",
+      "H2: 4. Building Your Support Team Without Overwhelm",
+      "H2: 5. Progress Tracking Tools: From Apps to Simple Notebooks",
+      "H3: 5.1 Digital Options",
+      "H3: 5.2 Low-Tech Methods",
+      "H2: 6. Common Roadblocks and How to Stay on Track",
+      "H2: 7. When and How to Request a Plan Review",
+      "H2: 8. Mistakes to Avoid in Your First Year",
+      "H2: FAQs",
+      "H3: 1. Can I change goals mid-plan?",
+      "H3: 2. How often should I update progress notes?",
+      "H3: 3. Will unspent funds roll over?",
+      "H3: 4. What counts as strong evidence for a review?",
+      "H3: 5. Do I need to use only Sydney-based providers?",
+      "H2: Wrapping Up",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1562,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.kiind.com.au/setting-goals-for-your-childs-ndis-plan/",
+      "ok": true,
+      "title": "Setting NDIS goals for your child | Kiind",
+      "meta": "Navigating the NDIS can feel overwhelming. We’ve created this guide to help you set clear, effective NDIS goals for your child.",
+      "h1": "Setting NDIS goals for your child",
+      "headings": [
+        "H2: News & Media",
+        "H1: Setting NDIS goals for your child",
+        "H4: Setting goals for your child’s NDIS plan ensures they get the right support to thrive. These goals help decide the s",
+        "H5: Why goal setting matters",
+        "H5: Step-by-step guide on how to set effective and meaningful goals",
+        "H5: Understanding NDIS funding",
+        "H2: More news from Kiind",
+        "H2: More news from Kiind",
+        "H2: Highlights from Kiind’s 2026 Annual Report",
+        "H2: Kiind&#8217;s 2026 Key Systemic Advocacy Activities",
+        "H2: Introducing Pathfinders: A New Program Supporting Young People with Disability and their Families",
+        "H2: Bringing support to the community in Term 4",
+        "H2: Sew Choo Loh: From Cultural Stigma to Advocacy",
+        "H2: Understanding the Latest NDIS Reforms: Key Changes Families Need to Know",
+        "H2: What we know about Thriving Kids (so far)",
+        "H2: Meet our new CEO, Helen Nys",
+        "H2: Reflecting on our Impact: 2025 Annual Report"
+      ],
+      "words": 1099,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.leapin.com.au/news/how-to-set-and-achieve-your-goals/",
+      "ok": true,
+      "title": "NDIS Goals: How To Set And Achieve Your Goals | Leap in!",
+      "meta": "Goal-setting is an important part of the NDIS. We explore what goals are, why they’re important and how to set the right goals for you.",
+      "h1": "NDIS goals: How to set and achieve your goals.",
+      "headings": [
+        "H1: NDIS goals: How to set and achieve your goals.",
+        "H5: Goal-setting is an important part of the NDIS. Setting clear goals as part of your plan meetings means you’re more l",
+        "H2: What are NDIS goals?",
+        "H2: Goals and your NDIS Plan.",
+        "H2: How to get your NDIS goals funded.",
+        "H2: Types of NDIS goals.",
+        "H3: Short-term goals.",
+        "H3: NDIS goals examples: short-term goal.",
+        "H3: Medium to long term goals.",
+        "H3: NDIS goals examples: medium or long-term goals.",
+        "H3: SMART Goals.",
+        "H2: Steps for setting NDIS goals.",
+        "H2: 8 NDIS goal setting tips.",
+        "H2: Where to get help with NDIS goal setting.",
+        "H2: What to do if your goals change.",
+        "H3: How to change your goals with the NDIS.",
+        "H2: Reviewing your goals.",
+        "H2: Celebrate your successes.",
+        "H2: Get your free goals ebook!",
+        "H6: Never miss an update. Subscribe to the Leap in! newsletter.",
+        "H6: Categories.",
+        "H6: Recent news.",
+        "H6: Assistance with Daily Life: NDIS budget areas explained.",
+        "H6: 8 NDIS updates as we head into 2027.",
+        "H6: NDIS home modifications: What you need to know.",
+        "H6: Beyond the barriers: The beauty of living with disability in rural Australia.",
+        "H6: NDIS Improved Relationships explained.",
+        "H6: NDIS Capacity Building budgets: A closer look.",
+        "H6: Never miss an update. Subscribe to the Leap in! newsletter.",
+        "H3: RELATED ARTICLES",
+        "H5: Assistance with Daily Life: NDIS budget areas explained.",
+        "H5: 8 NDIS updates as we head into 2027.",
+        "H5: NDIS home modifications: What you need to know."
+      ],
+      "words": 2444,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://raisingchildren.net.au/disability/services-support/ndis/how-to-set-your-childs-ndis-goals",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://fleethealthcare.com/ndis-goal-examples/",
+      "ok": true,
+      "title": "Dietitian vs Nutritionist: What’s the Difference in Australia?",
+      "meta": "Learn the key differences between dietitians and nutritionists in Australia, and why accredited practising dietitians are the trusted choice for NDIS and aged care.",
+      "h1": "NDIS Goals Examples: How to Set Meaningful Goals That Support Your Plan",
+      "headings": [
+        "H1: NDIS Goals Examples: How to Set Meaningful Goals That Support Your Plan",
+        "H2: Key Takeaways",
+        "H2: Table of Contents",
+        "H2: Why NDIS Goals Matter",
+        "H2: How Goals Connect to Funding and Therapy",
+        "H2: SMART Goals Explained for the NDIS",
+        "H3: Why Are SMART Goals So Effective for the NDIS?",
+        "H3: Breaking Down SMART Goals",
+        "H3: Examples of Turning Vague Goals into SMART Goals",
+        "H2: Examples of NDIS Goals – Adults with Physical Disabilities",
+        "H3: Practical Examples of Goals:",
+        "H3: Why Tailored Goals Matter",
+        "H2: Examples of NDIS Goals – Children with Developmental Delays",
+        "H3: Practical Examples of Goals for Children:",
+        "H3: Why Family-Centred Goals Are Important",
+        "H2: Examples of NDIS Goals – Participants with Psychosocial Disabilities",
+        "H3: Practical Examples of Goals for Psychosocial Disabilities:",
+        "H3: Why Tailored Psychosocial Goals Matter",
+        "H2: Role of Allied Health in Goal Setting",
+        "H3: How Allied Health Professionals Support Goal Setting:",
+        "H2: How OTs Support Measurable, Report-Backed Goals",
+        "H3: What Makes OT Support Crucial in Goal Setting?",
+        "H3: Example of OT-Driven Goals",
+        "H2: Linking Goals to Improved Daily Living and Other Support Budgets",
+        "H3: Why Goals Influence Budgets",
+        "H3: Understanding the Budgets",
+        "H2: FAQs",
+        "H3: 1. What are examples of good NDIS goals?",
+        "H3: 2. How do I write NDIS goals for daily living?",
+        "H3: 3. How do NDIS goals affect my plan funding?",
+        "H3: 4. Can an OT help me set my NDIS goals?",
+        "H3: 6. Can Fleet Healthcare help with plan reviews?",
+        "H2: Book a Goal-Setting Session with Fleet Healthcare",
+        "H3: Ready to take the next step?",
+        "H2: Author Bio",
+        "H3: Related Posts",
+        "H3: What Common Habits Are Linked to Dementia?",
+        "H3: Chiropractic Care for Tension Headaches: What It Is, Who It Helps, and How to Access It in Australia",
+        "H3: What Is Remedial Massage and How Is It Different from a Relaxation Massage?",
+        "H2: Mobile Healthcare that comes to you"
+      ],
+      "words": 4923,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://myplanmanager.com.au/set-ndis-goals-with-greater-scope/",
+      "ok": true,
+      "title": "Set NDIS goals with greater SCOPE - My Plan Manager",
+      "meta": "We developed SCOPE – a simple way to think about your NDIS goals and make sure they&#x27;re working for you.",
+      "h1": "Set NDIS goals with greater SCOPE",
+      "headings": [
+        "H1: Set NDIS goals with greater SCOPE",
+        "H2: S - Stretch your goals by thinking bigger",
+        "H2: C - Capacity building helps you grow your skills and confidence",
+        "H2: O - Obtainable goals help turn big dreams into action",
+        "H2: P - Personal goals are the ones you'll be most motivated to work towards",
+        "H2: E - Everyday life focuses on the difference the goal will make",
+        "H2: Putting SCOPE into practice",
+        "H2: Recent posts",
+        "H2: Follow us",
+        "H2: You may also like...",
+        "H3: Explained: The NDIS 90-day claiming rule",
+        "H3: Changes to NDIS funding for Improved Daily Living Skills",
+        "H3: Changes to Assistance with Social, Economic and Community Participation funding in the NDIS",
+        "H3: Assistive technology rentals and the NDIS"
+      ],
+      "words": 1592,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "WebPage",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid first-year NDIS guide covering SMART goals, plan management types, progress tracking and plan reviews, but it never uses the exact phrases \"ndis goals\" or \"ndis goals examples\", which carry 210 and 110 monthly searches. Competitors win on goal examples, types of goals, Article schema and author bylines, and the longest ranking page (4,923 words) adds a table and key takeaways that this page lacks.",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "The page covers SMART goals, baseline evidence, the 3 plan management types, tracking tools and reviews, but it has no goal examples (covered by 2 of 4 competitors) and no short-term vs long-term goal types (covered by Leap in)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "Neither \"ndis goals\" (210) nor \"ndis goals examples\" (110) appears as a phrase in the title, H1 or body, and both appear in the headings of at least 2 competitors."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 5 FAQs, which beats 3 of the 4 competitors (0 detected), but there is a stray empty \"Frequently asked\" H2 and no FAQ on what a good NDIS goal example looks like."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,562 words the page sits above Kiind (1,099) and level with My Plan Manager (1,592), but below Leap in (2,444) and Fleet Healthcare (4,923)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The heading hierarchy is clear, but it has 0 tables against Fleet's 1, the self/plan/NDIA-managed comparison sits in prose under H3s, the H1 is duplicated as an H2, and there are 2 leftover H2s (\"Frequently asked\" and \"Talk to our complex-care team\")."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema was detected, while all 4 competitors carry Article or BlogPosting schema and 3 add BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The meta states a nurse-led registered NDIS provider with Reg ID 4-JCLD6XE, but the body shows no author byline, last updated date or the 10 years of experience, while 2 competitors carry a Person author."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Why the first year matters",
+        "evidence": "H2: 1. Why the First 12 Months Matter More Than You Think"
+      },
+      {
+        "topic": "SMART goal setting",
+        "evidence": "H2: 2. Setting Goals You Can Actually Measure (Specific, Measurable, Achievable, Relevant, Time-bound)"
+      },
+      {
+        "topic": "Wording goals in funding language",
+        "evidence": "H3: 2.1 Translate Aspirations Into Funding Language"
+      },
+      {
+        "topic": "Baseline evidence",
+        "evidence": "H3: 2.2 Collect Baseline Evidence (OT functional assessments, videos, support worker notes)"
+      },
+      {
+        "topic": "Plan management types",
+        "evidence": "H3: Self-Managed, Plan-Managed, NDIA-Managed"
+      },
+      {
+        "topic": "Choosing providers",
+        "evidence": "H2: 4. Building Your Support Team Without Overwhelm"
+      },
+      {
+        "topic": "Progress tracking tools",
+        "evidence": "H2: 5. Progress Tracking Tools: From Apps to Simple Notebooks"
+      },
+      {
+        "topic": "Roadblocks",
+        "evidence": "H2: 6. Common Roadblocks and How to Stay on Track"
+      },
+      {
+        "topic": "Plan reviews",
+        "evidence": "H2: 7. When and How to Request a Plan Review"
+      },
+      {
+        "topic": "First-year mistakes and FAQs",
+        "evidence": "H2: 8. Mistakes to Avoid in Your First Year; H2: FAQs (5 questions)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "NDIS goals examples",
+        "why": "110 searches a month; Fleet Healthcare builds its H1 and 3 H2s around examples, and Leap in has 2 example H3s",
+        "keywords": [
+          "ndis goals examples"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What NDIS goals are (plain definition)",
+        "why": "\"ndis goals\" and \"ndis goal\" each get 210 searches; Leap in opens with \"What are NDIS goals?\" and Fleet with \"Why NDIS Goals Matter\"",
+        "keywords": [
+          "ndis goals",
+          "ndis goal"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Short-term vs medium and long-term goals",
+        "why": "Leap in splits goals by timeframe with examples, which fits a 12-month plan cycle",
+        "keywords": [
+          "ndis goals"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "How goals link to budgets (Core, Capacity Building, Capital) in a table",
+        "why": "Fleet, Kiind and Leap in all explain how goals drive funding; Fleet uses a table",
+        "keywords": [
+          "ndis goal"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Article schema, breadcrumb and author",
+        "why": "All 4 competitors carry Article or BlogPosting schema; the page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "why": "Fleet Healthcare opens with a Key Takeaways H2 that gives readers a quick summary",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Who can help you set goals (LAC, OT, support coordinator)",
+        "why": "Leap in (\"Where to get help\") and Fleet (\"Role of Allied Health in Goal Setting\") both cover this",
+        "keywords": [
+          "ndis goal"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Goals for children and family-centred goals",
+        "why": "Kiind's whole page and a Fleet section cover goals for children",
+        "keywords": [
+          "ndis goals examples"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Goal examples by support need (physical, psychosocial)",
+        "why": "Fleet gives separate example sets for physical, developmental and psychosocial disability",
+        "keywords": [
+          "ndis goals examples"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "A goal framework beyond SMART",
+        "why": "My Plan Manager builds its page on a SCOPE framework (Stretch, Capacity, Obtainable, Personal, Everyday)",
+        "keywords": [
+          "ndis goals"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Celebrating progress",
+        "why": "Leap in closes with a \"Celebrate your successes\" H2, which ties well into progress tracking",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "from goal setting to progress tracking making the most of your first 12 months on the ndis",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and opening paragraph"
+      },
+      {
+        "keyword": "ndis goals",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "title, opening definition sentence, H2 \"What NDIS Goals Are and Why They Shape Your First Plan\""
+      },
+      {
+        "keyword": "ndis goal",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "section 2 body and the FAQ on changing goals"
+      },
+      {
+        "keyword": "ndis goals examples",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 \"NDIS Goals Examples for Your First 12 Months\" and an FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Goals: First 12 Months in Sydney | Abundance Healthcare",
+      "meta": "Set NDIS goals you can measure, track progress and prepare for your plan review in your first 12 months. Practical tips from a registered Sydney NDIS provider.",
+      "h1": "From Goal Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "From Goal-Setting to Progress Tracking: Making the Most of Your First 12 Months on the NDIS",
+        "what": "Remove this H2, which repeats the H1. Open instead with a one-sentence definition of NDIS goals, then a short Key Takeaways list."
+      },
+      {
+        "action": "add",
+        "section": "What NDIS Goals Are and Why They Shape Your First Plan",
+        "what": "Explain answer-first in 40 to 60 words that NDIS goals are the statements in your plan that funded supports link back to. Then cover short-term vs medium and long-term goals within the 12-month cycle."
+      },
+      {
+        "action": "add",
+        "section": "NDIS Goals Examples for Your First 12 Months",
+        "what": "Turn vague goals into measurable ones, building on the travel and fitness examples already on the page, for daily living, community participation and health. Keep every example general, with no claims about outcomes."
+      },
+      {
+        "action": "improve",
+        "section": "3. Turning Goals Into Funded Supports",
+        "what": "Replace the three H3 prose blocks with a real table under a question heading (\"Self, plan or NDIA-managed: which suits your first year?\") comparing who pays, provider choice and paperwork. Use only the facts already on the page."
+      },
+      {
+        "action": "add",
+        "section": "How Your Goals Connect to Core, Capacity Building and Capital Budgets",
+        "what": "Add a short table that maps example goals to the budget area named on the page, so readers see why the goal wording matters at review time."
+      },
+      {
+        "action": "improve",
+        "section": "4. Building Your Support Team Without Overwhelm",
+        "what": "Add who can help set goals (LAC, OT, support coordinator). Mention specialist coordination briefly and link to /blog/level-3-support-coordination. Mention building a support network briefly and link to /blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability."
+      },
+      {
+        "action": "improve",
+        "section": "5. Progress Tracking Tools: From Apps to Simple Notebooks",
+        "what": "Add a simple monthly tracking template table (goal, measure, baseline, this month, evidence) and a closing note on celebrating milestones."
+      },
+      {
+        "action": "improve",
+        "section": "FAQs",
+        "what": "Delete the empty \"Frequently asked\" H2. Add a question on NDIS goals examples and make every answer lead with a direct 40 to 60 word reply. Add FAQPage schema that mirrors the visible questions word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Talk to our complex-care team",
+        "what": "Add an author or reviewer byline from the nurse-led team (the name and credentials need client input), a visible Last updated date, and NDIS Registered status with Reg ID 4-JCLD6XE in the body. For first-time basics, mention briefly and link to /blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with author, datePublished and dateModified, plus BreadcrumbList (Home, Blog, this article) and an Organization publisher."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I change my NDIS goals mid-plan?",
+        "a": "Yes, but the NDIA funds the supports linked to the goals in your current plan. If a new focus emerges, keep records of the change and present them at your next review. For urgent changes, you can request a light-touch review, which handles small tweaks and is usually processed faster."
+      },
+      {
+        "q": "How often should I update progress notes?",
+        "a": "Monthly updates are a safe rhythm for most participants. Complex therapies may need fortnightly notes, while less intensive supports can be recorded every quarter. Whatever schedule you choose, link each entry to the specific measures in your goals so your records show clear progress at review time."
+      },
+      {
+        "q": "Will unspent NDIS funds roll over to my next plan?",
+        "a": "No. Unused funding expires at the end of the plan period. Review your plan usage every quarter and, where permitted, redirect under-used categories to supports that better meet your current needs. Spending without a link to your goals can weaken the case for future funding."
+      },
+      {
+        "q": "What counts as strong evidence for a plan review?",
+        "a": "Strong evidence includes therapy progress reports, functional assessments, incident logs, and dated photos or videos that show why adjustments are needed. The NDIA prefers evidence-based requests, so collate reports, progress data and any new specialist letters. Submitting complete documentation upfront reduces follow-up delays."
+      },
+      {
+        "q": "What makes a good NDIS goal?",
+        "a": "A good NDIS goal is specific, measurable, achievable, relevant and time-bound within your 12-month plan. For example, rather than \"get fit\", write \"participate in weekly adaptive sports sessions to improve cardiovascular health and social engagement\". Wording like this links directly to funding categories and makes it easier for planners to allocate funds."
+      },
+      {
+        "q": "Do I need to use only Sydney-based providers?",
+        "a": "Not necessarily. Local providers can reduce travel costs and make face-to-face sessions possible, but you can choose telehealth or regional specialists if they better meet your goals. If you do, be ready to explain how that choice supports the goals written in your plan."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "fleethealthcare.com",
+        "note": "Leads with Key Takeaways, gives NDIS goals examples for 3 disability groups, includes a table and an author bio, and runs to 4,923 words."
+      },
+      {
+        "domain": "leapin.com.au",
+        "note": "Defines NDIS goals, separates short-term from medium and long-term goals with worked examples, and covers how to change goals and where to get help."
+      },
+      {
+        "domain": "myplanmanager.com.au",
+        "note": "Uses a memorable SCOPE framework, with one H2 per letter, that gives readers a distinctive alternative to SMART goals."
+      },
+      {
+        "domain": "kiind.com.au",
+        "note": "Targets parents with a step-by-step guide to child goals, backed by Article, BreadcrumbList and Person schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1854,
+  "reportAt": "2026-12-21T22:26:59.553Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
