@@ -1,0 +1,1582 @@
+{
+  "pageId": "pg-77",
+  "path": "/services/assist-personal-activities",
+  "keyword": "ndis personal care in sydney and perth",
+  "createdAt": "2026-12-21T23:20:48.695Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585949",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://apollocareservices.com.au/",
+      "domain": "apollocareservices.com.au",
+      "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
+      "position": 3
+    },
+    {
+      "url": "https://lindacare.com.au/",
+      "domain": "lindacare.com.au",
+      "title": "Lindacare: NDIS Provider Perth | Registered NDIS Provider",
+      "position": 4
+    },
+    {
+      "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+      "domain": "austcareprofessionals.com.au",
+      "title": "Registered NDIS support services provider in Perth & Sydney",
+      "position": 5
+    },
+    {
+      "url": "https://sydneycaresupport.com.au/tag/personal-care-ndis/",
+      "domain": "sydneycaresupport.com.au",
+      "title": "personal care NDIS Archives",
+      "position": 6
+    },
+    {
+      "url": "https://www.conceptcare.com.au/",
+      "domain": "conceptcare.com.au",
+      "title": "Concept Care: NDIS Disability Service Provider in Sydney ...",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "linds",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "apollo care services",
+      "volume": 260,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "new care services",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services perth wa",
+      "volume": 260,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services perth western australia",
+      "volume": 260,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability service perth",
+      "volume": 210,
+      "difficulty": 46,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability services perth",
+      "volume": 210,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "apollo care alliance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aastha community services",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "apollo aged care",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "danecare",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis service provider perth",
+      "volume": 90,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aged care cabramatta",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "quirindi care services",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ahanacare",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disability companies in perth",
+      "volume": 70,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "indigo aged care",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "royal care services",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "complex high care disability services",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "linda care",
+      "volume": 50,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis provider in perth",
+      "volume": 50,
+      "difficulty": 34,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0505,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585949",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:25:55.970Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndis.gov.au/participants/working-providers/finding-providers/provider-finder",
+        "domain": "ndis.gov.au",
+        "title": "Provider finder",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://abundancehealthcaregroup.com.au/services/assist-personal-activities/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Personal Care in Sydney and Perth",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://apollocareservices.com.au/",
+        "domain": "apollocareservices.com.au",
+        "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://lindacare.com.au/",
+        "domain": "lindacare.com.au",
+        "title": "Lindacare: NDIS Provider Perth | Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+        "domain": "austcareprofessionals.com.au",
+        "title": "Registered NDIS support services provider in Perth & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://sydneycaresupport.com.au/tag/personal-care-ndis/",
+        "domain": "sydneycaresupport.com.au",
+        "title": "personal care NDIS Archives",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.conceptcare.com.au/",
+        "domain": "conceptcare.com.au",
+        "title": "Concept Care: NDIS Disability Service Provider in Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://caretoheal.com.au/ndis-registered-provider-perth-wa/",
+        "domain": "caretoheal.com.au",
+        "title": "NDIS Provider Perth | Compassionate Care and Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://providercentre.com.au/features/personal-care/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Personal Care Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.ndis.gov.au/contact/locations",
+        "domain": "ndis.gov.au",
+        "title": "Offices and contacts in your area",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.admirecare.net.au/",
+        "domain": "admirecare.net.au",
+        "title": "Registered NDIS Provider in Perth | Housing & Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://reliablecaresolutions.com.au/services/in-home-support-personal-care/",
+        "domain": "reliablecaresolutions.com.au",
+        "title": "NDIS Personal Care & In-Home Support Perth | RCS",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://mayahcare.com.au/",
+        "domain": "mayahcare.com.au",
+        "title": "Mayah Care: Registered NDIS Provider Perth & Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://supportd.com.au/ndis-providers/perth",
+        "domain": "supportd.com.au",
+        "title": "NDIS Providers in Perth: 11 Local Providers - Supportd",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://prevailcare.com.au/ndis-services/",
+        "domain": "prevailcare.com.au",
+        "title": "NDIS Support Services in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://provider24.com.au/explore/",
+        "domain": "provider24.com.au",
+        "title": "Explore & Find Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://holdhandservices.com.au/ndis-provider-parramatta/",
+        "domain": "holdhandservices.com.au",
+        "title": "NDIS Provider Parramatta | Registered NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://smilescareservice.com.au/",
+        "domain": "smilescareservice.com.au",
+        "title": "Smiles Care Service: NDIS Services Provider Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://enableu.com.au/locations/ndis-provider-perth/",
+        "domain": "enableu.com.au",
+        "title": "Local NDIS Provider Perth | Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://enableu.com.au/locations/ndis-provider-perth/",
+        "domain": "enableu.com.au",
+        "title": "Local NDIS Provider Perth | Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://kompletecare.com.au/personal-care/",
+        "domain": "kompletecare.com.au",
+        "title": "Aged Care & NDIS Personal Care Services in Adelaide & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.balforcare.com.au/locations/",
+        "domain": "balforcare.com.au",
+        "title": "NDIS Service Areas: Sydney & Perth Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.betterinhomecare.com.au/ndispersonalcare/ndis-personal-care-services-in-austral",
+        "domain": "betterinhomecare.com.au",
+        "title": "NDIS Personal Care Services in Austral",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://lindacare.com.au/home-registered-ndis-service-provider-perth/",
+        "domain": "lindacare.com.au",
+        "title": "NDIS Provider Sydney NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.gleecare.com.au/perth/ndis-assist-personal-activities/",
+        "domain": "gleecare.com.au",
+        "title": "NDIS Personal Care in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://sydneycaresupport.com.au/ndis-personal-care-support-sydney/",
+        "domain": "sydneycaresupport.com.au",
+        "title": "NDIS Personal Care Support in Sydney: What's Included?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://serenitysupportcare.com.au/service-areas/perth/",
+        "domain": "serenitysupportcare.com.au",
+        "title": "NDIS Support Workers in Perth | Serenity Supportcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://regentdisability.com.au/ndis-personal-care-sydney/",
+        "domain": "regentdisability.com.au",
+        "title": "Trusted NDIS Personal Care Providers in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://ekaacare.com.au/ndis-personal-care-sydney/",
+        "domain": "ekaacare.com.au",
+        "title": "NDIS Personal Care Support Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.virtuouscareservices.com.au/our-services/personal-care/",
+        "domain": "virtuouscareservices.com.au",
+        "title": "NDIS personal care support Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://pragmaticare.com.au/ndis-services/",
+        "domain": "pragmaticare.com.au",
+        "title": "NDIS Services - Pragmatic Healthcare Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://metaabilitycare.com.au/services/personal-care",
+        "domain": "metaabilitycare.com.au",
+        "title": "Personal Care | Meta Ability Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://jewelhealthcare.com.au/services/assist-personal-activities/",
+        "domain": "jewelhealthcare.com.au",
+        "title": "Assist-Personal Activities - Jewel Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://7dayscare.com.au/ndis-services/daily-living-home-care/personal-care/",
+        "domain": "7dayscare.com.au",
+        "title": "NDIS Personal Care Perth | Support Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://safepathdisability.com.au/services/personal-care/",
+        "domain": "safepathdisability.com.au",
+        "title": "NDIS Personal Care Support Sydney | Safe Path",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://apollocareservices.com.au/ndis-services/",
+        "domain": "apollocareservices.com.au",
+        "title": "NDIS Disability Support Services Sydney & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.zedcare.com.au/perth/",
+        "domain": "zedcare.com.au",
+        "title": "NDIS Provider In Perth | Registered Disability Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.karista.com.au/services/personal-care",
+        "domain": "karista.com.au",
+        "title": "Find NDIS Personal Care Providers & Support Services - Karista",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://brightlillyhealthcare.com.au/service-areas/",
+        "domain": "brightlillyhealthcare.com.au",
+        "title": "Service Areas and Locations",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.yellowpages.com.au/australia/ndis-service-providers",
+        "domain": "yellowpages.com.au",
+        "title": "30 Best Local Ndis Service Providers in Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://ndaac.com.au/ndis-core-supports/ndis-personal-care/",
+        "domain": "ndaac.com.au",
+        "title": "Registered NDIS Personal Care Services Providers in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.livaracare.com.au/services/ndis-personal-care",
+        "domain": "livaracare.com.au",
+        "title": "NDIS Personal Care Assistance Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://helpalliance.com.au/ndis-blog/self-care-assistance-ndis-perth-practical-guide",
+        "domain": "helpalliance.com.au",
+        "title": "Application error: a client-side exception has ... - Help Alliance",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.phomecare.com.au/our-services/",
+        "domain": "phomecare.com.au",
+        "title": "NDIS Disability Support Services in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "http://www.angelcarewa.com.au/ndis-care/",
+        "domain": "angelcarewa.com.au",
+        "title": "NDIS Support Services in Perth, WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.comfortsupportcare.com.au/ndis-provider-perth/",
+        "domain": "comfortsupportcare.com.au",
+        "title": "NDIS Service Provider Perth, WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.trinitycarenursing.com.au/assistance-with-daily-living-ndis",
+        "domain": "trinitycarenursing.com.au",
+        "title": "Assistance with Daily Living (NDIS) in Western Sydney & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://truepathcare.com.au/assist-personal-activities/",
+        "domain": "truepathcare.com.au",
+        "title": "Assist Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.ndis.gov.au/contact/locations/-31.9575%2C115.8766/250/12975",
+        "domain": "ndis.gov.au",
+        "title": "Offices and contacts in your area | ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://asrencare.com.au/ndis-personal-care-service-australia/",
+        "domain": "asrencare.com.au",
+        "title": "Personal Care Assistance Perth | NDIS In-home Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://reliablecaresolutions.com.au/services/",
+        "domain": "reliablecaresolutions.com.au",
+        "title": "NDIS Support Services | Perth & Sydney | RCS",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://lovablecare.com.au/personal-care-assistance/",
+        "domain": "lovablecare.com.au",
+        "title": "NDIS Personal Care Assistance in Perth.",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://lindacare.com.au/ndis-daily-personal-activities/",
+        "domain": "lindacare.com.au",
+        "title": "NDIS Daily Personal Activities Perth & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://prtcas.com.au/ndis-personal-care-western-sydney",
+        "domain": "prtcas.com.au",
+        "title": "NDIS Personal Care Services Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.admirecare.net.au/registered-ndis-service-provider",
+        "domain": "admirecare.net.au",
+        "title": "Registered NDIS Provider in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.balforcare.com.au/disability-support/",
+        "domain": "balforcare.com.au",
+        "title": "NDIS Disability Support Workers Sydney & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://mayahcare.com.au/service-personal-activities",
+        "domain": "mayahcare.com.au",
+        "title": "NDIS Personal Care Services Perth | Personal Activities & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://providercentre.com.au/features/specialist-support-coordination/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Specialist Support Coordination Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://austcareprofessionals.com.au/service-areas/",
+        "domain": "austcareprofessionals.com.au",
+        "title": "Our NDIS Service Areas in Perth & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://westcoasthealthservices.com.au/personal-care-mindarie/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "Personal Care Mindarie | NDIS Assist Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://holdhandservices.com.au/ndis-personal-care-western-sydney/",
+        "domain": "holdhandservices.com.au",
+        "title": "NDIS Personal Care Western Sydney - Hold Hands Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://dutycareservices.com.au/ndis-provider-perth/",
+        "domain": "dutycareservices.com.au",
+        "title": "NDIS Provider in Perth | Professional Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://mycares.com.au/locations/",
+        "domain": "mycares.com.au",
+        "title": "NDIS Service Locations Sydney - MyCare Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.supportselect.com.au/search_results",
+        "domain": "supportselect.com.au",
+        "title": "NDIS Service Providers - Find & Compare Disability care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://caringsupports.com.au/service/personal-care/",
+        "domain": "caringsupports.com.au",
+        "title": "NDIS Personal Care | Daily Living Assistance",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.bluebirdagedcareanddisabilityservices.com.au/services/personal-care/",
+        "domain": "bluebirdagedcareanddisabilityservices.com.au",
+        "title": "NDIS Personal Care | Blue Bird Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://mycarelinkau.com/provider/intentional-supports-pty-ltd",
+        "domain": "mycarelinkau.com",
+        "title": "NDIS Provider Directory Solutions - My Care Link Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://aminicare.com.au/disability-services-provider-perth-wa/",
+        "domain": "aminicare.com.au",
+        "title": "Update Google Chrome",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://lindacare.com.au/services/",
+        "domain": "lindacare.com.au",
+        "title": "Disability Support Services in Perth, Sydney & Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://fcds.au/",
+        "domain": "fcds.au",
+        "title": "Forever Care Disability Services – Delivering trusted NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.ndis.gov.au/contact/locations/-31.9575%2C115.8766/100/12975",
+        "domain": "ndis.gov.au",
+        "title": "Offices and contacts in your area | ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://truewisecare.com.au/",
+        "domain": "truewisecare.com.au",
+        "title": "https://truewisecare.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://providercentre.com.au/features/consumables/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Consumables Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://aussie-care.com.au/assistance-with-personal-care/",
+        "domain": "aussie-care.com.au",
+        "title": "Personal Care NDIS and Support - Aussie Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://dnaserviceprovider.com.au/business-directory/page/17/?inactive_listing=1&l=n&wpbdp_sort=-field-user_registered",
+        "domain": "dnaserviceprovider.com.au",
+        "title": "Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://westcoasthealthservices.com.au/personal-care-perth/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "Personal Care Perth | NDIS Assist Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://directory.solbusinessconsultant.com.au/find-a-provider",
+        "domain": "directory.solbusinessconsultant.com.au",
+        "title": "SolDirectory | NDIS & aged care provider directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneycaresupport.com.au/ndis-personal-care-services-sydney/",
+        "domain": "sydneycaresupport.com.au",
+        "title": "NDIS Personal Care Services in Sydney: What's Included & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://pinnacleot.com.au/ndis-services",
+        "domain": "pinnacleot.com.au",
+        "title": "NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.mycarelinkau.com/provider/disability-care-and-support-pty-ltd",
+        "domain": "mycarelinkau.com",
+        "title": "My Care Link Australia | NDIS Provider Directory Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://healingcare.com.au/",
+        "domain": "healingcare.com.au",
+        "title": "Healing Care: Disability Services Perth | Registered NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://westcoasthealthservices.com.au/personal-care-pearsall/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "NDIS Personal Care Providers Pearsall",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://yourroom-health-nsw-gov-au.pklibresources.health.wa.gov.au/getting-help/Pages/adis.aspx",
+        "domain": "yourroom-health-nsw-gov-au.pklibresources.health.wa.gov.au",
+        "title": "https://yourroom-health-nsw-gov-au.pklibresources....",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://providersaustralia.com.au/",
+        "domain": "providersaustralia.com.au",
+        "title": "Providers Australia – Opening Soon",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://dnaserviceprovider.com.au/business-directory/page/43/?wpbdp_view=all_listings&l=c&wpbdp_sort=-field-date",
+        "domain": "dnaserviceprovider.com.au",
+        "title": "Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://ndissupportcoordination.com.au/locations/specialist-support-coordination-sydney",
+        "domain": "ndissupportcoordination.com.au",
+        "title": "Registered NDIS Provider Perth & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.carelocate.com.au/search",
+        "domain": "carelocate.com.au",
+        "title": "Find NDIS Providers - CareLocate",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.ndishub.au/provider.php?id=4046&loc=42513",
+        "domain": "ndishub.au",
+        "title": "Tq Care | NDIS provider - NDIS Hub",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://providercentre.com.au/features/advocacy-and-peer-support-services/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Advocacy and Peer Support Services Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://caretank.com.au/providers/disability-ndis",
+        "domain": "caretank.com.au",
+        "title": "Disability & NDIS Providers | CareTank",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://westcoasthealthservices.com.au/personal-care-butler/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "Personal Care Butler | NDIS Assist Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.ndis-providers.com.au/",
+        "domain": "ndis-providers.com.au",
+        "title": "https://www.ndis-providers.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://ndisprovidersnearme.com.au/",
+        "domain": "ndisprovidersnearme.com.au",
+        "title": "https://ndisprovidersnearme.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://dnaserviceprovider.com.au/business-directory/page/33/?inactive_listing=1&l=p",
+        "domain": "dnaserviceprovider.com.au",
+        "title": "Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://mycarelinkau.com/provider/mha-accounting-services",
+        "domain": "mycarelinkau.com",
+        "title": "Find NDIS Providers in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://westcoasthealthservices.com.au/locations/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "Find Our NDIS Service Locations Across Perth Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.ndisabilityservices.com.au/cate-healing",
+        "domain": "ndisabilityservices.com.au",
+        "title": "エーバイアー ワンピース トップス ノースリーブ USA製 未使用品 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://www.ndisabilityservices.com.au/cate-5",
+        "domain": "ndisabilityservices.com.au",
+        "title": "HOT ! MICHAEL KORS モノグラム ショルダーバッグ",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://www.ndisabilityservices.com.au/cate-dd",
+        "domain": "ndisabilityservices.com.au",
+        "title": "CHANEL ヴィンテージシャネルピアス",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 2
+  },
+  "chosen": [
+    "https://apollocareservices.com.au/",
+    "https://lindacare.com.au/",
+    "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+    "https://sydneycaresupport.com.au/tag/personal-care-ndis/",
+    "https://www.conceptcare.com.au/"
+  ],
+  "chosenAt": "2026-12-21T23:25:56.399Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/services/assist-personal-activities",
+    "ok": true,
+    "title": "NDIS Personal Care in Sydney and Perth | Abundance",
+    "meta": "NDIS personal care in Sydney and Perth from trained support workers, with registered nurses on hand when needs become clinical. Ask about capacity.",
+    "h1": "NDIS Personal Care with Clinical Backup",
+    "headings": [
+      "H1: NDIS Personal Care with Clinical Backup",
+      "H2: What NDIS personal care includes",
+      "H2: How our personal care is delivered",
+      "H3: Morning and evening routines",
+      "H3: Showering, dressing and grooming",
+      "H3: Mealtime and mobility assistance",
+      "H2: Standard or high intensity personal care?",
+      "H2: Who your support workers are",
+      "H2: What NDIS personal care costs and which budget pays",
+      "H2: Shift times and how soon we can start",
+      "H2: Getting started",
+      "H2: If something goes wrong",
+      "H2: Keeping support consistent",
+      "H2: Areas we provide personal care",
+      "H2: Personal care questions"
+    ],
+    "words": 1611,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://apollocareservices.com.au/",
+      "ok": true,
+      "title": "NDIS Provider Sydney & Perth | Apollo Care Services",
+      "meta": "Looking for an NDIS provider in Sydney or Perth? Apollo Care Services offers disability support, aged care and allied health assistance. Contact our team.",
+      "h1": "Helping Families Access the Care They Deserve",
+      "headings": [
+        "H1: Helping Families Access the Care They Deserve",
+        "H3: NDIS Registered",
+        "H3: Culturally Aware",
+        "H3: 24/7 Support",
+        "H2: Who We Are",
+        "H4: Our Process Stages",
+        "H2: Helping Communities Navigate Care",
+        "H3: Understanding the NDIS",
+        "H3: Applying for Support",
+        "H3: Registering for My Aged Care",
+        "H3: Finding the Right Services",
+        "H3: Building a Support Network",
+        "H2: Our Services",
+        "H4: Personalised Disability Support Services",
+        "H4: In-Home Care Services for Comfortable Living",
+        "H4: Aged Care Support for Older Australians",
+        "H4: NDIS Disability Supports",
+        "H4: Aged Care (My Aged Care / Support at Home)",
+        "H4: Community Services",
+        "H4: Allied Health",
+        "H2: Why Choose Apollo Care Services?",
+        "H3: Compassionate Care",
+        "H3: Personalised Approach",
+        "H3: Experienced Team",
+        "H3: Client Satisfaction",
+        "H2: Perth Office – Reviews",
+        "H2: Sydney Office – Reviews",
+        "H2: Culturally Aware Care Teams",
+        "H4: Supporting Families Across Sydney and Perth",
+        "H4: Get In Touch",
+        "H2: Start Your Care Journey with Apollo Care Services"
+      ],
+      "words": 1533,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://lindacare.com.au/",
+      "ok": true,
+      "title": "NDIS Provider Perth | Registered NDIS Provider - Lindacare",
+      "meta": "Registered NDIS provider in Perth WA, Sydney &amp; Melbourne. Disability support, daily living, personal care &amp; community services. Enquire now.",
+      "h1": "Registered NDIS Service Provider in Perth, Sydney & Melbourne",
+      "headings": [
+        "H1: Registered NDIS Service Provider in Perth, Sydney & Melbourne",
+        "H2: Get Support Today",
+        "H2: NDIS Services We Provide",
+        "H3: Assist Personal Activities (High Intensity Support)",
+        "H3: Assistance with Daily Personal Activities",
+        "H3: Development of Daily Living and Life Skills",
+        "H3: Assistance With Travel/Transport Arrangements",
+        "H3: Daily Life Tasks in a Group or Shared Living Arrangement",
+        "H3: Household Tasks",
+        "H3: Innovative Community Participation",
+        "H3: Community Nursing Care",
+        "H3: Participation in Community, Social and Civic Activities",
+        "H3: Specialist Disability Accommodation (SDA)",
+        "H3: Specialist Disability Employment Support",
+        "H2: About Lindacare: Trusted NDIS Provider in Perth, Sydney & Melbourne",
+        "H3: Our Differences",
+        "H2: By partnering with Lindacare for NDIS services , you receive:",
+        "H3: Dedicated Team",
+        "H3: Family-Centered Approach",
+        "H3: Safety First",
+        "H3: Comprehensive Care",
+        "H3: Diverse and Multilingual Staff",
+        "H3: Skilled Support Staff",
+        "H2: Vision Statement",
+        "H2: Mission Statement",
+        "H2: Our Values",
+        "H3: Quality",
+        "H3: Compassion",
+        "H3: Inclusivity",
+        "H3: Collaboration",
+        "H2: Why Choose Lindacare",
+        "H2: Disability and NDIS services",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 1329,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Service",
+        "Offer",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+      "ok": true,
+      "title": "NDIS Support Coordinator Services Perth & Sydney | Austcare",
+      "meta": "Find expert NDIS support services in Sydney &amp; Perth. Work with NDIS registered service providers in NSW. Reach out today and get started fast.",
+      "h1": "NDIS Registered Support Service Provider",
+      "headings": [
+        "H1: NDIS Registered Support Service Provider",
+        "H2: Empowering You with Dedicated Support Expert Care",
+        "H2: Our Range of NDIS Services​",
+        "H3: Tailored Assistance That Covers All Aspects of Life",
+        "H3: Personal and Nursing Care",
+        "H3: Household Help",
+        "H3: Support for Transport and Mobility",
+        "H3: Mental Health and Therapy",
+        "H3: Community and Social Participation",
+        "H3: Customised Accommodations Solutions",
+        "H3: Certified Expertise",
+        "H3: Client-Centered Approach",
+        "H3: Dedicated Professionals",
+        "H6: Personalized Support for a Fulfilling Life",
+        "H3: Planning, Administering, and Executing Your NDIS Plan",
+        "H2: Testimonials",
+        "H2: FAQs"
+      ],
+      "words": 975,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://sydneycaresupport.com.au/tag/personal-care-ndis/",
+      "ok": true,
+      "title": "personal care NDIS Archives - Sydney Care Support",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: Tag: personal care NDIS",
+        "H3: NDIS Personal Care Services in Sydney: What&#8217;s Included &#038; Who Can Access Support?",
+        "H3: Recent Post",
+        "H6: Can You Get NDIS Support for Just ...",
+        "H6: Sydney Care Support Christmas Party 2026: Little ...",
+        "H6: 5 Ways to Make Christmas More Inclusive ...",
+        "H6: NDIS Commission Updates November 2026: Safety &#038; ...",
+        "H3: Categories"
+      ],
+      "words": 222,
+      "faqs": 0,
+      "schemaTypes": [
+        "CollectionPage",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.conceptcare.com.au/",
+      "ok": true,
+      "title": "NDIS Disability Service Provider in Sydney | NDIS Services | Concept Care",
+      "meta": "Concept Care is a NDIS Registered Disability Service Provider in Sydney of unmatched in-home support services. Trust us for exceptional care.",
+      "h1": "NDIS Disability Service Provider in Sydney",
+      "headings": [
+        "H2: Expertise In Complex Care",
+        "H2: NDIS Registered Service Provider in Sydney & NSW",
+        "H2: Join Us As Disability Support Worker",
+        "H2: Trusted For Unmatched Care",
+        "H2: ABOUT US",
+        "H1: NDIS Disability Service Provider in Sydney",
+        "H2: GET IN TOUCH",
+        "H3: EMAIL ADDRESS:",
+        "H3: PHONE:",
+        "H3: ADDRESS:",
+        "H2: SERVICES",
+        "H3: NDIS Registered Service Provider",
+        "H3: Complex Care Service Provider",
+        "H3: Private Home Care Services Provider",
+        "H2: MEET OUR TEAM",
+        "H3: Leni",
+        "H3: Aarji",
+        "H3: Taniela",
+        "H3: Nyiayu",
+        "H3: Anu",
+        "H3: Semisi",
+        "H3: Collin",
+        "H2: Careers",
+        "H2: COORDINATE WITH EASE",
+        "H3: Kavin Krish",
+        "H3: Emma",
+        "H3: Russell8821 Hormozi",
+        "H3: Tanesha Stojanovski",
+        "H3: Lyn Chan",
+        "H3: Jessica Clare",
+        "H3: Simone Hay",
+        "H3: Wade Lockhart",
+        "H3: karen andrewartha",
+        "H3: Kristina Rosina",
+        "H3: Lois Sharpe",
+        "H3: Meridy Hammerton",
+        "H3: Rina Majumdar",
+        "H3: Anu",
+        "H3: Taiwo",
+        "H3: Isaak"
+      ],
+      "words": 2226,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Service",
+        "Offer"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is the most specific personal care resource in this result set. It has 1,611 words, 6 FAQs and a standard vs high intensity table, while the ranking competitors are mostly generic NDIS provider home pages with 0 to 1 FAQs and no tables. It falls behind on structured data (none, against 6 to 10 schema types on every competitor), on visible trust proof such as reviews and years of experience, and on the H1, which leaves out the Sydney and Perth location pair.",
+    "scoreNow": 73,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 22,
+        "max": 25,
+        "reason": "The page covers definition, routines, standard vs high intensity, workers, funding, timing, onboarding, safeguards and areas, which is more personal care depth than any of the 5 competitors, but Perth gets only one sentence while 3 competitors present Perth and Sydney equally."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "The exact phrase is in the title, and the body uses close variants ('provides it in Sydney and Perth', 'NDIS personal care in Sydney suburbs'), but the H1 omits Sydney and Perth and 'NDIS personal care Perth' never appears as a phrase."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "6 answer-first FAQs against 0 on 4 competitors and 1 on Lindacare, though nothing answers the Perth availability or registration questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "1,611 words against a competitor range of 222 to 2,226 (average about 1,257), and the copy is specific (registration groups 0107 and 0104, skin checks, single worker risk assessment)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "There are 15 headings in a clear hierarchy and 1 real comparison table where all 5 competitors have 0, but no cost or budget table sits under the funding H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types against 6 to 10 on each competitor, including Service and FAQPage on Lindacare and Service on Concept Care."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page states registration group 0107 and NDIS Worker Screening, but it shows no reviews (3 competitors carry review or testimonial sections) and does not mention the 10 years in business or the registered provider status in a trust block."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Plain definition of NDIS personal care",
+        "evidence": "NDIS personal care is help with the daily tasks most people do for themselves: showering, dressing, toileting, eating and moving around."
+      },
+      {
+        "topic": "Registration group and naming variants",
+        "evidence": "H2: What NDIS personal care includes (group 0107, 'assistance with daily living', 'Assist Personal Activities')"
+      },
+      {
+        "topic": "Daily routine support",
+        "evidence": "H3: Morning and evening routines; H3: Showering, dressing and grooming; H3: Mealtime and mobility assistance"
+      },
+      {
+        "topic": "Standard vs high intensity comparison table",
+        "evidence": "H2: Standard or high intensity personal care? (table: examples, who delivers it, registration group, price limit)"
+      },
+      {
+        "topic": "Worker screening and nurse backup",
+        "evidence": "H2: Who your support workers are (NDIS Worker Screening clearance, registered nurse briefs workers)"
+      },
+      {
+        "topic": "Funding source and pricing approach",
+        "evidence": "H2: What NDIS personal care costs and which budget pays (Core Supports, Assistance with Daily Life, NDIA price limits)"
+      },
+      {
+        "topic": "Start times and capacity response",
+        "evidence": "H2: Shift times and how soon we can start (answer on capacity within one business day)"
+      },
+      {
+        "topic": "Onboarding steps",
+        "evidence": "H2: Getting started (enquiry, home visit, roster and agreement, first shifts)"
+      },
+      {
+        "topic": "Incidents and complaints",
+        "evidence": "H2: If something goes wrong (reportable incidents notified to the NDIS Commission)"
+      },
+      {
+        "topic": "Service areas",
+        "evidence": "H2: Areas we provide personal care (Greater Sydney, Perth metropolitan area, Campbelltown base)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Service, FAQPage and BreadcrumbList schema",
+        "why": "All 5 competitors carry schema (6 to 10 types each); Lindacare uses Service, Offer and FAQPage, and Concept Care uses Service. This page has none.",
+        "keywords": [
+          "ndis personal care in sydney and perth"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "H1 carrying the location pair",
+        "why": "The page owns a Sydney and Perth keyword, but the H1 'NDIS Personal Care with Clinical Backup' has no location. 3 competitors name Sydney and Perth in their H1 or title.",
+        "keywords": [
+          "ndis personal care in sydney and perth"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Perth personal care availability",
+        "why": "Perth gets one clause on this page, while Apollo, Lindacare and Austcare give Perth equal weight with Sydney. Perth is half of this page's keyword.",
+        "keywords": [
+          "ndis personal care perth"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real client reviews or testimonials",
+        "why": "Apollo (separate Perth and Sydney review sections), Austcare (Testimonials) and Concept Care (named reviewers) show social proof. This page has none.",
+        "keywords": [
+          "ndis personal care providers"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Registered provider and experience trust block",
+        "why": "Apollo ('Experienced Team'), Lindacare ('Skilled Support Staff') and Austcare ('Certified Expertise') state their experience. The 10 years in business and NDIS Registered status are not stated on this page.",
+        "keywords": [
+          "registered ndis personal care provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Personal care cost and budget table",
+        "why": "The funding section is prose only, and no competitor has a table, so a rate-loading table (weekday, evening, night, weekend, public holiday) with no dollar figures would add information gain.",
+        "keywords": [
+          "assistance with daily living ndis",
+          "personal care ndis funding"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cultural and language matching for personal care",
+        "why": "Apollo ('Culturally Aware') and Lindacare ('Diverse and Multilingual Staff') feature this. Fairfield owns culturally matched care, so this page should mention it briefly and link.",
+        "keywords": [
+          "culturally matched personal care"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Related NDIS supports alongside personal care",
+        "why": "Lindacare, Austcare and Apollo list household, transport and community supports next to personal care. This page links only community participation.",
+        "keywords": [
+          "ndis support services"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Who personal care suits",
+        "why": "Austcare and Apollo frame support by participant situation. This page mentions cerebral palsy once and could route other conditions with brief links to /who-we-support pages.",
+        "keywords": [
+          "ndis personal care support"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Overnight and after hours personal care",
+        "why": "Apollo promotes 24/7 support. This page says overnight is case by case, which should be stated clearly without claiming 24/7 until the client confirms it.",
+        "keywords": [
+          "overnight ndis personal care"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis personal care in sydney and perth",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H1, title and opening paragraph"
+      },
+      {
+        "keyword": "ndis personal care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Opening definition sentence"
+      },
+      {
+        "keyword": "ndis personal care sydney",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "H2: Areas we provide personal care"
+      },
+      {
+        "keyword": "ndis personal care perth",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "New H3 under Areas we provide personal care"
+      },
+      {
+        "keyword": "assist personal activities",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: What NDIS personal care includes"
+      },
+      {
+        "keyword": "assistance with daily personal activities",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: What NDIS personal care includes"
+      },
+      {
+        "keyword": "assistance with daily living ndis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: What NDIS personal care costs and which budget pays"
+      },
+      {
+        "keyword": "ndis personal care providers",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: Who your support workers are"
+      },
+      {
+        "keyword": "personal care ndis funding",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Funding section and FAQ"
+      },
+      {
+        "keyword": "ndis personal care support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: Keeping support consistent"
+      },
+      {
+        "keyword": "registered ndis personal care provider",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New trust section and FAQ"
+      },
+      {
+        "keyword": "personal care support worker",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Who your support workers are"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Personal Care in Sydney and Perth | Abundance",
+      "meta": "NDIS personal care in Sydney and Perth: help with showering, dressing, meals and transfers from screened support workers, with registered nurses on hand.",
+      "h1": "NDIS Personal Care in Sydney and Perth, with Clinical Backup"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "NDIS Personal Care in Sydney and Perth, with Clinical Backup",
+        "what": "Change the H1 to carry the full owned keyword. Make the opening sentence state 'NDIS personal care in Sydney and Perth' answer-first before the definition."
+      },
+      {
+        "action": "add",
+        "section": "Why participants choose us for personal care",
+        "what": "Add a short trust block stating NDIS Registered status, registration group 0107 and 10 years in business, with only facts the client has confirmed. Add real Google Business Profile reviews once they are supplied, and never invent them."
+      },
+      {
+        "action": "improve",
+        "section": "Areas we provide personal care",
+        "what": "Add an H3 on personal care across the Perth metropolitan area, covering how rosters are built and how to confirm a suburb, using only confirmed facts. Mention service areas briefly and link to /locations and /locations/wa rather than targeting Perth provider terms."
+      },
+      {
+        "action": "improve",
+        "section": "What NDIS personal care costs and which budget pays",
+        "what": "Add a semantic table under a question heading such as 'When do personal care rates change?' listing the time bands where NDIA price limits rise (evenings, nights, weekends, public holidays), with no dollar figures and a 'guide only, not a quote' note."
+      },
+      {
+        "action": "improve",
+        "section": "Standard or high intensity personal care?",
+        "what": "Keep the table, and mention high intensity briefly with a link to /services/assist-personal-activities-high instead of expanding high intensity content here. Link the 'nurse delivered care' line to /services/community-nursing-care."
+      },
+      {
+        "action": "improve",
+        "section": "Who your support workers are",
+        "what": "Use the phrase 'personal care support worker' naturally. Mention culturally and language matched workers briefly and link to /locations/nsw/south-west-sydney-fairfield, only if the client confirms matching is offered for personal care."
+      },
+      {
+        "action": "improve",
+        "section": "Shift times and how soon we can start",
+        "what": "Answer-first on overnight personal care: state clearly that it is confirmed case by case, and make no 24/7 claim unless the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Keeping support consistent",
+        "what": "Alongside cerebral palsy, mention briefly and link to /who-we-support/spinal-cord-injury and /who-we-support/progressive-neurological where personal care routines are central."
+      },
+      {
+        "action": "add",
+        "section": "Personal care questions",
+        "what": "Add FAQs on Perth availability and registered provider status, and mirror all visible FAQs verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add Service schema (serviceType NDIS personal care, provider Organization, areaServed Greater Sydney and Perth metropolitan area, no street address unless the Business Profile shows one), plus BreadcrumbList and FAQPage."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you provide NDIS personal care in Perth?",
+        "a": "Yes. We provide personal care across the Perth metropolitan area as well as Greater Sydney. Availability depends on where our workers live and the shift times you need, so send us your suburb and preferred times. We answer on capacity within one business day."
+      },
+      {
+        "q": "Are your personal care workers screened?",
+        "a": "Yes. Your support workers are part of our own team and hold an NDIS Worker Screening clearance. They are introduced to your routine and shown your equipment before working alone. For participants with clinical needs, a registered nurse briefs them on what to watch for and when to call."
+      },
+      {
+        "q": "Which NDIS registration group covers personal care?",
+        "a": "Standard personal care is delivered under registration group 0107, listed by the NDIS Commission as Assist Personal Activities. Tasks with clinical risk, such as PEG feeds or complex bowel care, fall under group 0104, the high intensity group, and need a health professional's plan and task specific training."
+      },
+      {
+        "q": "Is wound care or catheter changing part of personal care?",
+        "a": "No. Dressing a wound or changing a catheter is nurse delivered care, not personal care of either kind. Personal care covers showering, dressing, toileting, eating, transfers and prompting packed medication. When a routine needs clinical tasks, our nurses step in and those supports are arranged separately."
+      },
+      {
+        "q": "How do you set personal care rates?",
+        "a": "The NDIA sets the price limits for personal care, and they rise for evenings, nights, weekends and public holidays. We charge within those limits, and you see every rate in the service agreement before the first shift. Send us your planned roster and we will cost it in writing."
+      },
+      {
+        "q": "What happens if a personal care shift is missed?",
+        "a": "Tell us the same day. Late workers, missed shifts and incidents during care are recorded and reviewed, and reportable incidents are notified to the NDIS Commission. You can complain to us or directly to the Commission, and a falls or new skin injury is reported to the family."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "apollocareservices.com.au",
+        "note": "It names Sydney and Perth in its title and runs separate Perth Office and Sydney Office review sections, giving both cities visible social proof."
+      },
+      {
+        "domain": "lindacare.com.au",
+        "note": "It uses Service, Offer and FAQPage schema and puts 'Assistance with Daily Personal Activities' as its own H3 on a page with a Perth, Sydney and Melbourne H1."
+      },
+      {
+        "domain": "austcareprofessionals.com.au",
+        "note": "It puts Perth and Sydney in the title and adds Testimonials and Certified Expertise sections as trust signals."
+      },
+      {
+        "domain": "sydneycaresupport.com.au",
+        "note": "It ranks with only a 222 word tag archive linking to a dedicated 'NDIS Personal Care Services in Sydney' article, which shows how weak the personal care competition is."
+      },
+      {
+        "domain": "conceptcare.com.au",
+        "note": "It shows a named team, a large set of named reviews and Service schema, giving strong visible trust for Sydney."
+      }
+    ]
+  },
+  "aiUsd": 0.2033,
+  "reportAt": "2026-12-21T23:27:05.801Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
