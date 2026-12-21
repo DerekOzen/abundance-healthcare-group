@@ -1,0 +1,1886 @@
+{
+  "pageId": "pg-54",
+  "path": "/blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you",
+  "keyword": "ndis registered vs non registered providers what the difference means for you",
+  "createdAt": "2026-12-21T22:30:53.023Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585718",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://ndsp.com.au/blog/ndis-news/registered-vs-unregistered-ndis-providers-a-participants-guide/",
+      "domain": "ndsp.com.au",
+      "title": "Registered vs Unregistered NDIS Providers",
+      "position": 3
+    },
+    {
+      "url": "https://www.inclusionaustralia.org.au/services-for-one-project/registration/what-is-ndis-registration-and-do-you-need-to-register/",
+      "domain": "inclusionaustralia.org.au",
+      "title": "What is NDIS registration and do you need to register?",
+      "position": 4
+    },
+    {
+      "url": "https://abilityactionaustralia.com.au/registered-vs-unregistered-ndis-providers-what-it-means-for-your-career/",
+      "domain": "abilityactionaustralia.com.au",
+      "title": "Registered vs Unregistered NDIS Providers: What It Means ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.endeavour.com.au/resources/blog/registered-vs-unregistered-ndis-support-workers",
+      "domain": "endeavour.com.au",
+      "title": "Registered vs Unregistered NDIS Support Workers",
+      "position": 7
+    },
+    {
+      "url": "https://mycarespace.com.au/resources/registered-ndis-providers-vs-unregistered-providers",
+      "domain": "mycarespace.com.au",
+      "title": "Registered NDIS Providers vs Unregistered Providers",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ndis for providers",
+      "volume": 6600,
+      "difficulty": 25,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis-provider",
+      "volume": 6600,
+      "difficulty": 33,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered provider",
+      "volume": 3600,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered providers",
+      "volume": 3600,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis register",
+      "volume": 2400,
+      "difficulty": 43,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "register with ndis",
+      "volume": 2400,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become an ndis support worker",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis provider mandatory registration",
+      "volume": 320,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become an unregistered ndis provider",
+      "volume": 260,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registration group",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registration groups",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "unregistered ndis provider",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "unregistered ndis providers",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is an ndis provider",
+      "volume": 260,
+      "difficulty": 49,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become a ndis support worker",
+      "volume": 260,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registration requirements",
+      "volume": 260,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis requirements",
+      "volume": 260,
+      "difficulty": 32,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "become ndis provider",
+      "volume": 210,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to register for ndis",
+      "volume": 210,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registration cost",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "approved ndis provider",
+      "volume": 170,
+      "difficulty": 33,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis unregistered provider portal",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis unregistered providers",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis independent support worker",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis qualifications",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis unregistered provider",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "registered provider",
+      "volume": 140,
+      "difficulty": 25,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "registered provider ndis",
+      "volume": 110,
+      "difficulty": 55,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is a ndis provider",
+      "volume": 110,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is ndis provider",
+      "volume": 110,
+      "difficulty": 49,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "become an ndis support worker",
+      "volume": 110,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "becoming an ndis support worker",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis mandatory registration",
+      "volume": 110,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered support worker",
+      "volume": 110,
+      "difficulty": 16,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered support workers",
+      "volume": 110,
+      "difficulty": 21,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registration number",
+      "volume": 110,
+      "difficulty": 38,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis requirements for support workers",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "list of unregistered ndis providers",
+      "volume": 90,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis sign up",
+      "volume": 90,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis provider meaning",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "unregistered provider ndis",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "unregistered providers ndis",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "do support coordinators need to be registered",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i become an ndis support worker",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become a ndis worker",
+      "volume": 70,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become ndis registered support worker",
+      "volume": 70,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis commission registration",
+      "volume": 70,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis faq",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis faqs",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis provider australia",
+      "volume": 70,
+      "difficulty": 59,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis registered service provider",
+      "volume": 70,
+      "difficulty": 45,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis support worker registration",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "register ndis",
+      "volume": 70,
+      "difficulty": 55,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis provider registration number",
+      "volume": 50,
+      "difficulty": 55,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what do ndis providers do",
+      "volume": 50,
+      "difficulty": 33,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how much does ndis registration cost",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how much does ndis registration cost in australia",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to become an independent ndis support worker",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent support worker ndis",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mandatory registration ndis",
+      "volume": 50,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis sil registration",
+      "volume": 50,
+      "difficulty": 11,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is ndis work",
+      "volume": 50,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent support workers ndis",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0583,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585718",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:35:56.158Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/about-registration",
+        "domain": "ndiscommission.gov.au",
+        "title": "About registration",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.ndis.gov.au/participants/working-providers/get-know-your-providers/guide-working-providers",
+        "domain": "ndis.gov.au",
+        "title": "Guide to working with providers",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://ndsp.com.au/blog/ndis-news/registered-vs-unregistered-ndis-providers-a-participants-guide/",
+        "domain": "ndsp.com.au",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.inclusionaustralia.org.au/services-for-one-project/registration/what-is-ndis-registration-and-do-you-need-to-register/",
+        "domain": "inclusionaustralia.org.au",
+        "title": "What is NDIS registration and do you need to register?",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://abilityactionaustralia.com.au/registered-vs-unregistered-ndis-providers-what-it-means-for-your-career/",
+        "domain": "abilityactionaustralia.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: What It Means ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.ndis.gov.au/media/6393/download?attachment",
+        "domain": "ndis.gov.au",
+        "title": "Factsheet: Working with providers",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.endeavour.com.au/resources/blog/registered-vs-unregistered-ndis-support-workers",
+        "domain": "endeavour.com.au",
+        "title": "Registered vs Unregistered NDIS Support Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://mycarespace.com.au/resources/registered-ndis-providers-vs-unregistered-providers",
+        "domain": "mycarespace.com.au",
+        "title": "Registered NDIS Providers vs Unregistered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://likefamily.com.au/blog/registered-vs-unregistered-ndis-providers-2027/",
+        "domain": "likefamily.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: 2027 Changes",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.pursueability.com/registered-vs-unregistered-ndis-providers/",
+        "domain": "pursueability.com",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://supportnetwork.com.au/what-is-the-actual-difference-between-ndis-registered-providers-and-unregistered-providers-and-why-is-it-even-more-important-in-2026/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS Registered vs Unregistered Providers: 2026 Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://abundancehealthcaregroup.com.au/blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Registered vs Non-Registered Providers",
+        "kind": "own"
+      },
+      {
+        "position": 13,
+        "url": "https://empowerandshine.com.au/blog/ndis-registered-provider/",
+        "domain": "empowerandshine.com.au",
+        "title": "NDIS Registered Provider vs Unregistered (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.checkbase.com.au/resources/registered-vs-unregistered-ndis-provider",
+        "domain": "checkbase.com.au",
+        "title": "Registered vs unregistered NDIS provider - Checkbase",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://zandahealth.com/blog/registered-vs-unregistered-ndis-provider/",
+        "domain": "zandahealth.com",
+        "title": "Registered vs Unregistered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://reconnectss.com.au/registered-vs-unregistered-ndis-provider-which-is-better-for-your-support-needs/",
+        "domain": "reconnectss.com.au",
+        "title": "Registered vs Unregistered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.recoveryalliancecare.com.au/comparing-registered-vs-unregistered-ndis-providers",
+        "domain": "recoveryalliancecare.com.au",
+        "title": "Comparing Registered vs. Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://thediversecollective.com.au/registered-vs-unregistered-ndis-providers/",
+        "domain": "thediversecollective.com.au",
+        "title": "registered vs unregistered NDIS providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://goaldis.com.au/registered-vs-unregistered-ndis-provider/",
+        "domain": "goaldis.com.au",
+        "title": "Registered vs Unregistered NDIS Provider Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://evsupportservices.com.au/blog/unregistered-vs-registered-ndis-provider/",
+        "domain": "evsupportservices.com.au",
+        "title": "Unregistered vs Registered NDIS Provider Explained - EVSS",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://shiftcare.com/blog/registered-vs-unregistered-ndis-providers",
+        "domain": "shiftcare.com",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://greensummercare.com.au/registered-vs-unregistered-ndis-provider/",
+        "domain": "greensummercare.com.au",
+        "title": "Registered vs Unregistered NDIS Provider: Key Differences",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.first2care.com.au/post/registered-and-unregistered-providers-what-you-need-to-know",
+        "domain": "first2care.com.au",
+        "title": "Registered and Unregistered Providers: What You Need to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://iinduct.com.au/blog/registered-vs-unregistered-ndis-providers-understanding-the-difference/",
+        "domain": "iinduct.com.au",
+        "title": "Difference Between Registered & Unregistered NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://whatability.com.au/blog/registered-vs-unregistered-sil-providers-whats-the-difference/",
+        "domain": "whatability.com.au",
+        "title": "NDIS Registered SIL Providers: What Changed in 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://thisabilitycare.com.au/blog/registered-vs-unregistered-ndis-providers/",
+        "domain": "thisabilitycare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.forefrontcommunitycare.com.au/resources/registered-vs-unregistered-ndis-providers/",
+        "domain": "forefrontcommunitycare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers (2026 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://ahsancareprovider.com.au/what-is-an-ndis-provider/",
+        "domain": "ahsancareprovider.com.au",
+        "title": "Registered vs Unregistered NDIS Provider: What Changes",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://disabilityco.com/registered-vs-unregistered-ndis-service-providers/",
+        "domain": "disabilityco.com",
+        "title": "Registered Vs. Unregistered NDIS Service Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.virtuouscareservices.com.au/registered-vs-unregistered-ndis-provider/",
+        "domain": "virtuouscareservices.com.au",
+        "title": "Registered NDIS Service Provider vs Unregistered",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://completemoney.au/registered-unregistered-providers/",
+        "domain": "completemoney.au",
+        "title": "Registered vs Unregistered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://alldisability.com.au/what-s-the-difference-between-ndis-registered-and-non-registered-providers.html",
+        "domain": "alldisability.com.au",
+        "title": "What S The Difference Between Ndis Registered And Non ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.bizcover.com.au/registered-and-unregistered-ndis-providers/",
+        "domain": "bizcover.com.au",
+        "title": "Registered vs unregistered NDIS providers explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://lovinghearts.com.au/registered-ndis-provider/",
+        "domain": "lovinghearts.com.au",
+        "title": "What Is a Registered NDIS Provider? | Loving Hearts",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://freshpm.com.au/blog/ndis-provider-types-registered-vs-unregistered.html",
+        "domain": "freshpm.com.au",
+        "title": "NDIS Registered vs Unregistered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://ableaustralia.org.au/what-ndis-provider-registration-means-for-you/",
+        "domain": "ableaustralia.org.au",
+        "title": "What NDIS provider registration means for you",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.liftandlive.com.au/registered-ndis-provider",
+        "domain": "liftandlive.com.au",
+        "title": "Registered NDIS Provider — Complete Guide | Lift & Live",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.homecaring.com.au/understanding-the-choice-between-registered-and-unregistered-ndis-providers-impact-on-your-funding/",
+        "domain": "homecaring.com.au",
+        "title": "Registered vs unregistered NDIS providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://braveminds.net.au/blog/ndis-registered-provider-vs-unregistered",
+        "domain": "braveminds.net.au",
+        "title": "NDIS Registered Provider vs Unregistered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://crescentcare.org.au/blog/registered-vs-unregistered-ndis-provider",
+        "domain": "crescentcare.org.au",
+        "title": "Registered vs Unregistered NDIS Provider in 2027",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://nurseaidaustralia.com.au/registered-vs-non-registered-sil-providers-difference/",
+        "domain": "nurseaidaustralia.com.au",
+        "title": "Registered vs Non-Registered SIL Providers | NDIS Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.apexsupport.com.au/unregistered-ndis-providers",
+        "domain": "apexsupport.com.au",
+        "title": "Unregistered NDIS Providers: What You Need to Know Before ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.brevity.com.au/blog/ndis-registered-vs-unregistered-providers/",
+        "domain": "brevity.com.au",
+        "title": "Unregistered NDIS Providers vs Registered: Pros and Cons",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://anotidahealthcare.com.au/blog/registered-vs-unregistered-ndis-providers/",
+        "domain": "anotidahealthcare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.withsally.com.au/ndis/registered-vs-unregistered-providers",
+        "domain": "withsally.com.au",
+        "title": "Registered vs Unregistered NDIS Providers (2026) - WithSally",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://disabilityplanservices.com.au/blog/registered-unregistered-providers/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "Registered vs Unregistered NDIS providers: What it Means ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://engelsfloyd.com/registered-vs-unregistered-ndis-providers/",
+        "domain": "engelsfloyd.com",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://hireup.com.au/news/whats-the-difference-between-registered-and-unregistered-ndis-providers/",
+        "domain": "hireup.com.au",
+        "title": "What's the difference between registered and unregistered ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://ablewa.com.au/ndis-registered-vs-non-registered-providers/",
+        "domain": "ablewa.com.au",
+        "title": "NDIS: Registered vs Non‑Registered Providers Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.sahimacareservices.com.au/blog/ndis-provider-melbourne-guide/registered-vs-unregistered-ndis-providers.html",
+        "domain": "sahimacareservices.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: What's the Real ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://aussiebestcare.com.au/registered-vs-unregistered-ndis-providers/",
+        "domain": "aussiebestcare.com.au",
+        "title": "Registered NDIS Provider or Unregistered: What It Means",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://labourcare.com.au/insights/registered-vs-unregistered-ndis-providers-what-you-need-to-know-to-grow-your-business",
+        "domain": "labourcare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers - Labour Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://instacare.com.au/difference-between-registered-and-non-registered-ndis-providers/",
+        "domain": "instacare.com.au",
+        "title": "What is the difference between registered and non ... - Instacare",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://carevo.com.au/blog/registered-vs-unregistered-ndis-providers",
+        "domain": "carevo.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: Which Can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.planandgrow.net/registered-vs-unregistered-ndis-provider-why-it-matters",
+        "domain": "planandgrow.net",
+        "title": "Registered vs Unregistered NDIS Provider: Why it Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://woodville.org.au/blog/disability-support/registered-vs-unregistered-ndis-providers-what-families-need-to-know/",
+        "domain": "woodville.org.au",
+        "title": "Registered vs Unregistered NDIS Providers | Key Differences",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://tendercaringservices.com.au/registered-vs-unregistered-ndis-providers/",
+        "domain": "tendercaringservices.com.au",
+        "title": "Registered vs Unregistered NDIS Providers Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.liftandlive.com.au/compare/registered-vs-unregistered-ndis-providers",
+        "domain": "liftandlive.com.au",
+        "title": "Registered vs Unregistered NDIS Providers — Which Is Right ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.anchoraim.com.au/registered-vs-unregistered-ndis-providers",
+        "domain": "anchoraim.com.au",
+        "title": "registered vs unregistered NDIS providers - Anchor & Aim",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.stellalife.com.au/whats-the-difference-between-a-registered-and-unregistered-ndis-provider/",
+        "domain": "stellalife.com.au",
+        "title": "What's the difference between a registered and unregistered ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://helponwheels.com.au/blog/registered-vs-unregistered-ndis-providers-and-independent-workers",
+        "domain": "helponwheels.com.au",
+        "title": "Registered NDIS Service Provider Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://easability.com.au/blog/registered-or-unregistered-ndis-providers/",
+        "domain": "easability.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: Key Differences",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.rizesupport.com.au/ndis-registered-provider-vs-unregistered-provider-what-is-the-difference/",
+        "domain": "rizesupport.com.au",
+        "title": "Registered NDIS Provider vs Unregistered: Key Differences",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://echcs.com.au/differences-registered-unregistered-ndis-providers",
+        "domain": "echcs.com.au",
+        "title": "Differences Between Registered & Unregistered NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://betterpathdisabilitycare.com.au/registered-vs-unregistered-home-care-providers-what-ndis-participants-should-know/",
+        "domain": "betterpathdisabilitycare.com.au",
+        "title": "Registered vs Unregistered Home Care Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.providerplus.com.au/post/ultimate-guide-for-unregistered-ndis-providers",
+        "domain": "providerplus.com.au",
+        "title": "Unregistered NDIS Providers: Rule Changes and What to Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://carestandard.com.au/guides/registered-vs-unregistered-ndis-providers/",
+        "domain": "carestandard.com.au",
+        "title": "Registered vs unregistered NDIS providers - Care Standard",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.livaracare.com.au/blog/registered-vs-unregistered-NDIS-provider-2026",
+        "domain": "livaracare.com.au",
+        "title": "Registered vs Unregistered NDIS Provider: 2026 Guide for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://carersnetwork.com.au/difference-between-registered-and-certified-ndis-providers/",
+        "domain": "carersnetwork.com.au",
+        "title": "The difference between a registered and a certified NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://teamdsc.com.au/resources/ask-dsc-which-providers-need-to-be-registered/",
+        "domain": "teamdsc.com.au",
+        "title": "Ask DSC: Which Providers Need to be Registered?",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://yahwehcare.com.au/benefits-of-choosing-a-registered-ndis-provider-over-unregistered-providers/",
+        "domain": "yahwehcare.com.au",
+        "title": "Benefits of Choosing a Registered NDIS Provider Over ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.conceptcare.com.au/registered-vs-non-registered-ndis-providers-what-you-need-to-know/",
+        "domain": "conceptcare.com.au",
+        "title": "Registered vs Non-Registered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.novida.com.au/guides/independent-support-workers/registered-vs-unregistered-ndis-provider",
+        "domain": "novida.com.au",
+        "title": "Registered vs unregistered NDIS provider - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://argcare.com.au/resources/registered-vs-unregistered-providers/",
+        "domain": "argcare.com.au",
+        "title": "Registered vs unregistered NDIS providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://directory.solbusinessconsultant.com.au/blog/registered-or-unregistered-ndis-provider-what-it-means",
+        "domain": "directory.solbusinessconsultant.com.au",
+        "title": "Registered or unregistered NDIS provider? - SolDirectory",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://mypcorp.com.au/blog/registered-vs-unregistered-ndis-providers-understanding-the-difference/",
+        "domain": "mypcorp.com.au",
+        "title": "Registered vs unregistered NDIS providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://focusedhealthcare.com.au/news/ndis-registered-vs-non-registered-providers/",
+        "domain": "focusedhealthcare.com.au",
+        "title": "NDIS: Registered vs Non-registered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.imploy.com.au/healthcare/resources/registered-vs-unregistered-ndis-providers",
+        "domain": "imploy.com.au",
+        "title": "Registered vs Unregistered NDIS Providers - Imploy",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://caregiva.com.au/benefits-of-registered-vs-unregistered-ndis-providers-for-participants/",
+        "domain": "caregiva.com.au",
+        "title": "Benefits of Registered vs Unregistered NDIS Providers for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://northcott.com.au/news/registered-versus-unregistered-ndis-service-provider/",
+        "domain": "northcott.com.au",
+        "title": "Registered versus unregistered NDIS service provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://allurecare.com.au/blog/registered-vs-unregistered-ndis-providers-what-is-the-difference",
+        "domain": "allurecare.com.au",
+        "title": "Unregistered NDIS Provider vs Registered - Allure Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.bcd.org.au/news/what-is-a-registered-ndis-provider",
+        "domain": "bcd.org.au",
+        "title": "What being a registered NDIS provider means (and why it ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://providerpath.com.au/registered-vs-unregistered-ndis-provider/",
+        "domain": "providerpath.com.au",
+        "title": "Registered vs Unregistered NDIS Provider: Which to Be?",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://flexihomecare.org/registered-ndis-provider-meaning/",
+        "domain": "flexihomecare.org",
+        "title": "What Being a Registered NDIS Provider Actually Means",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://dnaserviceprovider.com.au/ndis-registered-vs-private-providers-a-guide-for-participants/",
+        "domain": "dnaserviceprovider.com.au",
+        "title": "NDIS-Registered vs. Private Providers: A Guide for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://cruxdigital.com.au/ndis/guides/registered-vs-unregistered/",
+        "domain": "cruxdigital.com.au",
+        "title": "Registered vs Unregistered NDIS Provider in 2027 - Crux Digital",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://guardiannursingagency.com/blog/registered-vs-unregistered-ndis-providers",
+        "domain": "guardiannursingagency.com",
+        "title": "Registered vs Unregistered NDIS Providers: 2026 Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://ndis.avaana.com.au/blog/registered-vs-unregistered-ndis-providers/",
+        "domain": "ndis.avaana.com.au",
+        "title": "Registered vs Unregistered NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://mylifemyway.net.au/registered-vs-unregistered-ndis-providers-what-it-means-for-your-funding/",
+        "domain": "mylifemyway.net.au",
+        "title": "NDIS Providers: Registered vs Unregistered",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.apexsupport.com.au/registered-vs-unregistered-ndis-providers-in-melbourne",
+        "domain": "apexsupport.com.au",
+        "title": "Registered vs Unregistered NDIS Providers in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.greenandgoldcommunityservices.com.au/unregistered-ndis-provider",
+        "domain": "greenandgoldcommunityservices.com.au",
+        "title": "What an unregistered NDIS provider means | Green and Gold",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://ndisproviderregistration.au/registered-vs-unregistered-ndis-provider",
+        "domain": "ndisproviderregistration.au",
+        "title": "Registered vs Unregistered NDIS Providers | Meaning & Check",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://bloomsupportgroup.com.au/blogs/registered-vs-unregistered-ndis-providers/",
+        "domain": "bloomsupportgroup.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: Who's Better?",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://ndisregistration.com.au/participants/registered-vs-unregistered-providers",
+        "domain": "ndisregistration.com.au",
+        "title": "Registered vs unregistered providers - NDIS Registration",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.abilitydirectory.com/guides/ndis-registered-vs-unregistered-providers",
+        "domain": "abilitydirectory.com",
+        "title": "NDIS registered vs unregistered providers: what differs",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://triniticare.com.au/blogs/registered-vs-unregistered-ndis-providers-how-it-affects-your-funding-and-choices",
+        "domain": "triniticare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers: How It Affects ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.alliedmatch.com.au/guides/registered-vs-unregistered-ndis-providers",
+        "domain": "alliedmatch.com.au",
+        "title": "Registered vs unregistered NDIS providers - Allied Match",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.gotlehscare.com.au/blog/registered-vs-unregistered-ndis-providers.php",
+        "domain": "gotlehscare.com.au",
+        "title": "Registered vs Unregistered NDIS Providers - gotlehs care",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://harvestflow.net.au/blog/registered-vs-unregistered-ndis-provider",
+        "domain": "harvestflow.net.au",
+        "title": "Registered vs unregistered NDIS provider | HarvestFlow",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 12
+  },
+  "chosen": [
+    "https://ndsp.com.au/blog/ndis-news/registered-vs-unregistered-ndis-providers-a-participants-guide/",
+    "https://www.inclusionaustralia.org.au/services-for-one-project/registration/what-is-ndis-registration-and-do-you-need-to-register/",
+    "https://abilityactionaustralia.com.au/registered-vs-unregistered-ndis-providers-what-it-means-for-your-career/",
+    "https://www.endeavour.com.au/resources/blog/registered-vs-unregistered-ndis-support-workers",
+    "https://mycarespace.com.au/resources/registered-ndis-providers-vs-unregistered-providers"
+  ],
+  "chosenAt": "2026-12-21T22:35:56.634Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you",
+    "ok": true,
+    "title": "NDIS Registered vs Non-Registered Providers: What the Difference Means for You | Abundance Healthcare Group",
+    "meta": "What the difference between NDIS registered and non-registered providers means for you. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "NDIS Registered vs Non-Registered Providers: What the Difference Means for You",
+    "headings": [
+      "H1: NDIS Registered vs Non-Registered Providers: What the Difference Means for You",
+      "H2: NDIS Registered vs Non-Registered Providers: What the Difference Means for You",
+      "H2: What Does “NDIS Registered” Actually Mean?",
+      "H2: What Is a Non-Registered NDIS Provider?",
+      "H2: The Most Important Factor: How Your NDIS Plan Is Managed",
+      "H3: Agency-Managed Plans",
+      "H3: Plan-Managed Plans",
+      "H3: Self-Managed Plans",
+      "H2: What Protections Come With Registered Providers?",
+      "H2: When Non-Registered Providers May Be Appropriate",
+      "H2: Registered vs Non-Registered: A Practical Comparison",
+      "H2: Common Myths About NDIS Registration",
+      "H3: “Registered means higher quality”",
+      "H3: “Non-registered providers aren’t allowed”",
+      "H3: “You can’t change your mind”",
+      "H2: What to Check Before You Start Supports",
+      "H3: Questions to Ask Any Provider",
+      "H3: Service Agreement Essentials",
+      "H2: Real-Life Sydney Scenarios",
+      "H3: Scenario 1: Personal Care Supports",
+      "H3: Scenario 2: Community Access and Social Support",
+      "H3: Scenario 3: Transition From Hospital to Home",
+      "H2: How to Check If a Provider Is Registered",
+      "H2: When Working With an Approved Provider Makes Sense",
+      "H2: Frequently Asked Questions",
+      "H3: Do I have to use a registered provider?",
+      "H3: Are registered providers more expensive?",
+      "H3: Can I switch from a non-registered to a registered provider?",
+      "H3: How do complaints work with non-registered providers?",
+      "H3: Is registration required for all support types?",
+      "H2: Making the Right Choice for You",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1564,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://ndsp.com.au/blog/ndis-news/registered-vs-unregistered-ndis-providers-a-participants-guide/",
+      "ok": true,
+      "title": "Registered vs Unregistered NDIS Providers – A Participant’s Guide - NDSP Plan Managers",
+      "meta": "Learn the difference between registered and unregistered NDIS providers, and how this distinction impacts the providers you can use as an NDIS participant.",
+      "h1": "Registered vs Unregistered NDIS Providers – A Participant’s Guide",
+      "headings": [
+        "H1: Registered vs Unregistered NDIS Providers – A Participant’s Guide",
+        "H2: What are NDIS registered providers?",
+        "H2: What is the difference between registered and unregistered providers?",
+        "H2: How does the difference affect NDIS participants?",
+        "H3: How your plan management impacts your choice of providers",
+        "H3: Services that must be delivered by registered NDIS providers",
+        "H2: Are unregistered providers okay to use?",
+        "H2: Why don’t all providers go through NDIS registration?",
+        "H2: 4 tips for finding trustworthy support providers",
+        "H3: 1. Do your due diligence",
+        "H3: 2. Sign a service agreement before service delivery",
+        "H3: 3. Ask for recommendations",
+        "H3: 4. Look for the NDIS logo",
+        "H2: How NDSP helps you navigate your NDIS plan",
+        "H3: Related Posts",
+        "H2: More news",
+        "H3: 5 Questions to Ask Before Choosing a Behaviour Support Practitioner",
+        "H3: What the New NDIA No-Contact Rules Mean for You",
+        "H3: Will My Child Stay on the NDIS Under Thriving Kids?",
+        "H2: Categories",
+        "H5: Categories",
+        "H2: Recent posts",
+        "H2: About us",
+        "H2: Follow us"
+      ],
+      "words": 1634,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "WebPage",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.inclusionaustralia.org.au/services-for-one-project/registration/what-is-ndis-registration-and-do-you-need-to-register/",
+      "ok": true,
+      "title": "What is NDIS registration and do you need to register? &ndash; A Service for One",
+      "meta": "Many people with disability across Australia are supported in individual arrangements that have been set up by their family and other supports to best meet their needs. This includes employing [&hellip;]",
+      "h1": "",
+      "headings": [
+        "H2: What is NDIS provider registration?",
+        "H2: Who is involved in NDIS provider registration?",
+        "H3: NDIS participants",
+        "H3: NDIS providers, including services-for-one",
+        "H3: National Disability Insurance Agency (NDIA)",
+        "H3: The NDIS Commission",
+        "H3: Approved Quality Auditors",
+        "H2: What is a service-for-one?",
+        "H2: Are you delivering a service-for-one?",
+        "H2: Example – Delivering a service-for-one",
+        "H2: Example – Not delivering a service-for-one",
+        "H2: Benefits of services-for-one",
+        "H2: Which services need to register with the NDIS Commission?",
+        "H2: Do you need to register with the NDIS Commission?",
+        "H3: Do you need to register?",
+        "H2: What if you do not want to register with the NDIS Commission?",
+        "H3: Option 1 – Removing regulated restrictive practices",
+        "H3: Option 2 – Using a registered service provider or labour hire agency",
+        "H2: What are regulated restrictive practices?",
+        "H3: Authorisation of restrictive practices",
+        "H3: How do you know if your service-for-one uses a regulated restrictive practice?",
+        "H3: The five types of regulated restrictive practices",
+        "H4: Chemical restraint",
+        "H4: Environmental restraint",
+        "H4: Mechanical restraint",
+        "H4: Physical restraint",
+        "H4: Seclusion",
+        "H2: What’s next?",
+        "H2: Contact details for the NDIS Commission",
+        "H3: References"
+      ],
+      "words": 3273,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://abilityactionaustralia.com.au/registered-vs-unregistered-ndis-providers-what-it-means-for-your-career/",
+      "ok": true,
+      "title": "Registered vs Unregistered NDIS Providers: What It Means for Your Career | Ability Action Australia",
+      "meta": "Understanding the difference between registered and unregistered providers is important. The following breakdown explains these differences and shows why joining a registered provider can provide a strong foundation for a rewarding career.",
+      "h1": "Registered vs Unregistered NDIS Providers: What It Means for Your Career",
+      "headings": [
+        "H1: Registered vs Unregistered NDIS Providers: What It Means for Your Career",
+        "H2: Understanding the Basics: Registered vs. Unregistered Providers",
+        "H2: Why work for a registered NDIS provider?",
+        "H2: Building your Career with a Registered Provider",
+        "H3: ✅ A structured workplace with governance, policies and support",
+        "H3: ✅ Consistent systems for safety, compliance and quality assurance",
+        "H3: ✅ Broader access to participants and service types",
+        "H3: ✅ Structured professional development and career pathways",
+        "H3: ✅ Professional recognition and credibility in the disability sector",
+        "H2: Who we help",
+        "H2: Our services",
+        "H2: About us",
+        "H2: Get in touch with us",
+        "H2: Ability Action Australia is a registered NDIS provider"
+      ],
+      "words": 974,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.endeavour.com.au/resources/blog/registered-vs-unregistered-ndis-support-workers",
+      "ok": true,
+      "title": "Registered vs Unregistered NDIS Support Workers – What is the Difference?",
+      "meta": "Discover the key differences between registered vs unregistered NDIS support workers. Learn how to choose reliable support tailored to your NDIS plan.",
+      "h1": "Registered vs Unregistered NDIS Support Workers – What is the Difference?",
+      "headings": [
+        "H1: Registered vs Unregistered NDIS Support Workers – What is the Difference?",
+        "H2: What Does Registered Mean in the NDIS?",
+        "H2: Do NDIS Support Workers Need to Be Registered?",
+        "H2: Registered and Unregistered Support Workers in Plain Language",
+        "H2: Why Families Feel Unsure About Safety and Compliance",
+        "H2: The Main Differences That Matter Day to Day",
+        "H2: What to Check Before You Choose a Support Worker",
+        "H2: How to Find the Right NDIS Support Worker",
+        "H2: Why Support Worker Training Matters",
+        "H2: Why Families Choose Endeavour Foundation",
+        "H3: For Participants and Families",
+        "H3: For Jobseekers",
+        "H3: Related Articles",
+        "H3: How to Become a Disability Support Worker in Australia – Qualifications, Pay and Steps",
+        "H3: What Happens After School? Employment Pathways for Young People with Intellectual Disability",
+        "H3: Do You Have to Tell Your Employer About Your Disability? Rights, Risks and Reality"
+      ],
+      "words": 1460,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "WebSite",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://mycarespace.com.au/resources/registered-ndis-providers-vs-unregistered-providers",
+      "ok": true,
+      "title": "Registered NDIS Providers vs Unregistered Providers | MyCareSpace",
+      "meta": "Compare registered and unregistered NDIS providers to choose safe, quality supports. Practical tips for participants, families and carers. Get guidance now.",
+      "h1": "Registered NDIS Providers vs Unregistered Providers",
+      "headings": [
+        "H1: Registered NDIS Providers vs Unregistered Providers",
+        "H2: What is a service provider?",
+        "H2: What does NDIS registered mean?",
+        "H2: What is an unregistered provider?",
+        "H2: The difference between registered and unregistered",
+        "H6: FREE service",
+        "H3: Tired of THERAPY waitlists?",
+        "H6: FREE service",
+        "H3: Looking for SUPPORT WORKERS?",
+        "H3: Latest NDIS Updates in your Inbox",
+        "H3: Calculate your NDIS Plan Funding",
+        "H4: Share this resource",
+        "H3: Therapy Finder – Free Service",
+        "H3: Let us find you a skilled support worker",
+        "H2: More Resources",
+        "H5: NDIS Access Consultation Report: What people told the NDIS",
+        "H5: 🥶 NDIS Price Freeze Shock Announcement",
+        "H5: 5 Things NDIS Providers Should Do Before the New Year",
+        "H5: ⚡ NDIS pricing changes: home support rates are up now, and unregistered provider limits change in January",
+        "H5: Latest Thriving Kids Update: will your child’s NDIS plan change?",
+        "H5: NDIS 90-day claiming rule: when do you need to submit claims?",
+        "H2: Join MyCareSpace"
+      ],
+      "words": 1765,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page covers the core comparison well, with plan management, safeguards, myths, Sydney scenarios and a provider checklist. It still trails the ranking pages because it never uses the searched term \"unregistered\", has no schema, no comparison table and no section on which supports must be registered.",
+    "scoreNow": 57,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers 9 of the main subtopics, including plan management for all 3 plan types, but lacks a registered-only supports section (NDSP), restrictive practices detail (Inclusion Australia) and a section on why providers stay unregistered (NDSP)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The page uses \"non-registered\" throughout but never uses \"unregistered\", and four unregistered variants total 860 searches a month (260+260+170+170) while 4 of 5 competitors put \"unregistered\" in the H1."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "There are 5 visible FAQ questions, more than any competitor (all 0), but the answers run 10 to 20 words, only 1 FAQ is detected, and a duplicate \"Frequently asked\" H2 is present."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,564 words the page sits close to NDSP (1,634), Endeavour (1,460) and MyCareSpace (1,765), but below Inclusion Australia (3,273), which explains restrictive practices and the roles of the NDIA, Commission and auditors."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a strong H2/H3 tree of 35 headings, but the H1 is repeated as an H2, there is a second FAQ H2, and the comparison is in bullets with 0 tables, which no competitor has either, so a table is an easy win."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 3 of 5 competitors carry BlogPosting or Article plus Organization, and 2 add Person and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The meta states the registered NDIS status and Reg ID 4-JCLD6XE and the page cites the NDIS Commission, but the body has no Reg ID, author byline, last updated date or mention of 10 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of an NDIS registered provider",
+        "evidence": "H2: What Does “NDIS Registered” Actually Mean?"
+      },
+      {
+        "topic": "Definition of a non-registered provider",
+        "evidence": "H2: What Is a Non-Registered NDIS Provider?"
+      },
+      {
+        "topic": "Plan management rules for agency, plan and self-managed plans",
+        "evidence": "H2: The Most Important Factor: How Your NDIS Plan Is Managed, with 3 H3s"
+      },
+      {
+        "topic": "Safeguards with registered providers",
+        "evidence": "H2: What Protections Come With Registered Providers?"
+      },
+      {
+        "topic": "When non-registered providers suit",
+        "evidence": "H2: When Non-Registered Providers May Be Appropriate"
+      },
+      {
+        "topic": "Side-by-side comparison (bullets)",
+        "evidence": "H2: Registered vs Non-Registered: A Practical Comparison"
+      },
+      {
+        "topic": "Myths about registration",
+        "evidence": "H2: Common Myths About NDIS Registration"
+      },
+      {
+        "topic": "Questions to ask and service agreement checklist",
+        "evidence": "H2: What to Check Before You Start Supports"
+      },
+      {
+        "topic": "Sydney scenarios",
+        "evidence": "H2: Real-Life Sydney Scenarios (personal care, community access, hospital to home)"
+      },
+      {
+        "topic": "Checking the NDIS Commission register",
+        "evidence": "H2: How to Check If a Provider Is Registered"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Use of the searched term \"unregistered\"",
+        "why": "The four unregistered variants total 860 searches a month, and 4 of 5 competitors use \"unregistered\" in the H1.",
+        "keywords": [
+          "unregistered ndis provider",
+          "unregistered ndis providers",
+          "ndis unregistered providers",
+          "ndis unregistered provider"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Supports that must be delivered by a registered provider (mandatory registration)",
+        "why": "NDSP has a dedicated H3 and Inclusion Australia has an H2 on which services need registration, and the topic carries 110 searches a month.",
+        "keywords": [
+          "ndis mandatory registration",
+          "mandatory registration ndis"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real comparison table: registered vs unregistered",
+        "why": "None of the 5 competitors has a table, and the page's comparison is in bullet lists, so a table offers information gain and is easy to extract.",
+        "keywords": [
+          "unregistered providers ndis",
+          "registered provider ndis"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Regulated restrictive practices explained",
+        "why": "Inclusion Australia covers the five types (chemical, environmental, mechanical, physical, seclusion) in detail, and our page mentions restrictive practices only in passing.",
+        "keywords": [
+          "ndis registration requirements"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why some providers choose not to register",
+        "why": "NDSP has a dedicated H2 on this, and our page gives it only one sentence.",
+        "keywords": [
+          "ndis registration cost"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Registered vs unregistered support workers",
+        "why": "Endeavour ranks with a whole page on support workers, and the related searches carry 110 a month.",
+        "keywords": [
+          "ndis registered support worker",
+          "ndis independent support worker"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Who is involved: NDIA, NDIS Commission, approved quality auditors",
+        "why": "Inclusion Australia gives each body an H3, while our page names them without explaining their roles.",
+        "keywords": [
+          "ndis commission registration"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Checking a provider's registration number",
+        "why": "Our H2 on the register does not mention the registration number, which carries 110 searches a month.",
+        "keywords": [
+          "ndis registration number",
+          "ndis provider registration number"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Plain definition of an NDIS provider",
+        "why": "MyCareSpace opens with \"What is a service provider?\", and the topic carries 260 searches a month.",
+        "keywords": [
+          "what is an ndis provider",
+          "ndis provider meaning"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Do support coordinators need to be registered",
+        "why": "This is a real question with 70 searches a month that no competitor answers directly.",
+        "keywords": [
+          "do support coordinators need to be registered"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Finding providers: recommendations, NDIS logo, lists",
+        "why": "NDSP gives 4 tips, including asking for recommendations and looking for the NDIS logo, and the list search carries 90 a month.",
+        "keywords": [
+          "list of unregistered ndis providers"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "unregistered ndis provider",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "title, meta and the H2 \"What Is an Unregistered (Non-Registered) NDIS Provider?\""
+      },
+      {
+        "keyword": "unregistered ndis providers",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro paragraph and comparison table heading"
+      },
+      {
+        "keyword": "ndis unregistered providers",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "plan management section"
+      },
+      {
+        "keyword": "ndis unregistered provider",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on complaints"
+      },
+      {
+        "keyword": "unregistered providers ndis",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "When Non-Registered Providers May Be Appropriate section"
+      },
+      {
+        "keyword": "ndis registered providers",
+        "volume": 3600,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "H2 on what registered means and the comparison table"
+      },
+      {
+        "keyword": "registered provider ndis",
+        "volume": 110,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "How to Check If a Provider Is Registered section"
+      },
+      {
+        "keyword": "ndis mandatory registration",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on supports that must be registered"
+      },
+      {
+        "keyword": "mandatory registration ndis",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on supports that must be registered"
+      },
+      {
+        "keyword": "ndis registration number",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "How to Check If a Provider Is Registered section"
+      },
+      {
+        "keyword": "ndis registration requirements",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What Does NDIS Registered Actually Mean section"
+      },
+      {
+        "keyword": "ndis registered support worker",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on support workers"
+      },
+      {
+        "keyword": "what is an ndis provider",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition paragraph"
+      },
+      {
+        "keyword": "do support coordinators need to be registered",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "ndis provider meaning",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition paragraph"
+      }
+    ],
+    "recommended": {
+      "title": "Registered vs Unregistered NDIS Providers Sydney | Abundance",
+      "meta": "Registered vs unregistered NDIS providers explained for Sydney participants: plan management rules, safeguards and checks. From a registered NDIS provider.",
+      "h1": "NDIS Registered vs Non-Registered Providers: What the Difference Means for You"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "NDIS Registered vs Non-Registered Providers: What the Difference Means for You",
+        "what": "Remove this duplicate H2 and open with a one-sentence answer-first definition of an NDIS provider. Then explain that non-registered providers are often searched as unregistered NDIS providers, without writing \"if you searched\" style copy."
+      },
+      {
+        "action": "improve",
+        "section": "What Is a Non-Registered NDIS Provider?",
+        "what": "Rename this to \"What Is an Unregistered (Non-Registered) NDIS Provider?\" and add a short paragraph on why some providers choose not to register, citing cost and administrative burden as the page already does."
+      },
+      {
+        "action": "add",
+        "section": "Which Supports Must Be Delivered by a Registered Provider?",
+        "what": "Explain mandatory registration in plain terms, linking it to agency-managed plans and supports involving regulated restrictive practices, with the NDIS Commission as the source. Mention complex and high intensity supports briefly and link to /blog/ndis-high-intensity-support-criteria."
+      },
+      {
+        "action": "add",
+        "section": "Registered or Unregistered: Side-by-Side Comparison",
+        "what": "Add a real table with rows for oversight, audits, worker screening, complaints pathway, plan types allowed and who checks quality, using only facts already on the page. Place it under a question-style heading and keep the bullet fit guidance below it."
+      },
+      {
+        "action": "add",
+        "section": "What Are Regulated Restrictive Practices?",
+        "what": "List the five types (chemical, environmental, mechanical, physical restraint and seclusion) and explain why they require a registered provider, citing the NDIS Commission."
+      },
+      {
+        "action": "add",
+        "section": "Registered vs Unregistered Support Workers",
+        "what": "Explain how independent support workers fit in for self-managed participants and what screening to ask about. Mention working for a provider briefly and link to /careers rather than covering job advice."
+      },
+      {
+        "action": "improve",
+        "section": "How to Check If a Provider Is Registered",
+        "what": "Add how to find a provider's NDIS registration number on the NDIS Commission register, and show Abundance Healthcare Group's own Reg ID 4-JCLD6XE as a worked example."
+      },
+      {
+        "action": "improve",
+        "section": "Real-Life Sydney Scenarios",
+        "what": "Link Scenario 2 to /services/participate-in-community and Scenario 3 to /for-referrers/hospital-discharge-planners in the prose. Mention complex care briefly and link to /blog/what-complex-care-means-ndis-plan."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently Asked Questions",
+        "what": "Remove the duplicate \"Frequently asked\" H2, expand every answer to 40 to 60 words answer-first, and add the support coordinator question with a brief link to /blog/level-3-support-coordination. Mirror all of it in FAQPage schema."
+      },
+      {
+        "action": "improve",
+        "section": "When Working With an Approved Provider Makes Sense",
+        "what": "Add a byline, a last updated date, the 10 years in business and the Reg ID in the body, and link to / for the nurse-led service. Add Article, Organization, BreadcrumbList and FAQPage schema."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I have to use a registered NDIS provider?",
+        "a": "Only if your plan is agency-managed. In that case the NDIA pays providers directly and you must use registered providers. Plan-managed participants can usually choose registered or non-registered providers, and self-managed participants have the most flexibility, including employing their own workers, along with responsibility for checks, records and compliance."
+      },
+      {
+        "q": "Are registered NDIS providers more expensive than unregistered providers?",
+        "a": "Pricing is generally set by the NDIS Price Guide regardless of registration status, so registration alone does not decide the cost. What differs is oversight. Registered providers are audited and accountable to the NDIS Commission, while with unregistered providers more responsibility sits with you or your nominee to check quality and safety."
+      },
+      {
+        "q": "Can I switch from a non-registered to a registered provider?",
+        "a": "Yes. You can change providers if the arrangement is not working, as long as your service agreement allows it. Check the cancellation and notice periods in your current agreement first. Some participants start with one option and change over time as their needs evolve, which the NDIS allows for through choice and control."
+      },
+      {
+        "q": "How do complaints work with an NDIS unregistered provider?",
+        "a": "Unregistered providers are not audited or directly regulated by the NDIS Commission. Oversight works mainly through your service agreement and your plan manager. Before you start, ask how the provider handles incidents and complaints, and make sure the service agreement sets out how issues are resolved. If a provider cannot explain this clearly, treat it as a red flag."
+      },
+      {
+        "q": "How do I check if an NDIS provider is registered?",
+        "a": "Search the NDIS Commission's public register. It confirms whether a provider is registered, which supports they are approved to deliver, and any conditions on their registration. Abundance Healthcare Group's registration ID is 4-JCLD6XE. Checking the register is a simple step that can prevent misunderstandings before supports begin."
+      },
+      {
+        "q": "Is registration required for all NDIS support types?",
+        "a": "No. Many lower-risk supports, such as social and community participation, transport or appointment help and domestic assistance, can be delivered by non-registered providers to plan-managed or self-managed participants. Supports involving restrictive practices, complex behaviours or personal care often suit a registered provider because of incident reporting, worker screening and audited policies."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ndsp.com.au",
+        "note": "Uses \"unregistered\" in the title and H1, has an H3 on services that must be delivered by registered providers and an H2 on why providers do not register, and carries BlogPosting schema."
+      },
+      {
+        "domain": "inclusionaustralia.org.au",
+        "note": "Goes deepest at 3,273 words, explaining the roles of the NDIA, the NDIS Commission and approved quality auditors and giving each of the five regulated restrictive practices its own heading."
+      },
+      {
+        "domain": "abilityactionaustralia.com.au",
+        "note": "Carries the richest schema set (Article, BreadcrumbList, Person, Organization), although its angle is careers, which belongs on /careers rather than this page."
+      },
+      {
+        "domain": "endeavour.com.au",
+        "note": "Targets the support worker angle with an H2 on the main day-to-day differences and an H2 on why families feel unsure about safety and compliance."
+      },
+      {
+        "domain": "mycarespace.com.au",
+        "note": "Opens with plain definitions of a service provider and of registered and unregistered providers, using \"unregistered\" in the title, H1 and H2s."
+      }
+    ]
+  },
+  "aiUsd": 0.2123,
+  "reportAt": "2026-12-21T22:37:07.136Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
