@@ -1,0 +1,1355 @@
+{
+  "pageId": "pg-51",
+  "path": "/blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability",
+  "keyword": "how to build a circle of support for a loved one with a disability",
+  "createdAt": "2026-12-21T22:21:19.646Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585712",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.empoweringability.org/how-to-create-a-circle-of-support-with-no-family-to-help/",
+      "domain": "empoweringability.org",
+      "title": "No Family to Help? How to Build a Circle of Support",
+      "position": 1
+    },
+    {
+      "url": "https://www.ric.org.au/assets/Uploads/circles-of-support/fc67c032b4/Circles-of-Support-Manual-2019.pdf",
+      "domain": "ric.org.au",
+      "title": "Circles of Support",
+      "position": 2
+    },
+    {
+      "url": "https://www.ability8.com.au/post/what-is-a-circle-of-support-and-how-to-build-one",
+      "domain": "ability8.com.au",
+      "title": "What is a Circle of Support? (And How to Build One)",
+      "position": 3
+    },
+    {
+      "url": "https://mable.com.au/discover/life-stages/circles-of-support/",
+      "domain": "mable.com.au",
+      "title": "Building Circles of Support for Children with Disability",
+      "position": 5
+    },
+    {
+      "url": "https://iidc.indiana.edu/irca/articles/creating-a-circle-of-support.html",
+      "domain": "iidc.indiana.edu",
+      "title": "Creating a Circle of Support: Articles",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "circles of life",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles of friends",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles of friendship",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles of friendships",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles of trust",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "friendship circles",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles therapy",
+      "volume": 140,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circle of support",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circle of supports",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles groups",
+      "volume": 110,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sharing circles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "circles of support",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pillar of support",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0499,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585712",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:25:52.598Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.empoweringability.org/how-to-create-a-circle-of-support-with-no-family-to-help/",
+        "domain": "empoweringability.org",
+        "title": "No Family to Help? How to Build a Circle of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.ric.org.au/assets/Uploads/circles-of-support/fc67c032b4/Circles-of-Support-Manual-2019.pdf",
+        "domain": "ric.org.au",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.ability8.com.au/post/what-is-a-circle-of-support-and-how-to-build-one",
+        "domain": "ability8.com.au",
+        "title": "What is a Circle of Support? (And How to Build One)",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://abundancehealthcaregroup.com.au/blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "How to Build a Circle of Support for a Loved One with ...",
+        "kind": "own"
+      },
+      {
+        "position": 5,
+        "url": "https://mable.com.au/discover/life-stages/circles-of-support/",
+        "domain": "mable.com.au",
+        "title": "Building Circles of Support for Children with Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://iidc.indiana.edu/irca/articles/creating-a-circle-of-support.html",
+        "domain": "iidc.indiana.edu",
+        "title": "Creating a Circle of Support: Articles",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.centreforinclusiveemployment.au/resources/331847",
+        "domain": "centreforinclusiveemployment.au",
+        "title": "Circles of Support: a guide on starting a circle of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://siblingsaustralia.org.au/blog/circles-of-support-guide-for-disabilities/",
+        "domain": "siblingsaustralia.org.au",
+        "title": "Understanding Circles of Support (CoS) for People with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://supporteddecisionmaking.com.au/wp-content/uploads/sites/4/2022/01/a-guide-to-circles-of-support.pdf",
+        "domain": "supporteddecisionmaking.com.au",
+        "title": "A Guide to Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.tandfonline.com/doi/full/10.3109/13668250.2021.1961049",
+        "domain": "tandfonline.com",
+        "title": "Forming and supporting circles of support for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://thegoodlifebuilders.com.au/whats-a-circle-of-support/",
+        "domain": "thegoodlifebuilders.com.au",
+        "title": "What's a circle of support?",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://inclusiontree.com.au/blog/building-a-good-life/",
+        "domain": "inclusiontree.com.au",
+        "title": "Building a Good Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://enhancedlifestyles.com.au/2025/08/08/building-a-circle-of-support-fostering-inclusive-communities/",
+        "domain": "enhancedlifestyles.com.au",
+        "title": "Building a Circle of Support: Fostering Inclusive Communities",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.facebook.com/interwovenca/posts/what-are-the-benefits-of-the-circle-of-supportcircles-were-developed-to-support-/662834029209501/",
+        "domain": "facebook.com",
+        "title": "Benefits of a circle of support for individuals with disabilities",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://humanitycare.com.au/blogs/disability-support-system-tips-for-families-and-caregivers/",
+        "domain": "humanitycare.com.au",
+        "title": "Disability Support System Tips for Families and Caregivers",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.challengingbehaviour.org.uk/information-and-guidance/wellbeing-of-family/circles-of-support/",
+        "domain": "challengingbehaviour.org.uk",
+        "title": "Circles of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.relationshipsnsw.org.au/blog/how-to-support-disabled-loved-one/",
+        "domain": "relationshipsnsw.org.au",
+        "title": "How To Support a Disabled Loved One (Minus the Ableism)",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=MNUSb8w_gAI",
+        "domain": "youtube.com",
+        "title": "Circle of Support – Strategies to Begin Meaningful ...",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://s46932.pcdn.co/wp-content/uploads/2024/08/Creating-Your-Circle-of-Support-Accessible-Version.pdf",
+        "domain": "s46932.pcdn.co",
+        "title": "Creating Your Circle of Support Accessible Version",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.lwb.org.au/news/supporting-people-with-intellectual-disability-to-participate-in-events/",
+        "domain": "lwb.org.au",
+        "title": "Supporting people with intellectual disability to participate ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.researchgate.net/publication/341448296_Models_for_forming_and_supporting_circles_of_support_for_people_with_intellectual_disability",
+        "domain": "researchgate.net",
+        "title": "(PDF) Models for forming and supporting circles of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.futureliving.org.au/circles-of-support/",
+        "domain": "futureliving.org.au",
+        "title": "Circles of Support - Future Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.belongingmatters.org/circles-of-support",
+        "domain": "belongingmatters.org",
+        "title": "Circles of Support | Belonging Matters Inc",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.endeavour.com.au/resources/blog/21-tips-promoting-independence-adults-with-disability",
+        "domain": "endeavour.com.au",
+        "title": "21-tips-promoting-independence-adults-with-disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://apo.org.au/node/331847",
+        "domain": "apo.org.au",
+        "title": "a guide on starting a circle of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/CIrclesandMicroboards/posts/circles-of-support-are-formed-by-people-who-want-to-share-their-lives-with-a-per/252334522296972/",
+        "domain": "facebook.com",
+        "title": "Circles of Support are formed by people who want to share ...",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://www.inclusionaustralia.org.au/families/building-informal-networks/circles-of-support/",
+        "domain": "inclusionaustralia.org.au",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://cosam.org.au/wp-content/uploads/2019/01/IM-Circles-of-Support-Web.pdf",
+        "domain": "cosam.org.au",
+        "title": "Circles of Support and Microboards",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.onedoorway.com.au/blogs/building-connections-how-to-engage-with-people-with-disabilities-in-any-setting",
+        "domain": "onedoorway.com.au",
+        "title": "How to Engage with People with Disabilities in Any Setting",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://imaginemore.org.au/resources/circles-of-support/",
+        "domain": "imaginemore.org.au",
+        "title": "Circles of Support | A Collection of Resources By Imagine More",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://inclusion.ymca.org.au/blog/circle-of-supports-disability",
+        "domain": "inclusion.ymca.org.au",
+        "title": "Do you have a circle of support around you?",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.inclusionaotearoa.com/circles-of-support",
+        "domain": "inclusionaotearoa.com",
+        "title": "Circles of Support - mysite",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.everyonecanwork.org.au/resources/evidence/9-work-focused-circles-of-support-for-people-with-intellectual-disability/",
+        "domain": "everyonecanwork.org.au",
+        "title": "9. Work-focused circles of support for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.nursenextdoor.com.au/blog/5-simple-ways-to-empower-a-person-with-a-disability",
+        "domain": "nursenextdoor.com.au",
+        "title": "5 Simple Ways to Empower a Person with a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.lga.sa.gov.au/members/community/disability/resources/six-tips-for-good-engagement",
+        "domain": "lga.sa.gov.au",
+        "title": "Tips to better engage people with disability",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://daru.org.au/resource/a-guide-to-circles-of-support/",
+        "domain": "daru.org.au",
+        "title": "A guide to Circles of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://communitylivingproject.org.au/services/circles-of-support/",
+        "domain": "communitylivingproject.org.au",
+        "title": "Circles of Support - Building a Good Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://baptistcaresa.org.au/wp-content/uploads/2018/09/5_Creating-Support_WEB.pdf",
+        "domain": "baptistcaresa.org.au",
+        "title": "CREATING",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.youtube.com/watch?v=nrtPgsWQ7mA",
+        "domain": "youtube.com",
+        "title": "How to Get Support So You Don't Have to Do It All",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://carematters.org.nz/resource/circles-of-support/",
+        "domain": "carematters.org.nz",
+        "title": "Circles of Support - Care Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.linkedin.com/pulse/developing-circle-support-person-disability-hospital-melissa-ryan-x1ifc",
+        "domain": "linkedin.com",
+        "title": "DEVELOPING A CIRCLE OF SUPPORT FOR A PERSON ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://www.suttonmencap.org.uk/assets/documents/circles-of-support-guide",
+        "domain": "suttonmencap.org.uk",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.autismaustralia.org.au/navigating-autism/what-are-circles-of-support-for-autistic-individuals",
+        "domain": "autismaustralia.org.au",
+        "title": "What are circles of support? | Autism Association of Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://learningthroughloss.org.au/wp-content/uploads/2025/09/Your-Circle-of-Support-Worksheet.pdf",
+        "domain": "learningthroughloss.org.au",
+        "title": "Your Circle of Support | Learning Through Loss",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://inclusionmelbourne.org.au/project/circles-of-support/",
+        "domain": "inclusionmelbourne.org.au",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://supporteddecisionmaking.com.au/resource/circles-of-support-getting-started/",
+        "domain": "supporteddecisionmaking.com.au",
+        "title": "Circles of Support: Getting Started",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.independenceaustralia.com.au/health-articles/a-z/",
+        "domain": "independenceaustralia.com.au",
+        "title": "A – Z: How to support people living with a disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.microboardsontario.com/circles-of-support-independent-facilitation.html",
+        "domain": "microboardsontario.com",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://alsoweb.org/building-a-support-network-how-to-create-a-strong-community-for-individuals-with-disabilities/",
+        "domain": "alsoweb.org",
+        "title": "How to Create a Strong Community for Individuals with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://creatinglinks.org.au/community-outings-disability-support/",
+        "domain": "creatinglinks.org.au",
+        "title": "Community Outings in Modern Disability Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://totalqualitydisabilitycare.com.au/how-to-support-a-person-with-a-disability/",
+        "domain": "totalqualitydisabilitycare.com.au",
+        "title": "How to Support a Person with a Disability?",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://cahoots.org.au/5-tips-to-build-meaningful-friendships-while-living-with-a-disability/",
+        "domain": "cahoots.org.au",
+        "title": "5 Tips to Build Meaningful Friendships While Living ... - Cahoots",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.ric.org.au/circles-of-support/",
+        "domain": "ric.org.au",
+        "title": "Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.achieveaustralia.org.au/en/stories/enhancing-social-connections-for-people-with-disability",
+        "domain": "achieveaustralia.org.au",
+        "title": "Enhancing Social Connections for People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://cosam.org.au/wp-content/uploads/2018/06/Resourcing-Families-circles_of_support.pdf",
+        "domain": "cosam.org.au",
+        "title": "Resourcing-Families-circles_of_support.pdf",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.tandfonline.com/doi/pdf/10.3109/13668250.2021.1961049",
+        "domain": "tandfonline.com",
+        "title": "Forming and supporting circles of support for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://s46932.pcdn.co/wp-content/uploads/2024/08/Creating-Your-Circles-of-Support-Power-Point.pdf",
+        "domain": "s46932.pcdn.co",
+        "title": "Thursday, October 10, 2019",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.eviancare.com/blog/how-to-build-healthy-social-circles-for-adults-with-disabilities",
+        "domain": "eviancare.com",
+        "title": "How to Build Healthy Social Circles for Adults with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://mycarespace.com.au/resources/50-ideas-young-people-additional-needs",
+        "domain": "mycarespace.com.au",
+        "title": "50 Ideas for Young People with additional needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://disabilitytrust.org.au/services-support/activities-and-participation/making-friends-social-groups-outings/",
+        "domain": "disabilitytrust.org.au",
+        "title": "Making friends, Social Groups & Outings",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://unitylift.com.au/blog/activities-for-ndis-participants/",
+        "domain": "unitylift.com.au",
+        "title": "50 Fun and Meaningful Activities for NDIS Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://daru.org.au/resource/building-community-networks-circles-of-support/",
+        "domain": "daru.org.au",
+        "title": "Building Community Networks - Circles of Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://vanacare.com.au/blog/inclusive-activities-social-skills-disabilities",
+        "domain": "vanacare.com.au",
+        "title": "Finding social activities where you feel comfortable",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.facebook.com/BelongingMatters/posts/circles-of-support-are-one-of-the-ways-people-with-disability-can-safeguard-thei/2465533676804500/",
+        "domain": "facebook.com",
+        "title": "Circles of Support are one of the ways people ...",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.h1healthcare.com.au/building-connections-making-friends-when-you-have-a-disability/",
+        "domain": "h1healthcare.com.au",
+        "title": "Building Connections: Making Friends When You Have a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.empoweringability.org/what-is-a-circle-of-support/",
+        "domain": "empoweringability.org",
+        "title": "What is a Circle of Support?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://helpingbuddy.com.au/how-to-support-someone-with-a-disability/",
+        "domain": "helpingbuddy.com.au",
+        "title": "How to Support Someone with a Disability in Daily Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.thynkcare.com.au/how-to-make-friends-as-a-disabled-adult-through-groups/",
+        "domain": "thynkcare.com.au",
+        "title": "How to Make Friends as a Disabled Adult Through Groups",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://disabilityco.com/building-a-supportive-network-finding-community-as-a-person-with-a-disability/",
+        "domain": "disabilityco.com",
+        "title": "Building a Supportive Network in VIC for Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://mable.com.au/newsroom/how-i-found-my-disability-community/",
+        "domain": "mable.com.au",
+        "title": "How I found my disability community and tips for finding yours",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://belongsidefamilies.org.au/resources/page/4/",
+        "domain": "belongsidefamilies.org.au",
+        "title": "Resources Archive - Page 4 of 6",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.endeavour.com.au/resources/blog/building-your-social-network-with-disability-support",
+        "domain": "endeavour.com.au",
+        "title": "Building Your Social Network with Disability Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=gvt1ZmVMGEk",
+        "domain": "youtube.com",
+        "title": "Circles of Support - Circle Members",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.infinitedisabilityservices.com.au/post/5-simple-ways-to-empower-a-person-with-a-disability-in-your-community",
+        "domain": "infinitedisabilityservices.com.au",
+        "title": "5 simple ways to empower a person with a disability in your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://cosam.org.au/wp-content/uploads/2018/11/My-Circle-of-Support-a-guide-for-people-with-a-disability-WEB.pdf",
+        "domain": "cosam.org.au",
+        "title": "my circle of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://soulsupporthealth.org/pages/group-activity",
+        "domain": "soulsupporthealth.org",
+        "title": "Group Activity",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.independenceaustralia.com.au/tips-and-advice/support-your-disabled-friends/",
+        "domain": "independenceaustralia.com.au",
+        "title": "Three ways to support your disabled friends",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.tandfonline.com/doi/abs/10.3109/13668250.2021.1961049",
+        "domain": "tandfonline.com",
+        "title": "Forming and supporting circles of support for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.autismaustralia.org.au/navigating-autism/understanding-circles-of-support-for-autism",
+        "domain": "autismaustralia.org.au",
+        "title": "What is circles of support? | Autism Association of Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://disabilityandinjuryservices.com.au/activities-for-people-with-limited-mobility/",
+        "domain": "disabilityandinjuryservices.com.au",
+        "title": "5 Social Support Activities for People with Limited Mobility",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.homeguardian.ai/blog-posts/7-ways-you-can-help-people-with-disabilities",
+        "domain": "homeguardian.ai",
+        "title": "7 ways you can help people with disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=9NfGsoIzQpw",
+        "domain": "youtube.com",
+        "title": "Introduction to Circles of Support",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://ambitionhealthgroup.au/6-activities-bring-joy-inclusion-adults-with-disabilities/",
+        "domain": "ambitionhealthgroup.au",
+        "title": "6 Inclusive Activity Ideas for Adults with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://achievingyourgoals.com.au/how-to-support-a-person-with-a-disability/",
+        "domain": "achievingyourgoals.com.au",
+        "title": "How to Support a Person with a Disability? - Your Goals",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.homage.com.au/resources/support-disability/",
+        "domain": "homage.com.au",
+        "title": "Supporting Your Loved One With a Disability - Dos and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://seroinstitute.com.au/how-disability-community-groups-foster-social-engagement/",
+        "domain": "seroinstitute.com.au",
+        "title": "How Disability Community Groups Foster Social Engagement",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.icsupport.com.au/resources",
+        "domain": "icsupport.com.au",
+        "title": "The Support Hub - Impressions Choice Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://supporteddecisionmaking.com.au/my-rights/principles/reciprocal-relationships/",
+        "domain": "supporteddecisionmaking.com.au",
+        "title": "Reciprocal Relationships – My Rights",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://aussiebeat.com/providing-support-to-loved-ones-with-disabilities-in-australia/",
+        "domain": "aussiebeat.com",
+        "title": "Providing Support to Loved Ones with Disabilities in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://careiwish.com.au/ndis-blogs/activities-for-people-with-disabilities",
+        "domain": "careiwish.com.au",
+        "title": "Disability-Friendly Activities: 16 Ideas for Daily Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=ieyUnZNu0Ec",
+        "domain": "youtube.com",
+        "title": "Circles of Support",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://cosam.org.au/wp-content/uploads/2018/06/Support-Circles-Pave-the-Way.pdf",
+        "domain": "cosam.org.au",
+        "title": "SUPPORT CIRCLES",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/groups/972703594012366/posts/1468374094445311/",
+        "domain": "facebook.com",
+        "title": "Support circle for caregivers of children with disabilities",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.fairoracareservices.com.au/article/beyond-care-creating-community-connections-for-people-with-disabilities/",
+        "domain": "fairoracareservices.com.au",
+        "title": "Creating Community Connections for People with Disabilities",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 4
+  },
+  "chosen": [
+    "https://www.empoweringability.org/how-to-create-a-circle-of-support-with-no-family-to-help/",
+    "https://www.ric.org.au/assets/Uploads/circles-of-support/fc67c032b4/Circles-of-Support-Manual-2019.pdf",
+    "https://www.ability8.com.au/post/what-is-a-circle-of-support-and-how-to-build-one",
+    "https://mable.com.au/discover/life-stages/circles-of-support/",
+    "https://iidc.indiana.edu/irca/articles/creating-a-circle-of-support.html"
+  ],
+  "chosenAt": "2026-12-21T22:25:52.693Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability",
+    "ok": true,
+    "title": "How to Build a Circle of Support for a Loved One with a Disability | Abundance Healthcare Group",
+    "meta": "How to build a strong circle of support around a loved one with a disability. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "How to Build a Circle of Support for a Loved One with a Disability",
+    "headings": [
+      "H1: How to Build a Circle of Support for a Loved One with a Disability",
+      "H2: How to Build a Circle of Support for a Loved One with a Disability",
+      "H2: What Is a Circle of Support?",
+      "H2: Why a Circle of Support Matters for People with Disability",
+      "H2: How a Circle of Support Fits Within the NDIS",
+      "H2: Step-by-Step Guide to Building a Circle of Support",
+      "H3: Step 1 – Put the Person at the Centre",
+      "H3: Step 2 – Map Existing Relationships",
+      "H3: Step 3 – Invite the Right People",
+      "H3: Step 4 – Define Roles and Boundaries",
+      "H3: Step 5 – Connect the Circle to Community Participation",
+      "H3: Step 6 – Support the Supporters",
+      "H2: Common Challenges and How to Overcome Them",
+      "H3: Limited Time or Availability",
+      "H3: Fear of “Asking Too Much”",
+      "H3: Changes in Circumstances",
+      "H2: Circles of Support in Sydney and Perth – Local Considerations",
+      "H2: Frequently Asked Questions",
+      "H3: Is it a circle of support funded by the NDIS?",
+      "H3: Who should be in a circle of support?",
+      "H3: How many people should be in a circle of support?",
+      "H3: Can paid support workers be part of a circle of support?",
+      "H2: Final Thoughts – Building Connection That Lasts",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1406,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.empoweringability.org/how-to-create-a-circle-of-support-with-no-family-to-help/",
+      "ok": true,
+      "title": "No Family to Help? How to Build a Circle of Support",
+      "meta": "A circle of support doesn&#039;t have to be family. Here&#039;s how to build one from neighbours, coworkers, and community, step by step.",
+      "h1": "No Family to Help? How to Build a Circle of Support for Your Loved One.",
+      "headings": [
+        "H1: No Family to Help? How to Build a Circle of Support for Your Loved One.",
+        "H4: 1. Start a Support Circle: one person at a time",
+        "H4: 2. Build community roles: where your loved one is seen and valued",
+        "H4: 3. Use a Life Plan to clearly share your vision",
+        "H4: If you’re feeling alone in this—please know, you can strategically and intentionally bring other people into your lo",
+        "H4: Are you ready to dive deeper?",
+        "H1: Get Your FREE",
+        "H1: Life Planning Guide",
+        "H5: related posts",
+        "H2: How to Start Planning for the Future of Your Loved One with a Disability",
+        "H2: What Independence Really Means for an Adult with a Developmental Disability",
+        "H2: Group Home Alternatives: What My Family Did Instead",
+        "H2: How to help an adult with a disability make friends",
+        "H5: categories",
+        "H5: search",
+        "H3: \">",
+        "H2: {({tcb_post_title link='1' rel='0' target='0' inline='1' css='' static-link='{\"className\":\"\",\"href\":\"https://www.emp"
+      ],
+      "words": 830,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.ric.org.au/assets/Uploads/circles-of-support/fc67c032b4/Circles-of-Support-Manual-2019.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 22745,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.ability8.com.au/post/what-is-a-circle-of-support-and-how-to-build-one",
+      "ok": true,
+      "title": "What is a Circle of Support? (And How to Build One)",
+      "meta": "Discover what a Circle of Support is, including why it",
+      "h1": "",
+      "headings": [
+        "H3: Why a Circle of Support is Important",
+        "H3: The Principles of a Circle of Support",
+        "H3: The Benefits of a Circle of Support",
+        "H3: How to Build your Circle of Support"
+      ],
+      "words": 881,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ItemPage",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://mable.com.au/discover/life-stages/circles-of-support/",
+      "ok": true,
+      "title": "Building Circles of Support for Children with Disability",
+      "meta": "Learn how building circles of support for children with disability fosters connection, independence, and a crucial safety net through genuine relationships.",
+      "h1": "Building circles of support for children with disability",
+      "headings": [
+        "H1: Building circles of support for children with disability",
+        "H2: Key takeaways",
+        "H2: What exactly is a circle of support?",
+        "H2: How circles of support can help you and your child",
+        "H2: Understanding the 4 circles of support",
+        "H3: 1. The Intimacy Circle",
+        "H3: 2. The Friendship Circle",
+        "H3: 3. The Participation Circle",
+        "H3: 4. The Exchange Circle",
+        "H2: Getting started with building your own circle",
+        "H2: Are you ready to take the next step?",
+        "H2: Related articles"
+      ],
+      "words": 1023,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BlogPosting",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://iidc.indiana.edu/irca/articles/creating-a-circle-of-support.html",
+      "ok": true,
+      "title": "Creating a Circle of Support: Articles: Indiana Resource Center for Autism: Indiana University Bloomington",
+      "meta": "Judith Snow, a woman with a significant disability, explains it further and has described four different circles of relationships that everyone has in their lives.",
+      "h1": "Creating a Circle of Support",
+      "headings": [
+        "H1: Creating a Circle of Support",
+        "H2: Steps to Creating a Circle",
+        "H3: References and Bibliography",
+        "H2: Indiana Resource Center for Autism",
+        "H2: Sign Up for Our Newsletter",
+        "H2: About the Institute"
+      ],
+      "words": 1805,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid 1,406-word how-to guide that already beats most ranking competitors on length (830 to 1,805 words, excluding the 22,745-word RIC manual) and is the only one with visible FAQs. It falls behind on the four circles model, building a circle when there is little family, schema (none against Article or BlogPosting plus BreadcrumbList on three competitors), and has no comparison table or key takeaways block.",
+    "scoreNow": 61,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers the definition, why it matters, the NDIS fit, a 6-step method and 3 challenges, but misses the four circles model (Mable), building a circle with no family (Empowering Ability), core principles (Ability8) and running circle meetings."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "The primary phrase sits in the title, H1 and copy, and 'circle of support' (110) and 'circles of support' (70) appear many times, but the variant 'circle of supports' (110) and the 'what is a circle of support' and 'who should be in a circle of support' question phrasings are only partly worked into"
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "There are 4 article FAQs plus 1 generic referral FAQ, against 0 FAQs on all 5 competitors, but the answers run 15 to 25 words, below the 40 to 60 word answer-first standard, and there are fewer than 6."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,406 words the page is longer than 3 of the 4 web competitors (830, 881, 1,023) and close to IIDC's 1,805, but it adds little information gain on meetings, facilitation or the no-family scenario that the 22,745-word RIC manual implies."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "There is a clear H2/H3 tree with 6 step H3s, but the H1 is repeated as an H2, there are two separate FAQ H2s, step headings use en dashes, and there are 0 tables and no key takeaways block, which Mable has."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types were detected, while 3 of 5 competitors carry Article or BlogPosting, Organization and ImageObject, and 2 also carry BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows NDIS registration (Reg ID 4-JCLD6XE), says it is nurse-led and links to official NDIS guidance, but it has no named author or reviewer byline and no last updated date, whereas Ability8 marks up a Person author."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of a circle of support",
+        "evidence": "H2: What Is a Circle of Support?"
+      },
+      {
+        "topic": "Benefits and why it matters",
+        "evidence": "H2: Why a Circle of Support Matters for People with Disability"
+      },
+      {
+        "topic": "How the circle relates to NDIS informal and funded supports",
+        "evidence": "H2: How a Circle of Support Fits Within the NDIS"
+      },
+      {
+        "topic": "Step-by-step method (6 steps)",
+        "evidence": "H2: Step-by-Step Guide to Building a Circle of Support, H3 Step 1 to Step 6"
+      },
+      {
+        "topic": "Person-centred approach",
+        "evidence": "H3: Step 1, Put the Person at the Centre"
+      },
+      {
+        "topic": "Mapping existing relationships",
+        "evidence": "H3: Step 2, Map Existing Relationships"
+      },
+      {
+        "topic": "Roles and boundaries",
+        "evidence": "H3: Step 4, Define Roles and Boundaries"
+      },
+      {
+        "topic": "Carer and supporter wellbeing",
+        "evidence": "H3: Step 6, Support the Supporters"
+      },
+      {
+        "topic": "Common challenges",
+        "evidence": "H2: Common Challenges and How to Overcome Them (time, fear of asking too much, changing circumstances)"
+      },
+      {
+        "topic": "FAQs on members, size and paid workers",
+        "evidence": "H3: Who should be in a circle of support? / How many people should be in a circle of support? / Can paid support workers be part of a circle of support?"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "The four circles model (intimacy, friendship, participation, exchange)",
+        "why": "Mable builds its main section around it with 4 H3s. It gives readers a practical mapping tool, and the page's Step 2 has no framework.",
+        "keywords": [
+          "four circles of support",
+          "circles of support"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Building a circle of support when there is little or no family",
+        "why": "Empowering Ability ranks with a whole page on this angle, and the page assumes existing family and friends throughout.",
+        "keywords": [
+          "circle of support with no family",
+          "circle of support"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Key takeaways summary near the top",
+        "why": "Mable opens with a Key takeaways H2. It gives a liftable synopsis for answer engines on an informational query.",
+        "keywords": [
+          "circle of support"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Principles of a circle of support",
+        "why": "Ability8 has a dedicated H3 on principles. The page implies them but never states them as a set.",
+        "keywords": [
+          "circle of support principles",
+          "circle of supports"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Informal circle versus NDIS-funded supports comparison",
+        "why": "The page explains the difference in prose only. A table answers 'is a circle of support funded by the NDIS' in an extractable form, and no competitor has one (information gain).",
+        "keywords": [
+          "circle of support ndis"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Running circle meetings and choosing a facilitator",
+        "why": "This is not covered on the page. Practical meeting guidance (who leads, how often, what to discuss) is the gap between the step list and day-to-day use, and the 22,745-word RIC manual signals demand for operational depth.",
+        "keywords": [
+          "circle of support meetings",
+          "circle of support facilitator"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Using a life plan or vision to brief circle members",
+        "why": "Empowering Ability makes this one of its 3 core steps. The page only says to be clear about the circle's purpose when inviting people.",
+        "keywords": [
+          "life plan circle of support"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Circles of support for children versus adults",
+        "why": "Mable targets children specifically and Empowering Ability targets adults. The page does not address how a circle changes across life stages.",
+        "keywords": [
+          "circle of support for children with disability"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "how to build a circle of support for a loved one with a disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "circle of support",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": true,
+        "where": "definition sentence under What Is a Circle of Support?"
+      },
+      {
+        "keyword": "circle of supports",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "principles section, one natural sentence"
+      },
+      {
+        "keyword": "circles of support",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "four circles section H2"
+      },
+      {
+        "keyword": "what is a circle of support",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 and a 40 to 60 word answer-first definition"
+      },
+      {
+        "keyword": "who should be in a circle of support",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "circle of support ndis",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 How a Circle of Support Fits Within the NDIS and comparison table"
+      },
+      {
+        "keyword": "four circles of support",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 section"
+      },
+      {
+        "keyword": "circle of support with no family",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 section"
+      },
+      {
+        "keyword": "circle of support meetings",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 section"
+      }
+    ],
+    "recommended": {
+      "title": "How to Build a Circle of Support | Abundance Healthcare",
+      "meta": "Step-by-step guide to building a circle of support for a loved one with a disability: who to invite, four circles, roles, meetings and NDIS informal supports.",
+      "h1": "How to Build a Circle of Support for a Loved One with a Disability"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How to Build a Circle of Support for a Loved One with a Disability (duplicate H2)",
+        "what": "Remove the H2 that repeats the H1. Replace it with a 'Key takeaways' H2 of 4 to 5 bullet points summarising what a circle is, who belongs, that it is not NDIS funded, and the 6 steps."
+      },
+      {
+        "action": "improve",
+        "section": "What Is a Circle of Support?",
+        "what": "Lead with a 40 to 60 word answer-first definition using 'circle of support' verbatim, then the member list. Add a short 'Principles of a circle of supports' subsection: person-led, voluntary, relationship-based, reviewed over time."
+      },
+      {
+        "action": "add",
+        "section": "Understanding the Four Circles of Support",
+        "what": "Explain the intimacy, friendship, participation and exchange circles in 4 H3s. Show how to use them as a mapping tool in Step 2, so readers can see where relationships are thin."
+      },
+      {
+        "action": "add",
+        "section": "Building a Circle When There Is Little or No Family",
+        "what": "Give practical routes such as neighbours, interest groups, faith or cultural communities, peers and mentors, and growing the circle one person at a time. Mention community participation supports briefly and link to /services/participate-in-community rather than expanding on the service."
+      },
+      {
+        "action": "add",
+        "section": "Is a Circle of Support Funded by the NDIS? Informal Circle vs Funded Supports",
+        "what": "Under this question-style H2, add a real HTML table comparing the informal circle with NDIS-funded supports by who is involved, cost, purpose and continuity, using only facts already on the page. Fold the existing prose from How a Circle of Support Fits Within the NDIS into it."
+      },
+      {
+        "action": "add",
+        "section": "Running Circle Meetings That Keep Everyone Involved",
+        "what": "Cover who facilitates, setting the person's agenda, how often to meet, recording actions and reviewing roles. Tie this to the life plan or vision the circle works from."
+      },
+      {
+        "action": "improve",
+        "section": "Step-by-Step Guide to Building a Circle of Support",
+        "what": "Replace the en dashes in all 6 step H3s with commas or colons. In Step 6, mention complex needs briefly and link to /who-we-support instead of the current generic anchor."
+      },
+      {
+        "action": "improve",
+        "section": "Circles of Support in Sydney and Perth, Local Considerations",
+        "what": "Keep this section short and informational, with no location keyword targeting. Mention service areas briefly and link to /locations."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently Asked Questions",
+        "what": "Merge the two FAQ H2s into one. Rewrite each answer answer-first at 40 to 60 words, fix the wording 'Is it a circle of support funded by the NDIS?', and add questions on starting with no family and on who leads meetings."
+      },
+      {
+        "action": "add",
+        "section": "Article schema, author byline and last updated date",
+        "what": "Add Article, BreadcrumbList and FAQPage schema, with FAQPage mirroring the visible FAQs verbatim. Show a named reviewer byline and a visible last updated date, both supplied by the client and never invented."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a circle of support?",
+        "a": "A circle of support is a group of people who come together to help a person with a disability live a meaningful, connected and self-directed life. It can include family, friends, neighbours, community members, mentors or peers, and paid support where appropriate. It is built on relationships and shared commitment, not just service delivery."
+      },
+      {
+        "q": "Is a circle of support funded by the NDIS?",
+        "a": "A circle of support itself is not funded by the NDIS. The NDIS does recognise informal supports such as family, friends and community connections as a vital foundation. Funded supports like capacity building and community access can help a participant build the skills, confidence and community connections that make a circle work."
+      },
+      {
+        "q": "Who should be in a circle of support?",
+        "a": "Anyone the person trusts and values can be part of their circle of support. That often means close family, long-term friends, supportive neighbours, community group leaders and work or study mentors. Appropriate paid supports can also be included. The person's own voice and preferences should guide who is invited."
+      },
+      {
+        "q": "How many people should be in a circle of support?",
+        "a": "There is no set number of people for a circle of support. It does not need to be large, but it does need to be reliable and respectful. Quality, trust and commitment matter more than size, and different members can contribute in different ways."
+      },
+      {
+        "q": "Can paid support workers be part of a circle of support?",
+        "a": "Yes, paid support workers can be part of a circle of support where appropriate. The circle should not rely only on paid support, though. Informal relationships with family, friends and community members are essential for long-term stability, because they provide continuity beyond funded services."
+      },
+      {
+        "q": "How do you keep a circle of support going over time?",
+        "a": "Treat the circle as a living network, not a one-off project. Hold regular check-ins, celebrate small wins, share responsibilities and respect each person's time and limits. Review and adapt the circle as people move, circumstances change and needs shift, so it stays relevant to the person at its centre."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "mable.com.au",
+        "note": "Opens with a Key takeaways block and structures the guide around the four circles model in four clear H3s, backed by BlogPosting and BreadcrumbList schema."
+      },
+      {
+        "domain": "empoweringability.org",
+        "note": "Owns the 'no family to help' angle and ties the circle to a shared life plan, which is a scenario this page never addresses."
+      },
+      {
+        "domain": "ability8.com.au",
+        "note": "Sets out the principles of a circle of support as their own section and marks up a Person author for credibility."
+      },
+      {
+        "domain": "iidc.indiana.edu",
+        "note": "Has the deepest web article at 1,805 words, a dedicated steps section and a references and bibliography list for authority."
+      },
+      {
+        "domain": "ric.org.au",
+        "note": "Ranks with a 22,745-word circles of support manual, showing that searchers value detailed operational guidance on running a circle."
+      }
+    ]
+  },
+  "aiUsd": 0.2038,
+  "reportAt": "2026-12-21T22:27:13.369Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
