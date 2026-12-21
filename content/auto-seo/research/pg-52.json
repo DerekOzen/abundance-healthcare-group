@@ -1,0 +1,1329 @@
+{
+  "pageId": "pg-52",
+  "path": "/blog/how-to-manage-difficult-patients-in-home-nursing-care",
+  "keyword": "how to manage difficult patients in home nursing care",
+  "createdAt": "2026-12-21T22:21:19.431Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585709",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://member.avant.org.au/uploadedFiles/content/resources/public/managing%20difficult%20patients%20-%20avant%20factsheet.pdf",
+      "domain": "member.avant.org.au",
+      "title": "Avant factsheet: - Managing difficult patients",
+      "position": 3
+    },
+    {
+      "url": "https://nwmphn.org.au/resource/insights-and-strategies-to-manage-difficult-patient-situations/",
+      "domain": "nwmphn.org.au",
+      "title": "Insights and strategies to manage difficult patient situations",
+      "position": 4
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187388/",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "title": "Engaging the “Difficult” Patient: Strengthening Empathic ...",
+      "position": 5
+    },
+    {
+      "url": "https://nursingcecentral.com/lessons/a-nurses-guide-how-to-deal-with-difficult-patients/",
+      "domain": "nursingcecentral.com",
+      "title": "A Nurses Guide: How to Deal with Difficult Patients",
+      "position": 6
+    },
+    {
+      "url": "https://www.mdanational.com.au/advice-and-support/library/articles-and-case-studies/2017/08/difficult-patients",
+      "domain": "mdanational.com.au",
+      "title": "Difficult Patients",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "where to watch the patient",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585709",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:25:52.603Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://abundancehealthcaregroup.com.au/blog/how-to-manage-difficult-patients-in-home-nursing-care/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "How To Manage Difficult Patients In Home Nursing Care?",
+        "kind": "own"
+      },
+      {
+        "position": 2,
+        "url": "https://www.youtube.com/watch?v=sohBEb7TKt0",
+        "domain": "youtube.com",
+        "title": "How To Handle Difficult Patients",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://member.avant.org.au/uploadedFiles/content/resources/public/managing%20difficult%20patients%20-%20avant%20factsheet.pdf",
+        "domain": "member.avant.org.au",
+        "title": "Avant factsheet: - Managing difficult patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://nwmphn.org.au/resource/insights-and-strategies-to-manage-difficult-patient-situations/",
+        "domain": "nwmphn.org.au",
+        "title": "Insights and strategies to manage difficult patient situations",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187388/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "Engaging the “Difficult” Patient: Strengthening Empathic ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://nursingcecentral.com/lessons/a-nurses-guide-how-to-deal-with-difficult-patients/",
+        "domain": "nursingcecentral.com",
+        "title": "A Nurses Guide: How to Deal with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.mdanational.com.au/advice-and-support/library/articles-and-case-studies/2017/08/difficult-patients",
+        "domain": "mdanational.com.au",
+        "title": "Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://u.osu.edu/nursingalumniblog/2020/10/13/advice-for-dealing-with-difficult-patients/",
+        "domain": "u.osu.edu",
+        "title": "Advice for Dealing with Difficult Patients - U.OSU",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.facebook.com/allnursescom/posts/how-do-you-care-for-the-difficult-patient/600485005440868/",
+        "domain": "facebook.com",
+        "title": "How do you care for the \"Difficult\" Patient? https://allnurses. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.wolterskluwer.com/en/expert-insights/how-to-work-with-difficult-patients",
+        "domain": "wolterskluwer.com",
+        "title": "How to work with difficult patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://wattletreehealthgroup.com.au/signs-your-elderly-parent-might-need-nursing-care-at-home/",
+        "domain": "wattletreehealthgroup.com.au",
+        "title": "Signs Your Elderly Parent Might Need Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://otr.anmfvic.asn.au/articles/11-ways-to-deal-with-challenging-patient-behaviours/",
+        "domain": "otr.anmfvic.asn.au",
+        "title": "11 tips for dealing with challenging patient behaviours",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://ace.edu/blog/5-tips-for-dealing-with-difficult-patients/",
+        "domain": "ace.edu",
+        "title": "5 Tips for Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.hospitalhealth.com.au/content/facility-admin/article/how-to-manage-difficult-and-aggressive-patients-and-their-families-1331907954",
+        "domain": "hospitalhealth.com.au",
+        "title": "How to manage difficult and aggressive patients and their ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.betterhealth.vic.gov.au/health/servicesandsupport/healthcare-and-support-at-home",
+        "domain": "betterhealth.vic.gov.au",
+        "title": "Healthcare and support at home",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://nursesgroup.co.uk/managing-difficult-patients",
+        "domain": "nursesgroup.co.uk",
+        "title": "Top 10 Proven Techniques for Managing Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://nurse.org/articles/dealing-with-difficult-patients/",
+        "domain": "nurse.org",
+        "title": "10 Tips For Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=3eFXLcHZIcs",
+        "domain": "youtube.com",
+        "title": "Dealing with Difficult Patients for Nurses",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://avant.org.au/resources/5-ways-to-improve-how-you-manage-difficult-patient-situations",
+        "domain": "avant.org.au",
+        "title": "5 ways to improve how you manage difficult patient situations",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://aace.org.uk/wp-content/uploads/2020/04/SoO_Supporting_Distressed_Patients_V4.pdf",
+        "domain": "aace.org.uk",
+        "title": "A guide for supporting distressed patients and relatives",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.mips.com.au/support-resources/managing-challenging-patient-interactions",
+        "domain": "mips.com.au",
+        "title": "Managing Challenging Patient Interactions",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.health.vic.gov.au/older-people-in-hospital/cognition-dementia-delirium-and-depression/dementia/managing-dementia",
+        "domain": "health.vic.gov.au",
+        "title": "Managing dementia | health.vic.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://www.facebook.com/tanya.green.1612/posts/how-to-deal-with-difficult-patients-and-family-members-nursing-nurselife-nurses-/10112894825852563/",
+        "domain": "facebook.com",
+        "title": "How to deal with difficult patients and family members ...",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://vatavriksh.com/techniques-for-handling-difficult-patients-with-care/",
+        "domain": "vatavriksh.com",
+        "title": "Techniques for Handling Difficult Patients with Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.angelesinstitute.edu/nightingale/how-to-deal-with-difficult-patients",
+        "domain": "angelesinstitute.edu",
+        "title": "How to Deal with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.prestigeinhomecare.com.au/blog/navigating-difficult-conversations-about-care/",
+        "domain": "prestigeinhomecare.com.au",
+        "title": "Navigating Difficult Conversations About Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.brainsupportnetwork.org/six-tips-for-care-professionals-on-handling-difficult-families/",
+        "domain": "brainsupportnetwork.org",
+        "title": "Six tips for care professionals on handling difficult families",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.coremedicalgroup.com/blog/treating-difficult-patients",
+        "domain": "coremedicalgroup.com",
+        "title": "5 Creative Ways to Treat Difficult Patients in Skilled Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://cesphn.org.au/news/salesforce_events/dealing-with-difficult-patients",
+        "domain": "cesphn.org.au",
+        "title": "Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://healthyworkforceinstitute.com/2162-2/",
+        "domain": "healthyworkforceinstitute.com",
+        "title": "4 Step Action Plan: How to Deal with Difficult Patients & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.clinician.com/articles/60333-teach-staff-how-to-deal-with-difficult-patients",
+        "domain": "clinician.com",
+        "title": "Teach staff how to deal with difficult patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://emedcert.com/blog/strategies-for-dealing-with-difficult-patients",
+        "domain": "emedcert.com",
+        "title": "How to Deal With Difficult Patients in Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://mydr.com.au/what-were-talking-about/how-to-manage-difficult-patients-and-protect-your-team/",
+        "domain": "mydr.com.au",
+        "title": "How to manage difficult patients and protect your team",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.quora.com/What-are-some-strategies-for-dealing-with-difficult-nurses-as-a-patient-parent-or-caregiver-of-an-ill-child-in-a-hospital-setting",
+        "domain": "quora.com",
+        "title": "What are some strategies for dealing with difficult nurses as ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://blog.diversitynursing.com/blog/5-helpful-tips-for-dealing-with-difficult-patients",
+        "domain": "blog.diversitynursing.com",
+        "title": "5 Helpful Tips for Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://zorgpilaar24.nl/en/working-in-healthcare/How-can-you--as-a-home-care-worker--handle-difficult-situations-with-clients/",
+        "domain": "zorgpilaar24.nl",
+        "title": "How can you, as a home care worker, handle difficult ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.youtube.com/watch?v=RM62vlcmH7I",
+        "domain": "youtube.com",
+        "title": "Most DIFFICULT Patients EVER!! | New Nurse STORYTIME & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://medely.com/blog/a-nurses-guide-to-dealing-with-difficult-patients/",
+        "domain": "medely.com",
+        "title": "A Nurses Guide to Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.myamericannurse.com/challenging-patient-encounters/",
+        "domain": "myamericannurse.com",
+        "title": "Successfully managing challenging patient encounters",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://zandahealth.com/blog/how-to-deal-with-angry-difficult-clients/",
+        "domain": "zandahealth.com",
+        "title": "9 Tips for Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://autumnagedcare.com.au/navigating-behaviourally-difficult-residents/",
+        "domain": "autumnagedcare.com.au",
+        "title": "How to support people living with dementia through their ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www1.racgp.org.au/newsgp/gp-opinion/learning-to-deal-with-challenging-%E2%80%98heart-sink%E2%80%99-pat",
+        "domain": "www1.racgp.org.au",
+        "title": "Learning to deal with challenging 'heart-sink' patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.healthecareers.com/career-resources/nurse-career/6-tips-for-nurses-to-deal-with-difficult-patients",
+        "domain": "healthecareers.com",
+        "title": "6 Essential Tips for Managing Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.aclsonline.us/articles/10-tips-for-managing-difficult-patients/",
+        "domain": "aclsonline.us",
+        "title": "10 Tips for Managing Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.nurses.co.uk/blog/career-development/how-handle-difficult-patients",
+        "domain": "nurses.co.uk",
+        "title": "The Challenges Of Handling Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.getweave.com/dealing-with-difficult-patients/",
+        "domain": "getweave.com",
+        "title": "Dealing with Difficult Patients: 9 Professional Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.themdu.com/guidance-and-advice/guides/guide-to-dealing-with-challenging-patients",
+        "domain": "themdu.com",
+        "title": "Dealing with challenging patients - MDU",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://pitc.edu/page/how-to-handle-difficult-patients-and-families",
+        "domain": "pitc.edu",
+        "title": "How To Handle Difficult Patients And Families",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.unitekcollege.edu/blog/strategies-for-handling-difficult-patients-as-a-nurse/",
+        "domain": "unitekcollege.edu",
+        "title": "15 Strategies for Handling Difficult Patients as a Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.unitekcollege.edu/blog/strategies-for-handling-difficult-patients-as-a-nurse/",
+        "domain": "unitekcollege.edu",
+        "title": "15 Strategies for Handling Difficult Patients as a Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://aimseducation.edu/blog/tips-for-coping-with-difficult-patients",
+        "domain": "aimseducation.edu",
+        "title": "7 Surefire Strategies for Dealing with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.altaira.com.au/navigating-difficult-conversations-how-to-communicate-with-residents-families/",
+        "domain": "altaira.com.au",
+        "title": "Navigating Difficult Conversations: How to Communicate ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.indeed.com/career-advice/career-development/dealing-with-difficult-patients",
+        "domain": "indeed.com",
+        "title": "How To Deal With Difficult Patients: 7 Strategies (Plus Tips)",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://aci.health.nsw.gov.au/chops/chops-key-principles/management-of-older-people-with-confusion",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Management of older people with confusion | CHOPs",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://teachmesurgery.com/skills/communication-skills/managing-the-difficult-patient/",
+        "domain": "teachmesurgery.com",
+        "title": "Managing the Difficult Patient",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://credenzahealth.com/career-advice/7-tips-for-dealing-with-difficult-patients/",
+        "domain": "credenzahealth.com",
+        "title": "10 Tips for Dealing With Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://allheartcare.com/how-to-have-patience-with-your-patient/",
+        "domain": "allheartcare.com",
+        "title": "How To Have Patience With Your Patient: 7 Caregiver Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.homage.sg/resources/managing-difficult-patients/",
+        "domain": "homage.sg",
+        "title": "10 Tips to Manage Difficult Patients and Family Members",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=JaNfNFRHXdk",
+        "domain": "youtube.com",
+        "title": "Insights and strategies to manage difficult patient situations (28 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://dailynurse.springerpub.com/minority-nurse/5-methods-for-improving-your-day-when-caring-for-difficult-patients/",
+        "domain": "dailynurse.springerpub.com",
+        "title": "5 Methods for Improving Your Day When Caring for Difficult ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.nursinggateway.com/nurse-education-books/how-to-handle-difficult-patients-and-families-with-grace-gxr8t",
+        "domain": "nursinggateway.com",
+        "title": "How to Handle Difficult Patients and Families with Grace",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://totalmed.com/blog/top-tips-for-dealing-with-difficult-patients/",
+        "domain": "totalmed.com",
+        "title": "Top Tips For Dealing With Difficult Patients﻿",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://nursa.com/blog/how-to-deal-with-difficult-patients",
+        "domain": "nursa.com",
+        "title": "How can nurses deal with difficult patient situations?",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://avant.org.au/resources/managing-difficult-interactions-with-patients",
+        "domain": "avant.org.au",
+        "title": "Managing difficult interactions with patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roomswithstyle.com.au/strategies-dealing-difficult-patients/",
+        "domain": "roomswithstyle.com.au",
+        "title": "Strategies for dealing with difficult patients - RWS",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://truecaress.com.au/managing-complex-health-needs-at-home-when-extra-support-can-help/",
+        "domain": "truecaress.com.au",
+        "title": "Managing Complex Health Needs at Home with Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.nursetogether.com/professional-nursing-dealing-with-difficult-patients/",
+        "domain": "nursetogether.com",
+        "title": "How to Deal with Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.wolterskluwer.com/en/expert-insights/how-to-deal-with-difficult-patients-rebounding-from-a-tough-encounter",
+        "domain": "wolterskluwer.com",
+        "title": "How to deal with difficult patients: Rebounding from a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.cambridgehealth.edu/nursing/nursing-programs/dealing-with-difficult-patients-for-nurses/",
+        "domain": "cambridgehealth.edu",
+        "title": "Dealing with Difficult Patients for Nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.humancareny.com/blog/how-to-address-difficult-behaviors-in-home-health-care",
+        "domain": "humancareny.com",
+        "title": "How to Address Difficult Behaviors in Home Health Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://healthcarehq.com.au/how-to-deal-with-angry-patients/",
+        "domain": "healthcarehq.com.au",
+        "title": "How to: Deal with angry patients - ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.relationships.com.au/MD/goto/28W879D/183153111226/caring-for-your_own-nursing_the-ill_at_home.pdf",
+        "domain": "relationships.com.au",
+        "title": "Caring For Your Own Nursing The Ill At Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.dementia.com.au/resource-hub/moving-to-a-care-home-tips-for-aged-care-professionals",
+        "domain": "dementia.com.au",
+        "title": "Moving to a care home: Tips for aged care professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.alorahealth.com/blog-mental-health-in-homecare-patients/",
+        "domain": "alorahealth.com",
+        "title": "Mental health challenges in homecare patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.dementia.com.au/resource-hub/distress-during-personal-care-helpsheet",
+        "domain": "dementia.com.au",
+        "title": "Understanding distress during personal care helpsheet",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://blog.healthjobsnationwide.com/5-helpful-tips-dealing-difficult-patients/",
+        "domain": "blog.healthjobsnationwide.com",
+        "title": "5 Helpful Tips For Dealing With Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.goodmanallen.com/how-to-deal-with-difficult-patients-the-practical-tips-you-should-know/",
+        "domain": "goodmanallen.com",
+        "title": "How To Deal With Difficult Patients: The Practical Tips You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://immaculatehcs.com/blog/a-word-with-caregivers-dealing-with-difficult-clients/",
+        "domain": "immaculatehcs.com",
+        "title": "A Word with Caregivers: Dealing with Difficult Clients",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://allnurses.com/how-care-difficult-patient-t750591/",
+        "domain": "allnurses.com",
+        "title": "How to Care for the \"Difficult\" Patient",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://thisnursinglife.com.au/how-do-i-deal-with-rude-patients-or-aggressive-families/",
+        "domain": "thisnursinglife.com.au",
+        "title": "How Do I Deal With Rude Patients or Aggressive Families?",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.facebook.com/fb-answers/coping-with-difficult-patients/",
+        "domain": "facebook.com",
+        "title": "Coping With Difficult Patients: Strategies From Healthcare ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.quora.com/What-can-be-done-about-difficult-patients-or-residents-in-a-nursing-home-setting-that-try-to-intimidate-nurses-and-other-caregivers",
+        "domain": "quora.com",
+        "title": "What can be done about difficult patients or residents in a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.caregivercloud.com/article/how-to-care-for-an-uncooperative-patient",
+        "domain": "caregivercloud.com",
+        "title": "How to Care for an Uncooperative Patient: 7 Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://aci.health.nsw.gov.au/chops/chops-key-principles/supportive-care-environment",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Supportive care environment | CHOPs",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://goldberglicensing.com/10-ways-to-handle-difficult-patients-or-co-workers-at-your-nursing-job/",
+        "domain": "goldberglicensing.com",
+        "title": "10 Ways to Handle Difficult Patients or Co-Workers at Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://bpp-care.co.uk/top-5-expert-tips-for-managing-difficult-patients-in-healthcare/",
+        "domain": "bpp-care.co.uk",
+        "title": "Top 5 Expert Tips for Managing Difficult Patients in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.ajc.com/pulse/tips-for-dealing-with-patients-difficult-family-members/6IH5XPRL4JHFHBPF52U6I4KRKE/",
+        "domain": "ajc.com",
+        "title": "Tips for dealing with patients' difficult family members",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.homemadecare.care/how-to-handle-difficult-situations-as-a-home-caregiver/",
+        "domain": "homemadecare.care",
+        "title": "Handling Difficult Caregiving Situations: Home Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://nursingeducation.org/insights/handling-difficult-patients/",
+        "domain": "nursingeducation.org",
+        "title": "How Do Nurses Handle Difficult Patients and Families?",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://nursingeducation.org/insights/handling-difficult-patients/",
+        "domain": "nursingeducation.org",
+        "title": "How Do Nurses Handle Difficult Patients and Families?",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.linkedin.com/pulse/dealing-difficult-patients-tips-tricks-registered-nurse",
+        "domain": "linkedin.com",
+        "title": "Dealing with Difficult Patients: Tips & Tricks for a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.carepatron.com/blog/10-strategies-for-dealing-with-difficult-patients/",
+        "domain": "carepatron.com",
+        "title": "10 Tips to Handle Difficult Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.dementia.com.au/resource-hub/hospital-stays-tips-for-carers-and-healthcare-professionals",
+        "domain": "dementia.com.au",
+        "title": "Hospital stays: Tips for carers and healthcare professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=xpjfUQ-ptmE",
+        "domain": "youtube.com",
+        "title": "Caregiver Training: How To Handle Aggression - 24 Hour ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://medtrain.com.au/advice-and-tips/dealing-with-difficult-patients/",
+        "domain": "medtrain.com.au",
+        "title": "﻿5 Tips On How To Deal With Difficult Patients - MAT",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://nursemegrn.com/tips-for-handling-difficult-patients-and-families/",
+        "domain": "nursemegrn.com",
+        "title": "Tips for Handling Difficult Patients and Families",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.mychartspace.com/dealing-with-difficult-elderly-patients/",
+        "domain": "mychartspace.com",
+        "title": "How to Deal with Difficult Elderly Patients Effectively",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://absolutecarehealth.com.au/resource-centre/how-to-deal-with-resistance-from-aging-parents/",
+        "domain": "absolutecarehealth.com.au",
+        "title": "How to Deal with Resistance to In-Home Care Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.leaderstat.com/knowledge-base/6-strategies-for-managing-difficult-patients",
+        "domain": "leaderstat.com",
+        "title": "6 Strategies for Managing Difficult Patients",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 1
+  },
+  "chosen": [
+    "https://member.avant.org.au/uploadedFiles/content/resources/public/managing%20difficult%20patients%20-%20avant%20factsheet.pdf",
+    "https://nwmphn.org.au/resource/insights-and-strategies-to-manage-difficult-patient-situations/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187388/",
+    "https://nursingcecentral.com/lessons/a-nurses-guide-how-to-deal-with-difficult-patients/",
+    "https://www.mdanational.com.au/advice-and-support/library/articles-and-case-studies/2017/08/difficult-patients"
+  ],
+  "chosenAt": "2026-12-21T22:25:52.721Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/how-to-manage-difficult-patients-in-home-nursing-care",
+    "ok": true,
+    "title": "How To Manage Difficult Patients In Home Nursing Care? | Abundance Healthcare Group",
+    "meta": "Practical, clinically-grounded approaches to challenging situations in home nursing care. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "How To Manage Difficult Patients In Home Nursing Care?",
+    "headings": [
+      "H1: How To Manage Difficult Patients In Home Nursing Care?",
+      "H2: How To Manage Difficult Patients In Home Nursing Care?",
+      "H2: What are the challenges of managing difficult patients in-home nursing care?",
+      "H2: How can you manage difficult patients in-home care?",
+      "H2: What is the importance of communication and establishing trust with patients and their families?",
+      "H2: What are the tips for dealing with difficult patients, including active listening and using positive body language?",
+      "H2: Benefits of in-home care nursing for both patients and their families",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1240,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://member.avant.org.au/uploadedFiles/content/resources/public/managing%20difficult%20patients%20-%20avant%20factsheet.pdf",
+      "ok": false,
+      "error": "The site answered 406"
+    },
+    {
+      "url": "https://nwmphn.org.au/resource/insights-and-strategies-to-manage-difficult-patient-situations/",
+      "ok": true,
+      "title": "Insights and strategies to manage difficult patient situations - North Western Melbourne Primary Health Network",
+      "meta": "",
+      "h1": "Insights and strategies to manage difficult patient situations",
+      "headings": [
+        "H1: Insights and strategies to manage difficult patient situations",
+        "H3: Watch video",
+        "H3: Was this content helpful to you?",
+        "H3: Subscribe to NWMPHN",
+        "H3: Share your feedback"
+      ],
+      "words": 426,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187388/",
+      "ok": true,
+      "title": "Engaging the “Difficult” Patient: Strengthening Empathic Communication Skills - PMC",
+      "meta": "",
+      "h1": "Engaging the “Difficult” Patient: Strengthening Empathic Communication Skills",
+      "headings": [
+        "H2: PERMALINK",
+        "H1: Engaging the “Difficult” Patient: Strengthening Empathic Communication Skills",
+        "H3: Dorothy E Stubbe , M.D.",
+        "H3: Clinical Vignette",
+        "H3: Tips for Working with the “Difficult” Patient",
+        "H2: Footnotes",
+        "H2: References",
+        "H2: ACTIONS",
+        "H2: PERMALINK",
+        "H2: RESOURCES",
+        "H3: Similar articles",
+        "H3: Cited by other articles",
+        "H3: Links to NCBI Databases",
+        "H2: Cite",
+        "H2: Add to Collections"
+      ],
+      "words": 2939,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://nursingcecentral.com/lessons/a-nurses-guide-how-to-deal-with-difficult-patients/",
+      "ok": true,
+      "title": "A Nurses Guide: How to Deal with Difficult Patients - Nursing CE Central",
+      "meta": "In this course, we&#039;ll give you the tools you need to know how to deal with difficult patients can make your job as a nurse much easier.",
+      "h1": "A Nurses Guide: How to Deal with Difficult Patients",
+      "headings": [
+        "H2: Course Outline",
+        "H2: Course Survey",
+        "H2: Course Outline",
+        "H2: Course Survey",
+        "H4: Want credit for this course?",
+        "H1: A Nurses Guide: How to Deal with Difficult Patients",
+        "H4: Contact Hours: 2",
+        "H3: Author(s): Lauren Stephanoff, BSN, RN",
+        "H4: Course Highlights",
+        "H4: Introduction",
+        "H4: What is Anger?",
+        "H5: Anger as a Motivator",
+        "H5: Anger and Catharsis",
+        "H5: Anger and Control",
+        "H5: Stress and Trauma",
+        "H5: Ask yourself...",
+        "H4: What’s Happening in the Brain?",
+        "H5: The Hormone Cascade",
+        "H5: Ask yourself...",
+        "H4: Tips for Dealing with Difficult Patients",
+        "H5: Tip 1: Self-Awareness",
+        "H5: Ask yourself...",
+        "H5: Tip 2: Consider the Patient",
+        "H5: Tip 3: Distraction",
+        "H5: Ask yourself...",
+        "H5: Tip 4: De-escalation",
+        "H6: Safety First",
+        "H6: What to Say or Not to Say",
+        "H6: Tips to improve listening skills:",
+        "H6: Boundaries",
+        "H5: Tip 5: Not Taking Things Personally",
+        "H5: Ask yourself...",
+        "H4: How to Handle When You Lose Your Cool",
+        "H5: Benefits of Effectively Dealing with Difficult Patients",
+        "H5: Ask yourself...",
+        "H4: Case Studies",
+        "H5: Case Study #1",
+        "H5: Case Study #2",
+        "H5: Ask yourself...",
+        "H4: Conclusion"
+      ],
+      "words": 5310,
+      "faqs": 0,
+      "schemaTypes": [
+        "ScholarlyArticle",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.mdanational.com.au/advice-and-support/library/articles-and-case-studies/2017/08/difficult-patients",
+      "ok": true,
+      "title": "Difficult Patients - MDA National",
+      "meta": "What are some tips with coping with difficult patients?",
+      "h1": "Difficult Patients",
+      "headings": [
+        "H1: Difficult Patients",
+        "H4: Some tips for coping with difﬁcult patients:",
+        "H5: Events",
+        "H6: {{item.title}}",
+        "H5: Professional boundaries in healthcare - Part 1",
+        "H5: Understanding Professional Medical Indemnity Insurance",
+        "H5: Professional boundaries in healthcare - Part 2",
+        "H5: Understanding Voluntary Assisted Dying laws",
+        "H4: Articles & Case Studies",
+        "H5: Privacy law changes: New transparency requirements for automated decision-making",
+        "H4: Articles & Case Studies",
+        "H5: Social media is media",
+        "H4: Articles & Case Studies",
+        "H5: Fitness to drive",
+        "H3: Stay connected",
+        "H4: Subscribe to our medico-legal updates."
+      ],
+      "words": 1227,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets the right informational keyword in its H1 and covers the basics (active listening, body language, boundaries, a support team), but at 1,240 words with 7 H2s, no H3s, no schema and 1 FAQ it is thinner and less structured than the ranking guides, which run up to 5,310 words with around 30 subheadings. Competitors win on depth: why patients become difficult, de-escalation and worker safety, not taking it personally, professional boundaries, case studies and named clinical authors, none of which this page covers.",
+    "scoreNow": 44,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 5 core tactics (listening, body language, boundaries, trust, team support), but misses causes of difficult behaviour, de-escalation, worker safety, self-awareness and case studies, which 2 to 3 of the 4 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The primary keyword sits verbatim in the H1 and title, but the body mostly uses the awkward variant 'in-home nursing care' and never uses terms like de-escalation, challenging behaviour or professional boundaries. The keyword list holds only 1 unrelated term (30 searches), so no verified volumes exi"
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 1 FAQ, about referrals, which does not answer the topic; the 4 competitors have 0 formal FAQs but answer many questions inside the body, for example 5 numbered tips and 'Ask yourself' prompts on nursingcecentral."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 1,240 words the page matches MDA National (1,227) and beats NWMPHN (426), but trails PMC (2,939) and Nursing CE Central (5,310), and much of its length repeats the same listening and boundaries point 3 times."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "The page has 7 H2s, 0 H3s and 0 tables, and repeats the H1 as its first H2, while Nursing CE Central uses about 35 nested subheadings covering tips, safety and case studies."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema is detected, while 2 of 4 competitors carry Organization, BreadcrumbList and article markup (ScholarlyArticle plus Person on Nursing CE Central)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows the NDIS registration (Reg ID 4-JCLD6XE) and a nurse-led claim, but has no named author or reviewer, while PMC names an M.D. author and Nursing CE Central names a BSN, RN author."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Challenges of managing difficult patients at home",
+        "evidence": "H2: What are the challenges of managing difficult patients in-home nursing care?"
+      },
+      {
+        "topic": "Practical management steps",
+        "evidence": "H2: How can you manage difficult patients in-home care?"
+      },
+      {
+        "topic": "Communication and trust with patients and families",
+        "evidence": "H2: What is the importance of communication and establishing trust with patients and their families?"
+      },
+      {
+        "topic": "Active listening and positive body language",
+        "evidence": "H2: What are the tips for dealing with difficult patients, including active listening and using positive body language?"
+      },
+      {
+        "topic": "Setting boundaries and clear expectations",
+        "evidence": "It is also important to set boundaries and provide clear expectations of care services that will be provided."
+      },
+      {
+        "topic": "Care team support (registered nurse, social worker)",
+        "evidence": "Utilising a care team that includes a registered nurse professional standard, a social worker, and other support services"
+      },
+      {
+        "topic": "Difficult family members",
+        "evidence": "we will discuss how to deal with complex patients or family members that may arise in the home care nursing setting"
+      },
+      {
+        "topic": "Benefits of home nursing",
+        "evidence": "H2: Benefits of in-home care nursing for both patients and their families"
+      },
+      {
+        "topic": "Provider trust line",
+        "evidence": "Registered NDIS provider · Reg ID 4-JCLD6XE. Nurse-led: plans designed and overseen by registered nurses"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Why patients become difficult (pain, fear, loss of control, cognitive change, trauma)",
+        "why": "Nursing CE Central covers anger, stress and trauma, and PMC opens with an empathic reframe of the 'difficult' patient; 2 of 4 competitors explain causes before tactics. No volume data in the keyword list.",
+        "keywords": [
+          "why patients become difficult",
+          "causes of challenging behaviour"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "De-escalation step by step",
+        "why": "Nursing CE Central has a dedicated de-escalation section with what to say and not to say; NWMPHN gives strategies for difficult situations. 2 of 4 competitors cover it.",
+        "keywords": [
+          "de-escalation techniques",
+          "calming an agitated patient"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Worker safety when working alone in a home",
+        "why": "Home settings mean lone working; Nursing CE Central opens de-escalation with 'Safety First'. 1 of 4 competitors covers it explicitly and it fits the home nursing angle better than any competitor does.",
+        "keywords": [
+          "safety when dealing with difficult patients at home"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Self-awareness and not taking it personally",
+        "why": "Nursing CE Central has Tip 1 Self-Awareness and Tip 5 Not Taking Things Personally; PMC focuses on the clinician's own reaction. 2 of 4 competitors cover it.",
+        "keywords": [
+          "not taking it personally nursing",
+          "self-awareness in nursing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Professional boundaries in detail",
+        "why": "MDA National links professional boundaries guidance and Nursing CE Central has a Boundaries subsection; the page only mentions boundaries in passing. 2 of 4 competitors cover it.",
+        "keywords": [
+          "professional boundaries in home care"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Empathic communication: what to say and what not to say",
+        "why": "PMC is built around empathic communication skills and Nursing CE Central lists phrases to use and avoid. 2 of 4 competitors give concrete wording; the page gives none.",
+        "keywords": [
+          "empathic communication with difficult patients",
+          "what to say to a difficult patient"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Case scenarios from home settings",
+        "why": "PMC uses a clinical vignette and Nursing CE Central uses 2 case studies. 2 of 4 competitors teach through examples; the page has none.",
+        "keywords": [
+          "difficult patient case study"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Managing difficult family members",
+        "why": "The page promises family guidance in its intro but has no section on it; it is a distinct home care issue not covered in depth by any competitor, so it is an information gain opportunity.",
+        "keywords": [
+          "managing difficult family members in home care"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "When to escalate to the nurse lead or care team",
+        "why": "Nursing CE Central covers what to do when you lose your cool; the page says to have a support system but not when or how to escalate. 1 of 4 competitors covers it.",
+        "keywords": [
+          "when to escalate a difficult patient"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Recording what happened after an incident",
+        "why": "MDA National frames difficult patients from a medico-legal angle, where documentation matters; 1 of 4 competitors touches it.",
+        "keywords": [
+          "documenting difficult patient behaviour"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "how to manage difficult patients in home nursing care",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "dealing with difficult patients",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 on practical tips"
+      },
+      {
+        "keyword": "difficult patients at home",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition paragraph"
+      },
+      {
+        "keyword": "de-escalation techniques",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on de-escalation"
+      },
+      {
+        "keyword": "challenging behaviour",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on why patients become difficult"
+      },
+      {
+        "keyword": "managing difficult family members",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on families"
+      },
+      {
+        "keyword": "professional boundaries",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "improved boundaries section"
+      },
+      {
+        "keyword": "active listening",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "communication section"
+      },
+      {
+        "keyword": "empathic communication",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "communication section, H3 on what to say"
+      },
+      {
+        "keyword": "not taking it personally",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on self-awareness"
+      },
+      {
+        "keyword": "safety when working alone in a home",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on safety"
+      }
+    ],
+    "recommended": {
+      "title": "Difficult Patients in Home Nursing Care, Sydney | Abundance",
+      "meta": "How to manage difficult patients in home nursing care: causes, de-escalation, boundaries and family talks, from a nurse-led registered NDIS provider in Sydney.",
+      "h1": "How to Manage Difficult Patients in Home Nursing Care"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How To Manage Difficult Patients In Home Nursing Care?",
+        "what": "Remove this duplicate of the H1 and replace it with a 40 to 60 word answer-first definition of a 'difficult' patient in a home setting, then add a short key takeaways list. Reframe the copy for NDIS participants and remove aged care and elderly framing, as the business only delivers NDIS supports."
+      },
+      {
+        "action": "add",
+        "section": "Why do patients become difficult at home?",
+        "what": "Explain common drivers such as pain, fear, loss of control in their own home, communication barriers and cognitive change, written as an empathic reframe. Mention behaviour linked to brain injury briefly and link to /who-we-support/acquired-brain-injury, and mention dementia briefly with a link to /blog/is-home-care-safe-for-patients-with-dementia."
+      },
+      {
+        "action": "add",
+        "section": "De-escalating a tense moment step by step",
+        "what": "Give an ordered list of de-escalation steps (pause, lower your voice, acknowledge the feeling, offer a choice, give space) with an H3 on phrases to use and phrases to avoid."
+      },
+      {
+        "action": "add",
+        "section": "Staying safe when you work alone in someone's home",
+        "what": "Cover positioning near an exit, knowing when to leave and how to call the care team, specific to home visits rather than hospital wards."
+      },
+      {
+        "action": "improve",
+        "section": "What are the tips for dealing with difficult patients, including active listening and using positive body language?",
+        "what": "Rename it to a shorter question, merge in the repeated listening and boundaries paragraphs, and add H3s for active listening, body language and empathic wording."
+      },
+      {
+        "action": "add",
+        "section": "Professional boundaries in home care",
+        "what": "Expand the passing boundaries mention into concrete examples of what boundaries look like when you are a guest in a participant's home, with a table of boundary situations and suggested responses."
+      },
+      {
+        "action": "add",
+        "section": "When family members are the challenge",
+        "what": "Give guidance on handling conflict with relatives, agreeing who makes decisions, and keeping the participant at the centre. Mention support networks briefly and link to /blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability."
+      },
+      {
+        "action": "add",
+        "section": "Looking after yourself: self-awareness and not taking it personally",
+        "what": "Cover recognising your own triggers, debriefing after a hard visit and escalating to the nurse lead. Mention nurse skills briefly and link to /blog/what-do-nurses-need-to-provide-effective-patient-care."
+      },
+      {
+        "action": "improve",
+        "section": "Benefits of in-home care nursing for both patients and their families",
+        "what": "Trim this section and tie it back to the topic, then mention nurse-led home support briefly and link to /services/community-nursing-care instead of selling the service here. Fix the brand name to Abundance Healthcare Group."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Replace the off-topic referral question with 4 to 6 informational questions on this topic, add a named nurse reviewer byline with a last updated date, and add Article, BreadcrumbList and FAQPage schema that mirror the visible content."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the first step in managing a difficult patient at home?",
+        "a": "The first step is to actively listen. Focus on the patient, hear what they say and respond in a way that shows you understand their perspective. Listening to their concerns and addressing them builds the trust you need before boundaries, expectations or care changes can be discussed calmly."
+      },
+      {
+        "q": "How does body language help with difficult patients?",
+        "a": "Positive body language, such as smiling and maintaining eye contact, helps the patient feel more comfortable and confident in their care. Body language and facial expressions go a long way in establishing trust and credibility, especially in the patient's own home, where they need to feel safe with the person caring for them."
+      },
+      {
+        "q": "Why are boundaries important in home nursing care?",
+        "a": "Setting boundaries and clear expectations means the patient and their family understand what level of care will be provided and when. When both parties are on the same page about the services delivered, there is less room for frustration or conflict, which makes difficult situations easier to manage."
+      },
+      {
+        "q": "How should carers deal with difficult family members?",
+        "a": "Form a supportive and respectful relationship with the family, communicate openly and set clear expectations about the care being provided. Trust helps families share personal challenges or concerns, so the care professional can tailor care, while a strong support team gives extra help and resources when a situation becomes hard."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "nursingcecentral.com",
+        "note": "Runs 5,310 words under about 35 nested subheadings, with 5 named tips, a safety-first de-escalation section, 2 case studies and a credentialled RN author."
+      },
+      {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "note": "Reframes the 'difficult' patient through empathic communication, using a clinical vignette and an M.D. author to add depth and authority."
+      },
+      {
+        "domain": "mdanational.com.au",
+        "note": "Gives Australian medico-legal context and links professional boundaries guidance, which signals expertise on risk and conduct."
+      },
+      {
+        "domain": "nwmphn.org.au",
+        "note": "Pairs a short page with a video and full Organization, BreadcrumbList and WebPage schema, giving a clean, well-marked-up resource."
+      }
+    ]
+  },
+  "aiUsd": 0.1828,
+  "reportAt": "2026-12-21T22:27:05.134Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
