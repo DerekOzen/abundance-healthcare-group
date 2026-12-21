@@ -1,0 +1,1544 @@
+{
+  "pageId": "pg-55",
+  "path": "/blog/the-role-of-technology-in-disability-services",
+  "keyword": "the role of technology in disability services",
+  "createdAt": "2026-12-21T22:30:53.061Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585721",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology",
+      "domain": "who.int",
+      "title": "Assistive technology",
+      "position": 1
+    },
+    {
+      "url": "https://www.celtictraining.com.au/the-evolving-role-of-technology-in-disability-aged-care/",
+      "domain": "celtictraining.com.au",
+      "title": "The Evolving Role of Technology in Disability & Aged Care",
+      "position": 4
+    },
+    {
+      "url": "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology/chapter-1/",
+      "domain": "royalsociety.org",
+      "title": "Chapter 1: Digital assistive technologies (digital AT)",
+      "position": 5
+    },
+    {
+      "url": "https://www.adcet.edu.au/students-with-disability/current-students/assistive-technology",
+      "domain": "adcet.edu.au",
+      "title": "Assistive Technology",
+      "position": 7
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929100/",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "title": "Understanding the use of digital technologies to ... - PMC",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "assistive technologies",
+      "volume": 2900,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what are assistive technologies",
+      "volume": 320,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what are assistive technology",
+      "volume": 320,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is assistive technology",
+      "volume": 320,
+      "difficulty": 27,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive",
+      "volume": 260,
+      "difficulty": 23,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technologies examples",
+      "volume": 260,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology example",
+      "volume": 260,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "examples of assistive technology",
+      "volume": 260,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "accessibility technologies",
+      "volume": 210,
+      "difficulty": 17,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "accessibility technology",
+      "volume": 210,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "accessible technology",
+      "volume": 210,
+      "difficulty": 15,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive access",
+      "volume": 210,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology disabilities",
+      "volume": 170,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology for disabilities",
+      "volume": 170,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "technology christmas gifts",
+      "volume": 140,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technologies for daily living activities",
+      "volume": 110,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology for daily living activities",
+      "volume": 110,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "technology in 70s",
+      "volume": 110,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "technology industries",
+      "volume": 110,
+      "difficulty": 40,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technologies definition",
+      "volume": 90,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technologies meaning",
+      "volume": 90,
+      "difficulty": 27,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology define",
+      "volume": 90,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology definition",
+      "volume": 90,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology meaning",
+      "volume": 90,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "definition for assistive technology",
+      "volume": 90,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology for carer support",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "technology for ageing and disability queensland",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistive technology for hearing impaired",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "self care assistive technology",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "technology aids",
+      "volume": 70,
+      "difficulty": 16,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0517,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585721",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:35:55.935Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology",
+        "domain": "who.int",
+        "title": "Assistive technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://abundancehealthcaregroup.com.au/blog/the-role-of-technology-in-disability-services/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "The Role Of Technology In Disability Services",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://www.aihw.gov.au/reports/australias-disability-strategy/australias-disability-strategy-outcomes-framework/contents/personal-and-community-support/availability-of-assistive-technology",
+        "domain": "aihw.gov.au",
+        "title": "Australia's Disability Strategy 2021–2031 Outcomes ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.celtictraining.com.au/the-evolving-role-of-technology-in-disability-aged-care/",
+        "domain": "celtictraining.com.au",
+        "title": "The Evolving Role of Technology in Disability & Aged Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology/chapter-1/",
+        "domain": "royalsociety.org",
+        "title": "Chapter 1: Digital assistive technologies (digital AT)",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.ndis.gov.au/participants/assistive-technology/assistive-technology-and-advisors/what-assistive-technology",
+        "domain": "ndis.gov.au",
+        "title": "What is assistive technology | National Disability Insurance ...",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.adcet.edu.au/students-with-disability/current-students/assistive-technology",
+        "domain": "adcet.edu.au",
+        "title": "Assistive Technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929100/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "Understanding the use of digital technologies to ... - PMC",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://businessdisabilityforum.org.uk/knowledge-hub/technology/technology-in-the-workplace/",
+        "domain": "businessdisabilityforum.org.uk",
+        "title": "Everyday technology and disability in the workplace",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://humanitycare.com.au/blogs/the-power-of-assistive-technology-in-disability-support-services/",
+        "domain": "humanitycare.com.au",
+        "title": "The Power of Assistive Technology in Disability Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://nda.ie/assistive-technology",
+        "domain": "nda.ie",
+        "title": "Assistive Technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://goodthingsaustralia.org/mentor-resource/assistive-technology/",
+        "domain": "goodthingsaustralia.org",
+        "title": "Assistive Technology - Good Things Foundation Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://simplyhelping.com.au/what-is-assistive-technology-and-how-can-it-help/",
+        "domain": "simplyhelping.com.au",
+        "title": "What is Assistive Technology – And How Can it Help?",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://inclusivefutures.griffith.edu.au/assistive-technology-in-the-home-is-choice-and-control-it-s-freedom-perspectives-of-people-with-physical-disability-using-electronic-assistive-technologies-in-the-home",
+        "domain": "inclusivefutures.griffith.edu.au",
+        "title": "Assistive technology in the home is choice and control… ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://maximumsupportservices.com/the-role-of-technology-in-disability-care",
+        "domain": "maximumsupportservices.com",
+        "title": "The Role of Technology in Disability Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.lifetec.org.au/resources/assistive-technology-explained",
+        "domain": "lifetec.org.au",
+        "title": "Assistive Technology Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://publichealth.unimelb.edu.au/department-global-health/Disability-Equity-and-Rights/disability,-digital-information-and-communications-technologies-challenges-and-opportunities-for-digital-inclusion",
+        "domain": "publichealth.unimelb.edu.au",
+        "title": "Disability, digital information and communications technologies",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.insitesupport.com.au/post/assistive-technologies-for-the-workplace",
+        "domain": "insitesupport.com.au",
+        "title": "Assistive Technologies for the Workplace",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://reconnectss.com.au/empowering-independence-how-assistive-technology-can-enhance-your-life/",
+        "domain": "reconnectss.com.au",
+        "title": "How Assistive Technology Can Enhance Your Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.achieveaustralia.org.au/en/stories/living-with-assistive-technology-a-personal-perspective",
+        "domain": "achieveaustralia.org.au",
+        "title": "Living with Assistive Technology: A Personal Perspective",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.cbm.org.au/your-impact/advocacy-policy/disability-support-services-assistive-technology-and-support-services",
+        "domain": "cbm.org.au",
+        "title": "Assistive technology and support services",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://cephable.com/2024/05/14/the-role-of-technology-in-enhancing-daily-life-for-people-with-disabilities/",
+        "domain": "cephable.com",
+        "title": "The Role of Technology in Enhancing Daily Life for People ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.tarrays.com.au/blogs/the-role-of-technology-in-modern-disability-support-services",
+        "domain": "tarrays.com.au",
+        "title": "The Role of Technology in Modern Disability Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.disabilitysupportguide.com.au/information/article/assistive-technology-for-support-in-the-workplace",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "Assistive technology for support in the workplace",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://ssrg.com.au/blog/assistive-technology-independence-and-inclusion/",
+        "domain": "ssrg.com.au",
+        "title": "Assistive Technology, Independence and Inclusion",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.levelaccess.com/blog/assistive-technology/",
+        "domain": "levelaccess.com",
+        "title": "What Is Assistive Technology? Types and Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.qld.gov.au/disability/adults/leaving-home/innovative-living-arrangements/using-technology-at-home",
+        "domain": "qld.gov.au",
+        "title": "Using technology at home - qld.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://rdas.org.au/wp-content/uploads/2023/10/Assistive-Technology-in-the-Workplace-for-people-with-a-disability.pdf",
+        "domain": "rdas.org.au",
+        "title": "Assistive Technology in the Workplace",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://connectingfamilies.com.au/new-upcoming-technology-in-australias-disability-sector/",
+        "domain": "connectingfamilies.com.au",
+        "title": "New & Upcoming Technology In Australia's Disability Sector",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://rdas.org.au/wp-content/uploads/2023/10/Assistive-Technology-in-the-Workplace-for-people-with-a-disability.pdf",
+        "domain": "rdas.org.au",
+        "title": "Assistive Technology in the Workplace",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.achieveaustralia.org.au/en/stories/living-with-assistive-technology-a-personal-perspective",
+        "domain": "achieveaustralia.org.au",
+        "title": "Living with Assistive Technology: A Personal Perspective",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://ridc.org.uk/content/research-and-consultancy/our-clients/royal-society-role-digital-assistive-technology",
+        "domain": "ridc.org.uk",
+        "title": "The role of digital assistive technology in meeting disabled ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://shiftcare.com/blog/role-of-technology-in-enabling-independent-living",
+        "domain": "shiftcare.com",
+        "title": "Tech's Role in Enabling Independent Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://bloom-healthcare.com.au/blog/how-assistive-technologies-can-change-the-lives-of-people-with-a-disability/",
+        "domain": "bloom-healthcare.com.au",
+        "title": "Assistive Technology for Disabled Persons - Bloom Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://abilityresourcecenter.org/disability-friendly-technology-to-enhance-daily-life/",
+        "domain": "abilityresourcecenter.org",
+        "title": "Disability-Friendly Technology To Enhance Daily Life",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.amoscare.com.au/is-technology-making-life-harder-for-people-with-disability/",
+        "domain": "amoscare.com.au",
+        "title": "Is technology making life harder for people with disability?",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.atworkaustralia.com.au/the-impact-of-assistive-technologies-on-inclusive-workplaces/",
+        "domain": "atworkaustralia.com.au",
+        "title": "The impact of assistive technologies on inclusive workplaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://claro.com.au/blog/from-wheelchairs-to-wearables-technology-that-keeps-independence-alive/",
+        "domain": "claro.com.au",
+        "title": "Technology That Keeps Independence Alive",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://assistivetechforall.org.au/about-assistive-technology/",
+        "domain": "assistivetechforall.org.au",
+        "title": "About assistive technology | ATFA",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://enableeasecare.com.au/how-assistive-technology-is-transforming-disability-support/",
+        "domain": "enableeasecare.com.au",
+        "title": "How Assistive Technology is Transforming Disability Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.rockybay.org.au/what-is-assistive-technology-and-how-can-it-support-everyday-life/",
+        "domain": "rockybay.org.au",
+        "title": "Assistive Technology Support & Everyday Solutions ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.adcet.edu.au/inclusive-technology/physical-disability",
+        "domain": "adcet.edu.au",
+        "title": "Inclusive Technology for Physical Disability - ADCET",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://cadc.com.au/central-coast-disability-provider/central-coast-disability-provider-the-power-of-assistive-technology-enhancing-independence/",
+        "domain": "cadc.com.au",
+        "title": "The Power of Assistive Technology: Enhancing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.thevaluable500.com/spotlight/lets-discuss-how-can-technology-empower-people-with-disabilities",
+        "domain": "thevaluable500.com",
+        "title": "How can technology empower people with disabilities?",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.independenceaustralia.com.au/ndis/5-ways-to-use-assistive-technology/",
+        "domain": "independenceaustralia.com.au",
+        "title": "5 ways to use Assistive Technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://fas.org.au/the-power-of-technology-for-individuals-living-with-disabilities/",
+        "domain": "fas.org.au",
+        "title": "The Power of Technology for Individuals Living with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.osanability.com.au/ndis/benefits-of-assistive-technology/",
+        "domain": "osanability.com.au",
+        "title": "Benefits of assistive technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://disabilitypension.com.au/overview/future-of-disability-support-technology-australia",
+        "domain": "disabilitypension.com.au",
+        "title": "The Future of Disability Support and Technology in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://lakefrontdisabilityservice.com.au/blog/technology-in-disability-support/",
+        "domain": "lakefrontdisabilityservice.com.au",
+        "title": "How Technology in Disability Support Is Changing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.techuk.org/insights/guest-insights/enhancing-lives-how-technology-can-open-doors-for-people-with-disabilities",
+        "domain": "techuk.org",
+        "title": "Enhancing Lives: How Technology Can Open Doors for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.trustedhomecare.com.au/blog/embracing-technology-how-assistive-devices-improve-quality-of-life-for-seniors-and-those-with-disabilities",
+        "domain": "trustedhomecare.com.au",
+        "title": "How Assistive Devices Improve Quality of Life for Seniors ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://disability.unimelb.edu.au/research/community-based-research-program/2019-2020-projects/assistive-technology-for-all",
+        "domain": "disability.unimelb.edu.au",
+        "title": "Assistive technology for all - Melbourne Disability Institute",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.dimensions-uk.org/news-item/how-to-get-assistive-technology-right/",
+        "domain": "dimensions-uk.org",
+        "title": "How to get assistive technology right - Dimensions",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.linkedin.com/pulse/assistive-technology-workplace-myles-pilling-ba-m-ed-",
+        "domain": "linkedin.com",
+        "title": "Assistive Technology in the Workplace",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://techforgoodinstitute.org/insights/perspectives/the-role-of-digital-technology-in-empowering-people-with-disabilities/",
+        "domain": "techforgoodinstitute.org",
+        "title": "Digital Technology in Empowering People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.rickhansen.com/news-stories/blog/accessible-futures-how-technology-helping-people-disabilities-thrive",
+        "domain": "rickhansen.com",
+        "title": "How Technology is Helping People With Disabilities Thrive",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.inclusionhub.com/articles/the-role-of-assistive-technology-in-the-post-pandemic-workplace",
+        "domain": "inclusionhub.com",
+        "title": "The Role of Assistive Technology in the Post-Pandemic ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.disabledliving.co.uk/blog/benefits-of-technology-for-disabled-people/",
+        "domain": "disabledliving.co.uk",
+        "title": "The Benefits of Technology for Disabled People",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://qareservices.com.au/how-assistive-technology-can-transform-daily-living/",
+        "domain": "qareservices.com.au",
+        "title": "How Assistive Technology Can Transform Daily Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.everway.com/en-au/blog/what-is-assistive-technology/",
+        "domain": "everway.com",
+        "title": "What Is Assistive Technology?",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://metahealthcare.com.au/how-assistive-technology-can-boost-your-independence/",
+        "domain": "metahealthcare.com.au",
+        "title": "How Assistive Technology Can Boost Your Independence",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.qualityhealthcare.com.au/post/empowering-individuals-through-assistive-technology-enhancing-quality-of-life",
+        "domain": "qualityhealthcare.com.au",
+        "title": "Empowering Individuals Through Assistive Technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://disabilityco.com/accessible-technology-empowering-the-disability-community/",
+        "domain": "disabilityco.com",
+        "title": "Empowering the Disabled with Accessible Technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.oranaonline.com.au/news/how-assistive-technology-is-making-a-difference/",
+        "domain": "oranaonline.com.au",
+        "title": "How assistive technology is making a difference",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://ndsp.com.au/blog/ndis-news/types-of-assistive-technology-explained/",
+        "domain": "ndsp.com.au",
+        "title": "Types of Assistive Technology Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://advancedintegritycare.com.au/advancements-in-disability-services-technology-aiding-inclusion/",
+        "domain": "advancedintegritycare.com.au",
+        "title": "Advancements in Disability Services: Technology Aiding ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://cpdonline.co.uk/knowledge-base/safeguarding/assistive-technologies-enhancing-accessibility/",
+        "domain": "cpdonline.co.uk",
+        "title": "Assistive Technologies in Enhancing Accessibility | Role, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.tomcare.com.au/blog/assistive-technologies-2025-innovations-empowering-people-with-disabilities",
+        "domain": "tomcare.com.au",
+        "title": "Innovations Empowering People with Disabilities — TomCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.theaccessgroup.com/en-gb/blog/hsc-assistive-technology-what-you-need-to-know/",
+        "domain": "theaccessgroup.com",
+        "title": "Assistive Technology For Care - What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology/",
+        "domain": "royalsociety.org",
+        "title": "Disability technology",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://lumiacare.com.au/article/assistive-technology-trends-empowering-independence-in-disability-support",
+        "domain": "lumiacare.com.au",
+        "title": "Assistive Technology Trends - disability support",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.alaskacare.com.au/the-role-of-assistive-technologies-in-enhancing-daily-living/",
+        "domain": "alaskacare.com.au",
+        "title": "The Role of Assistive Technologies in Enhancing Daily Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.helixcare.com.au/blog/assistive-technology-trends-enhancing-independence",
+        "domain": "helixcare.com.au",
+        "title": "Assistive Technology Trends for Independence - Helix Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://adaptiveindependence.com.au/blog/how-assistive-technology-can-transform-daily-life/",
+        "domain": "adaptiveindependence.com.au",
+        "title": "How Assistive Technology Can Transform Daily Life for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.livingdreamsdisability.com.au/blogs/assistive-technology",
+        "domain": "livingdreamsdisability.com.au",
+        "title": "Assistive Technology: Enhancing Independence for People ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://reciteme.com/au/news/benefits-of-assistive-technology/",
+        "domain": "reciteme.com",
+        "title": "What are the Key Benefits of Assistive Technology?",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://stjudes.com.au/news/what-is-assistive-technology-and-how-is-it-beneficial",
+        "domain": "stjudes.com.au",
+        "title": "What Is Assistive Technology? | St Jude's",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.lifetec.org.au/post/what-is-assistive-technology-a-plain-language-guide",
+        "domain": "lifetec.org.au",
+        "title": "What Is Assistive Technology? A Plain‑Language Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.cbm.org.au/stories/digital-accessibility",
+        "domain": "cbm.org.au",
+        "title": "Digital Accessibility: Strategies for disability inclusion",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://jbmedical.com.au/how-does-assistive-technology-help-people-with-disabilities/",
+        "domain": "jbmedical.com.au",
+        "title": "How Does Assistive Technology Help People With Disabilities?",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.h2hhc.com/blog/the-role-of-technology-in-supporting-individuals-with-developmental-disabilities-e2f7b",
+        "domain": "h2hhc.com",
+        "title": "The Role of Technology in Supporting Individuals with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.smartbrief.com/original/how-tech-improves-lives-of-people-with-disabilities",
+        "domain": "smartbrief.com",
+        "title": "How tech improves lives of people with disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://reasondigital.com/4-ways-technology-can-help-disabled-people/",
+        "domain": "reasondigital.com",
+        "title": "4 ways technology can help disabled people",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.liverty.org.au/news/the-latest-trends-in-assistive-technology-for-people-with-disability/",
+        "domain": "liverty.org.au",
+        "title": "The Latest Trends in Assistive Technology for People with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://shorachihealthgroup.com.au/assistive-technology-and-its-impact-innovations-in-australia-that-enhance-daily-living-for-individuals-with-disabilities/",
+        "domain": "shorachihealthgroup.com.au",
+        "title": "Assistive Technology and Its Impact: Innovations in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.physioinq.com.au/blog/breaking-barriers-assistive-technology-devices-for-physical-disabilities",
+        "domain": "physioinq.com.au",
+        "title": "Assistive Technology Devices for Physical Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://carewelllivewell.com.au/the-role-of-assistive-technology-in-independent-living-for-individuals-with-disabilities/",
+        "domain": "carewelllivewell.com.au",
+        "title": "The Role of Assistive Technology in Independent Living for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.infinitedisabilityservices.com.au/post/technology-enhancing-participation-for-people-with-disability-in-australia",
+        "domain": "infinitedisabilityservices.com.au",
+        "title": "Technology enhancing participation for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.accessfoundation.com.au/blog/assistive-technology-learning-development-children-disabilities",
+        "domain": "accessfoundation.com.au",
+        "title": "Assistive Technology for Children with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://userway.org/blog/assistive-technology/",
+        "domain": "userway.org",
+        "title": "Assistive Technology Examples for People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://abilityalliedhealth.com.au/assistive-technology-what-you-need-to-know/",
+        "domain": "abilityalliedhealth.com.au",
+        "title": "Assistive Technology – What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.eviancare.com/blog/the-role-of-technology-in-enhancing-ddd-support-services",
+        "domain": "eviancare.com",
+        "title": "The Role of Technology in Enhancing DDD Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.communityoptions.org/how-technology-supports-everyday-life-for-people-with-disabilities/",
+        "domain": "communityoptions.org",
+        "title": "How Technology Supports Everyday Life for People with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.techbusinessnews.com.au/technology-assisting-our-disabled/",
+        "domain": "techbusinessnews.com.au",
+        "title": "Technology Assisting Our Disabled - Tech Business News",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://focuscare.com.au/blog/5-new-assistive-technologies-making-life-easier-for-people-with-disabilities",
+        "domain": "focuscare.com.au",
+        "title": "5 technologies to help with disabilities - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://onewell.org/blog/assistive-technology-for-people-with-disabilities/",
+        "domain": "onewell.org",
+        "title": "Assistive Technology for People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.stratospherenetworks.com/blog/the-benefits-of-assistive-technology-and-how-innovation-in-the-tech-world-can-help-people-who-have-disabilities/",
+        "domain": "stratospherenetworks.com",
+        "title": "How does technology help individuals with disabilities?",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.physioinq.com.au/blog/assistive-technology-for-elderly-and-physically-disabled-individuals",
+        "domain": "physioinq.com.au",
+        "title": "Assistive Technology for Elderly and Physically Disabled ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.disacaresolution.com.au/news/top-8-assistive-technologies-transforming-disability-support",
+        "domain": "disacaresolution.com.au",
+        "title": "Top 8 Assistive Technologies Transforming Disability Support",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 2
+  },
+  "chosen": [
+    "https://www.who.int/news-room/fact-sheets/detail/assistive-technology",
+    "https://www.celtictraining.com.au/the-evolving-role-of-technology-in-disability-aged-care/",
+    "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology/chapter-1/",
+    "https://www.adcet.edu.au/students-with-disability/current-students/assistive-technology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929100/"
+  ],
+  "chosenAt": "2026-12-21T22:35:56.478Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/the-role-of-technology-in-disability-services",
+    "ok": true,
+    "title": "The Role Of Technology In Disability Services | Abundance Healthcare Group",
+    "meta": "How technology is changing the way disability supports are delivered. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "The Role Of Technology In Disability Services",
+    "headings": [
+      "H1: The Role Of Technology In Disability Services",
+      "H2: The Role Of Technology In Disability Services",
+      "H2: Advancements in Assistive Technology",
+      "H2: Inclusive Education and E-Learning Platforms",
+      "H2: Telehealth and Remote Care Services",
+      "H2: Smart Home Solutions for Independent Living",
+      "H2: Accessibility in Public Spaces",
+      "H2: Employment Opportunities and Workplace Accommodations",
+      "H2: Technological Challenges and Ethical Considerations",
+      "H2: The Future of Technology in Disability Services",
+      "H3: Conclusion",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1358,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology",
+      "ok": true,
+      "title": "Assistive technology",
+      "meta": "WHO fact sheet on assistive technology. Assistive technology enables people to live healthy, productive, independent, and dignified lives, and to participate in education, the labour market and civic life.",
+      "h1": "Assistive technology",
+      "headings": [
+        "H1: Assistive technology",
+        "H2: Key facts",
+        "H2: Overview",
+        "H2: Who can benefit from assistive technology?",
+        "H2: Benefits of assistive technology",
+        "H2: Unmet global need",
+        "H2: Assistive technology within universal health coverage",
+        "H2: What needs to be done?",
+        "H2: WHO response",
+        "H2: Key facts",
+        "H2: Overview",
+        "H2: Who can benefit from assistive technology?",
+        "H2: Benefits of assistive technology",
+        "H2: Unmet global need",
+        "H2: Assistive technology within universal health coverage",
+        "H2: What needs to be done?",
+        "H2: WHO response"
+      ],
+      "words": 1115,
+      "faqs": 0,
+      "schemaTypes": [
+        "ListItem",
+        "BreadcrumbList",
+        "Organization",
+        "ImageObject",
+        "Article",
+        "ItemPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.celtictraining.com.au/the-evolving-role-of-technology-in-disability-aged-care/",
+      "ok": true,
+      "title": "The Evolving Role of Technology in Disability & Aged Care - Celtic Training",
+      "meta": "Discover how technology is transforming disability and aged care in 2026, from assistive devices to digital care plans and telehealth.",
+      "h1": "The Evolving Role of Technology in Disability & Aged Care",
+      "headings": [
+        "H2: Ready to apply?",
+        "H1: The Evolving Role of Technology in Disability & Aged Care",
+        "H3: 1. Assistive Technology That Boosts Independence",
+        "H3: 2. Digital Care Plans and Real-Time Documentation",
+        "H3: 3. Telehealth and Remote Support Options",
+        "H3: 4. Safety Technology That Protects Clients and Workers",
+        "H3: 5. Communication Tools That Strengthen Teamwork",
+        "H3: 6. Skills Support Workers Need in a Technology-Driven Care Sector",
+        "H4: 7. Why Technology Supports, Not Replaces, Human Care",
+        "H3: Start Your Career in Disability or Aged Care With Celtic Training",
+        "H3: Sources & Further Reading:"
+      ],
+      "words": 1085,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology/chapter-1/",
+      "ok": true,
+      "title": "The Disability Technology report - Chapter 1: Digital assistive technologies (digital AT) | Royal Society",
+      "meta": "",
+      "h1": "Chapter 1: Digital assistive technologies (digital AT)",
+      "headings": [
+        "H1: Chapter 1: Digital assistive technologies (digital AT)",
+        "H2: What are assistive technologies?",
+        "H3: Table 1",
+        "H2: What are digital assistive technologies?",
+        "H3: Table 2",
+        "H3: Figure 1",
+        "H2: Types of digital AT used by disabled people",
+        "H2: Attitudes towards digital AT adoption",
+        "H3: Figure 2",
+        "H2: Case study 1: digital AT for the world of work",
+        "H3: Opportunities",
+        "H3: Challenges",
+        "H3: Example: Riziki Source",
+        "H3: Conclusion",
+        "H2: Footnotes"
+      ],
+      "words": 3371,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 2
+    },
+    {
+      "url": "https://www.adcet.edu.au/students-with-disability/current-students/assistive-technology",
+      "ok": true,
+      "title": "Students With Disability. Current Students. Assistive Technology - ADCET",
+      "meta": "",
+      "h1": "Assistive Technology",
+      "headings": [
+        "H1: Assistive Technology",
+        "H2: Assistive Technology as a reasonable adjustment",
+        "H3: For organising",
+        "H3: For notetaking and listening",
+        "H3: For reading",
+        "H3: For planning assignments",
+        "H3: For writing",
+        "H3: Inbuilt accessibility features",
+        "H3: Other resources",
+        "H2: Is this page useful?",
+        "H2: Students With Disability. Current Students. Assistive Technology:",
+        "H2: :"
+      ],
+      "words": 360,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929100/",
+      "ok": true,
+      "title": "Checking your browser - reCAPTCHA",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 18,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page covers more applied ground than most ranking competitors, including mobility, communication, telehealth, smart homes, education and employment, in 1,358 words. It is held back by having no definition of assistive technology, no examples table, no schema, only 1 FAQ, a duplicated H1/H2 and no sourced or dated trust signals, all areas where WHO, Celtic Training and the Royal Society do better.",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 8 technology themes, but it lacks a definition, a 'who benefits' section, digital care documentation, worker safety technology and 'technology supports, not replaces, human care', which 2 to 3 of the 4 readable competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "'Assistive technologies' (2,900) and 'assistive technology' appear, but 'what is assistive technology' (320), 'examples of assistive technology' (260), 'assistive technology for disabilities' (170) and 'accessibility technology' (210) are absent."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 1 FAQ against 0 on every competitor, but 320 to 260 volume question terms such as 'what is assistive technology' are not answered as questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,358 words it beats WHO (1,115), Celtic Training (1,085) and ADCET (360), but falls well short of the Royal Society (3,371), which adds data and a case study."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 11 H2s with H3 sub-points, but the H2 repeats the H1, 'Conclusion' sits as an H3 under a stray parent and there are 0 tables against the Royal Society's 2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while WHO and Celtic Training both carry Article and BreadcrumbList, and Celtic adds a Person author."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The NDIS Reg ID and nurse-led status appear in the meta and hero, but there is no named author, no date and no source list, while Celtic Training cites sources and names a Person."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Mobility devices",
+        "evidence": "H3: Mobility Devices (powered wheelchairs with obstacle detection, prosthetics)"
+      },
+      {
+        "topic": "Communication aids and AAC",
+        "evidence": "H3: Communication Aids (AAC devices, speech-generating devices, video relay)"
+      },
+      {
+        "topic": "Sensory enhancements",
+        "evidence": "H3: Sensory Enhancements (hearing aids, cochlear implants, screen readers, braille displays)"
+      },
+      {
+        "topic": "Inclusive education and e-learning",
+        "evidence": "H2: Inclusive Education and E-Learning Platforms"
+      },
+      {
+        "topic": "Telehealth and remote monitoring",
+        "evidence": "H2: Telehealth and Remote Care Services"
+      },
+      {
+        "topic": "Smart home and safety features",
+        "evidence": "H2: Smart Home Solutions for Independent Living (fall detection, emergency response)"
+      },
+      {
+        "topic": "Accessibility in public spaces",
+        "evidence": "H2: Accessibility in Public Spaces"
+      },
+      {
+        "topic": "Workplace assistive technology",
+        "evidence": "H2: Employment Opportunities and Workplace Accommodations"
+      },
+      {
+        "topic": "Privacy, affordability and ethics",
+        "evidence": "H2: Technological Challenges and Ethical Considerations"
+      },
+      {
+        "topic": "Future technology",
+        "evidence": "H2: The Future of Technology in Disability Services (brain-computer interfaces, VR)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Plain definition of assistive technology",
+        "why": "High-volume definition cluster. WHO and the Royal Society both open with a 'what is' section.",
+        "keywords": [
+          "what is assistive technology",
+          "assistive technology definition",
+          "assistive technology meaning"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Examples of assistive technology by need (table)",
+        "why": "There are 3 example variants at 260 each, and the Royal Society uses 2 tables to classify AT types.",
+        "keywords": [
+          "examples of assistive technology",
+          "assistive technologies examples",
+          "assistive technology example"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Who can benefit from assistive technology",
+        "why": "WHO has a dedicated H2, and the 'assistive technology for disabilities' variants total 170 each.",
+        "keywords": [
+          "assistive technology for disabilities",
+          "assistive technology disabilities"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Assistive technology for daily living and self care",
+        "why": "Daily living and self care terms have 110 and 70 volume, and Celtic Training leads with independence-boosting AT.",
+        "keywords": [
+          "assistive technology for daily living activities",
+          "self care assistive technology"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Technology that supports, not replaces, human care",
+        "why": "Celtic Training covers this in a dedicated section. It is a strong angle for a nurse-led provider and links naturally to support workers.",
+        "keywords": [
+          "assistive technology for carer support"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Digital care plans and documentation",
+        "why": "Celtic Training covers real-time documentation and team communication tools, which shape how disability supports are delivered day to day.",
+        "keywords": [
+          "the role of technology in disability services"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Accessibility technology and inbuilt features",
+        "why": "ADCET covers inbuilt accessibility features, and the accessibility technology variants have 210 each.",
+        "keywords": [
+          "accessibility technology",
+          "accessible technology",
+          "accessibility technologies"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Assistive technology for hearing impairment",
+        "why": "This term has 70 searches. The page touches on it inside Sensory Enhancements but does not use the phrase.",
+        "keywords": [
+          "assistive technology for hearing impaired"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Unmet need and access barriers",
+        "why": "WHO dedicates H2s to unmet global need and 'what needs to be done'. Our challenges section mentions affordability only briefly.",
+        "keywords": [
+          "assistive technologies"
+        ],
+        "volume": 2900,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Sources and further reading",
+        "why": "Celtic Training lists sources and the Royal Society has footnotes. Our page cites nothing.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "the role of technology in disability services",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, intro"
+      },
+      {
+        "keyword": "assistive technologies",
+        "volume": 2900,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 Advancements in Assistive Technology intro"
+      },
+      {
+        "keyword": "what is assistive technology",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 definition section and FAQ"
+      },
+      {
+        "keyword": "what are assistive technologies",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "definition section"
+      },
+      {
+        "keyword": "examples of assistive technology",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 above the examples table"
+      },
+      {
+        "keyword": "assistive technology for disabilities",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "who benefits section"
+      },
+      {
+        "keyword": "accessibility technology",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Accessibility in Public Spaces section"
+      },
+      {
+        "keyword": "assistive technology for daily living activities",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Smart Home Solutions section"
+      },
+      {
+        "keyword": "assistive technology definition",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "definition section first sentence"
+      },
+      {
+        "keyword": "assistive technology for carer support",
+        "volume": 90,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "new section on technology and human care"
+      },
+      {
+        "keyword": "self care assistive technology",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "daily living sub-section"
+      },
+      {
+        "keyword": "assistive technology for hearing impaired",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Sensory Enhancements H3"
+      }
+    ],
+    "recommended": {
+      "title": "The Role of Technology in Disability Services | Abundance",
+      "meta": "What assistive technology is, real examples and how technology supports NDIS participants at home, from a nurse-led registered NDIS provider in Sydney and Perth.",
+      "h1": "The Role of Technology in Disability Services and Assistive Technology"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "The Role Of Technology In Disability Services",
+        "what": "Rename this duplicate H2 to 'What is assistive technology?'. Open with a 40 to 60 word answer-first definition that uses 'assistive technology definition' naturally, then state the page's scope."
+      },
+      {
+        "action": "add",
+        "section": "Examples of assistive technology by type of need",
+        "what": "Add a semantic table with need (mobility, communication, hearing, vision, daily living, learning, work), example devices already named on the page, and what each helps with. Include no prices."
+      },
+      {
+        "action": "add",
+        "section": "Who can benefit from assistive technology?",
+        "what": "Explain in plain terms which people with disability, older people and carers use AT, using 'assistive technology for disabilities' once."
+      },
+      {
+        "action": "improve",
+        "section": "Smart Home Solutions for Independent Living",
+        "what": "Add an H3 on assistive technology for daily living activities and self care, built from the voice control, lighting and fall detection examples already on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Advancements in Assistive Technology",
+        "what": "Retitle the sensory sub-section to cover assistive technology for the hearing impaired and visual impairment, keeping the existing hearing aid, cochlear implant and screen reader detail."
+      },
+      {
+        "action": "add",
+        "section": "Technology supports people, it does not replace care",
+        "what": "Explain how devices and remote monitoring work alongside nurses and support workers. Mention home nursing briefly and link to /services/community-nursing-care with its anchor."
+      },
+      {
+        "action": "add",
+        "section": "Digital care plans and record keeping",
+        "what": "Describe how digital documentation and team communication tools help support teams share updates, without claiming specific software the business uses unless the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Technological Challenges and Ethical Considerations",
+        "what": "Expand on access barriers and affordability. Mention daily challenges briefly and link to /blog/what-are-the-challenges-of-living-with-a-disability rather than covering them here."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Expand from 1 to 6 answer-first questions, mark them up with FAQPage schema that matches the visible text verbatim, and fix 'Conclusion' to an H2."
+      },
+      {
+        "action": "add",
+        "section": "Sources and further reading",
+        "what": "Cite the WHO assistive technology fact sheet and other official sources used. Add a named reviewer byline, a visible Last updated date, and Article plus BreadcrumbList schema."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is assistive technology in disability services?",
+        "a": "Assistive technology is any device or system that helps a person with disability do things they would otherwise find hard or impossible. Examples include powered wheelchairs, prosthetic limbs, communication devices, hearing aids, screen readers and smart home controls, all of which support independence, communication and everyday participation."
+      },
+      {
+        "q": "What are examples of assistive technology?",
+        "a": "Common examples include powered wheelchairs with obstacle detection, prosthetic limbs, augmentative and alternative communication devices, speech-generating devices, hearing aids, cochlear implants, screen readers and braille displays. Smart home devices such as voice-activated assistants, automated lighting and fall detection systems also count, as do workplace tools like speech recognition software."
+      },
+      {
+        "q": "How does telehealth help people with disability?",
+        "a": "Telehealth lets people consult health professionals remotely, which cuts frequent travel and reduces barriers to care. Remote monitoring devices let providers track vital signs and health conditions from a distance, so changes can be picked up early and supports can be adjusted in a timely, personalised way."
+      },
+      {
+        "q": "How does smart home technology support independent living?",
+        "a": "Smart home technology lets people control lights, room temperature and appliances by voice or automation, so daily tasks need less hands-on help. Safety features such as fall detection and emergency response systems add reassurance for both the person living with disability and the carers who support them."
+      },
+      {
+        "q": "What are the challenges of using technology in disability support?",
+        "a": "The main challenges are privacy and data security, the cost and availability of assistive devices, and ethical questions about artificial intelligence and robotics. These include potential bias, safety concerns and protecting a person's own choices. Equitable access and strong support systems are needed so technology benefits everyone who needs it."
+      },
+      {
+        "q": "How does technology help people with disability at work?",
+        "a": "Remote work has widened job options with flexible arrangements that suit different needs. Assistive tools such as screen readers, speech recognition software and ergonomic devices support equal participation and productivity, and more employers are adopting technology to make workplaces inclusive and accessible for staff with disability."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "who.int",
+        "note": "Leads with key facts and a clear definition, then covers who benefits and unmet need, and backs it with Article, Organization and BreadcrumbList schema."
+      },
+      {
+        "domain": "celtictraining.com.au",
+        "note": "Covers digital care plans, worker safety technology and why technology supports rather than replaces human care, with a named Person author and a sources list."
+      },
+      {
+        "domain": "royalsociety.org",
+        "note": "Goes deepest at 3,371 words, with 2 classification tables, adoption attitudes and a workplace case study."
+      },
+      {
+        "domain": "adcet.edu.au",
+        "note": "Breaks assistive technology into practical task groups (reading, writing, notetaking) and highlights inbuilt accessibility features."
+      },
+      {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "note": "The page was blocked by a browser check, so its content could not be compared."
+      }
+    ]
+  },
+  "aiUsd": 0.1818,
+  "reportAt": "2026-12-21T22:37:00.373Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
