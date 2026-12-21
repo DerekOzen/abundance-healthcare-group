@@ -1,0 +1,1375 @@
+{
+  "pageId": "pg-79",
+  "path": "/who-we-support",
+  "keyword": "who we support complex ndis needs",
+  "createdAt": "2026-12-21T23:23:14.150Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585955",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+      "domain": "inclusionaustralia.org.au",
+      "title": "Complex-Support-Needs-and-Restrictive-Practices-NDIS- ...",
+      "position": 2
+    },
+    {
+      "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+      "domain": "maplecommunity.com.au",
+      "title": "What Is The NDIS Complex Support Needs Allowance?",
+      "position": 3
+    },
+    {
+      "url": "https://mhrm.mhcc.org.au/chapters/12-the-national-disability-insurance-scheme-ndis/12e-services-and-supports/",
+      "domain": "mhrm.mhcc.org.au",
+      "title": "Chapter 12 Section E: Services and Supports",
+      "position": 4
+    },
+    {
+      "url": "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
+      "domain": "cohealth.org.au",
+      "title": "Exceptionally complex support needs program",
+      "position": 7
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
+      "domain": "supportnetwork.com.au",
+      "title": "NDIS Complex Care Guide",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "capability support",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "therapeutic support ndis",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "programs of support",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis complex support needs pathway",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis domains of functioning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis mental health supports",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "step as one disability services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support needs assessment",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what are support services",
+      "volume": 70,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is a support services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is support services",
+      "volume": 70,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is supportive services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support needs",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support services definition",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0499,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585955",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:27:20.404Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndis.gov.au/news",
+        "domain": "ndis.gov.au",
+        "title": "News | National Disability Insurance Scheme (NDIS)",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+        "domain": "inclusionaustralia.org.au",
+        "title": "Complex-Support-Needs-and-Restrictive-Practices-NDIS- ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+        "domain": "maplecommunity.com.au",
+        "title": "What Is The NDIS Complex Support Needs Allowance?",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://mhrm.mhcc.org.au/chapters/12-the-national-disability-insurance-scheme-ndis/12e-services-and-supports/",
+        "domain": "mhrm.mhcc.org.au",
+        "title": "Chapter 12 Section E: Services and Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.ndis.gov.au/participants/working-providers/support-coordinators-and-plan-managers/what-support-coordinator",
+        "domain": "ndis.gov.au",
+        "title": "What is a support coordinator",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper.pdf",
+        "domain": "inclusionaustralia.org.au",
+        "title": "Issues facing participants with complex support needs in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
+        "domain": "cohealth.org.au",
+        "title": "Exceptionally complex support needs program",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS Complex Care Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.ndis.gov.au/providers/working-participants/support-coordinators/how-help-participants-connect-ndis-supports",
+        "domain": "ndis.gov.au",
+        "title": "How to help participants connect with NDIS supports",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
+        "domain": "independenceaustralia.com.au",
+        "title": "What is complex care and SIL?",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://abilityoptions.org.au/disability-services/support-coordination/",
+        "domain": "abilityoptions.org.au",
+        "title": "NDIS Support Coordination | Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.osanability.com.au/ndis/understanding-complex-care-needs-in-the-ndis/",
+        "domain": "osanability.com.au",
+        "title": "Understanding Complex Care Needs in the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://claro.com.au/blog/the-unsung-role-of-support-coordinators-in-complex-care/",
+        "domain": "claro.com.au",
+        "title": "The Unsung Role of Support Coordinators in Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Support Needs Pathway Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.ndis.gov.au/understanding-ndis/people-help-you/what-ndis-partner",
+        "domain": "ndis.gov.au",
+        "title": "What is an NDIS partner",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://www.disabilitysupportguide.com.au/talking-disability/ndis-complex-support-a-participants-guide-to-high-needs-care",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "NDIS Complex Support: a participant's guide to high-needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://gracequalitycare.com.au/specialised-support-coordination/",
+        "domain": "gracequalitycare.com.au",
+        "title": "Specialised Support Coordination Melbourne | NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://optimisingabilities.com.au/our-services/specialist-support-coordination/",
+        "domain": "optimisingabilities.com.au",
+        "title": "Specialist Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://humanitycare.com.au/blogs/why-support-coordination-is-essential-for-complex-care-needs/",
+        "domain": "humanitycare.com.au",
+        "title": "Why Support Coordination is Essential for Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://humanitycare.com.au/blogs/why-support-coordination-is-essential-for-complex-care-needs/",
+        "domain": "humanitycare.com.au",
+        "title": "Why Support Coordination is Essential for Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://alphacommunitycare.com.au/specialist-support-coordination-complex-needs-crisis-and-multiagency/",
+        "domain": "alphacommunitycare.com.au",
+        "title": "Specialist Support Coordination (Complex Needs, Crisis ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://accessiblecare.com.au/what-is-considered-complex-support-under-the-ndis/",
+        "domain": "accessiblecare.com.au",
+        "title": "What Is Considered Complex Support Under the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.graceprofessionalservices.com.au/blog/support-coordination-what-is-it-and-how-can-you-use-it-to-make-the-most-out-of-your-ndis-plan",
+        "domain": "graceprofessionalservices.com.au",
+        "title": "NDIS Support Coordination – Helpful and Informative ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/ndis-support-budgets",
+        "domain": "ndis.gov.au",
+        "title": "NDIS support budgets",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://www.bridgeshcc.org.au/support-coordination",
+        "domain": "bridgeshcc.org.au",
+        "title": "Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://therapiasupport.com.au/complex-support-needs/",
+        "domain": "therapiasupport.com.au",
+        "title": "Complex Support Needs NDIS Melbourne - Therapia",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://abilitysupportplus.com.au/ndis-complex-support-needs-funding/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "NDIS Complex Support Needs Funding: Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://supportd.com.au/glossary/complex-support-needs",
+        "domain": "supportd.com.au",
+        "title": "Complex support needs and the NDIS complex support pathway",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://ksdisabilitycare.com.au/understanding-ndis-support-coordination-levels-and-services-explained/",
+        "domain": "ksdisabilitycare.com.au",
+        "title": "Understanding NDIS Support Coordination: Levels and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://focuscare.com.au/services/disability-support/complex-and-high-needs",
+        "domain": "focuscare.com.au",
+        "title": "Disability Support for Complex and High Needs - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.conceptcare.com.au/navigating-ndis-and-complex-care-services/",
+        "domain": "conceptcare.com.au",
+        "title": "Navigating NDIS and Complex Care Services: What You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://villamanta.org.au/news/ndis-supports-for-people-with-complex-or-multiple-disabilities/",
+        "domain": "villamanta.org.au",
+        "title": "NDIS supports for people with complex or multiple disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://abilityp.com.au/disability-services/complex-supports/",
+        "domain": "abilityp.com.au",
+        "title": "Complex + High Intensity Supports Melbourne | Ability Plus",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.ghca.com.au/disability-services/complex-care/",
+        "domain": "ghca.com.au",
+        "title": "Complex Care Support for NDIS Participants | GHCA",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://hyrecoordination.com.au/ndis-complex-support-needs/",
+        "domain": "hyrecoordination.com.au",
+        "title": "NDIS Complex Support Needs: What It Means and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://coability.com.au/specialist-support-coordination/",
+        "domain": "coability.com.au",
+        "title": "Specialist Support Coordination NDIS | Complex Needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.recoveryalliancecare.com.au/understanding-support-coordination",
+        "domain": "recoveryalliancecare.com.au",
+        "title": "Understanding Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.ndis.gov.au/media/6445/download?attachment",
+        "domain": "ndis.gov.au",
+        "title": "Support Categories",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://coact.org.au/what-counts-as-complex-support-coordination-needs/",
+        "domain": "coact.org.au",
+        "title": "What counts as “complex” support coordination needs?",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://gracequalitycare.com.au/blog/complex-ndis-care-supports/",
+        "domain": "gracequalitycare.com.au",
+        "title": "Complex NDIS Care Explained | Supports Working Together",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.flourishaustralia.org.au/news/introduction-ndis-support-coordination",
+        "domain": "flourishaustralia.org.au",
+        "title": "An introduction to NDIS Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.morethansupport.com.au/support-coordination",
+        "domain": "morethansupport.com.au",
+        "title": "NDIS Support Coordination Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.affectivecare.com.au/ndis-support-coordination/",
+        "domain": "affectivecare.com.au",
+        "title": "NDIS Support Coordination Explained: Levels, Eligibility, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://maplecommunity.com.au/5-signs-you-may-need-complex-ndis-support/",
+        "domain": "maplecommunity.com.au",
+        "title": "5 Signs You May Need Complex NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.skyesthelimitsupportservices.com.au/ndis-specialist-support-coordinator-complex-plans/",
+        "domain": "skyesthelimitsupportservices.com.au",
+        "title": "Complex NDIS Plans: When You Need a Specialist ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://disabilityplanservices.com.au/blog/ndis-areas-of-support/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "Learn the NDIS areas of support",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://enrichmentcare.com.au/disability-support/complex-needs-support/",
+        "domain": "enrichmentcare.com.au",
+        "title": "Complex Needs NDIS Support Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://hildacare.com.au/our-services/complex-care-ndis/",
+        "domain": "hildacare.com.au",
+        "title": "Complex Care NDIS | High Intensity Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://psupportservices.com.au/services/ndis-complex-support-needs-pathway/",
+        "domain": "psupportservices.com.au",
+        "title": "NDIS Complex Support Needs Program - PSS",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.hihvic.com.au/how-the-ndis-supports-people-with-complex-needs-and-where-specialist-support-comes-in",
+        "domain": "hihvic.com.au",
+        "title": "How the NDIS Supports People with Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://nosabilitycare.com.au/ndis-provider-for-complex-needs/",
+        "domain": "nosabilitycare.com.au",
+        "title": "Choosing an NDIS Provider for Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://focussupportservices.com.au/about-ndis/",
+        "domain": "focussupportservices.com.au",
+        "title": "About the NDIS and Your Plan",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.civic.org.au/ndis-support-coordination-what-it-is-and-why-it-matters/",
+        "domain": "civic.org.au",
+        "title": "NDIS Support Coordination: What It Is and Why It Matters - Civic",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://complexconnect.com.au/specialist-coordination",
+        "domain": "complexconnect.com.au",
+        "title": "Specialist Support Coordination Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://ndaac.com.au/ndis-support-coordination/support-for-complex-needs/",
+        "domain": "ndaac.com.au",
+        "title": "Get Expert Support for Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://supportnetwork.com.au/choosing-an-ndis-provider-for-complex-care-needs-why-generalist-isnt-always-good-enough/",
+        "domain": "supportnetwork.com.au",
+        "title": "Choosing an NDIS Provider for Complex Care Needs | Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.ndis.gov.au/understanding-ndis/where-begin/how-find-other-services-and-supports",
+        "domain": "ndis.gov.au",
+        "title": "How to find other services and supports",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://letsgetsupport.com.au/how-support-coordination-helps-families-navigate-complex-support-needs/",
+        "domain": "letsgetsupport.com.au",
+        "title": "Support Coordination for Families With Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.mycapacity.au/services/support-coordination/",
+        "domain": "mycapacity.au",
+        "title": "Support Coordination - My Capacity",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://superiorqualitycare.com.au/supporting-complex-needs",
+        "domain": "superiorqualitycare.com.au",
+        "title": "Supporting NDIS Participants With Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://bbcare.com.au/blog/empowering-thriving-unlocking-ndis-support-for-individuals-with-complex-needs",
+        "domain": "bbcare.com.au",
+        "title": "Unlocking NDIS Support for Individuals with Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://you-connect.com.au/understanding-complex-care-supports/",
+        "domain": "you-connect.com.au",
+        "title": "Understanding Complex Care Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://ucwb.org.au/understanding-the-different-support-coordination-types/",
+        "domain": "ucwb.org.au",
+        "title": "Understanding the Different Support Coordination Types",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://hudacare.com.au/understanding-complex-support-needs-in-the-ndis/",
+        "domain": "hudacare.com.au",
+        "title": "Understanding Complex Support Needs in the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/",
+        "domain": "reconnectss.com.au",
+        "title": "Navigating Complex NDIS Support: Your Essential Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://careprods.com.au/support-coordination-a-must-have-for-ndis-participants/",
+        "domain": "careprods.com.au",
+        "title": "Support Coordination: A Must-Have for NDIS Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://helpingminds.org.au/adults/ndis/core-supports/",
+        "domain": "helpingminds.org.au",
+        "title": "Core Supports - NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://aptos.com.au/what-is-complex-care-in-the-ndis-and-who-is-it-for/",
+        "domain": "aptos.com.au",
+        "title": "What Is Complex Care in the NDIS—and Who Is It For? - Aptos",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://mycarespace.com.au/resources/ndis-support-coordination-all-you-need-know",
+        "domain": "mycarespace.com.au",
+        "title": "NDIS Support Coordination - all you need to know",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://vocal.media/lifehack/how-can-ndis-help-people-with-complex-support-needs-live-better",
+        "domain": "vocal.media",
+        "title": "How Can NDIS Help People With Complex Support Needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://helpalliance.com.au/ndis-support-coordination",
+        "domain": "helpalliance.com.au",
+        "title": "NDIS Support Coordinator: What They Do & How to Find One",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/different-budget-types/what-are-capacity-building-supports",
+        "domain": "ndis.gov.au",
+        "title": "What are capacity building supports",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://bbdisability.com.au/connecting-you-to-the-right-support-the-everyday-role-of-a-coordinator/",
+        "domain": "bbdisability.com.au",
+        "title": "NDIS Support Coordination Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://complexsupport.com.au/",
+        "domain": "complexsupport.com.au",
+        "title": "Complex Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.careneeds.com.au/ndis-support-coordination",
+        "domain": "careneeds.com.au",
+        "title": "Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://idealcareservices.com.au/specialist-support-coordination-complex-ndis-needs/",
+        "domain": "idealcareservices.com.au",
+        "title": "Specialist Support Coordination for Complex NDIS Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://mecura.com.au/what-is-ndis-support-coordination/",
+        "domain": "mecura.com.au",
+        "title": "What Is NDIS Support Coordination? Levels Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://aussiesdisabilityservices.com.au/services/specialised-support-services/",
+        "domain": "aussiesdisabilityservices.com.au",
+        "title": "Specialised Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.circlesc.com.au/resources/ndis-complex-care-a-guide-for-support-coordinators",
+        "domain": "circlesc.com.au",
+        "title": "NDIS Complex Care: A Guide for Support Coordinators",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://kuremara.com.au/latest-news/when-standard-support-just-isnt-enough-a-guide-to-complex-care-under-the-ndis/",
+        "domain": "kuremara.com.au",
+        "title": "A Guide to Complex Care Under the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.dignitycaresolutions.com.au/how-to-access-ndis-funding-for-complex-care-needs/",
+        "domain": "dignitycaresolutions.com.au",
+        "title": "How to Access NDIS Funding for Complex Care Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://beyondcapacities.com.au/services/support-coordination.html",
+        "domain": "beyondcapacities.com.au",
+        "title": "NDIS Support Coordination (Level 1 & 2) - Beyond Capacities",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://disabilityplanservices.com.au/blog/ndis-support-services/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "Understanding which NDIS Support Services you can access",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/ndis-support-budgets/guide-ndis-support-budgets",
+        "domain": "ndis.gov.au",
+        "title": "Guide to NDIS support budgets",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.believeinsupport.com.au/support-coordination",
+        "domain": "believeinsupport.com.au",
+        "title": "Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://sublimecare.com.au/what-is-ndis-support-coordination-why-is-it-important/",
+        "domain": "sublimecare.com.au",
+        "title": "What is NDIS Support Coordination– Why is it important?",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://complexss.com.au/",
+        "domain": "complexss.com.au",
+        "title": "Complex Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://diversitycareaustralia.com.au/blog/specialist-support-coordination/",
+        "domain": "diversitycareaustralia.com.au",
+        "title": "What Is Specialist Support Coordination? Check How It ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://buildingyourcapacity.com.au/services",
+        "domain": "buildingyourcapacity.com.au",
+        "title": "What is Support Coordination?",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.superabilityassist.com.au/support-coordination",
+        "domain": "superabilityassist.com.au",
+        "title": "Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://helpathandsupport.com.au/ndis-support-categories-overview/",
+        "domain": "helpathandsupport.com.au",
+        "title": "NDIS Support Categories Explained Core Capital and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.hihvic.com.au/ndis-support-coordination-top-10-frequently-asked-questions---how-to-know-if-its-right-for-you",
+        "domain": "hihvic.com.au",
+        "title": "Top 10 FAQs About NDIS Support Coordination Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://cwccare.com.au/the-role-of-support-coordination-in-the-ndis/",
+        "domain": "cwccare.com.au",
+        "title": "The Role of Support Coordination in the NDIS - cwc care",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://heedwa.com.au/blog/what-is-ndis-support-coordination/",
+        "domain": "heedwa.com.au",
+        "title": "What Is NDIS Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.beyondhealthservices.com.au/pages/ndis-support-coordination",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Support Coordination Services for Effective Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://setability.com.au/ndis/support-coordination/",
+        "domain": "setability.com.au",
+        "title": "Support Coordination - S.E.T Ability",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.mycapacity.au/services/specialist-support-coordination/",
+        "domain": "mycapacity.au",
+        "title": "Specialist Support Coordination | My Capacity",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.talked.com.au/blog/ndis-support-coordination-explained",
+        "domain": "talked.com.au",
+        "title": "NDIS Support Coordination Explained",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+    "https://maplecommunity.com.au/complex-support-needs-allowance/",
+    "https://mhrm.mhcc.org.au/chapters/12-the-national-disability-insurance-scheme-ndis/12e-services-and-supports/",
+    "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
+    "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/"
+  ],
+  "chosenAt": "2026-12-21T23:27:20.907Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support",
+    "ok": true,
+    "title": "Who We Support, Complex NDIS Needs | Abundance Healthcare",
+    "meta": "Who Abundance Healthcare supports: NDIS participants with complex support needs, from MND and spinal cord injury to psychosocial disability.",
+    "h1": "Who We Support: NDIS Participants with Complex Support Needs",
+    "headings": [
+      "H1: Who We Support: NDIS Participants with Complex Support Needs",
+      "H2: What complex support needs means in the NDIS",
+      "H2: Conditions and situations we support",
+      "H3: Progressive conditions",
+      "H3: Injury and neurological conditions",
+      "H3: Psychosocial disability",
+      "H2: Is a complex care provider the right fit?",
+      "H2: What changes when care is nurse-led",
+      "H2: Culturally responsive support",
+      "H2: How to start",
+      "H2: Questions about who we support"
+    ],
+    "words": 1088,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 20120,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+      "ok": true,
+      "title": "What Is The NDIS Complex Support Needs Allowance? | Maple",
+      "meta": "Learn how the NDIS supports people with complex disability needs. Explore the Complex Support Needs Pathway, eligibility and funding options.",
+      "h1": "What Is The NDIS Complex Support Needs Allowance?",
+      "headings": [
+        "H2: What Is The NDIS Complex Support Needs Allowance?",
+        "H1: What Is The NDIS Complex Support Needs Allowance?",
+        "H2: Who Has Complex Support Needs?",
+        "H2: Is There an Actual Complex Care “Allowance”?",
+        "H2: What Kind of Supports Are Available?",
+        "H2: Putting You First",
+        "H2: Need Help Navigating Complex NDIS Supports?",
+        "H3: Latest news",
+        "H3: Video tours: step inside our Stanmore and Campbelltown SIL homes",
+        "H3: Ross&#8217;s story: 9 years with Maple",
+        "H3: Changing NDIS providers: your service agreement, notice periods and 5 steps"
+      ],
+      "words": 677,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://mhrm.mhcc.org.au/chapters/12-the-national-disability-insurance-scheme-ndis/12e-services-and-supports/",
+      "ok": true,
+      "title": "Chapter 12 Section E: Services and Supports &#8211; MHCC Mental Health Rights Manual",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: Chapter 12 Section E: Services and Supports",
+        "H4: Overview",
+        "H4: 12E.1: The types of services funded by the NDIS",
+        "H4: 12E.2: What you should consider when choosing service providers",
+        "H4: 12E.3: Choosing the right service provider",
+        "H4: 12E.4: Carers and the NDIS",
+        "H4: 12E.4.1: Can my carer receive NDIS services and supports?",
+        "H4: 12E.4.2: Can my carer be my service provider?",
+        "H4: 12E.5: Resources to support navigating the NDIS",
+        "H4: 12E.5.1: Mental Health Coordinating Council (MHCC) Online Resource – reimagine.today",
+        "H4: 12E.6: National and State NDIS Resources",
+        "H4: 12E.7: Resources supporting diverse communities to navigate the NDIS",
+        "H4: 12E.7.1: NDIS Complex Support Needs Pathway",
+        "H4: 12E.7.2: Cultural and Linguistically Diverse (CALD) backgrounds",
+        "H4: 12E.7.3: Rural and Remote Access",
+        "H4: 12E.7.4: Aboriginal and Torres Strait Islander people",
+        "H4: 12E.7.5: The NDIS and people living with co-existing conditions",
+        "H4: 12E.7.6: NDIS and the criminal justice system",
+        "H4: 12E.7.7: NDIS and forensic patients"
+      ],
+      "words": 11050,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
+      "ok": true,
+      "title": "Exceptionally complex support needs program - cohealth",
+      "meta": "cohealth&#039;s exceptionally complex support needs program provides support and resources for working with people with complex needs.",
+      "h1": "Exceptionally complex support needs program",
+      "headings": [
+        "H1: Exceptionally complex support needs program",
+        "H3: What are complex support needs?",
+        "H3: Resources",
+        "H3: Useful links",
+        "H3: Support for providers outside of Victoria",
+        "H2: Contact information",
+        "H2: About us",
+        "H3: Select a location and book online"
+      ],
+      "words": 622,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
+      "ok": true,
+      "title": "NDIS Complex Care Guide - Support Network",
+      "meta": "Getting complex care funding through the NDIS can be confusing. If you need high-intensity support, understanding the NDIS is essential.",
+      "h1": "NDIS Complex Care: A Complete Guide to Funding & Support",
+      "headings": [
+        "H1: NDIS Complex Care: A Complete Guide to Funding & Support",
+        "H2: What Does Complex Care Mean?",
+        "H2: Who Are Candidates for Complex Care?",
+        "H3: The key distinctions between complex care and standard NDIS care are as follows:",
+        "H2: Does NDIS fund the Complex Care?",
+        "H2: Who is eligible?",
+        "H2: What NDIS Complex Care Covers?",
+        "H2: How to Apply for Complex Care Funding",
+        "H2: Common Mistakes to Avoid in Your Application",
+        "H2: Choosing the Right Complex Care Provider",
+        "H2: Self-Managed vs. Plan-Managed Funding",
+        "H2: Maximize your NDIS plan for Advanced Care.",
+        "H2: About the Author",
+        "H3: Michelle Flynn",
+        "H2: Related articles",
+        "H3: Choosing a Complex Care Provider: The One Question Almost Nobody Asks",
+        "H3: Complex Care at Home, in Hospital, or in Residential Care: Making the Call",
+        "H3: Where Complex Care and Behaviour Support Meet",
+        "H2: Need extra help? We are always available for you.",
+        "H3: Find NDIS services in Australia"
+      ],
+      "words": 1767,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Person",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The /who-we-support page already covers more of the commercial decision than the ranking pages, which are mostly NDIS explainers and resource documents. It has 6 FAQs and a fit table where the competitors have none, but it has no schema, no visible NDIS Registered or experience signals, and no mention of the NDIS Complex Support Needs Pathway that two competitors cover.",
+    "scoreNow": 59,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers the definition, 7 named conditions, provider fit, nurse-led care, cultural support and onboarding, but it skips the Complex Support Needs Pathway (covered by 2 of 5 competitors) and gives no short answer on the complex care 'allowance' question that Maple raises."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The H1 holds every word of the primary term, so it counts as a close variant, and 'complex support needs' appears many times, but 'ndis complex support needs pathway' (70) and 'support needs assessment' (70) are missing as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "There are 6 answer-first FAQs against 0 FAQ blocks across all 5 competitors, but none answers the pathway or assessment questions people search."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,088 words the page is longer than Maple (677) and cohealth (622) but shorter than Support Network (1,767), and the two resource documents run to 11,050 and 20,120 words."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "The page has 8 H2s, 3 H3s and 1 situation table where competitors have 0 tables, but several H2s are not question-style and the condition list has no comparison of support types."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page carries no schema types, while Maple, cohealth and Support Network each carry 7 to 12 types, including BreadcrumbList, Organization and WebPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Registered nurse oversight and a one business day reply are stated, but NDIS Registered status and 10 years in business are not visible, and Support Network shows a named author byline."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of complex support needs",
+        "evidence": "H2: What complex support needs means in the NDIS"
+      },
+      {
+        "topic": "Conditions supported, grouped by type",
+        "evidence": "H2: Conditions and situations we support, with H3s Progressive conditions, Injury and neurological conditions, Psychosocial disability"
+      },
+      {
+        "topic": "Provider fit decision table",
+        "evidence": "H2: Is a complex care provider the right fit? (Situation / What a complex care provider adds / Where to read more)"
+      },
+      {
+        "topic": "Nurse-led care model",
+        "evidence": "H2: What changes when care is nurse-led"
+      },
+      {
+        "topic": "Culturally responsive support and interpreters",
+        "evidence": "H2: Culturally responsive support"
+      },
+      {
+        "topic": "Referral and onboarding steps",
+        "evidence": "H2: How to start (enquiry, answer within one business day, nurse's visit, plan and roster)"
+      },
+      {
+        "topic": "Service area",
+        "evidence": "Supports NDIS participants with complex support needs in Sydney and Perth"
+      },
+      {
+        "topic": "Participants other providers declined",
+        "evidence": "FAQ: Do you take participants other providers have declined?"
+      },
+      {
+        "topic": "Age scope",
+        "evidence": "FAQ: Do you support children? Services are set up mainly for adults"
+      },
+      {
+        "topic": "Hospital discharge situations",
+        "evidence": "Table row: Coming home from a long hospital stay"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "NDIS Complex Support Needs Pathway, explained briefly from a provider's view",
+        "why": "70 searches a month, navigational. MHCC and cohealth both cover the pathway, and the page never names it.",
+        "keywords": [
+          "ndis complex support needs pathway"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How we assess support needs",
+        "why": "70 searches a month. The nurse assessment is mentioned but never framed as a support needs assessment. Support Network and Maple both describe how needs are identified.",
+        "keywords": [
+          "support needs assessment",
+          "support needs"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Structured data: WebPage, BreadcrumbList, Organization, FAQPage",
+        "why": "3 of 5 competitors carry 7 to 12 schema types, and this page has none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible trust: NDIS Registered and 10 years in business",
+        "why": "Support Network shows a named author, cohealth shows organisation contact details, and this page states neither registration nor experience.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Who has complex support needs, as a question heading",
+        "why": "Maple ('Who Has Complex Support Needs?') and Support Network ('Who Are Candidates for Complex Care?') answer this directly under a question H2.",
+        "keywords": [
+          "support needs"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Is there a complex care allowance (brief answer plus link)",
+        "why": "Maple ranks with this angle. The full explanation belongs to /blog/what-complex-care-means-ndis-plan, so this page should only mention it.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Families and carers in the support team",
+        "why": "MHCC has a full carers section. Our page only says families have one point of contact.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Co-existing conditions (psychosocial plus physical health)",
+        "why": "MHCC covers co-existing conditions. Mention briefly and link to /who-we-support/mental-health-psychosocial, which owns the topic.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Funding management types accepted",
+        "why": "Support Network covers self-managed and plan-managed funding. The client must confirm which management types it accepts before this is written.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "who we support complex ndis needs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 (close variant), opening sentence"
+      },
+      {
+        "keyword": "complex support needs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, definition section, FAQ"
+      },
+      {
+        "keyword": "ndis complex support needs pathway",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "new H3 under What complex support needs means in the NDIS"
+      },
+      {
+        "keyword": "support needs assessment",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "How to start section, nurse's visit step"
+      },
+      {
+        "keyword": "support needs",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": true,
+        "where": "new question H2 on who has complex support needs"
+      },
+      {
+        "keyword": "ndis participants with complex support needs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 and FAQ answer"
+      },
+      {
+        "keyword": "nurse-led care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: What changes when care is nurse-led"
+      }
+    ],
+    "recommended": {
+      "title": "Complex NDIS Needs Sydney: Who We Support | Abundance",
+      "meta": "Who we support in Sydney: NDIS participants with complex needs, from MND and spinal cord injury to psychosocial disability. NDIS Registered, nurse-led care.",
+      "h1": "Who We Support: NDIS Participants with Complex Support Needs in Sydney and Perth"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Who We Support: NDIS Participants with Complex Support Needs",
+        "what": "Make the opening sentence answer-first: who we support with complex NDIS needs, where (Sydney and Perth), and that Abundance is an NDIS Registered provider with 10 years in business."
+      },
+      {
+        "action": "add",
+        "section": "How the NDIS Complex Support Needs Pathway affects your plan",
+        "what": "Add a short H3 that explains in plain terms what the pathway is and what it means for choosing a provider. Check the wording against current NDIS published information before publishing."
+      },
+      {
+        "action": "add",
+        "section": "Who has complex support needs?",
+        "what": "Add a question-style H2 with a 40 to 60 word direct answer that uses the page's own test (a missed step could put someone in hospital), followed by the situations already listed."
+      },
+      {
+        "action": "improve",
+        "section": "Conditions and situations we support",
+        "what": "Make sure every condition links down once to its own page with descriptive anchors: /who-we-support/progressive-neurological, /who-we-support/spinal-cord-injury, /who-we-support/acquired-brain-injury, /who-we-support/cerebral-palsy, /who-we-support/mental-health-psychosocial and /who-we-support/complex-high-intensity."
+      },
+      {
+        "action": "improve",
+        "section": "How to start",
+        "what": "Rename the nurse's visit step as our support needs assessment and say what it covers (daily routine, clinical tasks, home or ward). Use only facts already on the page."
+      },
+      {
+        "action": "add",
+        "section": "Families and carers in the care team",
+        "what": "Explain how families take part in assessment and reviews, and how the single point of contact works. Have the client confirm any extra detail before it is written."
+      },
+      {
+        "action": "improve",
+        "section": "What complex support needs means in the NDIS",
+        "what": "Add one line saying there is no separate complex care allowance, then mention it briefly and link to /blog/what-complex-care-means-ndis-plan for the full funding explanation."
+      },
+      {
+        "action": "improve",
+        "section": "Is a complex care provider the right fit?",
+        "what": "Rewrite the table's 'Complex care' cell so it links to /services, and mention briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you for readers comparing providers."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add WebPage, BreadcrumbList, Organization (NDIS Registered, areaServed Sydney and Perth, no street address unless confirmed) and FAQPage that mirrors the visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Questions about who we support",
+        "what": "Add FAQs on the complex support needs pathway and on what the assessment involves, each with an answer-first reply of 40 to 60 words."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who does Abundance Healthcare Group support?",
+        "a": "We support NDIS participants in Sydney and Perth whose care is complex. That includes people living with motor neurone disease, spinal cord injury, acquired brain injury, cerebral palsy, multiple sclerosis, Parkinson's or Huntington's disease, and psychosocial disability with physical health needs. If daily care involves clinical tasks or close oversight, we can talk it through."
+      },
+      {
+        "q": "What does complex support needs mean?",
+        "a": "It means support that is harder to arrange than usual, because of clinical tasks, several conditions together, high hours or rapid change. The phrase describes the situation and the planning it requires. It is not a diagnosis or an NDIS category in itself, so describe the daily routine and we will advise."
+      },
+      {
+        "q": "Do you support people whose condition is not listed?",
+        "a": "Yes. The condition matters less than the support required. If daily care involves clinical tasks such as tube feeding, bowel or catheter routines, or close oversight, describe the routine to us. A registered nurse will then tell you whether we can deliver it safely at home."
+      },
+      {
+        "q": "How quickly will I know if you can help?",
+        "a": "Within one business day. Start by telling us what the person needs each day, where they live and what their plan funds. We then reply to say whether we can help, and a registered nurse arranges an assessment at home or on the ward, whichever suits the person."
+      },
+      {
+        "q": "Do you take participants other providers have declined?",
+        "a": "Often, yes. Providers usually decline because of clinical risk or overnight staffing. We assess each referral on what is actually needed and answer within one business day. Sometimes our answer is also no, and when it is, we explain why so you can plan the next step."
+      },
+      {
+        "q": "Can you match workers by language or culture?",
+        "a": "We try to. Tell us the language and what matters culturally, such as faith, food or family roles, and we will say whether we have a suitable worker for those shifts. Where an interpreter is needed for an assessment or plan review, we arrange one. We do not promise a match we cannot keep."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "supportnetwork.com.au",
+        "note": "Runs 1,767 words with question H2s on eligibility, applying and choosing a provider, plus a named author byline that signals expertise."
+      },
+      {
+        "domain": "maplecommunity.com.au",
+        "note": "Answers the 'complex support needs allowance' question directly under a question H1 and carries 12 schema types, including Article and Person."
+      },
+      {
+        "domain": "mhrm.mhcc.org.au",
+        "note": "Names the NDIS Complex Support Needs Pathway and covers carers, CALD communities and co-existing conditions in dedicated sections."
+      },
+      {
+        "domain": "cohealth.org.au",
+        "note": "Defines complex support needs under its own heading and adds a full schema set and clear contact information for a specialist program."
+      },
+      {
+        "domain": "inclusionaustralia.org.au",
+        "note": "Ranks with a 20,120-word Easy Read document on complex support needs, which shows that accessible plain-language explanation is valued for this term."
+      }
+    ]
+  },
+  "aiUsd": 0.1957,
+  "reportAt": "2026-12-21T23:28:31.811Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
