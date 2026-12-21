@@ -1,0 +1,1394 @@
+{
+  "pageId": "pg-59",
+  "path": "/blog/what-do-nurses-need-to-provide-effective-patient-care",
+  "keyword": "what do nurses need to provide effective patient care",
+  "createdAt": "2026-12-21T22:50:51.780Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585826",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK573910/",
+      "domain": "ncbi.nlm.nih.gov",
+      "title": "The Role of Nurses in Improving Health Care Access ... - NCBI",
+      "position": 1
+    },
+    {
+      "url": "https://www.collegianjournal.com/article/S1322-7696(22)00109-3/fulltext",
+      "domain": "collegianjournal.com",
+      "title": "Exploring responsibilities for delivering quality nursing care ...",
+      "position": 4
+    },
+    {
+      "url": "https://www.bmj.com/healthcareers/article/six-ways-nurses-can-provide-person-centred-care-",
+      "domain": "bmj.com",
+      "title": "6 ways nurses can provide person-centred care",
+      "position": 5
+    },
+    {
+      "url": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/ways-nurses-can-improve-patient-care/",
+      "domain": "nursingworld.org",
+      "title": "Ways Nurses Can Improve Patient Care",
+      "position": 6
+    },
+    {
+      "url": "https://www.wolterskluwer.com/en/expert-insights/5-strategies-for-providing-effective-patient-education",
+      "domain": "wolterskluwer.com",
+      "title": "Five strategies for providing effective patient education",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "person centred care",
+      "volume": 2900,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pt centred care",
+      "volume": 1000,
+      "difficulty": 29,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "role in nursing",
+      "volume": 260,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "role of nursing",
+      "volume": 260,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "duty of care for nurses",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "duty of care nursing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "patient in nursing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing responsibility",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "responsibility in nursing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "responsibility nursing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centered care in nursing",
+      "volume": 110,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centered care nursing",
+      "volume": 110,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centred care in nursing",
+      "volume": 110,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centred care nursing",
+      "volume": 110,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person-centred care nursing",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "examples of person centered care",
+      "volume": 90,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "examples of person centred care",
+      "volume": 90,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "examples of person-centred care",
+      "volume": 90,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centered care examples",
+      "volume": 90,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person centred care examples",
+      "volume": 90,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "person-centered care examples",
+      "volume": 90,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "quality of nursing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0506,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585826",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:55:55.524Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK573910/",
+        "domain": "ncbi.nlm.nih.gov",
+        "title": "The Role of Nurses in Improving Health Care Access ... - NCBI",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://abundancehealthcaregroup.com.au/blog/what-do-nurses-need-to-provide-effective-patient-care/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "What Do Nurses Need To Provide Effective Patient Care?",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://www.safetyandquality.gov.au/clinical-topics/person-centred-care",
+        "domain": "safetyandquality.gov.au",
+        "title": "Person-centred care",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.collegianjournal.com/article/S1322-7696(22)00109-3/fulltext",
+        "domain": "collegianjournal.com",
+        "title": "Exploring responsibilities for delivering quality nursing care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.bmj.com/healthcareers/article/six-ways-nurses-can-provide-person-centred-care-",
+        "domain": "bmj.com",
+        "title": "6 ways nurses can provide person-centred care",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/ways-nurses-can-improve-patient-care/",
+        "domain": "nursingworld.org",
+        "title": "Ways Nurses Can Improve Patient Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.wolterskluwer.com/en/expert-insights/5-strategies-for-providing-effective-patient-education",
+        "domain": "wolterskluwer.com",
+        "title": "Five strategies for providing effective patient education",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://nurseclinics.apna.asn.au/building-blocks/best-practice-care/",
+        "domain": "nurseclinics.apna.asn.au",
+        "title": "Best Practice Care - APNA",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.sciencedirect.com/science/article/pii/S1322769619301180",
+        "domain": "sciencedirect.com",
+        "title": "A framework of nurses' responsibilities for quality healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.acn.edu.au/wp-content/uploads/position-statement-person-centred-care.pdf",
+        "domain": "acn.edu.au",
+        "title": "Person-Centred Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.caresearch.com.au/health-professionals/nurses/communication/communication-with-patients-carers-and-family/patient-education/",
+        "domain": "caresearch.com.au",
+        "title": "Patient Education - Nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.nursingmidwiferyboard.gov.au/Codes-Guidelines-Statements/FAQ/Fact-sheet-scope-of-practice-and-capabilities-of-nurses",
+        "domain": "nursingmidwiferyboard.gov.au",
+        "title": "Fact sheet: Scope of practice and capabilities of nurses",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://anmf.org.au/publication_resource/submission-to-consultation-by-the-australian-commission-on-safety-and-quality-in-healthcare-on-patient-safety-on-patient-centred-care-improving-quality-and-safety-by-focusing-care-on-patients-and-con/",
+        "domain": "anmf.org.au",
+        "title": "Australian Nursing and Midwifery Federation",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.rcn.org.uk/Professional-Development/Definition-and-principles-of-nursing",
+        "domain": "rcn.org.uk",
+        "title": "Definition and Principles of Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.ajan.com.au/index.php/AJAN/article/view/1073",
+        "domain": "ajan.com.au",
+        "title": "Preventing care factor zero: improving patient outcomes ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.npaa.asn.au/news/nursing-tips-for-success",
+        "domain": "npaa.asn.au",
+        "title": "10 Nursing Tips for Success",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.nswnma.asn.au/wp-content/uploads/2023/08/Safe-patient-care-and-professional-obligation-booklet-2021-FINAL.pdf",
+        "domain": "nswnma.asn.au",
+        "title": "Safe patient care and professional obligation booklet.indd",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/nin.12541",
+        "domain": "onlinelibrary.wiley.com",
+        "title": "Professionalising care into compliance: The challenge for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.health.vic.gov.au/nursing-and-midwifery/nursing-and-midwifery-legislation-and-regulation",
+        "domain": "health.vic.gov.au",
+        "title": "Nursing and midwifery - legislation and regulation",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK2681/",
+        "domain": "ncbi.nlm.nih.gov",
+        "title": "Defining Patient Safety and Quality Care - NCBI - NIH",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.nursingworld.org/content-hub/resources/becoming-a-nurse/nurse-patient-relationship-trust/",
+        "domain": "nursingworld.org",
+        "title": "Nurse Patient Relationship – Importance of Trust | ANA",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://cec.health.nsw.gov.au/safety-essentials/comprehensive-care/domains/patient-care",
+        "domain": "cec.health.nsw.gov.au",
+        "title": "Patient care fundamentals | Comprehensive care",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://www.halyardhealth.com.au/articles/patient-safety/quality-patient-care-starts-with-enlightened-self-care/",
+        "domain": "halyardhealth.com.au",
+        "title": "Quality Patient Care Starts with Enlightened Self Care - halyard",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://guidewaycare.com/blog/how-do-nurses-approach-patient-centered-care/",
+        "domain": "guidewaycare.com",
+        "title": "How Do Nurses Approach Patient-Centered Care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.nurses.co.uk/blog/career-development/meeting-patient-expectations-ensuring-quality-care-nurse",
+        "domain": "nurses.co.uk",
+        "title": "Meeting Patient Expectations & Ensuring Quality Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://online.jcu.edu.au/blog/tips-for-effective-communication-for-nurses",
+        "domain": "online.jcu.edu.au",
+        "title": "8 Effective Communication Strategies for Nurses | JCU Online",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.health.gov.au/our-work/strengthening-the-role-of-the-nursing-workforce?language=en",
+        "domain": "health.gov.au",
+        "title": "Strengthening the role of the nursing workforce",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/why-patientcentered-care-is-so-important",
+        "domain": "wolterskluwer.com",
+        "title": "Why patient-centered care is so important",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.facebook.com/Tiny.Care.Crew/posts/essential-patient-care-techniques-used-by-nurses/1518849153610418/",
+        "domain": "facebook.com",
+        "title": "Essential Patient Care Techniques Used by Nurses 🏥✨",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://vnurse360.com/blogs/what-are-the-best-practices-for-creating-effective-nursing-care-plans",
+        "domain": "vnurse360.com",
+        "title": "What Are the Best Practices for Creating Effective Nursing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/communicating-safety-standard/further-information",
+        "domain": "safetyandquality.gov.au",
+        "title": "Further information on communicating for safety",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://communitynurses.com.au/our-nine-key-principles-of-nursing-care/",
+        "domain": "communitynurses.com.au",
+        "title": "Our Nine Key Principles of Good Quality Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://nrchealth.com/integrating-nursing-insights-patient-safety/",
+        "domain": "nrchealth.com",
+        "title": "Integrating nursing insights with patient safety outcomes",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://qualitycarenursing.com.au/role-of-nurse-in-health-care/",
+        "domain": "qualitycarenursing.com.au",
+        "title": "role-of-nurse-in-health-care",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://nurseclinics.apna.asn.au/building-blocks/patient-engagement/",
+        "domain": "nurseclinics.apna.asn.au",
+        "title": "Patient Engagement - APNA",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4064111/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "How nurses and their work environment affect patient ... - PMC",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://rcni.com/nursing-standard/evidence-and-practice/cpd-articles/role-of-effective-nurse-patient-relationships-enhancing-patient-safety-92686",
+        "domain": "rcni.com",
+        "title": "Role of effective nurse-patient relationships in enhancing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://onlinedegrees.elmhurst.edu/blog/nurse-role-patient-centered-care",
+        "domain": "onlinedegrees.elmhurst.edu",
+        "title": "The Nurse's Role in Patient-Centered Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://nursingcecentral.com/5-tips-to-improving-patient-care-and-outcomes-as-a-nurse/",
+        "domain": "nursingcecentral.com",
+        "title": "5 Tips to Improving Patient Care and Outcomes as a Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=vz20evzru78",
+        "domain": "youtube.com",
+        "title": "Building Trust in Healthcare: A Nurse's Passion for Patient Care ...",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.hospitalhealth.com.au/content/nursing/sponsored/supporting-nurses-with-a-point-of-care-guide-to-improve-patient-outcomes-200431875",
+        "domain": "hospitalhealth.com.au",
+        "title": "Supporting nurses with a point-of-care guide to improve ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/scs.13252",
+        "domain": "onlinelibrary.wiley.com",
+        "title": "What can nurses learn from patient's needs and wishes ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.myagedcare.gov.au/nursing-and-personal-care-aged-care-homes",
+        "domain": "myagedcare.gov.au",
+        "title": "Nursing and personal care in aged care homes",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://nursetechhealth.com.au/build-strong-relationships-with-patients/",
+        "domain": "nursetechhealth.com.au",
+        "title": "How Nurses Can Build Strong Relationships With Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://pharmashots.com/17389/tips-for-nurses-on-enhancing-patient-care-and-efficiency-in-healthcare-settings/",
+        "domain": "pharmashots.com",
+        "title": "Tips for Nurses on Enhancing Patient Care and Efficiency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://anmf.org.au/publication_resource/submission-to-consultation-by-the-australian-commission-on-safety-and-quality-in-healthcare-on-patient-safety-in-primary-health-care/",
+        "domain": "anmf.org.au",
+        "title": "Australian Nursing and Midwifery Federation",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.anmfvic.asn.au/~/media/files/anmf/guidancenotes-policies-positionstatements/positionstatements/prioritising%20person-centred%20care.pdf",
+        "domain": "anmfvic.asn.au",
+        "title": "Position statement: Prioritising person-centred care",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1322769622001093",
+        "domain": "sciencedirect.com",
+        "title": "Exploring responsibilities for delivering quality nursing care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://westerly.wh.org.au/nursing-midwifery/news/documenting-our-comprehensive-care/",
+        "domain": "westerly.wh.org.au",
+        "title": "Documenting our Comprehensive Care - Nursing & Midwifery",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.cliffsnotes.com/cliffs-questions/3060321",
+        "domain": "cliffsnotes.com",
+        "title": "Registered Nurses provide vital care to patients, clients ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.quora.com/Which-is-the-most-important-thing-for-patient-care-in-nursing-and-why",
+        "domain": "quora.com",
+        "title": "Which is the most important thing for patient care in nursing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://video.alexanderstreet.com/watch/the-key-to-quality-patient-care-documentation-and-reporting",
+        "domain": "video.alexanderstreet.com",
+        "title": "The Key to Quality Patient Care: Documentation and reporting",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://eshyft.com/six-c-of-nursing-competence/",
+        "domain": "eshyft.com",
+        "title": "Nursing Practice Standards: The 6 C's of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.healthcarelink.com.au/article/a-nurse-s-role-in-patient-education/1432",
+        "domain": "healthcarelink.com.au",
+        "title": "A Nurse's Role In Patient Education",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=Epd-kfakELA&vl=en",
+        "domain": "youtube.com",
+        "title": "How Nurses Care for Themselves | UC Davis Health",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://completewellbeing.com/in-focus/tips-increase-quality-care-nurse/",
+        "domain": "completewellbeing.com",
+        "title": "Tips to Increase Quality of Care as a Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://daytimehealthcare.com/the-role-of-nurses-in-quality-patient-care-best-practices-and-insights/",
+        "domain": "daytimehealthcare.com",
+        "title": "The Role of Nurses in Quality Patient Care- Best Practices ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://rcni.com/nursing-standard/evidence-and-practice/cpd-articles/patient-centred-care-improving-healthcare-outcomes-36086",
+        "domain": "rcni.com",
+        "title": "Patient-centred care: improving healthcare outcomes",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.amnhealthcare.com/blog/nursing/travel/5-ways-rns-can-improve-patient-care/",
+        "domain": "amnhealthcare.com",
+        "title": "5 Ways RNs Can Improve Patient Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.psychreg.org/ways-nurses-can-improve-patient-care/",
+        "domain": "psychreg.org",
+        "title": "5 Ways Nurses Can Improve Patient Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://aci.health.nsw.gov.au/palliative-care/blueprint/essential-components/6",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Essential Component 6 | Palliative Care Blueprint",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://www.ahcra.com.au/blog/nsqhs-standards-nursing-guide/",
+        "domain": "ahcra.com.au",
+        "title": "NSQHS Standards for Nurses: What You Need to Know in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://credenzahealth.com/facilities/resources/5-ways-to-improve-patient-outcomes-at-your-facility/",
+        "domain": "credenzahealth.com",
+        "title": "Improving Patient Outcomes: 5 Best Practices",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://nrtimes.co.uk/10-ways-nurses-can-improve-patient-care/",
+        "domain": "nrtimes.co.uk",
+        "title": "10 ways nurses can improve patient care",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.researchgate.net/post/Key_ingredients_to_achieving_patient_centered_care_and_positive_care_outcomes_for_patients_in_healthcare",
+        "domain": "researchgate.net",
+        "title": "Key ingredients to achieving patient centered care and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://nursedcare.com.au/ensuring-quality-nursing-care-standards-explained/",
+        "domain": "nursedcare.com.au",
+        "title": "Ensuring Quality: Nursing Care Standards Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://thelamp.com.au/professional-issues/career/8-ways-nurses-can-enhance-patient-safety/",
+        "domain": "thelamp.com.au",
+        "title": "8 Ways Nurses Can Enhance Patient Safety - Lamp Online",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.heti.nsw.gov.au/heti-news-and-events/news/why-nurse-wellbeing-matters-for-everyone",
+        "domain": "heti.nsw.gov.au",
+        "title": "Why Nurse Wellbeing Matters for Everyone | HETI",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/positive-patient-outcomes/",
+        "domain": "nursingworld.org",
+        "title": "How Nurses Can Affect Positive Patient Outcomes | ANA",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.youtube.com/watch?v=QUdLmL43PSE",
+        "domain": "youtube.com",
+        "title": "How to Talk to Patients | Nursing Tips",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://azbigmedia.com/business/health-care/10-steps-registered-nurses-can-take-to-provide-better-patient-care/",
+        "domain": "azbigmedia.com",
+        "title": "10 steps registered nurses can take to provide better ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://nursingeducation.org/insights/patient-centered-care/",
+        "domain": "nursingeducation.org",
+        "title": "How Do Nurses Approach Patient-Centered Care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345954/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "Patient trust in nurses: exploring the relationship with care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.toncaearthmoving.com.au/general/what-is-good-patient-care-fvi-school-of-nursing/",
+        "domain": "toncaearthmoving.com.au",
+        "title": "What Is Good Patient Care? FVI School Of Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://everynurse.org/develop-nursing-skills-maximize-patient-care/",
+        "domain": "everynurse.org",
+        "title": "Develop These Nursing Skills to Maximize Patient Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.jove.com/science-education/v/13528/patient-centered-care",
+        "domain": "jove.com",
+        "title": "Patient-centered Care | Definition, Examples & FAQs",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://ciobulletin.com/healthcare/12-ways-nurses-can-improve-patient-care",
+        "domain": "ciobulletin.com",
+        "title": "12 Ways Nurses Can Improve Patient Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.health.vic.gov.au/media/17696",
+        "domain": "health.vic.gov.au",
+        "title": "Part 2 - Person centred care",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=pkJBcpv6oVY",
+        "domain": "youtube.com",
+        "title": "How to be a better Nurse| Top 8 qualities of an efficient Nurse",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.acn.edu.au/nurseclick/the-integral-role-of-registered-nurses-in-accessibility-and-equity-in-health-care",
+        "domain": "acn.edu.au",
+        "title": "The integral role of Registered Nurses in accessibility and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.goodwin.edu/enews/how-to-improve-patient-safety-and-quality-of-care-as-a-nurse/",
+        "domain": "goodwin.edu",
+        "title": "How to Improve Patient Safety and Quality of Care as a Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://archive.caresearch.com.au/Health-Professionals/Nurses/Communication/Communication-with-Patients-Carers-and-Family/Patient-Education",
+        "domain": "archive.caresearch.com.au",
+        "title": "Patient Education - Nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.nursingmidwiferyboard.gov.au/Codes-Guidelines-Statements/Frameworks/Framework-for-assessing-national-competency-standards",
+        "domain": "nursingmidwiferyboard.gov.au",
+        "title": "Framework for assessing standards for practice ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=akHEuhq2yz8",
+        "domain": "youtube.com",
+        "title": "How Nurses Are the Backbone of Patient Care",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://healthcareaustralia.com.au/news/understanding-the-6-cs-of-nursing/",
+        "domain": "healthcareaustralia.com.au",
+        "title": "Understanding the 6 Cs of Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://nursing.maryville.edu/blog/quality-of-care",
+        "domain": "nursing.maryville.edu",
+        "title": "How Nurses Impact Quality of Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S019745720680128X",
+        "domain": "sciencedirect.com",
+        "title": "A guide for nurses: To increase their patients' compliance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.wolterskluwer.com/en/expert-insights/patient-centered-care-and-the-vital-role-of-nurses",
+        "domain": "wolterskluwer.com",
+        "title": "Patient-centered care and the vital role of nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/comprehensive-care-standard/further-information",
+        "domain": "safetyandquality.gov.au",
+        "title": "Further information on comprehensive care",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=pGWZECaGmkE",
+        "domain": "youtube.com",
+        "title": "Effective Care Delivery Models that Truly Make a Difference!",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://melanieredd.com/ways-nurses-can-improve-patient-care-in-healthcare-facilities/",
+        "domain": "melanieredd.com",
+        "title": "Ways Nurses Can Improve Patient Care in Healthcare ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://medvisionsim.com/blog/what-is-basic-patient-care",
+        "domain": "medvisionsim.com",
+        "title": "What is Basic Patient Care: Full Guide for Nursing Students",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.xpresshealthni.co.uk/why-nurses-are-key-to-patient-centered-care-in-hospitals",
+        "domain": "xpresshealthni.co.uk",
+        "title": "How Can Nurses Provide Patient-Centered Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://aci.health.nsw.gov.au/chops/chops-key-principles/effective-communication-to-enhance-care",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Effective communication to enhance care | CHOPs",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11198958/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "Quality and Safety in Nursing: Recommendations From ... - PMC",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://mwtconsultancy.com/blog/cornerstones-of-australian-nursing-practice",
+        "domain": "mwtconsultancy.com",
+        "title": "Nursing Ethics and Patient-Centred Care: Cornerstones of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=GOR4q6Wnnm0",
+        "domain": "youtube.com",
+        "title": "ADPIE in Australian Nursing: A Step-by-Step Guide with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.cliffsnotes.com/cliffs-questions/3384156",
+        "domain": "cliffsnotes.com",
+        "title": "Registered Nurses provide vital care to patients, clients ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/people-centred-care-empowers-patients-and-healthcare-staff",
+        "domain": "wolterskluwer.com",
+        "title": "People-centred care empowers patients and healthcare staff",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 2
+  },
+  "chosen": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK573910/",
+    "https://www.collegianjournal.com/article/S1322-7696(22)00109-3/fulltext",
+    "https://www.bmj.com/healthcareers/article/six-ways-nurses-can-provide-person-centred-care-",
+    "https://www.nursingworld.org/content-hub/resources/nursing-leadership/ways-nurses-can-improve-patient-care/",
+    "https://www.wolterskluwer.com/en/expert-insights/5-strategies-for-providing-effective-patient-education"
+  ],
+  "chosenAt": "2026-12-21T22:55:56.008Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/what-do-nurses-need-to-provide-effective-patient-care",
+    "ok": true,
+    "title": "What Do Nurses Need To Provide Effective Patient Care? | Abundance Healthcare Group",
+    "meta": "What registered nurses need to deliver safe, effective patient care. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "What Do Nurses Need To Provide Effective Patient Care?",
+    "headings": [
+      "H1: What Do Nurses Need To Provide Effective Patient Care?",
+      "H2: What Do Nurses Need To Provide Effective Patient Care?",
+      "H2: What are the duties and responsibilities of a Patient Care Assistant?",
+      "H2: What is the importance of patient care assistants in healthcare?",
+      "H2: What is needed for nurses to deliver sufficient care?",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1260,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK573910/",
+      "ok": true,
+      "title": "Checking your browser - reCAPTCHA",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 18,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.collegianjournal.com/article/S1322-7696(22)00109-3/fulltext",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.bmj.com/healthcareers/article/six-ways-nurses-can-provide-person-centred-care-",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.nursingworld.org/content-hub/resources/nursing-leadership/ways-nurses-can-improve-patient-care/",
+      "ok": true,
+      "title": "Improving Patient Care: The Nurse&#x27;s Role | ANA",
+      "meta": "Nurses play a significant role in improving patient care. Learn strategies on how to deliver high-quality patient care for positive outcomes.",
+      "h1": "Ways Nurses Can Improve Patient Care",
+      "headings": [
+        "H2: ANA Nursing Resources Hub",
+        "H3: In This Post",
+        "H1: Ways Nurses Can Improve Patient Care",
+        "H3: How to Deliver High-Quality Patient Care",
+        "H4: Use Evidence-Based Practices",
+        "H4: Facilitate Open Dialogue",
+        "H4: Put the Patient First",
+        "H4: Promote Inclusivity and Equality",
+        "H4: Empower Patients",
+        "H4: Make Safety a Priority",
+        "H4: Streamline Efficiencies",
+        "H4: Provide Ongoing Care",
+        "H3: Related Resources",
+        "H3: Item(s) added to cart"
+      ],
+      "words": 771,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.wolterskluwer.com/en/expert-insights/5-strategies-for-providing-effective-patient-education",
+      "ok": false,
+      "error": "The site answered 403"
+    }
+  ],
+  "report": {
+    "summary": "The page is longer than the only readable ranking competitor (1,260 words vs 771 on nursingworld.org), but about a third of it covers patient care assistants and salary packaging rather than what nurses need. It also never uses the cluster's biggest terms (person centred care 2,900, duty of care 210, role of nursing 260), has no schema, no table, only one FAQ, and its skill subheadings are not rendered as headings.",
+    "scoreNow": 43,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 4 of the competitor's 8 care themes: evidence based practice, communication, positive experience and efficiency. It misses safety, empowering patients, inclusivity and ongoing care, and spends 2 of its 4 H2s on patient care assistants."
+      },
+      {
+        "area": "Keywords used",
+        "points": 6,
+        "max": 20,
+        "reason": "The primary keyword is in the title and H1, but the 14 person centred care variants (110 to 2,900 searches), duty of care nursing (210), role of nursing (260) and nursing responsibility (110) never appear in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "There is 1 FAQ and it is an off-topic referral question. The competitor has 0 FAQs, so this is an open gap against the related question set."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,260 words the page is longer than the competitor's 771. Some of that length is padding, such as the salary packaging section and the repeated PCA explanation."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The H1 is repeated as the first H2, there are 0 tables, and the 8 skill subheadings are plain text. The competitor uses 8 H4 subheadings under one H3."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types were found. The page needs Article, BreadcrumbList and an FAQPage that mirrors the visible FAQs."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows the NDIS registration (Reg ID 4-JCLD6XE) and a nurse-led model. It has no named registered nurse author or reviewer, no last updated date, and does not mention the business's 10 years of experience."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Communication skills",
+        "evidence": "Communication skills: Nurses must have the ability to communicate clearly and effectively with patients, families, and other healthcare professionals."
+      },
+      {
+        "topic": "Empathy and compassion",
+        "evidence": "Empathy and compassion: Nurses must be able to connect with patients on an emotional level."
+      },
+      {
+        "topic": "Evidence based practice and clinical care standards",
+        "evidence": "Knowledge of evidence-based practice ... clinical care standards are needed to ensure patient safety and quality of care."
+      },
+      {
+        "topic": "Time management and delegation",
+        "evidence": "Time management skills: ... being able to prioritise tasks and delegate when necessary."
+      },
+      {
+        "topic": "Technical competence",
+        "evidence": "Technical competence and knowledge of medical procedures"
+      },
+      {
+        "topic": "Organisational skills",
+        "evidence": "Organisational skills: Nurses must be able to organise their workflow in an efficient manner"
+      },
+      {
+        "topic": "Positive patient experiences",
+        "evidence": "Positive patient experiences: nurses should strive to create a positive environment for their patients and their families"
+      },
+      {
+        "topic": "Patient care assistant role",
+        "evidence": "H2: What are the duties and responsibilities of a Patient Care Assistant?"
+      },
+      {
+        "topic": "Nurse-led NDIS provider trust line",
+        "evidence": "Nurse-led: plans designed and overseen by registered nurses. Registered NDIS provider, Reg ID 4-JCLD6XE."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Person centred care in nursing",
+        "why": "This is the largest volume term in the cluster (2,900 plus 1,000 for pt centred care). The competitor's 'Put the Patient First' and 'Empower Patients' sections cover the idea, and it fits NDIS participant-led care directly.",
+        "keywords": [
+          "person centred care",
+          "person centred care in nursing",
+          "person-centred care nursing",
+          "pt centred care"
+        ],
+        "volume": 2900,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Examples of person centred care",
+        "why": "There are 6 example variants at 90 searches each. Concrete examples add information gain the competitor lacks.",
+        "keywords": [
+          "examples of person centred care",
+          "person centred care examples"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Duty of care for nurses",
+        "why": "Two variants at 210 searches each with difficulty 0. The page never mentions duty of care.",
+        "keywords": [
+          "duty of care for nurses",
+          "duty of care nursing"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Making safety a priority",
+        "why": "The competitor has a dedicated 'Make Safety a Priority' section. Our page mentions safety only in passing.",
+        "keywords": [
+          "quality of nursing"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "The role and responsibilities of the nurse",
+        "why": "Role in nursing and role of nursing get 260 searches each, and the 3 nursing responsibility variants get 110 each. The page discusses PCA duties instead of nurse duties.",
+        "keywords": [
+          "role of nursing",
+          "role in nursing",
+          "nursing responsibility",
+          "responsibility in nursing"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Empowering patients and involving families",
+        "why": "The competitor covers 'Empower Patients' and 'Facilitate Open Dialogue'. This connects to the patient in nursing term (140 searches).",
+        "keywords": [
+          "patient in nursing"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Inclusivity and equality in care",
+        "why": "The competitor has a 'Promote Inclusivity and Equality' section. It is relevant to disability care.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Continuity and ongoing care",
+        "why": "The competitor has a 'Provide Ongoing Care' section. Continuity matters in long-term NDIS nursing.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Summary table of what nurses need",
+        "why": "Neither the page nor the competitor has a table. A skill, why it matters and example table gives an extractable answer.",
+        "keywords": [
+          "what do nurses need to provide effective patient care"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Related FAQ set",
+        "why": "The page has only 1 FAQ, which is off-topic. The keyword cluster implies questions on person centred care, duty of care and nursing responsibilities.",
+        "keywords": [
+          "duty of care nursing",
+          "person-centred care nursing"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "what do nurses need to provide effective patient care",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "person centred care",
+        "volume": 2900,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 section"
+      },
+      {
+        "keyword": "pt centred care",
+        "volume": 1000,
+        "intent": "informational",
+        "inPage": false,
+        "where": "person centred care section, one natural mention"
+      },
+      {
+        "keyword": "person centred care in nursing",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 or first sentence of person centred care section"
+      },
+      {
+        "keyword": "person-centred care nursing",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "person centred care section"
+      },
+      {
+        "keyword": "examples of person centred care",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H3 under the person centred care section"
+      },
+      {
+        "keyword": "role of nursing",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 replacing the PCA sections"
+      },
+      {
+        "keyword": "role in nursing",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "role section body"
+      },
+      {
+        "keyword": "duty of care for nurses",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 section"
+      },
+      {
+        "keyword": "duty of care nursing",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "duty of care section body and FAQ"
+      },
+      {
+        "keyword": "patient in nursing",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "empowering patients section"
+      },
+      {
+        "keyword": "nursing responsibility",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "role section"
+      },
+      {
+        "keyword": "responsibility in nursing",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "quality of nursing",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "safety section"
+      }
+    ],
+    "recommended": {
+      "title": "What Nurses Need for Effective Patient Care | Abundance",
+      "meta": "What do nurses need to provide effective patient care? Person-centred care, duty of care, safety and communication, explained by a nurse-led NDIS provider.",
+      "h1": "What Do Nurses Need to Provide Effective Patient Care?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "What Do Nurses Need To Provide Effective Patient Care?",
+        "what": "Delete the duplicate H2 and open with a 40 to 60 word answer-first summary of the core needs: skills, person centred care, duty of care, safety and support. Drop the PCA question that opens the article."
+      },
+      {
+        "action": "add",
+        "section": "Person centred care in nursing",
+        "what": "Define person centred care in one plain sentence, then explain how nurses put the person's goals and choices first. Link it to how NDIS participants direct their own supports."
+      },
+      {
+        "action": "add",
+        "section": "Examples of person centred care",
+        "what": "Give 4 to 5 general examples, such as agreeing routines with the participant and involving family in decisions. Do not invent client case studies."
+      },
+      {
+        "action": "improve",
+        "section": "What is needed for nurses to deliver sufficient care?",
+        "what": "Rename the section to cover the skills nurses need and render each skill (communication, empathy, evidence based practice, time management, technical competence, organisation) as a real H3. Add a summary table of skill, why it matters and what it looks like in practice."
+      },
+      {
+        "action": "add",
+        "section": "Duty of care for nurses",
+        "what": "Explain duty of care in nursing in plain terms and how it shapes safe clinical decisions. Use general, verifiable framing only."
+      },
+      {
+        "action": "add",
+        "section": "Making safety a priority",
+        "what": "Cover safety, clinical care standards and quality of nursing, moving the existing clinical care standards sentence here."
+      },
+      {
+        "action": "improve",
+        "section": "What are the duties and responsibilities of a Patient Care Assistant?",
+        "what": "Replace both PCA H2s with a 'Role of nursing and nursing responsibilities' section, keeping one short paragraph on how care assistants support the nurse. For community nursing detail, mention briefly and link to /blog/what-does-a-community-nurse-do."
+      },
+      {
+        "action": "improve",
+        "section": "Salary packaging",
+        "what": "Remove this section because it is off-topic for patients and participants. For workforce topics, mention briefly and link to /careers and /blog/the-shortage-of-nurses-and-carers."
+      },
+      {
+        "action": "add",
+        "section": "Empowering patients, families and ongoing care",
+        "what": "Cover open dialogue, inclusivity and continuity of care for long-term participants. For complex care detail, mention briefly and link to /blog/what-complex-care-means-ndis-plan."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Expand the FAQ to at least 6 topic questions with answer-first replies. Add Article, BreadcrumbList and a matching FAQPage schema, a named registered nurse reviewer byline and a visible last updated date, and link the service mention to /services/community-nursing-care."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What do nurses need to provide effective patient care?",
+        "a": "Nurses need strong communication skills, empathy and compassion, knowledge of evidence-based practice and clinical care standards, good time management, technical competence with medical procedures and solid organisational skills. Together these let a nurse deliver safe, quality care and create a positive environment where patients and their families feel comfortable and supported."
+      },
+      {
+        "q": "Why does evidence-based practice matter in nursing?",
+        "a": "Evidence-based practice means treatments and interventions are based on the most current research and best practices, which can lead to better health outcomes for patients. Clinical care standards work alongside it to protect patient safety and quality of care, so nurses need a comprehensive knowledge of the guidelines for the care they provide."
+      },
+      {
+        "q": "Why is communication important for nurses?",
+        "a": "Nurses must communicate clearly with patients, families and other healthcare professionals. Explaining procedures and treatments in a way that is easy to understand keeps everyone on the same page about the care plan, which helps patients feel confident in their care and helps the wider team work towards the same outcomes."
+      },
+      {
+        "q": "What does a patient care assistant do?",
+        "a": "A patient care assistant provides direct care such as bathing and dressing, helping people move and transfer, taking vital signs, assisting with meals, cleaning rooms and equipment and transporting patients to appointments. They also give emotional support to patients and families and document information so the nursing team stays informed."
+      },
+      {
+        "q": "Who designs the care plans at Abundance Healthcare Group?",
+        "a": "Abundance Healthcare Group is nurse-led, so care plans are designed and overseen by registered nurses. The group is a registered NDIS provider, Reg ID 4-JCLD6XE, and is built for high-needs, 24/7 and clinically complex participants who need nursing care delivered with evidence-based practice and individualised support."
+      },
+      {
+        "q": "Do you take referrals for complex NDIS participants?",
+        "a": "Yes. Abundance Healthcare Group takes referrals from coordinators, discharge planners and families for complex and high-intensity NDIS care. Submit an enquiry with the clinical detail and the team will usually respond the same business day, saying plainly whether they can take the case and when."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "nursingworld.org",
+        "note": "It organises the answer into 8 clear subheadings (evidence-based practice, open dialogue, patient first, inclusivity, empowerment, safety, efficiency, ongoing care) and stays on topic for all 771 words, with no off-topic sections."
+      },
+      {
+        "domain": "ncbi.nlm.nih.gov",
+        "note": "The page returned a reCAPTCHA check (18 words), so its content could not be compared. It ranks on domain authority as a clinical research source, which a named nurse reviewer byline can partly answer."
+      }
+    ]
+  },
+  "aiUsd": 0.1737,
+  "reportAt": "2026-12-21T22:56:57.481Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
