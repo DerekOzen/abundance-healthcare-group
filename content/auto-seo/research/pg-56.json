@@ -1,0 +1,1704 @@
+{
+  "pageId": "pg-56",
+  "path": "/blog/the-shortage-of-nurses-and-carers",
+  "keyword": "the shortage of nurses and carers",
+  "createdAt": "2026-12-21T22:40:53.409Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585802",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
+      "domain": "who.int",
+      "title": "Nursing and midwifery",
+      "position": 2
+    },
+    {
+      "url": "https://anmj.org.au/australia-facing-shortfall-of-over-70000-nurses-by-2035-report-reveals/",
+      "domain": "anmj.org.au",
+      "title": "Australia facing shortfall of over 70000 nurses by 2035 ...",
+      "position": 3
+    },
+    {
+      "url": "https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage",
+      "domain": "aacnnursing.org",
+      "title": "Nursing Shortage Fact Sheet",
+      "position": 4
+    },
+    {
+      "url": "https://www.themigrationagency.com.au/nursing-shortage-impacting-healthcare-service/",
+      "domain": "themigrationagency.com.au",
+      "title": "Nursing Shortage Impacting Healthcare Service",
+      "position": 5
+    },
+    {
+      "url": "https://www.acn.edu.au/media-release/government-needs-to-invest-in-nurses-to-solve-australias-healthcare-crisis",
+      "domain": "acn.edu.au",
+      "title": "Government needs to invest in nurses to solve Australia's ...",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cheap nursing chair",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "neonatal nursing salary",
+      "volume": 210,
+      "difficulty": 50,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "advocate nurse",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "advocating for nurses and nursing",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "code of conduct midwives",
+      "volume": 170,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "difference between a nurse and a doctor",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "difference between doctors and nurses",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse reference cards australia",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing unit manager jobs",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "example of diagnosis in nursing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "handover nursing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how much do enrolled nurses earn",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "infection control for nurses",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "midwifery tv shows",
+      "volume": 140,
+      "difficulty": 48,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nsw nurses register",
+      "volume": 140,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse board australia",
+      "volume": 140,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse wage per hour",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurses shortage in australia",
+      "volume": 140,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing home australia",
+      "volume": 140,
+      "difficulty": 57,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing home in campbelltown nsw",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing homes bankstown",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing homes campbelltown",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing homes gawler",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing manager salary",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing pictures cartoon",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing preceptor",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing resume examples",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing shortage australia",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "port macquarie nursing jobs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflection practice in nursing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective practice and nursing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "registered nurse salary per hour",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "registered nurses nsw",
+      "volume": 140,
+      "difficulty": 29,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "smart goals examples for nurses",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "soap in nursing",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "australia nursing shortage",
+      "volume": 140,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "australian nursing shortage",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how many nurses in australia",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse shortage in australia",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing shortage in australia",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "shortage of nurses in australia",
+      "volume": 140,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse courses brisbane",
+      "volume": 110,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skills assessment for nurses in australia",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney universities nursing",
+      "volume": 110,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurses in the uk",
+      "volume": 90,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "philosophy of nursing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "staff shortages",
+      "volume": 90,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse numbers",
+      "volume": 70,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing shortage",
+      "volume": 70,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "progress notes nursing example",
+      "volume": 70,
+      "difficulty": 23,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nurse week 2026",
+      "volume": 20,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nike shoes nurses",
+      "volume": 10,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing jobs correctional facilities",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "potato shortage 2025",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "shortage of nurses",
+      "volume": 10,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursing shortages australia",
+      "volume": 10,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0554,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585802",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:45:55.474Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hwd.health.gov.au/resources/primary/nursing-supply-and-demand-study-2023-2035.pdf",
+        "domain": "hwd.health.gov.au",
+        "title": "Nursing Supply and Demand Study 2023-2035",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
+        "domain": "who.int",
+        "title": "Nursing and midwifery",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://anmj.org.au/australia-facing-shortfall-of-over-70000-nurses-by-2035-report-reveals/",
+        "domain": "anmj.org.au",
+        "title": "Australia facing shortfall of over 70000 nurses by 2035 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage",
+        "domain": "aacnnursing.org",
+        "title": "Nursing Shortage Fact Sheet",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.themigrationagency.com.au/nursing-shortage-impacting-healthcare-service/",
+        "domain": "themigrationagency.com.au",
+        "title": "Nursing Shortage Impacting Healthcare Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.health.gov.au/resources/publications/national-nursing-workforce-strategyintroduction/nursing-supply-and-demand-study?language=en",
+        "domain": "health.gov.au",
+        "title": "Nursing Supply and Demand Study",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://abundancehealthcaregroup.com.au/blog/the-shortage-of-nurses-and-carers/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "The Shortage Of Nurses And Carers",
+        "kind": "own"
+      },
+      {
+        "position": 8,
+        "url": "https://www.acn.edu.au/media-release/government-needs-to-invest-in-nurses-to-solve-australias-healthcare-crisis",
+        "domain": "acn.edu.au",
+        "title": "Government needs to invest in nurses to solve Australia's ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.facebook.com/acnursing/posts/australia-is-facing-a-critical-nursing-shortage-with-a-projected-shortfall-of-70/683659367565503/",
+        "domain": "facebook.com",
+        "title": "Australia is facing a critical nursing shortage ...",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.aph.gov.au/parliamentary_business/committees/senate/community_affairs/completed_inquiries/2002-04/nursing/report/c02",
+        "domain": "aph.gov.au",
+        "title": "Chapter 2 - Nurse shortages and the impact on health ...",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.youtube.com/watch?v=nF5g7AaX76Q",
+        "domain": "youtube.com",
+        "title": "Australia's nursing crisis as young workers flee profession",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://data.safeworkaustralia.gov.au/profile/whs-profile-nursing-care-support-workforce",
+        "domain": "data.safeworkaustralia.gov.au",
+        "title": "WHS Profile: Nursing, Care and Support Workforce",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://medirec.com.au/australias-nursing-shortage-causes-impact-and-what-needs-to-change/",
+        "domain": "medirec.com.au",
+        "title": "Australia's Nursing Shortage: Causes, Impact, and ... - MediRec",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://ageingaustralia.asn.au/advocacy/workforce-strategy/",
+        "domain": "ageingaustralia.asn.au",
+        "title": "Workforce strategy",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.aihw.gov.au/reports/workforce/health-workforce",
+        "domain": "aihw.gov.au",
+        "title": "Health workforce",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://online.vu.edu.au/blog/understanding-nursing-shortage-australia",
+        "domain": "online.vu.edu.au",
+        "title": "Nursing Shortage in Australia: Trends & Future Insights",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://ihm.edu.au/blog/understanding-the-nursing-shortage-in-australia/",
+        "domain": "ihm.edu.au",
+        "title": "Understanding the Nursing Shortage in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.apna.asn.au/about/media/archive-media-releases/aged-care-nurses-underutilised-despite-workforce-shortage---survey",
+        "domain": "apna.asn.au",
+        "title": "Aged care nurses underutilised despite workforce shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://medtree.com.au/blogs/nursing-shortage-in-australia",
+        "domain": "medtree.com.au",
+        "title": "Nursing Shortage in Australia: Causes, Impact, Statistics ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://medtree.com.au/blogs/nursing-shortage-in-australia",
+        "domain": "medtree.com.au",
+        "title": "Nursing Shortage in Australia: Causes, Impact, Statistics ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://otr.anmfvic.asn.au/articles/national-aged-care-survey-reveals-staffing-shortages-escalating-workplace-violence-and-cost-cutting-by-providers/",
+        "domain": "otr.anmfvic.asn.au",
+        "title": "National aged care survey reveals staffing shortages ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://anmf.org.au/media/news/strengthening-labour-rights-to-fix-global-nursing-staffing-crisis/",
+        "domain": "anmf.org.au",
+        "title": "Strengthening labour rights to fix global nursing staffing crisis",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.theweeklysource.com.au/government-announces-nurse-workforce-strategy-in-face-of-18k-aged-care-shortage/",
+        "domain": "theweeklysource.com.au",
+        "title": "Govt unveils nursing strategy as aged care faces 18K ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.health.gov.au/our-work/national-nursing-workforce-strategy?language=en",
+        "domain": "health.gov.au",
+        "title": "National Nursing Workforce Strategy",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://appi.org.au/new-report-highlights-strategies-to-address-nursing-workforce-shortages-by-attracting-more-men-into-the-profession/",
+        "domain": "appi.org.au",
+        "title": "New report highlights strategies to address nursing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/nswnma/posts/from-support-for-early-career-nurses-and-midwives-to-tackling-workplace-violence/1438772174942394/",
+        "domain": "facebook.com",
+        "title": "From support for early career nurses and midwives, to tackling ...",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://news.csu.edu.au/opinion/registered-nurses-in-aged-care-how-will-australia-address-the-staffing-shortfall",
+        "domain": "news.csu.edu.au",
+        "title": "Registered nurses in aged care: how will Australia address ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://lens.monash.edu/carers-in-need-of-care-wellbeing-in-australias-aged-care-workforce/",
+        "domain": "lens.monash.edu",
+        "title": "Carers in need of care: Wellbeing in Australia's aged care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/the-role-of-nurse-leaders-in-helping-to-build-australias-specialist-nursing-workforce",
+        "domain": "wolterskluwer.com",
+        "title": "Demand grows for specialist nurses amid healthcare ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.ceda.com.au/news-and-resources/media-releases/health-ageing/australia%E2%80%99s-dire-shortage-of-aged-care-workers-req",
+        "domain": "ceda.com.au",
+        "title": "Australia's dire shortage of aged-care workers requires ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.youtube.com/watch?v=RT054r-66VU",
+        "domain": "youtube.com",
+        "title": "Government under fire for delaying critical healthcare worker plan",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://anmj.org.au/addressing-nursing-workforce-shortages-with-comprehensive-evidence-based-strategies/",
+        "domain": "anmj.org.au",
+        "title": "Addressing nursing workforce shortages with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://theconversation.com/nursing-students-are-rejecting-careers-in-aged-care-a-staffing-crisis-is-coming-290137",
+        "domain": "theconversation.com",
+        "title": "Nursing students are rejecting careers in aged care. A ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://helloleaders.com.au/article/providers-fighting-for-nurses-with-higher-care-minute-targets-just-weeks-away",
+        "domain": "helloleaders.com.au",
+        "title": "Providers fighting for nurses with higher care minute ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://crewesharp.com.au/workforce-challenges-in-australian-aged-care-and-the-role-of-nursing-agencies/",
+        "domain": "crewesharp.com.au",
+        "title": "Workforce Challenges in Australian Aged Care and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Issues_and_Insights/2026/SustainingAgedCare",
+        "domain": "aph.gov.au",
+        "title": "Who cares? Sustaining our aged care workforce",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://theageingagenda.com.au/workforce/who-estimates-global-nurse-shortage-at-5-8-million/",
+        "domain": "theageingagenda.com.au",
+        "title": "WHO estimates global nurse shortage at 5.8 million",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://bsnaustralia.com.au/australian-nurses-2026-mastering-work-life-balance-guide/",
+        "domain": "bsnaustralia.com.au",
+        "title": "Australian Nurses 2026: Mastering Work-Life Balance Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.acn.edu.au/media-release/latest-global-nursing-report-a-call-to-action-to-invest-in-nurses",
+        "domain": "acn.edu.au",
+        "title": "Latest global nursing report a call to action to invest in nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.healthservicesdaily.com.au/burnt-out-nurses-want-a-way-forward-as-80000-shortfall-looms/51850",
+        "domain": "healthservicesdaily.com.au",
+        "title": "Burnt-out nurses want a way forward as 80000 shortfall ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.jobsandskills.gov.au/jobs-and-skills-atlas/occupation-anzsco/4233-nursing-support-and-personal-care-workers/shortage-ratings",
+        "domain": "jobsandskills.gov.au",
+        "title": "Jobs and Skills Atlas - Nursing Support And Personal Care ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://anmf.org.au/media/news/australia-facing-nursing-shortage-as-more-than-two-years-of-covid-takes-its-toll/",
+        "domain": "anmf.org.au",
+        "title": "Australia facing nursing shortage as more than two years of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.facebook.com/news.com.au/posts/nurses-across-australia-are-sounding-the-alarm-over-a-looming-mass-exodus-from-h/1581705777326059/",
+        "domain": "facebook.com",
+        "title": "Nurses across Australia are sounding the alarm over a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.youtube.com/watch?v=RT054r-66VU",
+        "domain": "youtube.com",
+        "title": "Government under fire for delaying critical healthcare worker plan",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://www.tunstallhealthcare.com.au/blog/australia-healthcare-worker-shortage/",
+        "domain": "tunstallhealthcare.com.au",
+        "title": "Looking Into Australia's Healthcare Worker Shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://nursingagency.nurselinkhealthcare.com.au/australias-healthcare-workforce-shortage-in-2026/",
+        "domain": "nursingagency.nurselinkhealthcare.com.au",
+        "title": "Australia's Aged Care & NDIS Workforce Crisis 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://studyonline.uts.edu.au/blog/australian-nurse-shortage",
+        "domain": "studyonline.uts.edu.au",
+        "title": "Is there a nursing shortage in Australia?",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.news.com.au/lifestyle/health/health-problems/graph-that-proves-australians-are-screwed-as-nurses-turn-their-backs-on-industry/news-story/04f9dbaa7bccd7e6c8da0439f74ce5ba",
+        "domain": "news.com.au",
+        "title": "Graph that proves Australians are screwed as nurses turn ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.health.gov.au/our-work/national-nursing-workforce-strategy?language=en",
+        "domain": "health.gov.au",
+        "title": "National Nursing Workforce Strategy",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://www.news.com.au/lifestyle/health/health-problems/graph-that-proves-australians-are-screwed-as-nurses-turn-their-backs-on-industry/news-story/04f9dbaa7bccd7e6c8da0439f74ce5ba",
+        "domain": "news.com.au",
+        "title": "Graph that proves Australians are screwed as nurses turn ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.weforum.org/videos/global-nursing-shortage-demand",
+        "domain": "weforum.org",
+        "title": "Addressing the global nursing shortage to boost health and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.juniper.org.au/news/400000-aged-care-workers-needed-in-australia-by-2050",
+        "domain": "juniper.org.au",
+        "title": "400,000 aged care workers needed in Australia by 2050",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://patientexperiencegroup.com.au/tackling-the-nursing-shortage-why-the-time-to-act-is-now/",
+        "domain": "patientexperiencegroup.com.au",
+        "title": "Tackling The Nursing Shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.careersforcarers.com.au/pages/33958-there-are-vacancies-everywhere-state-battles-dire-nursing-shortage",
+        "domain": "careersforcarers.com.au",
+        "title": "State battles dire nursing shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://thenursingpartners.com.au/demand-for-nurses-in-australia/",
+        "domain": "thenursingpartners.com.au",
+        "title": "Growing Demand for Nurses in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://thepolicymaker.appi.org.au/men-at-work-tackling-nursing-workforce-shortages-in-nsw/",
+        "domain": "thepolicymaker.appi.org.au",
+        "title": "Men at work: tackling nursing workforce shortages in NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.agedcaremadeeasy.com.au/australias-aged-care-workforce-crisis-challenges-and-whats-being-done/",
+        "domain": "agedcaremadeeasy.com.au",
+        "title": "Australia's Aged Care Workforce Crisis: Staffing Reforms ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.abc.net.au/news/2021-11-19/australia-nurse-burnout-labour-shortage-supply-demand/100566430",
+        "domain": "abc.net.au",
+        "title": "A look at the state of Australia's nursing workforce amid ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://7news.com.au/news/am-nurses-teachers-and-tradies-still-in-short-supply-despite-easing-worker-shortages-across-australia-c-23104174",
+        "domain": "7news.com.au",
+        "title": "Nurses, teachers and tradies still in short supply despite ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.afr.com/work-and-careers/workplace/aged-care-sector-facing-shortfall-of-35-000-workers-says-report-20220627-p5awwf",
+        "domain": "afr.com",
+        "title": "Aged care sector facing shortfall of 35000 workers, says ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.theguardian.com/australia-news/2022/oct/03/australias-caring-economy-to-face-shortage-of-over-200000-workers-by-2050-study-finds",
+        "domain": "theguardian.com",
+        "title": "Australia's caring economy to face shortage of over ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.theaustralian.com.au/nation/staffing-reforms-trigger-surge-in-aged-care-shutdowns/news-story/14cd2bd17de014ff35a432aab2685bc0",
+        "domain": "theaustralian.com.au",
+        "title": "Staffing reforms trigger surge in aged care shutdowns",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.nursingreview.com.au/2021/10/no-nursing-workforce-shortage-in-australia-but-why-it-doesnt-it-feel-like-it/",
+        "domain": "nursingreview.com.au",
+        "title": "No nursing workforce shortage in Australia — but why ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://cathnews.com/2024/02/20/aged-care-sector-facing-shortage-of-6000-nurses/",
+        "domain": "cathnews.com",
+        "title": "Aged care sector facing shortage of 6000 nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=s5iD8U91hoc",
+        "domain": "youtube.com",
+        "title": "A Crisis for Health Care: How the Nursing Shortage Impacts ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://healthcarehq.com.au/australias-rn-shortage-why-and-what-next/",
+        "domain": "healthcarehq.com.au",
+        "title": "Australia's RN shortage: Why and what next?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.thesenior.com.au/story/7798101/aged-care-workforce-crisis-doubles-in-less-than-a-year/",
+        "domain": "thesenior.com.au",
+        "title": "Nursing homes worker shortage reaches 35000 a year: CEDA",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://recruitmate.au/blog-single.php?id=7",
+        "domain": "recruitmate.au",
+        "title": "Aged care nurses underutilised despite workforce shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://thewest.com.au/stories/the-massive-nurse-shortage-facing-aged-care-homes/",
+        "domain": "thewest.com.au",
+        "title": "The massive nurse shortage facing aged care homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.dailytelegraph.com.au/health/health-services/doctors-health-workers/new-national-strategy-to-tackle-nursing-crisis-as-thousands-of-australian-graduates-are-quitting/news-story/a4691cd423fc7371d75b3911831d2b14",
+        "domain": "dailytelegraph.com.au",
+        "title": "70000 nurses left workforce as shortfall crisis deepens",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.heraldsun.com.au/news/victoria/patients-standard-of-care-in-jeopardy-as-depths-of-nursing-crisis-revealed/news-story/8a5c27a9abb96e4ce252254ef74cdcc0",
+        "domain": "heraldsun.com.au",
+        "title": "Australian aged care sector: registered nurses and staff ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.kyfreepress.com.au/national/pay-rise-for-aged-care-nurses-amid-dire-worker-shortage/",
+        "domain": "kyfreepress.com.au",
+        "title": "Pay rise for aged-care nurses amid dire worker shortage",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.agedcareguide.com.au/talking-aged-care/fears-of-personal-care-workers-replacing-nurses-rise-as-nursing-role-cuts-are-announced",
+        "domain": "agedcareguide.com.au",
+        "title": "Fears of personal care workers replacing nurses rise as ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.outrightnursingcare.com.au/nursing-workforce-challenges-in-australia-how-agencies-like-outright-nursing-care-agencyare-filling-the-gaps",
+        "domain": "outrightnursingcare.com.au",
+        "title": "Nursing Workforce Challenges in Australia: How Agencies ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.facebook.com/anmfvic/posts/aged-care-is-not-fixed-nurses-and-personal-care-workers-are-telling-us-we-need-r/1604495548374278/",
+        "domain": "facebook.com",
+        "title": "Aged care is not fixed. Nurses and personal care workers are ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.theweeklysource.com.au/aged-care-on-track-for-17500-nurse-shortage-within-12-years/",
+        "domain": "theweeklysource.com.au",
+        "title": "Government's own modelling: aged care short of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.healthservicesdaily.com.au/its-time-to-invest-in-nursing-australias-health-depends-on-it/40626",
+        "domain": "healthservicesdaily.com.au",
+        "title": "It's time to invest in nursing – Australia's health depends on it",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.facebook.com/NewsTalk3AW/posts/the-patient-said-the-nurses-are-so-overworked-due-to-staff-shortages-more/1764243612279276/",
+        "domain": "facebook.com",
+        "title": "The patient said the nurses are so overworked due to staff ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www.jobsandskills.gov.au/sites/default/files/2023-12/Care%20Workforce%20Labour%20Market%20Study%20-%20Report%20Summary.pdf",
+        "domain": "jobsandskills.gov.au",
+        "title": "Care Workforce Labour Market Study - Report summary",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.healthservicesdaily.com.au/its-time-to-invest-in-nursing-australias-health-depends-on-it/40626",
+        "domain": "healthservicesdaily.com.au",
+        "title": "It's time to invest in nursing – Australia's health depends on it",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://bsnaustralia.com.au/australias-aged-care-crisis-110000-workers-needed-by-2036/",
+        "domain": "bsnaustralia.com.au",
+        "title": "Australia's Aged Care Crisis: 110000 Workers Needed by ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.ceda.com.au/news-and-resources/media-releases/health-ageing/australias-aged-care-crisis-escalates-staff-short",
+        "domain": "ceda.com.au",
+        "title": "Australia's aged care crisis escalates - staff shortage doubles",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://healthcareaustralia.com.au/news/beyond-recruitment-tackling-nurse-burnout/",
+        "domain": "healthcareaustralia.com.au",
+        "title": "Beyond Recruitment: Tackling Nurse Burnout",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://accessableagency.com.au/why-more-nurses-carers-are-choosing-agency-work-for-2025/",
+        "domain": "accessableagency.com.au",
+        "title": "Why More Nurses & Carers are choosing Agency work for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.healthstaff.au/the-growing-demand-for-care-workers-in-australia",
+        "domain": "healthstaff.au",
+        "title": "The Growing Demand for Care Workers in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=CX5jdSZPCsM",
+        "domain": "youtube.com",
+        "title": "No More Nurse Jobs?",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.abc.net.au/news/2022-07-22/nursing-shortage-on-the-cards-due-to-pandemic/101253058",
+        "domain": "abc.net.au",
+        "title": "Australia facing nursing shortage as more than two years of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.facebook.com/WINNewsCentralWest/videos/a-new-report-is-calling-for-an-overhaul-of-how-nurses-and-midwives-work-warning/1612757433795672/",
+        "domain": "facebook.com",
+        "title": "A new report is calling for an overhaul of how nurses and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.health.gov.au/sites/default/files/documents/2021/03/nurses-australia-s-future-health-workforce-reports-detailed-report.pdf",
+        "domain": "health.gov.au",
+        "title": "Australia's future health workforce: nurses - detailed report",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://hellocare.com.au/nurses-are-leaving-the-profession-and-replacing-them-wont-be-easy/",
+        "domain": "hellocare.com.au",
+        "title": "Nurses are leaving the profession – and replacing them won't ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.news.com.au/lifestyle/health/health-problems/difficult-why-gen-z-nurses-are-leaving-nursing-in-droves/news-story/77386af8fcbe0159958faf7f46fcd0e0",
+        "domain": "news.com.au",
+        "title": "'Difficult': Why Gen Z nurses are leaving nursing in droves",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.medshop.com.au/blogs/news/nursing-shortage-australia",
+        "domain": "medshop.com.au",
+        "title": "What is the State of the Nursing Shortage in Australia?",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/100088388225062/posts/solutions-addressing-the-nursing-shortage-in-aged-care-healthcare-and-aged-care/507361362220134/",
+        "domain": "facebook.com",
+        "title": "Solutions Addressing the Nursing Shortage in Aged Care ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.theaustralian.com.au/nation/targetted-accommodation-to-cut-commute-will-help-with-nurse-shortage/news-story/19089ea4abf25da4217908bb3d5afe9a",
+        "domain": "theaustralian.com.au",
+        "title": "Tired nurses in bid to cut the commute",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=RZADJy-uXLI",
+        "domain": "youtube.com",
+        "title": "Report reveals a shortage of 5,8 nurses globally: Howard Catton",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 7
+  },
+  "chosen": [
+    "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
+    "https://anmj.org.au/australia-facing-shortfall-of-over-70000-nurses-by-2035-report-reveals/",
+    "https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage",
+    "https://www.themigrationagency.com.au/nursing-shortage-impacting-healthcare-service/",
+    "https://www.acn.edu.au/media-release/government-needs-to-invest-in-nurses-to-solve-australias-healthcare-crisis"
+  ],
+  "chosenAt": "2026-12-21T22:45:55.950Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/the-shortage-of-nurses-and-carers",
+    "ok": true,
+    "title": "The Shortage Of Nurses And Carers | Abundance Healthcare Group",
+    "meta": "What the shortage of nurses and carers means for people who need complex care. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "The Shortage Of Nurses And Carers",
+    "headings": [
+      "H1: The Shortage Of Nurses And Carers",
+      "H2: The Shortage Of Nurses And Carers",
+      "H2: Factors contributing to the shortage of nurses and carers",
+      "H2: Implications of the shortage in the healthcare system",
+      "H2: The need for proactive recruitment and retention strategies",
+      "H2: Enhancing education and training programs",
+      "H2: Promoting work-life balance and job satisfaction",
+      "H2: Leveraging technology to alleviate the workload",
+      "H2: Addressing cultural and demographic challenges",
+      "H2: Government initiatives and policy changes",
+      "H2: Collaborating with international healthcare professionals",
+      "H2: Encouraging career progression and professional development",
+      "H2: Promoting public awareness and appreciation",
+      "H2: Potential long-term solutions",
+      "H3: Conclusion",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1280,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
+      "ok": true,
+      "title": "Nursing",
+      "meta": "WHO fact sheet on nursing and midwifery, including key facts, jobs and employment, education, service delivery and WHO response.",
+      "h1": "Nursing and midwifery",
+      "headings": [
+        "H1: Nursing and midwifery",
+        "H2: Key facts",
+        "H2: Overview",
+        "H2: Jobs and employment",
+        "H2: Education",
+        "H2: Service delivery",
+        "H2: Leadership",
+        "H2: Policy priorities through 2030",
+        "H2: WHO response",
+        "H2: Key facts",
+        "H2: Overview",
+        "H2: Jobs and employment",
+        "H2: Education",
+        "H2: Service delivery",
+        "H2: Leadership",
+        "H2: Policy priorities through 2030",
+        "H2: WHO response",
+        "H3: World Health Assembly governance on nursing and midwifery"
+      ],
+      "words": 1654,
+      "faqs": 0,
+      "schemaTypes": [
+        "ListItem",
+        "BreadcrumbList",
+        "Organization",
+        "ImageObject",
+        "Article",
+        "ItemPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://anmj.org.au/australia-facing-shortfall-of-over-70000-nurses-by-2035-report-reveals/",
+      "ok": true,
+      "title": "Australia facing shortfall of over 70,000 nurses by 2035, report reveals - ANMJ",
+      "meta": "Australia is facing a shortage of more than 70,000 nurses by 2035, according to national projections revealed in the Department of Health and Aged Care’s Nursing Supply and Demand Study. The study used data collected between 2014 and 2022 to forecast the supply and demand for nurses over the next 12",
+      "h1": "Australia facing shortfall of over 70,000 nurses by 2035, report reveals",
+      "headings": [
+        "H1: Australia facing shortfall of over 70,000 nurses by 2035, report reveals",
+        "H3: Australia is facing a shortage of more than 70,000 nurses by 2035, according to national projections revealed in the",
+        "H3: Stay in the Loop",
+        "H3: Related Articles",
+        "H4: Nurses and Midwives Work Value Case: What it means for you",
+        "H4: ANMF backs push to protect access to midwife-supported homebirths",
+        "H4: ANMF stands with Tasmanian nurses and midwives over inadequate EBA offer",
+        "H2: 9 Responses",
+        "H2: Leave a Reply Cancel reply",
+        "H3: Want more? Read the latest issue of ANMJ",
+        "H3: Advertise with ANMJ",
+        "H3: Sign up to ANMJ News"
+      ],
+      "words": 2078,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.aacnnursing.org/news-data/fact-sheets/nursing-shortage",
+      "ok": true,
+      "title": "Nursing Shortage Fact Sheet",
+      "meta": "",
+      "h1": "Nursing Shortage Fact Sheet",
+      "headings": [
+        "H1: Nursing Shortage Fact Sheet",
+        "H2: Current and Projected Shortage Indicators",
+        "H2: Contributing Factors Impacting the Nursing Shortage",
+        "H2: Impact of Nursing Staffing on Patient Care",
+        "H2: Efforts to Address the Nursing Shortage",
+        "H2: Recent Articles on the Nursing Shortage",
+        "H5: Contact"
+      ],
+      "words": 2797,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.themigrationagency.com.au/nursing-shortage-impacting-healthcare-service/",
+      "ok": true,
+      "title": "Nursing Shortage Impacting Healthcare Service - The Migration Agency",
+      "meta": "Australian healthcare organisations find themselves in competition to secure local talent. However, many are starting to look at filling gaps in their skilled carer and registered nursing staff by seeking qualified international talent.",
+      "h1": "Nursing Shortage Impacting Healthcare Service",
+      "headings": [
+        "H1: Nursing Shortage Impacting Healthcare Service",
+        "H4: Causes of nurse shortages in Australia",
+        "H4: Solving nurse and care worker shortages",
+        "H4: Cultural Diversity in Healthcare",
+        "H4: Pop up &#8211; Demo",
+        "H2: Subscribe Now",
+        "H5: Subheading Here",
+        "H4: Subscribe Form Popup",
+        "H3: SUBSCRIBE",
+        "H4: ShareThis",
+        "H4: Share This",
+        "H5: Select your desired option below to share a direct link to this page",
+        "H6: Heading"
+      ],
+      "words": 995,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.acn.edu.au/media-release/government-needs-to-invest-in-nurses-to-solve-australias-healthcare-crisis",
+      "ok": true,
+      "title": "Government needs to invest in nurses to solve Australia’s healthcare crisis &#8211; Australian College of Nursing",
+      "meta": "ACN released its Pre-Budget Submission 2026-27, presenting six evidence-based investments designed to tackle falling vaccination rates, projected nursing shortages, hospital waiting times, and access barriers facing vulnerable communities.",
+      "h1": "Government needs to invest in nurses to solve Australia’s healthcare crisis",
+      "headings": [
+        "H1: Government needs to invest in nurses to solve Australia’s healthcare crisis",
+        "H3: Related posts"
+      ],
+      "words": 1032,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets its keyword in the title, H1 and body and covers causes, impacts and solutions across 13 H2s, but at 1,280 words it is shorter than the competitor average of about 1,711 words, gives no figures, sources or author, and has no schema. Competitors such as ANMJ, WHO and AACN lead with projected shortfall data and key facts, while this page gives only general statements and never explains what the shortage means for NDIS participants, which is the business's real audience.",
+    "scoreNow": 46,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers causes, impacts and 10 solution themes that match the Migration Agency and ACN, but it has no current or projected shortage figures (covered by 3 of 5 competitors) and no NDIS participant angle."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "The primary phrase appears in the title, H1 and 4 headings, but the 140-volume variants such as nursing shortage australia, nurse shortage in australia and how many nurses in australia are not used as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 1 FAQ, and it is about referrals rather than the shortage, against a 6-question Nifty floor; all 5 competitors have 0 FAQs, so a real set would be a gain."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,280 words the page is below ANMJ (2,078), AACN (2,797) and WHO (1,654), and it carries no data points, while 3 competitors quote specific numbers."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 13 descriptive H2s, but the Conclusion sits as an H3 under an H2 and there are 0 tables; no competitor has a table either, so one would add information gain."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema at all, while 4 of 5 competitors carry Article or BlogPosting with BreadcrumbList, and 3 also include Person or Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows the NDIS Reg ID 4-JCLD6XE and the nurse-led model, but it has no named author, no date and no cited sources, while ANMJ shows a Person author and WHO cites its own data."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title, H1 and headings",
+        "evidence": "H1: The Shortage Of Nurses And Carers; H2: Factors contributing to the shortage of nurses and carers"
+      },
+      {
+        "topic": "Causes of the shortage",
+        "evidence": "Many experienced nurses are nearing retirement age... decline in the number of students pursuing nursing and caregiving careers"
+      },
+      {
+        "topic": "Impact on care and staff",
+        "evidence": "H2: Implications of the shortage in the healthcare system (increased workloads, burnout, longer waiting times)"
+      },
+      {
+        "topic": "Recruitment and retention",
+        "evidence": "H2: The need for proactive recruitment and retention strategies"
+      },
+      {
+        "topic": "Education and training",
+        "evidence": "H2: Enhancing education and training programs"
+      },
+      {
+        "topic": "Work-life balance",
+        "evidence": "H2: Promoting work-life balance and job satisfaction"
+      },
+      {
+        "topic": "Government policy",
+        "evidence": "H2: Government initiatives and policy changes"
+      },
+      {
+        "topic": "International and migrant workforce",
+        "evidence": "H2: Collaborating with international healthcare professionals"
+      },
+      {
+        "topic": "Cultural diversity in the workforce",
+        "evidence": "H2: Addressing cultural and demographic challenges"
+      },
+      {
+        "topic": "Provider registration",
+        "evidence": "Registered NDIS provider · Reg ID 4-JCLD6XE; Nurse-led: plans designed and overseen by registered nurse"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Current and projected shortage figures for Australia, with cited sources",
+        "why": "Topic covered by 3 of 5 competitors (ANMJ, WHO, AACN), and the related keyword cluster carries 140 searches per variant at low difficulty",
+        "keywords": [
+          "nursing shortage australia",
+          "nurse shortage in australia",
+          "shortage of nurses in australia",
+          "australian nursing shortage"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "How many nurses Australia has and needs",
+        "why": "Informational query at 140 a month with difficulty 5, answered with numbers by ANMJ and WHO",
+        "keywords": [
+          "how many nurses in australia",
+          "nurse numbers"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What the shortage means for NDIS participants with complex needs",
+        "why": "No competitor covers the NDIS angle, so this is the page's information gain and matches the business's audience",
+        "keywords": [
+          "the shortage of nurses and carers"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Nurses versus carers or support workers: who does what",
+        "why": "The page's keyword names both roles but never separates them; the same distinction drives NDIS care planning",
+        "keywords": [
+          "the shortage of nurses and carers"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Impact of staffing on patient safety and care quality",
+        "why": "AACN and WHO give a dedicated section to this, while our page covers it in 3 sentences",
+        "keywords": [
+          "nursing shortage",
+          "staff shortages"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Key facts summary block near the top",
+        "why": "WHO opens with Key facts and AACN with shortage indicators, which gives readers and answer engines a quick, liftable synopsis",
+        "keywords": [
+          "nurses shortage in australia",
+          "australia nursing shortage"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Article schema, author byline and last updated date",
+        "why": "4 of 5 competitors carry Article or BlogPosting schema, and ANMJ shows a named author",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Shortage-focused FAQ set",
+        "why": "No competitor has FAQs, so answer-first Q and A on causes, impact and solutions adds extractable content",
+        "keywords": [
+          "shortage of nurses",
+          "nursing shortages australia"
+        ],
+        "volume": 10,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "the shortage of nurses and carers",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, intro sentence"
+      },
+      {
+        "keyword": "nursing shortage australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Key facts section"
+      },
+      {
+        "keyword": "nurse shortage in australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Intro paragraph"
+      },
+      {
+        "keyword": "shortage of nurses in australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 on current and projected figures"
+      },
+      {
+        "keyword": "nurses shortage in australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Factors section"
+      },
+      {
+        "keyword": "australian nursing shortage",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Implications section"
+      },
+      {
+        "keyword": "australia nursing shortage",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Long-term solutions section"
+      },
+      {
+        "keyword": "nursing shortage in australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "how many nurses in australia",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 on workforce numbers"
+      },
+      {
+        "keyword": "staff shortages",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "NDIS participant impact section"
+      },
+      {
+        "keyword": "nursing shortage",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Meta description and Key facts"
+      },
+      {
+        "keyword": "nurse numbers",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Workforce numbers table"
+      },
+      {
+        "keyword": "shortage of nurses",
+        "volume": 10,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Shortage of Nurses and Carers | Abundance Healthcare Group",
+      "meta": "Why Australia faces a shortage of nurses and carers, how it affects NDIS participants needing complex care, and the questions to ask your NDIS provider.",
+      "h1": "The Shortage of Nurses and Carers in Australia and What It Means for NDIS Care"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Key facts: the nursing shortage in Australia",
+        "what": "Open with a 40 to 60 word answer-first summary defining the shortage, then list 4 to 5 sourced figures on current and projected shortfall. Use only official sources such as government workforce projections, cite each one, and add a visible last updated date."
+      },
+      {
+        "action": "add",
+        "section": "How many nurses does Australia have, and how many does it need?",
+        "what": "Build a semantic table showing supply, demand and the projected gap by year, using only cited official figures. Mark the table clearly as sourced data and never estimate the numbers."
+      },
+      {
+        "action": "improve",
+        "section": "Factors contributing to the shortage of nurses and carers",
+        "what": "Lead with a direct answer, then expand on the ageing workforce and declining student intake. For rising demand, mention it briefly and link to /blog/why-is-the-demand-for-nursing-care-services-increasing instead of repeating that topic."
+      },
+      {
+        "action": "add",
+        "section": "Nurses and carers are different roles: why both shortages matter",
+        "what": "Explain plainly what registered nurses do compared with carers or support workers in home and NDIS settings. Describe how a gap in either role affects a care roster."
+      },
+      {
+        "action": "add",
+        "section": "What the shortage means for NDIS participants with complex needs",
+        "what": "Cover the decision-support angle: continuity of staff, clinical oversight and the questions families can ask a provider. Mention the nurse-led model and Reg ID from the page, and link to /blog/what-complex-care-means-ndis-plan."
+      },
+      {
+        "action": "improve",
+        "section": "Implications of the shortage in the healthcare system",
+        "what": "Expand on patient safety and care quality, using cited evidence where it exists, so the section matches the depth of AACN and WHO."
+      },
+      {
+        "action": "improve",
+        "section": "Leveraging technology to alleviate the workload",
+        "what": "Keep this to a short summary. Mention it briefly and link to /blog/the-role-of-technology-in-disability-services."
+      },
+      {
+        "action": "improve",
+        "section": "Conclusion",
+        "what": "Promote the Conclusion to an H2 and cut the list-of-everything sentence. Replace the recruitment call to action with a short line that links to /careers, and do not target job keywords on this page."
+      },
+      {
+        "action": "add",
+        "section": "Frequently asked questions about the nurse and carer shortage",
+        "what": "Replace the single referral FAQ with at least 6 answer-first questions on causes, impact and solutions. Mirror them verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema and byline",
+        "what": "Add Article, BreadcrumbList and FAQPage schema with dateModified. Add a named author and reviewer byline once the client supplies one, and do not invent it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is there a shortage of nurses and carers in Australia?",
+        "a": "The shortage has several causes. Many experienced nurses are nearing retirement age, which leaves a gap to fill. Fewer students are choosing nursing and caregiving careers, partly because of high workloads, demanding schedules and limited career progression. At the same time, demand keeps rising with an ageing population and changing healthcare needs."
+      },
+      {
+        "q": "How does the shortage of nurses and carers affect patient care?",
+        "a": "Understaffing puts strain on existing nurses and carers, which leads to heavier workloads and burnout. Patient care and safety can be compromised, and facilities have less capacity to give timely, quality care. The result can be longer waiting times and delays in treatment for the people who need support."
+      },
+      {
+        "q": "What can be done to address the nursing shortage?",
+        "a": "There is no single fix, so the answer is a mix of measures. These include proactive recruitment and retention strategies, better education and training, flexible work and career development, and technology that cuts administrative load. Government funding and scholarships help, as do streamlined pathways for qualified international nurses who meet Australian standards."
+      },
+      {
+        "q": "Can international nurses help fill the shortage in Australia?",
+        "a": "Yes, international nurses and carers can help supplement the local workforce. Streamlining registration and work permits for foreign-trained staff can ease immediate gaps. Each professional still needs to meet the required standards and pass appropriate assessments, so the quality of healthcare services is maintained while the shortage is addressed."
+      },
+      {
+        "q": "Is Abundance Healthcare Group a registered NDIS provider?",
+        "a": "Yes. Abundance Healthcare Group is a registered NDIS provider with Reg ID 4-JCLD6XE. The service is nurse-led, which means plans are designed and overseen by a registered nurse. That clinical oversight is aimed at people who need complex and high-intensity NDIS care at home and in the community."
+      },
+      {
+        "q": "Does Abundance Healthcare take referrals for complex NDIS participants?",
+        "a": "Yes. Abundance Healthcare takes referrals from support coordinators, discharge planners and families for complex and high-intensity NDIS care. You can submit an enquiry with the clinical detail, and the team will confirm capacity and say honestly what it can do and when. Responses usually come the same business day."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "anmj.org.au",
+        "note": "Leads with a specific national projection in the H1 and shows a named author with BlogPosting and Person schema."
+      },
+      {
+        "domain": "who.int",
+        "note": "Opens with a Key facts block and sections on jobs, education and policy priorities, all marked up with Article and Organization schema."
+      },
+      {
+        "domain": "aacnnursing.org",
+        "note": "Gives the most depth at 2,797 words, with dedicated sections on shortage indicators and how staffing affects patient care."
+      },
+      {
+        "domain": "themigrationagency.com.au",
+        "note": "Ties causes and solutions to the care worker and migration pathway, which is close to our international section but more applied."
+      },
+      {
+        "domain": "acn.edu.au",
+        "note": "Takes a clear policy stance on government investment in nurses, from a recognised professional body."
+      }
+    ]
+  },
+  "aiUsd": 0.1899,
+  "reportAt": "2026-12-21T22:47:03.084Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
