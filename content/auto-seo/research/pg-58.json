@@ -1,0 +1,1300 @@
+{
+  "pageId": "pg-58",
+  "path": "/blog/what-are-the-challenges-of-living-with-a-disability",
+  "keyword": "what are the challenges of living with a disability",
+  "createdAt": "2026-12-21T22:40:53.005Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585805",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.commonwealthfund.org/publications/fund-reports/2019/apr/challenges-living-disability-america-and-how-serious-illness-can",
+      "domain": "commonwealthfund.org",
+      "title": "The Challenges of Living with a Disability in America, and ...",
+      "position": 3
+    },
+    {
+      "url": "https://lordslibrary.parliament.uk/challenges-faced-by-people-with-disabilities/",
+      "domain": "lordslibrary.parliament.uk",
+      "title": "Challenges faced by people with disabilities - Lords Library",
+      "position": 4
+    },
+    {
+      "url": "https://www.clinisupplies.co.uk/blogs/disability-awareness/",
+      "domain": "clinisupplies.co.uk",
+      "title": "Recognising the challenges of living with a disability.",
+      "position": 5
+    },
+    {
+      "url": "https://www.achieveaustralia.org.au/en/stories/barriers-faced-by-people-with-disabilities-in-society",
+      "domain": "achieveaustralia.org.au",
+      "title": "Barriers faced by people with disabilities in society",
+      "position": 6
+    },
+    {
+      "url": "https://bloom-healthcare.com.au/blog/how-to-support-people-with-disabilities-who-are-experiencing-mental-health-challenges/",
+      "domain": "bloom-healthcare.com.au",
+      "title": "Disability & Mental Health Support | Bloom Healthcare",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "handicapped people",
+      "volume": 320,
+      "difficulty": 46,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "i am disabled",
+      "volume": 90,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "life with disability",
+      "volume": 50,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0484,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585805",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:45:55.483Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.aihw.gov.au/reports/australias-health/health-of-people-with-disability",
+        "domain": "aihw.gov.au",
+        "title": "Health of people with disability",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://abundancehealthcaregroup.com.au/blog/what-are-the-challenges-of-living-with-a-disability/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "What Are The Challenges Of Living With A Disability?",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://www.commonwealthfund.org/publications/fund-reports/2019/apr/challenges-living-disability-america-and-how-serious-illness-can",
+        "domain": "commonwealthfund.org",
+        "title": "The Challenges of Living with a Disability in America, and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://lordslibrary.parliament.uk/challenges-faced-by-people-with-disabilities/",
+        "domain": "lordslibrary.parliament.uk",
+        "title": "Challenges faced by people with disabilities - Lords Library",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.clinisupplies.co.uk/blogs/disability-awareness/",
+        "domain": "clinisupplies.co.uk",
+        "title": "Recognising the challenges of living with a disability.",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.achieveaustralia.org.au/en/stories/barriers-faced-by-people-with-disabilities-in-society",
+        "domain": "achieveaustralia.org.au",
+        "title": "Barriers faced by people with disabilities in society",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://bloom-healthcare.com.au/blog/how-to-support-people-with-disabilities-who-are-experiencing-mental-health-challenges/",
+        "domain": "bloom-healthcare.com.au",
+        "title": "Disability & Mental Health Support | Bloom Healthcare",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.nami.org/community-and-culture/people-with-disabilities/",
+        "domain": "nami.org",
+        "title": "People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://rsisinternational.org/journals/ijriss/articles/persons-with-disabilities-challenges-and-empowering/",
+        "domain": "rsisinternational.org",
+        "title": "Persons with Disabilities: Challenges and Empowering",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.sane.org/information-and-resources/the-sane-blog/wellbeing/disability-mental-health-wellbeing",
+        "domain": "sane.org",
+        "title": "Disability, mental health and wellbeing - The SANE Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.miguelpsychologist.com.au/blog/f/understanding-the-mental-health-challenges-facing-adults-with-dis/",
+        "domain": "miguelpsychologist.com.au",
+        "title": "Understanding the mental health challenges facing adults ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.helpguide.org/wellness/health-conditions/living-well-with-a-disability",
+        "domain": "helpguide.org",
+        "title": "Living Well with a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://ballardbrief.byu.edu/issue-briefs/challenges-for-people-with-disabilities",
+        "domain": "ballardbrief.byu.edu",
+        "title": "Challenges for People with Disabilities - Ballard Brief - BYU",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.quora.com/What-are-the-challenges-of-living-with-a-disability-How-does-it-affect-your-daily-life-and-how-do-people-react-when-they-see-you-in-a-wheelchair-or-with-other-mobility-aids",
+        "domain": "quora.com",
+        "title": "What are the challenges of living with a disability? How ...",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.talkspace.com/blog/living-with-a-disability/",
+        "domain": "talkspace.com",
+        "title": "How to Live & Cope with a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.onside.com.au/blog-barriers-for-people-with-a-disability/",
+        "domain": "onside.com.au",
+        "title": "5 Common Barriers For People With A Disability - OnSide",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=o5Wh7JbQCdc",
+        "domain": "youtube.com",
+        "title": "Challenges faced by people living with disabilities",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.justice.gc.ca/eng/rp-pr/jr/pwdac-phca/findings-conclusions.html",
+        "domain": "justice.gc.ca",
+        "title": "Serious Problems Experienced by People with Disabilities ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.beyondblue.org.au/mental-health/disability-and-mental-health",
+        "domain": "beyondblue.org.au",
+        "title": "Looking after your mental health while living with a disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12342766/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "Understanding Everyday Challenges of Aging With Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.psychologytoday.com/au/blog/stroke-of-awareness/202104/the-challenges-of-living-with-an-invisible-illness",
+        "domain": "psychologytoday.com",
+        "title": "The Challenges of Living with an Invisible Illness",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.aihw.gov.au/reports/disability/people-with-disability-in-australia/contents/summary",
+        "domain": "aihw.gov.au",
+        "title": "People with disability in Australia 2024, Summary",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://study.com/academy/lesson/video/impact-of-disabilities-on-self-others-across-the-life-span.html",
+        "domain": "study.com",
+        "title": "Video: Impact of Disabilities on Self & Others Across the Life Span",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.accesspsych.com.au/mental-health-and-disability-connected/",
+        "domain": "accesspsych.com.au",
+        "title": "Looking after your mental health if you have a disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.cdc.gov/disability-and-health/articles-documents/mental-health-of-people-with-disabilities.html",
+        "domain": "cdc.gov",
+        "title": "The Mental Health of People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://idmhconnect.health/i-am-family-or-support-person/strategies-common-challenges",
+        "domain": "idmhconnect.health",
+        "title": "Strategies for common challenges",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://liftandcaresystems.com/common-challenges-faced-by-individuals-living-with-disability",
+        "domain": "liftandcaresystems.com",
+        "title": "Common Challenges Of Individuals With Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.sriramakrishnahospital.com/preventive-health/dev-test/orthopaedics/what-are-the-challenges-faced-by-the-people-with-disabilities/",
+        "domain": "sriramakrishnahospital.com",
+        "title": "What are the Challenges Faced by the People with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://lumiacare.com.au/article/common-challenges-in-supported-independent-living-how-to-overcome-them",
+        "domain": "lumiacare.com.au",
+        "title": "Common Challenges In Supported Independent Living & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://melbournedisabilityexpo.com.au/blog/common-accessibility-challenges-and-how-to-address-them/",
+        "domain": "melbournedisabilityexpo.com.au",
+        "title": "Common Accessibility Challenges and How to Address Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://valuecare.org.au/am-i-disabled-accepting-your-disability/",
+        "domain": "valuecare.org.au",
+        "title": "Am I Disabled? Accepting Your Disability - Value Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.lifeline.org.au/get-help/support-toolkit/community-perspectives/living-with-a-disability",
+        "domain": "lifeline.org.au",
+        "title": "Living with a disability | Lifeline",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://pwd.org.au/about-us/about-disability/disability-and-human-rights/",
+        "domain": "pwd.org.au",
+        "title": "Disability and human rights",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.youtube.com/watch?v=jH60FhLnk1I",
+        "domain": "youtube.com",
+        "title": "People living with disabilities and challenges they face in ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.ihsslaw.com/living-well-with-disability-real-stories-and-challenges/",
+        "domain": "ihsslaw.com",
+        "title": "Living Well with Disability: Real Stories & Challenges",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://livelearngroup.com.au/challenges-facing-people-with-disabilities-in-australia-in-2025/",
+        "domain": "livelearngroup.com.au",
+        "title": "Disability Challenges in Australia: Facing 2025 Together",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://altius.au/news-and-research/living-with-a-new-physical-disability-how-to-adapt-and-adjust",
+        "domain": "altius.au",
+        "title": "Living with a New Physical Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://this.deakin.edu.au/career/living-with-a-disability-in-lockdown/",
+        "domain": "this.deakin.edu.au",
+        "title": "Living with a disability in lockdown - Deakin University",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.disabledinthewild.com/blog/the-challenges-and-privileges-of-my-disability-experience",
+        "domain": "disabledinthewild.com",
+        "title": "The Challenges and Privileges of My Disability Experience",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://ucp.org/mental-health-in-people-with-disabilities-understanding-the-challenges-and-risks/",
+        "domain": "ucp.org",
+        "title": "Mental Health in People with Disabilities: Understanding ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://compasscare.net.au/common-challenges-in-specialised-disability-accommodation-and-how-to-overcome-them/",
+        "domain": "compasscare.net.au",
+        "title": "Common challenges in Specialised Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://vivacommunications.com.au/blog/addressing-daily-challenges-faced-by-australians-living-with-a-disability/",
+        "domain": "vivacommunications.com.au",
+        "title": "Addressing daily challenges faced by Australians living with a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.thecareside.com.au/post/support-mental-health-of-person-with-disability/",
+        "domain": "thecareside.com.au",
+        "title": "How Can You Support the Mental Health of a Person With ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.specialbridge.com/living-with-a-disability/",
+        "domain": "specialbridge.com",
+        "title": "Living with a Disability: How To Cope with Limitations and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://humanrights.gov.au/sites/default/files/PWD_and_other_areas.pdf",
+        "domain": "humanrights.gov.au",
+        "title": "People with disability continue to face many barriers and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://justiceandpeace.org.au/living-with-disability/",
+        "domain": "justiceandpeace.org.au",
+        "title": "Living with Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://ategi.org.uk/news-and-blogs/6-everyday-challenges-for-people-with-disabilities/",
+        "domain": "ategi.org.uk",
+        "title": "6 Everyday challenges for people with disabilities - Ategi",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://alsoweb.org/how-do-disabilities-impact-daily-life-and-activities/",
+        "domain": "alsoweb.org",
+        "title": "Impact of Disability on Daily Life and Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.anchorsupportgroup.com.au/post/the-everyday-challenges-people-with-disabilities-face-and-why-the-right-support-matters",
+        "domain": "anchorsupportgroup.com.au",
+        "title": "The Everyday Challenges People with Disabilities Face ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://tauscare.com.au/common-health-challenges-faced-by-people-living-with-disabilities/",
+        "domain": "tauscare.com.au",
+        "title": "Common Health Challenges Faced by People Living ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://riverlink.org.au/2025/05/07/overcoming-challenges-faced-by-people-with-disabilities/",
+        "domain": "riverlink.org.au",
+        "title": "Overcoming Challenges Faced by People with Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=kLtHKf2wI1A",
+        "domain": "youtube.com",
+        "title": "Living regionally with a disability is a challenge, but community ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://changemh.org/resources/disability-and-mental-health/",
+        "domain": "changemh.org",
+        "title": "Disability and mental health",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.quora.com/What-is-it-like-to-be-disabled-What-are-some-challenges-faced-while-living-with-disability-How-can-we-help-people-with-disabilities-better-their-lives",
+        "domain": "quora.com",
+        "title": "What is it like to be disabled? What are some challenges ...",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.healthservicesdaily.com.au/the-challenges-of-transforming-our-disability-sector/27482",
+        "domain": "healthservicesdaily.com.au",
+        "title": "The challenges of transforming our disability sector",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://mosthighcare.com.au/the-hidden-challenges-people-with-disabilities-face-every-day/",
+        "domain": "mosthighcare.com.au",
+        "title": "The Hidden Challenges People with Disabilities Face Every Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://careassure.com.au/mental-health-and-disability/",
+        "domain": "careassure.com.au",
+        "title": "Optimising mental health and disability: Expert tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://bcbsm.mibluedaily.com/stories/health-and-wellness/understanding-adults-with-disabilities-and-frequent-mental-distress",
+        "domain": "bcbsm.mibluedaily.com",
+        "title": "Understanding Adults with Disabilities and Frequent ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.ourcommunity.com.au/shutout",
+        "domain": "ourcommunity.com.au",
+        "title": "SHUT OUT: - The Experience of People with Disabilities ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://brainfoundation.org.au/living-with-invisible-disability/",
+        "domain": "brainfoundation.org.au",
+        "title": "Living with an invisible disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.un.org/en/desa/five-things-you-need-know-about-living-disability-during-covid-19",
+        "domain": "un.org",
+        "title": "Five things you need to know about living with a disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://dacssa.org.au/your-rights/disability-in-australia/",
+        "domain": "dacssa.org.au",
+        "title": "Disability in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.talkinghealthtech.com/glossary/disability",
+        "domain": "talkinghealthtech.com",
+        "title": "What is Disability?",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://glenoakshospital.com/blog/how-living-with-a-disability-can-affect-mental-health/",
+        "domain": "glenoakshospital.com",
+        "title": "How Living with a Disability Can Affect Mental Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.conceptcare.com.au/disabilities-at-different-ages/",
+        "domain": "conceptcare.com.au",
+        "title": "Disabilities at Different Ages: Understanding Challenges",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.empoweredproject.com.au/blog/when-disability-and-life-challenges-intersect-understanding-co-occurring-risks",
+        "domain": "empoweredproject.com.au",
+        "title": "When Disability and Life Challenges Intersect",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://disabilityco.com/what-are-the-struggles-that-our-support-workers-face/",
+        "domain": "disabilityco.com",
+        "title": "What Are the Struggles That Our Support Workers Face?",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://compasscare.net.au/common-challenges-faced-in-independent-living-options-and-how-to-overcome-them/",
+        "domain": "compasscare.net.au",
+        "title": "Common Challenges Faced In Independent Living Options ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=k6cD-7tqLy0",
+        "domain": "youtube.com",
+        "title": "What are the daily challenges facing people with disabilities?",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.aihw.gov.au/reports/disability/people-with-disability-in-australia/contents/health",
+        "domain": "aihw.gov.au",
+        "title": "People with disability in Australia 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.forbes.com/sites/andrewpulrang/2023/07/24/7-things-disabled-people-have-to-think-about-every-day/",
+        "domain": "forbes.com",
+        "title": "7 Things Disabled People Have To Think About Every Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://focuscare.com.au/blog/the-importance-of-prioritising-mental-health-for-people-with-disabilities",
+        "domain": "focuscare.com.au",
+        "title": "Mental Health and Disability: Revealing Key Challenges and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://gdf.org.in/what-difficulties-do-people-with-disabilities-face/",
+        "domain": "gdf.org.in",
+        "title": "What Difficulties Do People with Disabilities Face?",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://careaidedisabilitysupport.com.au/blog/top-10-challenges-faced-by-individuals-with-disabilities/",
+        "domain": "careaidedisabilitysupport.com.au",
+        "title": "Top 10 Challenges Faced By Individuals With Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://afdo.org.au/what-are-the-barriers-to-employment-for-people-with-disability/",
+        "domain": "afdo.org.au",
+        "title": "What are the barriers to employment for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=tg4D7b05ffE",
+        "domain": "youtube.com",
+        "title": "The key to thriving with disability | Hannah Wallace",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.quora.com/What-are-some-common-challenges-faced-by-individuals-living-with-disabilities-and-what-strategies-can-be-used-to-overcome-them",
+        "domain": "quora.com",
+        "title": "What are some common challenges faced by individuals ...",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://dcil.org/news-and-events/5-common-barriers-people-with-disabilities-still-face/",
+        "domain": "dcil.org",
+        "title": "5 Common Barriers People with Disabilities Still Face",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.homage.com.au/resources/activities-disability/",
+        "domain": "homage.com.au",
+        "title": "20 Ways to Stay Active When Living With a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.stronggo.com/blog/most-common-issues-people-impairments",
+        "domain": "stronggo.com",
+        "title": "The Most Common Issues for People with Impairments",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://ucp.org/why-people-with-disabilities-face-higher-mental-health-risks-and-barriers-to-care/",
+        "domain": "ucp.org",
+        "title": "Why People with Disabilities Face Higher Mental Health ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://mydisabilityprovider.com.au/5-common-barriers-for-people-with-a-disability/",
+        "domain": "mydisabilityprovider.com.au",
+        "title": "5 Common Barriers For People With A Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.accessfoundation.com.au/blog/how-to-live-with-your-disability",
+        "domain": "accessfoundation.com.au",
+        "title": "How to live with your disability? Here's the survival guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://valuecare.org.au/6-common-barriers-faced-by-people-with-disabilities/",
+        "domain": "valuecare.org.au",
+        "title": "6 Barriers Faced by People with Disabilities - Value Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.disabilitybenefitscenter.org/blog/overcoming-challenges",
+        "domain": "disabilitybenefitscenter.org",
+        "title": "Overcoming Challenges Living With a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=YLfnpKQrMq8",
+        "domain": "youtube.com",
+        "title": "Health: Challenges Disabled People Face",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.aihw.gov.au/reports/disability/people-with-disability-in-australia/contents/social-support/social-inclusion",
+        "domain": "aihw.gov.au",
+        "title": "People with disability in Australia 2024, Social inclusion ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://ndisinsider.com/challenges-in-disability-support-work-guide",
+        "domain": "ndisinsider.com",
+        "title": "8 Common Challenges in Disability Support Work (And ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.quora.com/What-are-the-challenges-of-being-disabled-as-an-adult",
+        "domain": "quora.com",
+        "title": "What are the challenges of being disabled as an adult?",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://pursuit.unimelb.edu.au/articles/why-society-is-making-people-with-disabilities-sick",
+        "domain": "pursuit.unimelb.edu.au",
+        "title": "Why society is making people with disabilities sick - Pursuit",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.communicationhub.com.au/CommunicationHub/Communication_Hub/Impacts_of_disability/Impacts_of_disability.aspx",
+        "domain": "communicationhub.com.au",
+        "title": "Impacts of communication disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=FnTaKgQ0Mzs",
+        "domain": "youtube.com",
+        "title": "Mental Health & Disabilities - Natasha's Story | headspace",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.lakeshorebarrierfree.com/blog/a-look-at-daily-challenges-for-people-with-disabilities",
+        "domain": "lakeshorebarrierfree.com",
+        "title": "A Look at Daily Challenges for People with Disabilities | LBF",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=w_AoCl0SUTs",
+        "domain": "youtube.com",
+        "title": "Overcoming Disability Challenges and Embracing Strength",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.ultimatecareny.com/resources/thrive-if-you-re-living-with-a-disability",
+        "domain": "ultimatecareny.com",
+        "title": "How to Overcome and Thrive if You're Living with a Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=FFXcgzjxF3E",
+        "domain": "youtube.com",
+        "title": "Addressing challenges faced by persons with disabilities",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.aihw.gov.au/reports/disability/intellectual-disability-australia/summary",
+        "domain": "aihw.gov.au",
+        "title": "Disability in Australia: intellectual disability, Summary",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 2
+  },
+  "chosen": [
+    "https://www.commonwealthfund.org/publications/fund-reports/2019/apr/challenges-living-disability-america-and-how-serious-illness-can",
+    "https://lordslibrary.parliament.uk/challenges-faced-by-people-with-disabilities/",
+    "https://www.clinisupplies.co.uk/blogs/disability-awareness/",
+    "https://www.achieveaustralia.org.au/en/stories/barriers-faced-by-people-with-disabilities-in-society",
+    "https://bloom-healthcare.com.au/blog/how-to-support-people-with-disabilities-who-are-experiencing-mental-health-challenges/"
+  ],
+  "chosenAt": "2026-12-21T22:45:55.835Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blog/what-are-the-challenges-of-living-with-a-disability",
+    "ok": true,
+    "title": "What Are The Challenges Of Living With A Disability? | Abundance Healthcare Group",
+    "meta": "The everyday challenges of living with a disability, and where the right supports help. Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE.",
+    "h1": "What Are The Challenges Of Living With A Disability?",
+    "headings": [
+      "H1: What Are The Challenges Of Living With A Disability?",
+      "H2: What Are The Challenges Of Living With A Disability?",
+      "H2: What is living with a disability?",
+      "H2: What types of disabilities exist, and how do they impact daily life?",
+      "H2: What difficulties do people with a living disability encounter?",
+      "H2: How assistance with daily life can help",
+      "H2: How does assistance with daily life services work?",
+      "H3: Conclusion",
+      "H2: Frequently asked",
+      "H2: Talk to our complex-care team"
+    ],
+    "words": 1185,
+    "faqs": 1,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.commonwealthfund.org/publications/fund-reports/2019/apr/challenges-living-disability-america-and-how-serious-illness-can",
+      "ok": true,
+      "title": "The Challenges of Living with a Disability in America, and How Serious Illness Can Add to Them | Commonwealth Fund",
+      "meta": "Almost all of us know someone with a disability. Four million veterans — more than one in five — are living with a disability that is the result of a disease or injury that occurred during active military service. And in a split second, an accident at work or while crossing the street could leave an",
+      "h1": "The Challenges of Living with a Disability in America, and How Serious Illness Can Add to Them",
+      "headings": [
+        "H1: The Challenges of Living with a Disability in America, and How Serious Illness Can Add to Them"
+      ],
+      "words": 2054,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://lordslibrary.parliament.uk/challenges-faced-by-people-with-disabilities/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.clinisupplies.co.uk/blogs/disability-awareness/",
+      "ok": true,
+      "title": "Recognising the challenges of living with a disability. | Clinisupplies",
+      "meta": "Disability pride month has been celebrated in the UK, each July since 2017. It is thought that 16 million people in the UK have a disability. Here we look at the challenges faced with different disabilities, as represented in the disability pride flag.",
+      "h1": "Recognising the challenges of living with a disability.",
+      "headings": [
+        "H1: Recognising the challenges of living with a disability.",
+        "H5: Red: Physical Disability",
+        "H5: Gold: Neurodiversity",
+        "H5: White: Non-Visible and Undiagnosed Disabilities",
+        "H5: Blue: Emotional and Psychiatric Disabilities",
+        "H5: Green: Sensory Disability",
+        "H5: What challenges do those with a disability face?",
+        "H2: Keep reading",
+        "H3: The Common Misconceptions of Invisible Illness",
+        "H3: Five top tips for practicing self care",
+        "H2: More advice from our specialist nurses",
+        "H6: Useful links",
+        "H6: Contact info"
+      ],
+      "words": 682,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.achieveaustralia.org.au/en/stories/barriers-faced-by-people-with-disabilities-in-society",
+      "ok": true,
+      "title": "Barriers faced by people with disabilities in society",
+      "meta": "People with disabilities face barriers in employment, communication and inclusion. Learn how accessibility helps create a better society for all",
+      "h1": "Barriers faced by people with disabilities in society",
+      "headings": [
+        "H1: Barriers faced by people with disabilities in society",
+        "H4: Explore more topics"
+      ],
+      "words": 1043,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://bloom-healthcare.com.au/blog/how-to-support-people-with-disabilities-who-are-experiencing-mental-health-challenges/",
+      "ok": true,
+      "title": "Disability & Mental Health Support | Bloom Healthcare",
+      "meta": "Support and guide people with disabilities through mental health challenges. Bloom Healthcare shares tips to build resilience, confidence, and independence.",
+      "h1": "Practical Support for People with Disabilities Facing Mental Health Issues",
+      "headings": [
+        "H1: Practical Support for People with Disabilities Facing Mental Health Issues",
+        "H1: Written by Bloom Healthcare",
+        "H4: Mental Health",
+        "H2: What are Mental Health Challenges?",
+        "H2: Why are People with Disabilities More Likely to Experience Mental Health Challenges?",
+        "H3: Discrimination and Stigma",
+        "H3: Barriers to Accessing Mental Health Care",
+        "H3: The Stress of Living with a Disability",
+        "H2: The Importance of Supporting People with Disabilities Who Are Experiencing Mental Health Challenges",
+        "H2: Unique Challenges Faced by People with Disabilities",
+        "H3: Discrimination and Stigma",
+        "H3: Barriers to Accessing Mental Health Care",
+        "H3: The Stress of Living with a Disability",
+        "H2: How to Support People with Disabilities Who Are Experiencing Mental Health Challenges",
+        "H3: Listen and Offer Support",
+        "H3: Educate Yourself About Mental Health Challenges and Disabilities",
+        "H3: Encourage Them to Seek Professional Help",
+        "H3: Help Them Develop Coping Mechanisms",
+        "H3: Promote Inclusion and Acceptance",
+        "H2: Author",
+        "H2: You May Also Like&#8230;",
+        "H2: Positive Behaviour Support: Is Locking a Door or Fridge a Restrictive Practice Under the NDIS? Everyday Examples Exp",
+        "H2: NDIS Behaviour Support Plan Not Working? When to Request a Review",
+        "H2: How to Get NDIS Positive Behaviour Support (PBS) Funding"
+      ],
+      "words": 1020,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "QuantitativeValue"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already targets the exact keyword in its title, H1 and an H2, and at 1,185 words it sits within the competitor range of 682 to 2,054 words, with seven named challenges, more than any single competitor lists. It falls behind on schema (none, while 3 of 4 competitors use BlogPosting or Article markup), on author and trust signals, on invisible, psychosocial and neurodivergent disability (covered by Clinisupplies and Bloom), and on an Australian or NDIS angle.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 4 disability types and 7 challenges, but it misses invisible, psychosocial and neurodivergent disability (2 of 4 competitors), societal and attitudinal barriers (3 of 4), and the added burden of serious illness (Commonwealth Fund)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The primary keyword appears in the title, H1 and a duplicate H2, but none of the 3 researched terms (handicapped people 320, i am disabled 90, life with disability 50) appear on the page."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 4,
+        "max": 10,
+        "reason": "There is 1 FAQ and it is about NDIS referrals, not the topic; competitors carry 0 FAQs, so 5 to 6 on-topic questions would be a clear advantage."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,185 words the page is longer than 3 of 4 competitors (682, 1,020 and 1,043) but shorter than Commonwealth Fund at 2,054, and it has no Australian figures or sources."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 8 H2s, but one H2 duplicates the H1, the 7 challenges and 5 support benefits are not real H3s, Conclusion is an H3, and there is 0 table, while Bloom uses 20+ headings with H3 subsections."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while 3 of 4 competitors carry BlogPosting or Article plus Organization, and Bloom adds BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows its NDIS registration (Reg ID 4-JCLD6XE) and nurse-led oversight, but it has no named author, date or cited sources, while Achieve Australia and Bloom carry Person or author bylines."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of living with a disability",
+        "evidence": "H2: What is living with a disability?"
+      },
+      {
+        "topic": "Types of disability (physical, sensory, cognitive, intellectual)",
+        "evidence": "H2: What types of disabilities exist, and how do they impact daily life?"
+      },
+      {
+        "topic": "Limited mobility",
+        "evidence": "Limited Mobility: getting out of bed, bathing, preparing meals"
+      },
+      {
+        "topic": "Communication barriers",
+        "evidence": "Communication Barriers: hearing or speech impairments"
+      },
+      {
+        "topic": "Social isolation",
+        "evidence": "Social Isolation: physical barriers, societal stigmas, lack of accessible social spaces"
+      },
+      {
+        "topic": "Employment challenges",
+        "evidence": "Employment Challenges: discrimination, inaccessible workplaces, accommodations"
+      },
+      {
+        "topic": "Healthcare access and disparities",
+        "evidence": "Healthcare Disparities: specialised transportation and assistance"
+      },
+      {
+        "topic": "Mental health",
+        "evidence": "Mental Health Struggles: anxiety and depression"
+      },
+      {
+        "topic": "Financial strain",
+        "evidence": "Financial Strain: medical bills, assistive devices, home modifications"
+      },
+      {
+        "topic": "How daily life supports help, including carer respite",
+        "evidence": "H2: How assistance with daily life can help; Providing Respite for Caregivers"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Invisible and non-visible disabilities",
+        "why": "Clinisupplies gives this its own heading (White: Non-Visible and Undiagnosed Disabilities). Our page assumes disability is visible.",
+        "keywords": [
+          "invisible disability",
+          "non-visible disability"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Psychosocial disability and emotional challenges",
+        "why": "Clinisupplies (Emotional and Psychiatric Disabilities) and Bloom (a full mental health article) cover it. Our page has one short paragraph.",
+        "keywords": [
+          "psychosocial disability",
+          "disability and mental health"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Societal and attitudinal barriers, stigma and discrimination",
+        "why": "This is the whole angle of the Achieve Australia article, and Bloom and Clinisupplies also cover it. Our page only touches it inside other challenges.",
+        "keywords": [
+          "barriers faced by people with disability",
+          "disability stigma"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Living with a disability in Australia, and where the NDIS fits",
+        "why": "The top-ranking Commonwealth Fund page is US-specific, so an Australian context is information gain for google.com.au searchers.",
+        "keywords": [
+          "life with disability",
+          "living with a disability in australia"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Serious illness and complex health needs on top of disability",
+        "why": "The Commonwealth Fund page is built around how serious illness adds to disability challenges. This fits a nurse-led complex care provider.",
+        "keywords": [
+          "disability and chronic illness",
+          "complex health needs disability"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Neurodiversity",
+        "why": "Clinisupplies gives neurodiversity its own heading. Our page names autism only as a cognitive condition.",
+        "keywords": [
+          "neurodiversity challenges"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "First-person perspective on living with a disability",
+        "why": "'i am disabled' has 90 monthly searches with informational intent and low difficulty (13). People search to understand their own situation.",
+        "keywords": [
+          "i am disabled"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Respectful terminology (why 'handicapped' is outdated)",
+        "why": "'handicapped people' has 320 monthly searches, the highest volume in the set. A short note on person-first language captures it without using the term as a label.",
+        "keywords": [
+          "handicapped people"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Practical ways to support someone facing these challenges",
+        "why": "Bloom has 5 H3 how-to-support subsections and Clinisupplies has self-care tips. Our page jumps straight to services.",
+        "keywords": [
+          "how to support someone with a disability"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Transport and physical access barriers",
+        "why": "The page mentions transport only in passing. Achieve Australia covers access barriers. This should be brief, with a link to the transport funding guide.",
+        "keywords": [
+          "disability access barriers"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "what are the challenges of living with a disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening answer"
+      },
+      {
+        "keyword": "challenges of living with a disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 above the challenge list"
+      },
+      {
+        "keyword": "living with a disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "definition section"
+      },
+      {
+        "keyword": "handicapped people",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new terminology section explaining person-first language"
+      },
+      {
+        "keyword": "i am disabled",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new first-person perspective section"
+      },
+      {
+        "keyword": "life with disability",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Australian context section and meta"
+      },
+      {
+        "keyword": "invisible disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "types of disability section, new H3"
+      },
+      {
+        "keyword": "psychosocial disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "types of disability section, new H3"
+      },
+      {
+        "keyword": "barriers faced by people with disability",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section on societal barriers"
+      },
+      {
+        "keyword": "disability and mental health",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Mental Health Struggles H3 and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Challenges of Living with a Disability in Sydney | Abundance",
+      "meta": "What are the challenges of living with a disability? Mobility, communication, isolation, work, health and money, plus how NDIS supports help. Nurse-led team.",
+      "h1": "What Are the Challenges of Living with a Disability?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "What Are The Challenges Of Living With A Disability? (duplicate H2)",
+        "what": "Replace the duplicate H2 with a 40 to 60 word answer-first summary that lists the main challenges in one paragraph. Add a short Key takeaways block, a named reviewer byline and a Last updated date."
+      },
+      {
+        "action": "improve",
+        "section": "What types of disabilities exist, and how do they impact daily life?",
+        "what": "Add invisible, psychosocial and neurodivergent disability as their own H3s next to the existing four types. Briefly mention acquired brain injury and link to /who-we-support/acquired-brain-injury."
+      },
+      {
+        "action": "improve",
+        "section": "What difficulties do people with a living disability encounter?",
+        "what": "Rename it to 'Challenges of living with a disability, day to day' and make each of the 7 challenges a real H3. Add a semantic table with three columns: challenge, how it shows up in daily life, and the type of support that can help."
+      },
+      {
+        "action": "add",
+        "section": "Barriers that come from society, not the disability",
+        "what": "Explain attitudinal, physical and information barriers, stigma and discrimination. Separate the condition itself from the environment that disables."
+      },
+      {
+        "action": "add",
+        "section": "When serious illness or complex health needs add to the load",
+        "what": "Cover how chronic or serious illness adds clinical and coordination demands on top of disability. Briefly mention this and link to /blog/what-complex-care-means-ndis-plan rather than explaining complex care here."
+      },
+      {
+        "action": "add",
+        "section": "Life with disability in Australia",
+        "what": "Explain in plain terms that the NDIS funds supports for some of these challenges. Mention this briefly and link to /blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney, and mention transport briefly with a link to /blog/ndis-transport-funding-levels."
+      },
+      {
+        "action": "add",
+        "section": "Words matter: why 'handicapped people' is an outdated term",
+        "what": "Give a short, respectful explanation of person-first and identity-first language, so people searching the older term get a useful answer."
+      },
+      {
+        "action": "improve",
+        "section": "How assistance with daily life can help",
+        "what": "Turn the five benefits into H3s and add practical ways family and friends can help. Briefly mention social participation and link to /services/participate-in-community. Briefly mention support networks and link to /blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Replace the single off-topic FAQ with 6 on-topic, answer-first questions (see faq), keeping the referral question last. Mirror them in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add BlogPosting with author, datePublished and dateModified, plus Organization, BreadcrumbList and FAQPage that matches the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the main challenges of living with a disability?",
+        "a": "Common challenges include limited mobility, communication barriers, social isolation, barriers to employment, harder access to healthcare, mental health strain and financial pressure. Physical disabilities can make getting out of bed, bathing or preparing meals difficult. Extra costs for medical bills, assistive devices and home modifications can also lead to economic instability."
+      },
+      {
+        "q": "What types of disability are there?",
+        "a": "Disabilities are commonly grouped as physical, sensory, cognitive and intellectual. Physical disabilities affect mobility and sensory disabilities affect vision or hearing. Conditions such as Alzheimer's, autism or traumatic brain injury affect memory and problem-solving, and intellectual disabilities affect overall functioning. A disability may be present from birth or acquired through accident, illness or ageing."
+      },
+      {
+        "q": "How does living with a disability affect mental health?",
+        "a": "Living with a disability can take a toll on mental health. Coping with limitations, managing pain and dealing with societal attitudes can lead to anxiety and depression. Loneliness caused by physical barriers, stigma or a lack of accessible social spaces can also affect overall wellbeing, and companionship and social engagement supports can help."
+      },
+      {
+        "q": "Why is finding work harder for people with a disability?",
+        "a": "Finding suitable work can be difficult because of discrimination, inaccessible workplaces and the need for workplace accommodations, all of which can limit career opportunities. Help with transport and workplace accommodations can make employment easier to reach. This supports people with disability towards greater financial independence and a stronger sense of autonomy."
+      },
+      {
+        "q": "How can assistance with daily life help?",
+        "a": "Assistance with daily life covers personal care, companionship, transport and help with household tasks. Trained carers or professionals can help with bathing, dressing and eating, support social engagement and employment goals, and give family carers respite. Supports follow a personalised care plan developed with the person and their family."
+      },
+      {
+        "q": "Does Abundance Healthcare Group take referrals for complex NDIS participants?",
+        "a": "Yes. Abundance Healthcare Group is a nurse-led registered NDIS provider (Reg ID 4-JCLD6XE). It takes referrals from coordinators, discharge planners and families for complex and high-intensity NDIS care. Submit an enquiry with the clinical detail and the team will respond, usually the same business day, and say honestly what it can do."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "commonwealthfund.org",
+        "note": "At 2,054 words it is the deepest page, and it adds a distinct angle on how serious illness compounds disability challenges, backed by survey-style evidence."
+      },
+      {
+        "domain": "clinisupplies.co.uk",
+        "note": "It organises disability into five categories, including neurodiversity, non-visible and psychiatric disability, and carries BlogPosting and Organization schema despite being only 682 words."
+      },
+      {
+        "domain": "achieveaustralia.org.au",
+        "note": "It frames the topic around societal barriers from an Australian disability organisation and carries a Person author plus BlogPosting schema for trust."
+      },
+      {
+        "domain": "bloom-healthcare.com.au",
+        "note": "An Australian NDIS provider with a clear H2 and H3 hierarchy, 5 practical support subsections, a named author section, BreadcrumbList and Article schema, and links to related NDIS articles."
+      }
+    ]
+  },
+  "aiUsd": 0.2193,
+  "reportAt": "2026-12-21T22:47:13.863Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
