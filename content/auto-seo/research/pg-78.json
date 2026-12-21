@@ -1,0 +1,1686 @@
+{
+  "pageId": "pg-78",
+  "path": "/services/participate-in-community",
+  "keyword": "ndis community participation support",
+  "createdAt": "2026-12-21T23:22:22.707Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585952",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://mycarespace.com.au/resources/what-is-social-and-community-participation-funding-in-my-ndis-plan",
+      "domain": "mycarespace.com.au",
+      "title": "What is NDIS Social & Community Participation Funding? ...",
+      "position": 2
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-community-participation/",
+      "domain": "supportnetwork.com.au",
+      "title": "NDIS Social And Community Participation",
+      "position": 3
+    },
+    {
+      "url": "https://alisthub.com.au/resource/what-is-social-and-community-participation-funding-in-my-ndis-plan/",
+      "domain": "alisthub.com.au",
+      "title": "What is Social and Community Participation Funding in my ...",
+      "position": 5
+    },
+    {
+      "url": "https://myintegra.com.au/blog/assistance-with-social-economic-and-community-participation-explained/",
+      "domain": "myintegra.com.au",
+      "title": "Social, Economic and Community Participation",
+      "position": 7
+    },
+    {
+      "url": "https://supportandconnect.com.au/5-examples-of-ndis-active-community-participation/",
+      "domain": "supportandconnect.com.au",
+      "title": "5 Examples of NDIS Active Community Participation",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "community involvement programs",
+      "volume": 1900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community based supports",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "interaction disability",
+      "volume": 480,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community supports",
+      "volume": 390,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistance with social economic and community participation",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis social and community participation",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis community participation",
+      "volume": 260,
+      "difficulty": 1,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community participation",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation ndis",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social and community participation ndis",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "access community social and rec activities",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "assistance with social and community participation",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community participation ndis",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation line item",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community access ndis",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation ndis examples",
+      "volume": 110,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "capacity building increased social and community participation",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social and community participation",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "network community activities",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "access community social and rec activ standard sunday",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sccp ndis",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social communities",
+      "volume": 70,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social community",
+      "volume": 70,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation code",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation ndis line item",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "increased social and community participation ndis line item pdf",
+      "volume": 50,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis assistance with social and community participation",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis assistance with social economic and community participation",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis community participation activities",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "programs of support ndis",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social participation",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social programming",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis community connections",
+      "volume": 50,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis program of supports",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "participation in the community",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0554,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585952",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:26:43.655Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndis.gov.au/news/8270-new-resource-guide-understanding-social-and-community-participation-supports",
+        "domain": "ndis.gov.au",
+        "title": "New resource: Guide for understanding social and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://mycarespace.com.au/resources/what-is-social-and-community-participation-funding-in-my-ndis-plan",
+        "domain": "mycarespace.com.au",
+        "title": "What is NDIS Social & Community Participation Funding? ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://supportnetwork.com.au/ndis-community-participation/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS Social And Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/social-inclusion-and-community-access-research",
+        "domain": "dataresearch.ndis.gov.au",
+        "title": "Social inclusion and community access research",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://alisthub.com.au/resource/what-is-social-and-community-participation-funding-in-my-ndis-plan/",
+        "domain": "alisthub.com.au",
+        "title": "What is Social and Community Participation Funding in my ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.ndis.gov.au/media/5955/download?attachment",
+        "domain": "ndis.gov.au",
+        "title": "Group-Based Social and Community Participation",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://myintegra.com.au/blog/assistance-with-social-economic-and-community-participation-explained/",
+        "domain": "myintegra.com.au",
+        "title": "Social, Economic and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://supportandconnect.com.au/5-examples-of-ndis-active-community-participation/",
+        "domain": "supportandconnect.com.au",
+        "title": "5 Examples of NDIS Active Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://caringlotus.com.au/ndis-services/assistance-with-social-and-community-participation/",
+        "domain": "caringlotus.com.au",
+        "title": "NDIS Social & Community Participation Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://adcs.au/ndis-community-participation-sydney/",
+        "domain": "adcs.au",
+        "title": "NDIS Community Participation Sydney - ADCS",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://caringlotus.com.au/ndis-services/assistance-with-social-and-community-participation/",
+        "domain": "caringlotus.com.au",
+        "title": "NDIS Social & Community Participation Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://planpartners.com.au/knowledge/articles/ndis-community-participation-funding",
+        "domain": "planpartners.com.au",
+        "title": "Get social with NDIS Community Participation funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.leahbettnursingservices.com.au/ndis-social-community-participation",
+        "domain": "leahbettnursingservices.com.au",
+        "title": "NDIS Social & Community Participation: What It Covers",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://reconnectss.com.au/how-ndis-community-participation-supports-build-independence/",
+        "domain": "reconnectss.com.au",
+        "title": "Checking NDIS Community Participation for Greater Life ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://abilitytoachieve.com.au/accessing-ndis-community-access-support-a-complete-guide-to-disability-community-participation-and-funding/",
+        "domain": "abilitytoachieve.com.au",
+        "title": "NDIS Community Access Guide for Social Inclusion Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.kandacare.com.au/ndis-community-participation-guide/",
+        "domain": "kandacare.com.au",
+        "title": "NDIS Community Participation: Plan, Funding & Benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://supportnetwork.com.au/your-guide-to-ndis-funded-community-activities-whats-in-your-plan/",
+        "domain": "supportnetwork.com.au",
+        "title": "Your Guide to NDIS-Funded Community Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://1careconnect.com.au/ndis-social-and-community-participation/",
+        "domain": "1careconnect.com.au",
+        "title": "NDIS Social and Community Participation Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.unitedforcare.com.au/post/a-complete-guide-to-ndis-community-participation",
+        "domain": "unitedforcare.com.au",
+        "title": "NDIS Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.homecaring.com.au/community-participation/",
+        "domain": "homecaring.com.au",
+        "title": "NDIS community participation support",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://montessoricare.com.au/blog/social-support/assistance-with-social-and-community-participation/",
+        "domain": "montessoricare.com.au",
+        "title": "NDIS Social & Community Participation: What It Means",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://caredecisions.com.au/capacity-supports/increased-social-community-participation/",
+        "domain": "caredecisions.com.au",
+        "title": "NDIS Increased Social & Community Participation​ ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://hireup.com.au/resources/ndis/social-community-participation/",
+        "domain": "hireup.com.au",
+        "title": "What is Social and Community Participation under the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.ghca.com.au/disability-services/social-community-participation/",
+        "domain": "ghca.com.au",
+        "title": "NDIS Social and Community Participation | GHCA",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.facebook.com/fb-answers/ndis-community-participation-support/",
+        "domain": "facebook.com",
+        "title": "NDIS Community Participation Support: What It Covers and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.advancedisabilitymanagement.com.au/article/social-participation-under-the-ndis-what-support-can-include/",
+        "domain": "advancedisabilitymanagement.com.au",
+        "title": "NDIS Social Participation Support: What Can Be Included",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.leadyourlifedisability.com.au/ndis-service/community-participation/",
+        "domain": "leadyourlifedisability.com.au",
+        "title": "NDIS Community Participation Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://path2lifecare.com.au/social-community-participation-ndis-guide/",
+        "domain": "path2lifecare.com.au",
+        "title": "Social & Community Participation Under NDIS: Full Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://mylifemyway.net.au/what-is-ndis-social-and-community-participation/",
+        "domain": "mylifemyway.net.au",
+        "title": "NDIS Social & Community Participation Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://claro.com.au/community-participation/",
+        "domain": "claro.com.au",
+        "title": "Community Participation | NDIS Social Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.ndiscommission.gov.au/workforce/your-career-disability/career-development/opportunities-general-support-work/connection",
+        "domain": "ndiscommission.gov.au",
+        "title": "Connection and participation",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://centreofhope.com.au/social-and-recreation-support-explained-how-the-ndis-helps-you-join-community-life/",
+        "domain": "centreofhope.com.au",
+        "title": "Increased Social and Community Participation: NDIS Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://ontimedisabilitysupport.com.au/services-for-individuals/community-participation/",
+        "domain": "ontimedisabilitysupport.com.au",
+        "title": "NDIS Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.thecareside.com.au/resources/ndis-increased-social-and-community-participation/",
+        "domain": "thecareside.com.au",
+        "title": "NDIS Capacity Building: Increased Social and Community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.affectivecare.com.au/community-participation-social-inclusion/",
+        "domain": "affectivecare.com.au",
+        "title": "Supporting Community Participation and Social Inclusion ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://triss.com.au/innovative-community-participation/",
+        "domain": "triss.com.au",
+        "title": "Innovative Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://likefamily.com.au/blog/assistance-with-social-and-community-participation/",
+        "domain": "likefamily.com.au",
+        "title": "How to get assistance with social and community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.allaboutyoudisabilitysupport.com.au/ndis-community-participation-guide/",
+        "domain": "allaboutyoudisabilitysupport.com.au",
+        "title": "NDIS Community Participation Guide (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://ambienceforliving.com.au/social-and-community-participation/",
+        "domain": "ambienceforliving.com.au",
+        "title": "NDIS Assistance with Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://carevo.com.au/blog/ndis-social-community-participation-guide",
+        "domain": "carevo.com.au",
+        "title": "Assistance with Social, Economic and Community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://huntercaregroup.org/increased-social-and-community-participation-ndis/",
+        "domain": "huntercaregroup.org",
+        "title": "Social & Community Participation NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://connectiondisabilityservices.com.au/community-participation/",
+        "domain": "connectiondisabilityservices.com.au",
+        "title": "NDIS Assistance with Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://humanitycare.com.au/blogs/a-guide-to-community-participation-opportunities/",
+        "domain": "humanitycare.com.au",
+        "title": "A Guide to Community Participation Opportunities (NDIS)",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://advancecareagency.com.au/community-participation-activities/",
+        "domain": "advancecareagency.com.au",
+        "title": "Benefit of Community participation activities for people with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://heartforcare.com.au/services/community-participation/",
+        "domain": "heartforcare.com.au",
+        "title": "NDIS Community Participation Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://miacaresupport.com.au/innovative-community-participation/",
+        "domain": "miacaresupport.com.au",
+        "title": "Disability Community Participation Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://magnumsupports.com.au/blog/social-community-participation-ndis",
+        "domain": "magnumsupports.com.au",
+        "title": "Social and Community Participation Under the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://helpalliance.com.au/ndis-community-participation",
+        "domain": "helpalliance.com.au",
+        "title": "NDIS Community Participation: What's Funded & Rates",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://carersforcare.com.au/ndis-services/community-participation/",
+        "domain": "carersforcare.com.au",
+        "title": "Community Participation Services Adelaide | Build Friendship",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.alliancecaresupport.com.au/blog/ndis-social-community-participation",
+        "domain": "alliancecaresupport.com.au",
+        "title": "NDIS Social & Community Participation | Your Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://supportnetwork.com.au/how-the-ndis-social-and-community-participation-works/",
+        "domain": "supportnetwork.com.au",
+        "title": "How the NDIS Social and Community Participation Works",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.forefrontcommunitycare.com.au/services/community-participation/",
+        "domain": "forefrontcommunitycare.com.au",
+        "title": "NDIS Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://ndisguide.clickability.com.au/category/increased-social-and-community-participation",
+        "domain": "ndisguide.clickability.com.au",
+        "title": "Increased Social and Community Participation - NDIS Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://mibayndisabilityservices.com.au/community-participation/",
+        "domain": "mibayndisabilityservices.com.au",
+        "title": "NDIS Community Participation Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://dreammakercommunityservices.com.au/services/community-participation/",
+        "domain": "dreammakercommunityservices.com.au",
+        "title": "NDIS Social and Community Participation Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.melbournedisabilityservices.com.au/social-community-participation",
+        "domain": "melbournedisabilityservices.com.au",
+        "title": "Social & Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://safestepsliving.com.au/community-participation/",
+        "domain": "safestepsliving.com.au",
+        "title": "NDIS Social and Community Participation Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.liftandlive.com.au/blog/ndis-community-participation-guide",
+        "domain": "liftandlive.com.au",
+        "title": "NDIS Community Participation: Activities, Funding and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://valuecare.org.au/ndis-innovative-community-participation-all-you-need-to-know/",
+        "domain": "valuecare.org.au",
+        "title": "NDIS Innovative Community Participation Guide - Value Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.yooralla.com.au/news/getting-out-and-about-with-your-ndis-plan-assistance-with-social-and-community-participation-explained/",
+        "domain": "yooralla.com.au",
+        "title": "Social and Community Participation NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://ourpacc.com.au/services/ndis-support-services-social-community-participation",
+        "domain": "ourpacc.com.au",
+        "title": "Social & Community Participation | NDIS Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://koalakare.au/what-we-do/social-and-community-participation/",
+        "domain": "koalakare.au",
+        "title": "NDIS Social and Community Participation | KoalaKare",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://incarehealth.com.au/social-community-participation/",
+        "domain": "incarehealth.com.au",
+        "title": "SOCIAL & COMMUNITY PARTICIPATION",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://mycare4u.com.au/disability-care/community-participation-assistance/",
+        "domain": "mycare4u.com.au",
+        "title": "NDIS Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://mercylifecare.com.au/ndis-social-and-community-participation-guide/",
+        "domain": "mercylifecare.com.au",
+        "title": "NDIS Social and Community Participation: A Simple Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://risucare.com.au/guide-social-community-participation-ndis-plan/",
+        "domain": "risucare.com.au",
+        "title": "The Essential Guide to Increased Social and Community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.mycompanionship.com.au/post/ndis-assistance-options-for-social-and-community-participation",
+        "domain": "mycompanionship.com.au",
+        "title": "How NDIS Helps You Stay Connected & Engaged?",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://care2youhealthcare.com.au/blog/what-is-community-participation-under-ndis-and-what-support-can-you-access/",
+        "domain": "care2youhealthcare.com.au",
+        "title": "What Is Community Participation Under NDIS and What ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://letsgetsupport.com.au/why-community-participation-programs-are-essential-for-ndis-participants/",
+        "domain": "letsgetsupport.com.au",
+        "title": "Community Participation Program NDIS | Benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.osanability.com.au/ndis/community-participation/",
+        "domain": "osanability.com.au",
+        "title": "NDIS Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://abilityassist.com.au/guide-social-and-community-participation/",
+        "domain": "abilityassist.com.au",
+        "title": "Social and Community Participation under NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://carers4u.com.au/social-and-community-participation/",
+        "domain": "carers4u.com.au",
+        "title": "Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://legacycare.com.au/understanding-ndis-assistance-with-social-and-community-participation/",
+        "domain": "legacycare.com.au",
+        "title": "NDIS Social and Community Participation Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.caringarms.com.au/enhancing-community-participation-for-individuals-with-disabilities/",
+        "domain": "caringarms.com.au",
+        "title": "Enhancing Community Participation for Individuals with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://myunacare.com.au/ndis-social-and-community-participation-what-it-is-and-what-it-includes/",
+        "domain": "myunacare.com.au",
+        "title": "NDIS Social and Community Participation: What It Is and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://laasupport.com.au/blog/community-participation-why-it-matters/",
+        "domain": "laasupport.com.au",
+        "title": "What to Expect from Personal Care Support — NDIS Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://betterlifesupport.com.au/what-is-community-participation-funding-ndis/",
+        "domain": "betterlifesupport.com.au",
+        "title": "Community participation funding: what it is and what you can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.novida.com.au/services/social-and-community-participation",
+        "domain": "novida.com.au",
+        "title": "NDIS Social & Community Participation — Cat 04 - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://ndssa.com.au/how-community-participation-ndis-supports-personal-growth/",
+        "domain": "ndssa.com.au",
+        "title": "How Community Participation NDIS Supports Personal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.careguide.au/community-participation/",
+        "domain": "careguide.au",
+        "title": "NDIS Community Participation | Support Worker Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://openminds.org.au/what-community-participation/",
+        "domain": "openminds.org.au",
+        "title": "What is community participation? - Open Minds",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://disabilityplanservices.com.au/blog/ndis-community-participation/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "Make NDIS Community Participation easy",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://nationaldisabilityservicesaustralia.au/participate-community.php",
+        "domain": "nationaldisabilityservicesaustralia.au",
+        "title": "NDIS Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://bestoption.com.au/ndis-participation-in-community/",
+        "domain": "bestoption.com.au",
+        "title": "NDIS Participation In Community, Social And Civic Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://tqn.care/blog/disability-community-participation/",
+        "domain": "tqn.care",
+        "title": "Disability Community Participation: Practical Guide - TQN Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://abilitytoachieve.com.au/understanding-community-access-programs-for-disabled-individuals-a-guide-to-disability-community-participation-and-ndis-support/",
+        "domain": "abilitytoachieve.com.au",
+        "title": "Understanding Community Access Programs & NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://nursedcare.com.au/how-to-get-assistance-with-social-and-community-participation/",
+        "domain": "nursedcare.com.au",
+        "title": "Assistance with Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://adcs.au/services/social-and-community-participation/",
+        "domain": "adcs.au",
+        "title": "Social & Community Participation | NDIS Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://tckcommunitycare.com.au/blog/ndis-community-participation/",
+        "domain": "tckcommunitycare.com.au",
+        "title": "NDIS Community Participation | Check Benefits & Eligibility",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://caremeals.com.au/ndis-services/community-participation",
+        "domain": "caremeals.com.au",
+        "title": "NDIS Social & Community Participation Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://supportnetwork.com.au/all-you-need-to-know-about-the-ndis-community-participation/",
+        "domain": "supportnetwork.com.au",
+        "title": "All You Need to Know About the NDIS Community ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://abilitysupportplus.com.au/our-services/community-participation/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "NDIS Community Participation Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://supportedindependentliving.com.au/community-participation-and-inclusion/",
+        "domain": "supportedindependentliving.com.au",
+        "title": "NDIS Social and Community Participation",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sunshinecc.com.au/blogs/ndis-community-inclusion/",
+        "domain": "sunshinecc.com.au",
+        "title": "What is NDIS Community Inclusion Support & How Does It ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://nationaldisabilityservicesaustralia.au/innov-community-participation.php",
+        "domain": "nationaldisabilityservicesaustralia.au",
+        "title": "What is Innovative Community Participation NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://soscommunitysupport.com.au/what-is-community-participation-ndis/",
+        "domain": "soscommunitysupport.com.au",
+        "title": "What Is Community Participation Under the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://communityparticipation.com.au/ndis-community-participation",
+        "domain": "communityparticipation.com.au",
+        "title": "NDIS community participation: what it is and how it works",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://beyondboundariescare.com.au/ndis-services/community-participation/",
+        "domain": "beyondboundariescare.com.au",
+        "title": "NDIS Community Participation Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://communityparticipation.com.au/",
+        "domain": "communityparticipation.com.au",
+        "title": "NDIS community participation providers near you",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://communityparticipation.com.au/assistance-with-social-economic-and-community-participation",
+        "domain": "communityparticipation.com.au",
+        "title": "Assistance with social, economic and ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://mycarespace.com.au/resources/what-is-social-and-community-participation-funding-in-my-ndis-plan",
+    "https://supportnetwork.com.au/ndis-community-participation/",
+    "https://alisthub.com.au/resource/what-is-social-and-community-participation-funding-in-my-ndis-plan/",
+    "https://myintegra.com.au/blog/assistance-with-social-economic-and-community-participation-explained/",
+    "https://supportandconnect.com.au/5-examples-of-ndis-active-community-participation/"
+  ],
+  "chosenAt": "2026-12-21T23:26:44.132Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/services/participate-in-community",
+    "ok": true,
+    "title": "NDIS Community Participation Support | Abundance Healthcare",
+    "meta": "NDIS community participation support in Sydney and Perth for people with complex needs, planned around clinical tasks, mobility and energy levels.",
+    "h1": "NDIS Community Participation for People with Complex Needs",
+    "headings": [
+      "H1: NDIS Community Participation for People with Complex Needs",
+      "H2: What NDIS community participation support is",
+      "H2: Ways we support community access",
+      "H3: One to one outings",
+      "H3: Appointments and errands",
+      "H3: Social and recreation activities",
+      "H2: Community access with clinical needs: how it works",
+      "H2: Matching workers to the person and the activity",
+      "H2: Funding for social and community participation",
+      "H2: Booking, notice and cancellations",
+      "H2: Planning a first outing",
+      "H2: Risk planning in the community",
+      "H2: Building on what works",
+      "H2: Where we support community participation",
+      "H2: Community participation questions"
+    ],
+    "words": 1612,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://mycarespace.com.au/resources/what-is-social-and-community-participation-funding-in-my-ndis-plan",
+      "ok": true,
+      "title": "What is NDIS Social & Community Participation Funding? [updated Nov 2025] | MyCareSpace",
+      "meta": "Understand NDIS Social &amp; Community Participation funding, what it covers, eligibility and how to use it to join activities and build connections. Get help now.",
+      "h1": "What is NDIS Social and Community Participation Funding? [updated Nov 2025]",
+      "headings": [
+        "H1: What is NDIS Social and Community Participation Funding? [updated Nov 2025]",
+        "H3: What is Social and Community Participation in my NDIS Plan?",
+        "H2: CORE SUPPORTS",
+        "H3: ASSISTANCE with Social and Community Participation",
+        "H4: Example:",
+        "H3: Group and Centre Based Activities",
+        "H2: CAPACITY BUILDING SUPPORTS",
+        "H3: INCREASED Social and Community Participation",
+        "H3: Where can this support be delivered?",
+        "H3: How can this support be delivered?",
+        "H3: Examples of Increased Social and Community Participation:",
+        "H2: Why do we find it in both CORE and CAPACITY BUILDING in an NDIS plan?",
+        "H2: Travel Charges",
+        "H3: Non-Face-to-Face Support Provision",
+        "H3: Provider Travel",
+        "H3: Activity Based Transport",
+        "H3: Short Notice Cancellation – 7 days",
+        "H2: Is there anything I cannot spend my funding on?",
+        "H6: FREE service",
+        "H3: Tired of THERAPY waitlists?",
+        "H6: FREE service",
+        "H3: Looking for SUPPORT WORKERS?",
+        "H3: Latest NDIS Updates in your Inbox",
+        "H3: Calculate your NDIS Plan Funding",
+        "H4: Share this resource",
+        "H3: Therapy Finder – Free Service",
+        "H3: Let us find you a skilled support worker",
+        "H2: More Resources",
+        "H5: NDIS Access Consultation Report: What people told the NDIS",
+        "H5: 🥶 NDIS Price Freeze Shock Announcement",
+        "H5: 5 Things NDIS Providers Should Do Before the New Year",
+        "H5: ⚡ NDIS pricing changes: home support rates are up now, and unregistered provider limits change in January",
+        "H5: Latest Thriving Kids Update: will your child’s NDIS plan change?",
+        "H5: NDIS 90-day claiming rule: when do you need to submit claims?",
+        "H2: Join MyCareSpace"
+      ],
+      "words": 1800,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "PropertyValue",
+        "Country",
+        "ContactPoint",
+        "WebSite",
+        "Thing",
+        "WebPage",
+        "Article",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-community-participation/",
+      "ok": true,
+      "title": "NDIS Social And Community Participation | Community Participation",
+      "meta": "Individuals with disabilities often face challenges engaging with their communities. The NDIS social and community participation program supports these people.",
+      "h1": "NDIS Social and Community Participation",
+      "headings": [
+        "H1: NDIS Social and Community Participation",
+        "H2: Here’s why you’ll love Support Network:",
+        "H3: Plenty of choice",
+        "H3: Peace of mind",
+        "H3: Less stress",
+        "H3: Save money",
+        "H3: Stay in control",
+        "H2: Achieving Purpose Through Social and Community Participation",
+        "H2: What is Social and Community Participation?",
+        "H2: NDIS Social and Community Activities That Can Enhance Your Life",
+        "H2: NDIS Community Participation Activities for Different Ages",
+        "H2: Why is Social and Community Participation Important?",
+        "H3: Reduces Isolation",
+        "H3: Enhances Mental And Physical Well-being",
+        "H3: Supports Social Inclusion",
+        "H3: Supports Personal Goals",
+        "H3: Building Life Skills",
+        "H3: Building Confidence Through Feedback",
+        "H3: Encourages Independence: Navigate The World with Support",
+        "H2: Accessing NDIS Social And Community Support Through Funding",
+        "H2: Choosing the Right Social Participation Activities",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 3403,
+      "faqs": 32,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://alisthub.com.au/resource/what-is-social-and-community-participation-funding-in-my-ndis-plan/",
+      "ok": true,
+      "title": "What is Social and Community Participation Funding in my NDIS plan? | The A List",
+      "meta": "How to make the most of Social and Community Participation Funding in your NDIS plan. Learn about funded activities, support workers, and building skills for independence.",
+      "h1": "What is Social and Community Participation Funding in my NDIS plan?",
+      "headings": [
+        "H1: What is Social and Community Participation Funding in my NDIS plan?",
+        "H4: Being Social Life Skills Parent & Carer Support Support in the Community",
+        "H2: Core Supports",
+        "H3: Assistance with Social and Community Participation",
+        "H3: What This Funding Can Support",
+        "H3: Support Worker Rates",
+        "H3: Group Activities",
+        "H2: Capacity Building Supports",
+        "H3: Increased Social and Community Participation",
+        "H3: What This Funding Can Be Used For",
+        "H3: Examples of Funded Supports",
+        "H2: Final Note",
+        "H3: Featured Resources",
+        "H3: Which venues have a sensory room in Australia?",
+        "H3: What Is Finger Licking in Autism?",
+        "H3: What is the 6 Second Rule for Autism?",
+        "H3: Driving Lessons for Autistic, Neurodivergent and ADHD Learners",
+        "H3: What is the &#8220;Thriving Kids&#8221; Government Initiative &#8211; How Can The A List Help?",
+        "H3: Hypermobility and Neurodivergence Understanding the Body Behind the Behaviour 🤸",
+        "H3: Connect to socials"
+      ],
+      "words": 1100,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://myintegra.com.au/blog/assistance-with-social-economic-and-community-participation-explained/",
+      "ok": true,
+      "title": "Assistance with Social, Economic and Community Participation Explained | MyIntegra",
+      "meta": "Among the wide range of supports available through the NDIS, assistance with Social, Economic and Community Participation is an important service that fosters inclusion, independence, and personal development.",
+      "h1": "NDIS Supports Explained: Assistance with Social, Economic and Community Participation",
+      "headings": [
+        "H1: NDIS Supports Explained: Assistance with Social, Economic and Community Participation",
+        "H2: What is assistance with Social, Economic and Community Participation?",
+        "H3: Examples of activities covered",
+        "H2: How does Assistance with Social, Economic and Community Participation Work?",
+        "H2: Who can provide these supports?",
+        "H2: What are the benefits of social, economic and community participation?",
+        "H3: 1. Improved social skills and relationships",
+        "H3: 2. Increased confidence and independence",
+        "H3: 3. Enhanced physical and mental wellbeing",
+        "H3: 4. Skill development for employment or volunteering",
+        "H3: 5. A sense of belonging",
+        "H2: How can MyIntegra help with your social, economic and community participation goals?",
+        "H2: How to choose the right Community Participation provider",
+        "H2: Our tips for making the most of your Social, Economic and Community Participation funding",
+        "H2: Achieve your goals with support for community engagement",
+        "H2: Navigating the NDIS made easy"
+      ],
+      "words": 1286,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ContactPoint",
+        "WebSite",
+        "ImageObject",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supportandconnect.com.au/5-examples-of-ndis-active-community-participation/",
+      "ok": true,
+      "title": "5 Examples of NDIS Active Community Participation - Support & Connect",
+      "meta": "Discover 5 inspiring examples of NDIS community participation, from sports to skill-building, helping participants connect, grow, and thrive. Connect With US!",
+      "h1": "",
+      "headings": [
+        "H2: 1. Joining a Local Sports Team",
+        "H2: 2. Volunteering for a Cause",
+        "H2: 3. Attending Art or Music Classes",
+        "H2: 4. Exploring Local Events and Festivals",
+        "H2: 5. Participating in Skill Building Workshops",
+        "H2: Why Active Community Participation Matters",
+        "H3: Related posts:",
+        "H2: Related Posts",
+        "H2: Recent Posts",
+        "H2: Categories"
+      ],
+      "words": 726,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "This page is the only result in the set written as a provider service page. It goes further than the ranking guides on clinical outings, worker matching, risk planning and the 2026 funding change, and it is the only page with a comparison table. It falls behind on topic breadth: it does not explain Capacity Building Increased Social and Community Participation, group and centre based activities, provider travel or the benefits of participation, it has no schema, and it carries only 6 FAQs against Support Network's 32.",
+    "scoreNow": 62,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers what the support is, three delivery types, clinical outings, funding, booking, first outings and risk. It misses Capacity Building Increased Social and Community Participation (covered by 2 of 5 competitors), group and centre based activities (2 of 5), travel charges (1 of 5) and the"
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "These terms already appear in the body: ndis community participation support, ndis social and community participation (320), assistance with social and community participation (140), assistance with social economic and community participation (320) and community access. Missing are increased social "
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 6 FAQs. Support Network has 32, MyCareSpace has 1 and the other three have none, so the page sits above most of the set but well short of the leader."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,612 words the page is close to the competitor average of about 1,660 words (range 726 to 3,403), but it is roughly half the length of Support Network."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "The page has 15 H2/H3 headings and 1 real table on clinical needs, while no competitor has a table. There is no funding comparison table (Core versus Capacity Building) of the kind 2 competitors explain in prose."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema. All 5 competitors carry schema, including Article or BlogPosting (3), FAQPage (1) and BreadcrumbList (3)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page names its registration for group and centre based activities and innovative community participation, nurse set outing rules and a dated funding check. It does not state NDIS Registered status prominently, shows no years in business and has no reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of NDIS community participation support",
+        "evidence": "H2: What NDIS community participation support is"
+      },
+      {
+        "topic": "Community access as the same support",
+        "evidence": "Under the NDIS, community access and community participation are the same support."
+      },
+      {
+        "topic": "Types of support: outings, errands, social and recreation",
+        "evidence": "H2: Ways we support community access, with H3s One to one outings, Appointments and errands, Social and recreation activities"
+      },
+      {
+        "topic": "Clinical needs on outings, presented as a table",
+        "evidence": "H2: Community access with clinical needs: how it works (table covering PEG feeds, catheter, seizure risk, wheelchair transfers and more)"
+      },
+      {
+        "topic": "Core Supports funding line and the 1 October 2026 reduction",
+        "evidence": "H2: Funding for social and community participation"
+      },
+      {
+        "topic": "Activity based transport",
+        "evidence": "Vehicle costs during an outing are claimed separately as activity based transport"
+      },
+      {
+        "topic": "Worker matching",
+        "evidence": "H2: Matching workers to the person and the activity"
+      },
+      {
+        "topic": "Booking, notice and cancellations",
+        "evidence": "We confirm or decline every request within one business day."
+      },
+      {
+        "topic": "Risk planning and safeguards",
+        "evidence": "H2: Risk planning in the community"
+      },
+      {
+        "topic": "Innovative community participation and group registration",
+        "evidence": "FAQ: What is innovative community participation? and Do you run group programs?"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Capacity Building: Increased Social and Community Participation versus Core",
+        "why": "This is the highest volume NDIS specific cluster in the list. MyCareSpace and The A List both explain it as a separate budget, and the page never mentions it.",
+        "keywords": [
+          "increased social and community participation",
+          "increased social and community participation ndis",
+          "capacity building increased social and community participation"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Examples of community participation activities",
+        "why": "Support Network, MyIntegra and Support and Connect all list example activities, including by age. Searchers want to know what funded outings look like.",
+        "keywords": [
+          "ndis community participation activities",
+          "increased social and community participation ndis examples",
+          "access community social and rec activities"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Group and centre based activities",
+        "why": "MyCareSpace and The A List cover group activities as a funded option. The page only mentions them in one FAQ.",
+        "keywords": [
+          "community based supports",
+          "programs of support ndis"
+        ],
+        "volume": 590,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Benefits of social and community participation",
+        "why": "Support Network and MyIntegra each run a full section on benefits (isolation, confidence, independence, wellbeing). The page only touches independence under Building on what works.",
+        "keywords": [
+          "social and community participation",
+          "community participation"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "How to choose a community participation provider",
+        "why": "MyIntegra and Support Network both have a choosing section. This is decision support that suits a money page.",
+        "keywords": [
+          "community participation ndis",
+          "ndis community participation"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Provider travel and non face to face charges",
+        "why": "MyCareSpace explains provider travel, non face to face time and short notice cancellation. The page covers only activity based transport.",
+        "keywords": [
+          "assistance with social and community participation"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Economic participation (volunteering, work and study support)",
+        "why": "MyIntegra covers the economic part of the line item name. The page lists study and volunteering in passing only.",
+        "keywords": [
+          "assistance with social economic and community participation",
+          "ndis assistance with social economic and community participation"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "What funding cannot be spent on",
+        "why": "MyCareSpace has a dedicated section on exclusions, such as activity costs and entry fees.",
+        "keywords": [
+          "ndis social and community participation"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Line item and support code reference",
+        "why": "There are 140 searches a month for the line item. Support Network and MyCareSpace reference the funding categories by name.",
+        "keywords": [
+          "increased social and community participation line item",
+          "increased social and community participation code",
+          "sccp ndis"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis community participation support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "ndis social and community participation",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 What NDIS community participation support is"
+      },
+      {
+        "keyword": "assistance with social economic and community participation",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 Funding for social and community participation"
+      },
+      {
+        "keyword": "increased social and community participation",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new funding comparison table under the funding H2"
+      },
+      {
+        "keyword": "ndis community participation",
+        "volume": 260,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "meta, H2 Where we support community participation"
+      },
+      {
+        "keyword": "social and community participation ndis",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "funding section intro sentence"
+      },
+      {
+        "keyword": "assistance with social and community participation",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": true,
+        "where": "funding section and FAQ"
+      },
+      {
+        "keyword": "community participation ndis",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": true,
+        "where": "new choosing a provider section"
+      },
+      {
+        "keyword": "community access ndis",
+        "volume": 110,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2 Ways we support community access, first sentence"
+      },
+      {
+        "keyword": "access community social and rec activities",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "funding table row naming the Core line"
+      },
+      {
+        "keyword": "ndis community participation activities",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new examples section heading"
+      },
+      {
+        "keyword": "increased social and community participation ndis examples",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "brief note in funding table, with examples"
+      },
+      {
+        "keyword": "community based supports",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "group and centre based activities section"
+      },
+      {
+        "keyword": "capacity building increased social and community participation",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "funding comparison table"
+      },
+      {
+        "keyword": "ndis assistance with social and community participation",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on which budget pays"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Community Participation Support Sydney | Abundance",
+      "meta": "NDIS community participation support in Sydney and Perth for people with complex needs. Outings planned around PEG feeds, catheters, seizures and energy levels.",
+      "h1": "NDIS Community Participation Support for People with Complex Needs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Funding for social and community participation",
+        "what": "Add a real table comparing Core Assistance with Social, Economic and Community Participation with Capacity Building Increased Social and Community Participation: what each pays for and who it suits. Use only verified NDIA category descriptions and note that Abundance delivers the Core support."
+      },
+      {
+        "action": "add",
+        "section": "Examples of NDIS community participation activities",
+        "what": "List realistic outings by goal (social, health, faith, study, volunteering), each paired with the clinical planning that makes it possible. Keep the examples tied to complex needs so the section does not repeat the one to one outings H3."
+      },
+      {
+        "action": "add",
+        "section": "Group, shared and centre based activities",
+        "what": "Expand the group programs FAQ into a short section that answers first. Explain the registration for group and centre based activities and when a shared outing can work, without listing programs that are not confirmed."
+      },
+      {
+        "action": "add",
+        "section": "Choosing a community participation provider for complex needs",
+        "what": "Give a short checklist: NDIS Registered status, nurse set outing rules, trained and consistent workers, written risk plans and response times. Mention registration briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you."
+      },
+      {
+        "action": "improve",
+        "section": "Booking, notice and cancellations",
+        "what": "Add how provider travel and non face to face time are handled in the service agreement, alongside activity based transport. For transport funding detail, mention briefly and link to /blog/ndis-transport-funding-levels."
+      },
+      {
+        "action": "add",
+        "section": "What community participation funding does not cover",
+        "what": "State plainly that the support worker's time is funded, and explain how activity costs such as tickets or meals are treated. Use only verified NDIS pricing guidance and date the check."
+      },
+      {
+        "action": "improve",
+        "section": "Building on what works",
+        "what": "Add the benefits competitors list (less isolation, confidence, routines, independence) framed through the review process. Keep the existing circle of support link."
+      },
+      {
+        "action": "improve",
+        "section": "Matching workers to the person and the activity",
+        "what": "Keep the psychosocial line brief and link to /who-we-support/mental-health-psychosocial. Add a line on how a worker is introduced before a first outing."
+      },
+      {
+        "action": "improve",
+        "section": "Where we support community participation",
+        "what": "Mention Greater Sydney and Perth briefly and link to /locations rather than naming suburbs here. State NDIS Registered status and the 10 years in business once the client confirms the wording."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema (NDIS community participation support, areaServed Greater Sydney and Perth metropolitan area, no street address), BreadcrumbList, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a community participation support worker actually do?",
+        "a": "A support worker goes with the person to take part in social, recreational and community life, such as seeing friends, shopping, sport, worship, study or volunteering. They handle the practical side, including transfers, toileting, meals and money, so the participant can focus on the outing. They stay in the background where they are not needed."
+      },
+      {
+        "q": "Is community access the same as community participation under the NDIS?",
+        "a": "Yes. Under the NDIS, community access and community participation are the same support. Plans call the budget assistance with social and community participation, planners talk about NDIS social and community participation, and families often just say community access. All of these names refer to funded help to take part in community life."
+      },
+      {
+        "q": "How will the October 2026 funding change affect regular outings?",
+        "a": "From 1 October 2026 the Australian Government is reducing funding for this category by 50 per cent. The change applies as each plan is created, reassessed or renewed over the following 12 months. Participants will be told before their plan changes. Check your current balance and plan date with your plan manager or coordinator before booking regular outings."
+      },
+      {
+        "q": "How quickly will you confirm an outing request?",
+        "a": "We confirm or decline every request within one business day. Regular weekly outings are the easiest to staff, so a standing time is best if you can book one. One-off outings depend on a suitable worker being free. If the participant is unwell on the day, tell us early so the worker can be reassigned."
+      },
+      {
+        "q": "What happens on a first outing?",
+        "a": "A first outing is deliberately small. We choose somewhere familiar, keep it short and learn what the participant enjoys and what tires them. Before going, we plan access, toilets, timing and transport and agree when to head home. Afterwards we ask what worked and adjust the next outing."
+      },
+      {
+        "q": "What happens if a health problem comes up while out?",
+        "a": "Every participant with clinical needs has written instructions for outings, covering what to carry, what to watch for and who to call. Workers do not improvise with health. If something changes while out, they follow the plan, contact the nurse or call triple zero. Naming the risk and the response in advance usually makes the outing possible."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "mycarespace.com.au",
+        "note": "Explains both the Core and Capacity Building funding lines plus provider travel, non face to face time and short notice cancellation, and carries Article and FAQPage schema with a visible update date."
+      },
+      {
+        "domain": "supportnetwork.com.au",
+        "note": "Has the most depth in the set, with 3,403 words, 32 FAQs, activities by age and a full benefits section, supported by BreadcrumbList schema."
+      },
+      {
+        "domain": "alisthub.com.au",
+        "note": "Clearly separates Core Assistance with Social and Community Participation from Capacity Building Increased Social and Community Participation, and covers support worker rates and group activities."
+      },
+      {
+        "domain": "myintegra.com.au",
+        "note": "Covers the economic participation angle, who can provide the support and how to choose a provider, with a named Person author in its BlogPosting schema."
+      },
+      {
+        "domain": "supportandconnect.com.au",
+        "note": "Ranks with a short list of five concrete activity examples, showing that searchers want specific ideas for outings."
+      }
+    ]
+  },
+  "aiUsd": 0.2017,
+  "reportAt": "2026-12-21T23:27:52.772Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
