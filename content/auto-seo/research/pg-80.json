@@ -1,0 +1,1403 @@
+{
+  "pageId": "pg-80",
+  "path": "/who-we-support/acquired-brain-injury",
+  "keyword": "acquired brain injury ndis support",
+  "createdAt": "2026-12-21T23:27:12.156Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585958",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://synapse.org.au/our-services/support-services/ndis-services/",
+      "domain": "synapse.org.au",
+      "title": "NDIS Services",
+      "position": 2
+    },
+    {
+      "url": "https://braininjurysa.org.au/services/ndis-information/",
+      "domain": "braininjurysa.org.au",
+      "title": "NDIS Information | Brain Injury SA (BISA)",
+      "position": 4
+    },
+    {
+      "url": "https://www.aruma.com.au/resources/blog/ndis-acquired-brain-injury/",
+      "domain": "aruma.com.au",
+      "title": "Acquired Brain Injury Services & NDIS Support - Aruma",
+      "position": 5
+    },
+    {
+      "url": "https://focuscare.com.au/services/acquired-brain-injuries",
+      "domain": "focuscare.com.au",
+      "title": "Acquired Brain Injuries - Focus Care",
+      "position": 6
+    },
+    {
+      "url": "https://kangaroocare.com.au/when-might-someone-with-a-brain-injury-need-complex-ndis-support/",
+      "domain": "kangaroocare.com.au",
+      "title": "When Might Someone With a Brain Injury Need Complex ...",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "abi disability",
+      "volume": 260,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "acquired brain injury services",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis epilepsy",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fnd ndis",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "epilepsy ndis",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis cerebral palsy",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0487,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585958",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:31:12.543Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/acquired-brain-injury",
+        "domain": "dataresearch.ndis.gov.au",
+        "title": "Acquired Brain Injury",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://synapse.org.au/our-services/support-services/ndis-services/",
+        "domain": "synapse.org.au",
+        "title": "NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://dataresearch.ndis.gov.au/media/2762/download?attachment",
+        "domain": "dataresearch.ndis.gov.au",
+        "title": "Participants with acquired brain injury,cerebral palsy or ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://braininjurysa.org.au/services/ndis-information/",
+        "domain": "braininjurysa.org.au",
+        "title": "NDIS Information | Brain Injury SA (BISA)",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.aruma.com.au/resources/blog/ndis-acquired-brain-injury/",
+        "domain": "aruma.com.au",
+        "title": "Acquired Brain Injury Services & NDIS Support - Aruma",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://focuscare.com.au/services/acquired-brain-injuries",
+        "domain": "focuscare.com.au",
+        "title": "Acquired Brain Injuries - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://kangaroocare.com.au/when-might-someone-with-a-brain-injury-need-complex-ndis-support/",
+        "domain": "kangaroocare.com.au",
+        "title": "When Might Someone With a Brain Injury Need Complex ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.swslhd.health.nsw.gov.au/Carers/content/pdf/NDIS/brain-injury-booklet.pdf",
+        "domain": "swslhd.health.nsw.gov.au",
+        "title": "Your guide to newly acquired brain injury and the NDIS",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.unitedforcare.com.au/in-home-care/acquired-brain-injury",
+        "domain": "unitedforcare.com.au",
+        "title": "Disability In-Home Care for Acquired Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://lifely.org.au/learn/2026/03/acquired-brain-injury-and-the-ndis/",
+        "domain": "lifely.org.au",
+        "title": "Acquired Brain Injury and the NDIS - Lifely",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/acquired-brain-injury-services-limited",
+        "domain": "ndiscommission.gov.au",
+        "title": "Acquired Brain Injury Services Limited",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.empowrd.com.au/understanding-traumatic-brain-injury-and-how-the-ndis-can-help",
+        "domain": "empowrd.com.au",
+        "title": "Living With TBI: How the NDIS Can Support Recovery",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://bbcare.com.au/disabilities/acquired-brain-injury",
+        "domain": "bbcare.com.au",
+        "title": "Acquired Brain Injury NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://absolutecarehealth.com.au/services/acquired-brain-injury-support/",
+        "domain": "absolutecarehealth.com.au",
+        "title": "Acquired Brain Injury Support Services in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://helpathandsupport.com.au/acquired-brain-injury-ndis-support/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Acquired Brain Injury ABI NDIS Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://mable.com.au/discover/acquired-brain-injury/living-with-acquired-brain-injury/",
+        "domain": "mable.com.au",
+        "title": "Living with a brain injury - Daily impacts and strategies",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.brainlink.org.au/abi-services/support-coordination",
+        "domain": "brainlink.org.au",
+        "title": "NDIS Support Coordination | BrainLink Services for ABI",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://accessiblecare.com.au/acquired-brain-injury-abi-a-compassionate-guide-to-support-and-recovery/",
+        "domain": "accessiblecare.com.au",
+        "title": "Acquired Brain Injury (ABI): A Compassionate Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://carevo.com.au/conditions/acquired-brain-injury/perth",
+        "domain": "carevo.com.au",
+        "title": "Acquired brain injury (ABI) & TBI support in Perth, WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://mindandbodysupport.com.au/acquired-brain-injury-support/",
+        "domain": "mindandbodysupport.com.au",
+        "title": "Acquired Brain Injury Support Melbourne - Mind & Body Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://abis.org.au/support-coordination/",
+        "domain": "abis.org.au",
+        "title": "SUPPORT COORDINATION",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://hildacare.com.au/our-services/acquired-brain-injury-support/",
+        "domain": "hildacare.com.au",
+        "title": "NDIS Acquired Brain Injury (ABI) Support in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.beaconsupport.com.au/ndis-service-provider/acquired-brain-injury-support-services/",
+        "domain": "beaconsupport.com.au",
+        "title": "Acquired Brain Injury Support Services For In-Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://blog.ellesoncare.com.au/post/acquired-brain-injury-support-and-ndis-services-in-perth",
+        "domain": "blog.ellesoncare.com.au",
+        "title": "Acquired brain injury support and NDIS services in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://lexmedicus.com.au/acquired-brain-injury-medical-assessments-and-implications-for-disability-claims/",
+        "domain": "lexmedicus.com.au",
+        "title": "Acquired Brain Injury Assessments & Claims",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://care1.com.au/support-options/acquired-brain-injury-abi/",
+        "domain": "care1.com.au",
+        "title": "Acquired Brain Injury (ABI) Support & Care - Care1",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://supportedcare.au/acquired-brain-injury",
+        "domain": "supportedcare.au",
+        "title": "NDIS Acquired Brain Injury Support | Accommodation & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.leapin.com.au/news/acquired-brain-injury-how-the-ndis-can-help/",
+        "domain": "leapin.com.au",
+        "title": "Acquired Brain Injury (ABI): How the NDIS can help.",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://ndsc.com.au/services/acquired-brain-injury-support",
+        "domain": "ndsc.com.au",
+        "title": "Acquired Brain Injury Support Brisbane | NDIS - NDSC",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.weya.com.au/conditions/acquired-brain-injury",
+        "domain": "weya.com.au",
+        "title": "ABI Support Workers Brisbane & Gold Coast - WEYA",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://acquiredbraininjury.com.au/faq",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Questions and answers | acquiredbraininjury.com. ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://ndis.registeredprovider.com.au/acquired-brain-injury",
+        "domain": "ndis.registeredprovider.com.au",
+        "title": "NDIS Acquired Brain Injury - NDIS Registered Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://kangaroocare.com.au/what-ndis-support-is-available-for-people-living-with-an-acquired-brain-injury/",
+        "domain": "kangaroocare.com.au",
+        "title": "NDIS Support for People with an Acquired Brain Injury in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/SupportCoordinationNelly/posts/acquired-brain-injury-abi-a-significant-ndis-eligible-condition-by-nelly-matin-i/1296858005791795/",
+        "domain": "facebook.com",
+        "title": "Acquired Brain Injury (ABI) A Significant NDIS-Eligible ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://headstogether.org.au/knowledge-hub/accessing-the-ndis-with-an-acquired-brain-injury/",
+        "domain": "headstogether.org.au",
+        "title": "Accessing the NDIS with an Acquired Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://drakemedox.com.au/our-services/acquired-brain-injury-support-services-acquired-brain-injury-support-abi-australia",
+        "domain": "drakemedox.com.au",
+        "title": "Acquired Brain Injury Care Services | Drake Medox Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.privicare.com.au/ndis-provider-services/acquired-brain-injuries",
+        "domain": "privicare.com.au",
+        "title": "Acquired Brain Injuries",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://compasscare.net.au/acquired-brain-injury-abi/",
+        "domain": "compasscare.net.au",
+        "title": "NDIS Support for Acquired Brain Injury in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.visionaryrespiteandcare.com/blog/acquired-brain-injury-abi-and-ndis-sta-a-practical-guide",
+        "domain": "visionaryrespiteandcare.com",
+        "title": "Acquired Brain Injury (ABI) and NDIS STA: A Practical Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://idealcareservices.com.au/acquired-brain-injury-ndis-support/",
+        "domain": "idealcareservices.com.au",
+        "title": "Acquired Brain Injury (ABI) and NDIS Support | iDeal Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/acquired-brain-injury/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Acquired Brain Injury NDIS Support",
+        "kind": "own"
+      },
+      {
+        "position": 42,
+        "url": "https://disabilityschemechanges.com/condition/acquired-brain-injury",
+        "domain": "disabilityschemechanges.com",
+        "title": "NDIS changes and Acquired brain injury (ABI)",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://braininjurycareandsupports.com.au/",
+        "domain": "braininjurycareandsupports.com.au",
+        "title": "Brain Injury Care and Supports — NDIS ABI, SIL & Complex ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://planhero.com.au/ndis-plan-management/for-acquired-brain-injury/",
+        "domain": "planhero.com.au",
+        "title": "Best NDIS Plan Manager For Acquired Brain Injuries",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.wyndhamelitesupportservices.com.au/conditions/acquired-brain-injury/",
+        "domain": "wyndhamelitesupportservices.com.au",
+        "title": "Acquired Brain Injury support",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://supportnest.com.au/brain-injury/",
+        "domain": "supportnest.com.au",
+        "title": "Acquired Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://invictushealth.com.au/resources/ndis-acquired-brain-injury/",
+        "domain": "invictushealth.com.au",
+        "title": "Acquired brain injury and the NDIS | Invictus Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.icare.nsw.gov.au/injured-or-ill-people/motor-accident-injuries/attendant-care/find-an-attendant-care-provider/a/acquired-brain-injury-services",
+        "domain": "icare.nsw.gov.au",
+        "title": "Acquired Brain Injury Services",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://supportnetwork.com.au/therapies-and-the-strategies-of-managing-acquired-brain-injury/",
+        "domain": "supportnetwork.com.au",
+        "title": "Acquired Brain Injury (ABI): Therapies & Recovery Strategies",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.beyondhealthservices.com.au/blogs/disability-knowlege/acquired-brain-injury-and-the-ndis-in-melbourne",
+        "domain": "beyondhealthservices.com.au",
+        "title": "Acquired Brain Injury and the NDIS in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://aicscare.net.au/acquired-brain-injury-support/",
+        "domain": "aicscare.net.au",
+        "title": "Acquired Brain Injury (ABI) Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://mable.com.au/discover/acquired-brain-injury/",
+        "domain": "mable.com.au",
+        "title": "Acquired Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.topendalliedhealth.com.au/occupational-therapy-acquired-brain-injury-ndis/",
+        "domain": "topendalliedhealth.com.au",
+        "title": "OT for Acquired Brain Injury — What NDIS Participants ... - TEAH",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://carevo.com.au/conditions/acquired-brain-injury",
+        "domain": "carevo.com.au",
+        "title": "Find acquired brain injury (ABI) & TBI support services in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://abis.org.au/",
+        "domain": "abis.org.au",
+        "title": "ABI Services: HOME",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.health.qld.gov.au/clinical-practice/referrals/statewide-specialist-services/acquired-brain-injury",
+        "domain": "health.qld.gov.au",
+        "title": "Acquired brain injury programs and services",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://enrichcare.com.au/acquired-brain-injury-support/",
+        "domain": "enrichcare.com.au",
+        "title": "Acquired Brain Injury Support - Enrich Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://valenscare.com.au/blog/a-guide-on-how-to-support-someone-with-an-acquired-brain-injury/",
+        "domain": "valenscare.com.au",
+        "title": "A Carer's Guide to Acquired Brain Injury Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://truehelp.com.au/acquired-brain-injury/",
+        "domain": "truehelp.com.au",
+        "title": "NDIS Acquired Brain Injury Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://valenscare.com.au/blog/a-guide-on-how-to-support-someone-with-an-acquired-brain-injury/",
+        "domain": "valenscare.com.au",
+        "title": "A Carer's Guide to Acquired Brain Injury Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.choicesupporttasmania.com.au/knowledge-1-1/acquired-brain-injury-treatment",
+        "domain": "choicesupporttasmania.com.au",
+        "title": "Acquired Brain Injury Treatment",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://maplecommunity.com.au/disability-support-services/brain-injury-rehabilitation-care-support/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Brain Injury Rehabilitation Support & Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://mycare4u.com.au/ndis-support-by-condition/acquired-brain-injury-support-melbourne/",
+        "domain": "mycare4u.com.au",
+        "title": "NDIS Support for Acquired Brain Injury in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.leapin.com.au/news/abi-what-you-need-to-know/",
+        "domain": "leapin.com.au",
+        "title": "Acquired Brain Injury: What You Need To Know.",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://enrichmentcare.com.au/disability-support/acquired-brain-injury-support/",
+        "domain": "enrichmentcare.com.au",
+        "title": "Acquired Brain Injury Support Workers & NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.wavecareservices.com.au/articles/acquired-brain-injury-abi-support-services-ndis-tasmania/",
+        "domain": "wavecareservices.com.au",
+        "title": "Acquired Brain Injury (ABI) Support Services under NDIS in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://psupportservices.com.au/services/acquired-brain-injury-support-services/",
+        "domain": "psupportservices.com.au",
+        "title": "Acquired Brain Injury - ABI NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.exercisematters.healthcare/post/acquired-brain-injury-and-the-ndis-accessing-rehabilitation-and-support",
+        "domain": "exercisematters.healthcare",
+        "title": "Acquired Brain Injury and NDIS Rehabilitation Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.mycarelinkau.com/conditions/acquired-brain-injury",
+        "domain": "mycarelinkau.com",
+        "title": "Acquired Brain Injury (ABI) — NDIS & Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.classylife.com.au/acquired-brain-injury/",
+        "domain": "classylife.com.au",
+        "title": "NDIS Acquired Brain Injury (ABI) Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://aussiebestcare.com.au/who-we-support/acquired-brain-injury-support/",
+        "domain": "aussiebestcare.com.au",
+        "title": "Acquired Brain Injury Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://braininjurycareandsupports.com.au/services",
+        "domain": "braininjurycareandsupports.com.au",
+        "title": "NDIS Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://acquiredbraininjury.com.au/brain-injury-support-workers",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Brain injury support workers on the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://tqn.care/high-care/brain-injury-support/",
+        "domain": "tqn.care",
+        "title": "NDIS Brain Injury Support (ABI & TBI) - TQN Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://lanara.com.au/conditions/acquired-brain-injury/",
+        "domain": "lanara.com.au",
+        "title": "NDIS Acquired Brain Injury Support Sydney - Lanara",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/61582502080672/posts/-what-supporting-someone-with-an-acquiredbraininjury-actually-looks-like-under-t/122143758495083402/",
+        "domain": "facebook.com",
+        "title": "Supporting someone with acquired brain injury under the ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://mable.com.au/discover/acquired-brain-injury/finding-support/",
+        "domain": "mable.com.au",
+        "title": "ABI support: NDIS eligibility, funding & more",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://universalcarers.com.au/resources/ndis-acquired-brain-injury-support-guide",
+        "domain": "universalcarers.com.au",
+        "title": "NDIS Acquired Brain Injury Support Guide - Universal Carers",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/brain-injury-care-supports",
+        "domain": "ndiscommission.gov.au",
+        "title": "BRAIN INJURY CARE & SUPPORTS",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://carevo.com.au/conditions/acquired-brain-injury/holder",
+        "domain": "carevo.com.au",
+        "title": "Acquired brain injury (ABI) & TBI support in Holder, ACT",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://supportedindependentliving.com.au/acquired-brain-injury-guides/",
+        "domain": "supportedindependentliving.com.au",
+        "title": "Acquired Brain Injury guides - SIL",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.choicesupporttasmania.com.au/what-is-abi-1",
+        "domain": "choicesupporttasmania.com.au",
+        "title": "Acquired Brain Injury (ABI) Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://beyondabi.asn.au/helpful-resources/brain-injury-information/",
+        "domain": "beyondabi.asn.au",
+        "title": "Brain Injury Information",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://focuscare.com.au/blog/how-to-support-someone-with-acquired-brain-injury",
+        "domain": "focuscare.com.au",
+        "title": "How To Support Someone With Acquired Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://mycarelinkau.com/services/acquired-brain-injury-support",
+        "domain": "mycarelinkau.com",
+        "title": "ABI Support Services | Acquired Brain Injury Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://acquiredbraininjury.com.au/acquired-brain-injury-ndis",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Acquired brain injury and the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.disacaresolution.com.au/news/acquired-brain-injury-abi-and-ndis-everything-you-need-to-know",
+        "domain": "disacaresolution.com.au",
+        "title": "Acquired Brain Injury (ABI) and NDIS: Everything You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://braininjurycareandsupports.com.au/ndis-information",
+        "domain": "braininjurycareandsupports.com.au",
+        "title": "NDIS Information — Eligibility, Plans & Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://mable.com.au/discover/acquired-brain-injury/managing-brain-injury/",
+        "domain": "mable.com.au",
+        "title": "Managing acquired brain injury: Treatment and support",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://vivosupport.com.au/resources.html",
+        "domain": "vivosupport.com.au",
+        "title": "Resources | VIVO Integrated Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://acquiredbraininjury.com.au/refer",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Refer a participant for brain injury support",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://carevo.com.au/conditions/acquired-brain-injury/success",
+        "domain": "carevo.com.au",
+        "title": "Acquired brain injury (ABI) & TBI support in Success, WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://braininjurycareqld.com.au/resources/local-area-coordinators",
+        "domain": "braininjurycareqld.com.au",
+        "title": "Spotting Hidden Brain Injury: A Guide for NDIS LACs in Qld",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://focuscare.com.au/blog/your-guide-to-acquired-brain-injuries",
+        "domain": "focuscare.com.au",
+        "title": "Your Guide to Acquired Brain Injuries - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://acquiredbraininjury.com.au/guides/support-for-families-and-carers",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Support for Families and Carers After a Brain Injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://acquiredbraininjury.com.au/guides/applying-to-the-ndis-after-a-brain-injury",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Applying to the NDIS after a brain injury",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://acquiredbraininjury.com.au/how-it-works",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "How it works | acquiredbraininjury.com. ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://acquiredbraininjury.com.au/",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Acquired brain injury support services",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://acquiredbraininjury.com.au/guides",
+        "domain": "acquiredbraininjury.com.au",
+        "title": "Brain injury and NDIS guides",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 41
+  },
+  "chosen": [
+    "https://synapse.org.au/our-services/support-services/ndis-services/",
+    "https://braininjurysa.org.au/services/ndis-information/",
+    "https://www.aruma.com.au/resources/blog/ndis-acquired-brain-injury/",
+    "https://focuscare.com.au/services/acquired-brain-injuries",
+    "https://kangaroocare.com.au/when-might-someone-with-a-brain-injury-need-complex-ndis-support/"
+  ],
+  "chosenAt": "2026-12-21T23:31:13.050Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support/acquired-brain-injury",
+    "ok": true,
+    "title": "Acquired Brain Injury NDIS Support | Abundance Healthcare",
+    "meta": "Acquired brain injury NDIS support in Sydney and Perth: routine, personal care and community access from consistent workers with nurse oversight.",
+    "h1": "Acquired Brain Injury NDIS Support",
+    "headings": [
+      "H1: Acquired Brain Injury NDIS Support",
+      "H2: NDIS support for acquired brain injury",
+      "H2: What support looks like day to day",
+      "H3: Routine and prompting",
+      "H3: Fatigue and memory strategies",
+      "H3: Personal care and community access",
+      "H2: Support needs after ABI: a quick guide",
+      "H2: Consistent workers who follow the therapy plan",
+      "H2: Funding for brain injury support",
+      "H2: After rehabilitation: how soon support starts",
+      "H2: Working with the rehabilitation team",
+      "H2: Behaviour changes and safety",
+      "H2: Tracking progress",
+      "H2: ABI support locations",
+      "H2: Acquired brain injury questions"
+    ],
+    "words": 1470,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://synapse.org.au/our-services/support-services/ndis-services/",
+      "ok": true,
+      "title": "NDIS Services - Synapse",
+      "meta": "Registered NDIS pre-planning, support coordination and specialised services to ensure you, or the person you are caring for, get the most suitable support.",
+      "h1": "NDIS Services",
+      "headings": [
+        "H1: NDIS Services",
+        "H3: Specialist brain injury advice, support and services to navigate and get the most from the National Disability Insur",
+        "H2: On this page",
+        "H4: More information",
+        "H4: NDIS Appeals can be accessed by anyone who:",
+        "H4: More information",
+        "H3: Assistance in Shared Living Arrangements - Supported Independent Living (SIL)",
+        "H6: NDIS CATEGORY: CORE SUPPORTS",
+        "H3: Specialist Disability Accommodation (SDA)",
+        "H6: NDIS CATEGORY: CAPITAL SUPPORTS",
+        "H3: Improved Living Arrangements",
+        "H6: NDIS CATEGORY: CAPACITY BUILDING SUPPORTS",
+        "H4: More information",
+        "H3: Assistance with Daily Living",
+        "H6: NDIS CATEGORY: CORE SUPPORTS",
+        "H3: Transport Support",
+        "H6: NDIS CATEGORY: CORE SUPPORTS",
+        "H3: Assistance with Social and Community Participation",
+        "H6: NDIS CATEGORY: CORE SUPPORTS",
+        "H3: Increased Social and Community Participation",
+        "H6: NDIS CATEGORY: CAPACITY BUILDING SUPPORTS",
+        "H3: Improved Daily Living",
+        "H6: NDIS CATEGORY: CAPACITY BUILDING SUPPORTS",
+        "H2: We’re here to help"
+      ],
+      "words": 820,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://braininjurysa.org.au/services/ndis-information/",
+      "ok": true,
+      "title": "NDIS Information | Brain Injury SA (BISA)",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: This Service is for:",
+        "H2: Brain Injury SA and the NDIS – Frequently Asked Questions",
+        "H3: What is the NDIS?",
+        "H3: How do I know if I am eligible for the NDIS?",
+        "H3: How do I apply for the NDIS?",
+        "H3: What do I do now I have my NDIS plan?",
+        "H3: What if my application for NDIS is rejected or if I am unhappy with my plan?",
+        "H3: What supports can I get through Brain Injury SA?",
+        "H2: Services and Supports",
+        "H3: Therapeutic Supports:",
+        "H4: In NDIS terms, this is called:",
+        "H3: Home & Community:",
+        "H4: In NDIS terms, this is called:",
+        "H3: Finding & Keeping a Job:",
+        "H4: In NDIS terms, this is called:",
+        "H2: How do I get more information?",
+        "H2: Primary Sidebar"
+      ],
+      "words": 1165,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Article",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.aruma.com.au/resources/blog/ndis-acquired-brain-injury/",
+      "ok": true,
+      "title": "Acquired Brain Injury Services & NDIS Support | Aruma",
+      "meta": "Learn about acquired brain injury services and support options. Discover how the NDIS funds ABI support services to help you live life on your terms.",
+      "h1": "",
+      "headings": [
+        "H2: First things first: What is an acquired brain injury (ABI)?",
+        "H2: How the NDIS supports people with acquired brain injury (ABI)",
+        "H2: Let&#8217;s explore some ways Aruma can support you.",
+        "H3: Assistance with Daily Living",
+        "H3: Social and community participation",
+        "H3: Therapeutic supports",
+        "H3: Supported Independent Living (SIL)",
+        "H2: Need support for ABI? Let&#8217;s chat",
+        "H3: Share this page",
+        "H2: You might be interested in",
+        "H3: “I had a brain tumour and days left to live”",
+        "H3: Finding the right housemate can make all the difference",
+        "H3: Sensitive Santa and a sensory-friendly Christmas this summer break: Tips for families",
+        "H2: I’m looking for...",
+        "H2: More Filters",
+        "H3: Specialist disability",
+        "H3: Number of bathrooms",
+        "H3: Accessibility features",
+        "H3: Property types",
+        "H3: Search by keyword",
+        "H3: Categories",
+        "H3: Service Search Terms",
+        "H3: Vacancy Search Terms",
+        "H3: Everything Search Terms",
+        "H2: Get in touch"
+      ],
+      "words": 1016,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ReadAction",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://focuscare.com.au/services/acquired-brain-injuries",
+      "ok": true,
+      "title": "Acquired Brain Injuries",
+      "meta": "Fully accredited by ACIA, we work closely with you and your team of Allied Health Professionals and Case Managers to provide services that suit you and your individual needs.",
+      "h1": "Acquired Brain Injuries",
+      "headings": [
+        "H2: Services",
+        "H2: About",
+        "H1: Acquired Brain Injuries",
+        "H2: &ldquo; Living life on my own terms. That's my focus. &rdquo;",
+        "H2: How we can help",
+        "H2: Specialist Attendant Care services",
+        "H2: ACQUIRED BRAIN INJURY SERVICES",
+        "H2: Creative Therapies",
+        "H2: The Montessori Method of Care",
+        "H2: Testimonials",
+        "H2: ABI care FAQs",
+        "H2: Related resources",
+        "H2: Speak to our care team today to get started ."
+      ],
+      "words": 1769,
+      "faqs": 1,
+      "schemaTypes": [
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Organization",
+        "PostalAddress",
+        "ContactPoint",
+        "AggregateRating",
+        "Review",
+        "Person",
+        "Rating",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://kangaroocare.com.au/when-might-someone-with-a-brain-injury-need-complex-ndis-support/",
+      "ok": true,
+      "title": "When Might Someone With a Brain Injury Need Complex NDIS Support? - Kangaroocare",
+      "meta": "Learn when someone with a brain injury may need complex NDIS support in Melbourne, including daily living, personal care, mobility and high-intensity support.",
+      "h1": "When Might Someone With a Brain Injury Need Complex NDIS Support?",
+      "headings": [
+        "H1: When Might Someone With a Brain Injury Need Complex NDIS Support?",
+        "H2: Understanding Complex Support Needs After a Brain Injury",
+        "H3: When Can a Brain Injury Lead to Complex Support Needs?",
+        "H4: Physical and Mobility Challenges",
+        "H4: Cognitive and Memory Difficulties",
+        "H4: Communication Challenges",
+        "H4: Personal Care Requirements",
+        "H3: What Does Complex NDIS Support Look Like?",
+        "H3: When Might High-Intensity Support Be Needed?",
+        "H3: Supporting Someone With an Acquired Brain Injury at Home",
+        "H3: Why Consistency Matters in Brain Injury Support",
+        "H3: Finding Brain Injury Support in Melbourne",
+        "H3: How Kangaroo Care Can Support Participants With Complex Needs",
+        "H3: Supporting Independence After Brain Injury",
+        "H3: How Kangaroo Care Can Support You With Complex NDIS Needs",
+        "H3: Contact Kangaroo Care",
+        "H3: FAQs",
+        "H3: Leave a Reply Cancel reply",
+        "H2: Recent Posts",
+        "H3: What NDIS Housing Options Are Available for Participants in Brisbane?",
+        "H3: Building Confidence Through Skill Development with Personalised NDIS Services in Brisbane",
+        "H3: Beyond Basic Support: Understanding Complex Disability Care in Melbourne",
+        "H3: How Can NDIS Support Help People Rebuild Daily Routines After a Stroke?",
+        "H3: How Can Disability Support Help People With Multiple Health and Care Needs?",
+        "H3: What Should You Look for When Choosing a Registered NDIS Provider in Melbourne?",
+        "H3: Drop us a Line",
+        "H2: WE SUPPORT",
+        "H2: Proud participant of the UN Global Compact in support of strengthening corporate sustainability practices",
+        "H4: Useful Links",
+        "H4: Services",
+        "H4: We’re Available",
+        "H2: ©2026, Kangaroocare. All Rights Reserved. | Website by FMI"
+      ],
+      "words": 1969,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already beats the five ranking competitors on structure and FAQs: 1,470 words, 6 visible FAQs and the only comparison table in the set, against 0 to 1 FAQs and no tables on any competitor page. Its biggest gaps are the lack of any schema (every competitor has at least 9 types), no reviews or testimonials, and thinner coverage of living arrangements, communication changes and high intensity needs that Synapse, Aruma and Kangaroocare cover.",
+    "scoreNow": 69,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers daily living, personal care, community access, funding, behaviour and rehab handover, but it does not cover living arrangements (SIL on 2 of 5 competitors, SDA on 1), communication changes (Kangaroocare) or complex and high intensity needs (Kangaroocare)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The primary keyword appears verbatim in the title, H1 and opening paragraph, but 'abi disability' (260/mo) is absent and 'acquired brain injury services' (170/mo) appears only as the close variant 'acquired brain injury support services'."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 6 commercial FAQs against 0 to 1 on each competitor, but it does not answer which NDIS budget covers ABI support or what complex or high intensity support means for ABI."
+      },
+      {
+        "area": "Depth and length",
+        "points": 8,
+        "max": 10,
+        "reason": "At 1,470 words the page is above the competitor average of about 1,350, but below Kangaroocare (1,969) and Focuscare (1,769), which go deeper on communication, high intensity needs and specialist care."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 14,
+        "max": 15,
+        "reason": "The page has 15 clear headings and 1 effect-to-support table where all 5 competitors have 0 tables, and it lacks only a short at-a-glance funding or support category table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema at all, while all 5 competitors carry 9 to 12 types including BreadcrumbList and Organization, and Focuscare also uses FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows NDIS registration (Reg ID 4-JCLD6XE) and nurse oversight, but it shows no reviews and no years of experience, while Focuscare shows testimonials and an AggregateRating."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Plain definition of ABI and NDIS eligibility",
+        "evidence": "H2: NDIS support for acquired brain injury (any damage to the brain after birth... before 65 and meet the access requirements)"
+      },
+      {
+        "topic": "Daily routine and prompting",
+        "evidence": "H3: Routine and prompting"
+      },
+      {
+        "topic": "Fatigue and memory strategies",
+        "evidence": "H3: Fatigue and memory strategies"
+      },
+      {
+        "topic": "Personal care and community access",
+        "evidence": "H3: Personal care and community access"
+      },
+      {
+        "topic": "Effect-to-support comparison table",
+        "evidence": "H2: Support needs after ABI: a quick guide (6-row table)"
+      },
+      {
+        "topic": "Consistent workers following the therapy plan",
+        "evidence": "H2: Consistent workers who follow the therapy plan"
+      },
+      {
+        "topic": "Funding: Core Supports, Capacity Building, compensation schemes",
+        "evidence": "H2: Funding for brain injury support"
+      },
+      {
+        "topic": "Start of support after rehabilitation",
+        "evidence": "H2: After rehabilitation: how soon support starts"
+      },
+      {
+        "topic": "Behaviour changes and behaviour support plans",
+        "evidence": "H2: Behaviour changes and safety"
+      },
+      {
+        "topic": "NDIS registration",
+        "evidence": "Registered NDIS provider, Reg ID 4-JCLD6XE."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the page",
+        "why": "All 5 competitors carry schema (BreadcrumbList and Organization on every one, FAQPage on Focuscare); this page has none.",
+        "keywords": [
+          "acquired brain injury ndis support"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "ABI as a disability under the NDIS",
+        "why": "'abi disability' is the highest-volume term in the set (260/mo) and is not used. Aruma and BISA both frame ABI as a disability and explain how the NDIS supports it.",
+        "keywords": [
+          "abi disability"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Acquired brain injury services listed by NDIS category",
+        "why": "'acquired brain injury services' gets 170/mo. Synapse, Aruma and BISA list services under NDIS category names (Assistance with Daily Living, Social and Community Participation).",
+        "keywords": [
+          "acquired brain injury services"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Reviews and testimonials from ABI participants or families",
+        "why": "Focuscare shows testimonials and an AggregateRating. This page shows no review evidence. Use real Google Business Profile reviews only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Communication changes after brain injury",
+        "why": "Kangaroocare gives communication challenges its own section. This page names speech pathologists only in an FAQ.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Complex and high intensity support after ABI",
+        "why": "Kangaroocare's whole page is about when a brain injury needs complex or high intensity support. This page mentions nurse oversight but not high intensity needs.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Living arrangements (SIL, SDA)",
+        "why": "Synapse and Aruma cover Supported Independent Living, and Synapse covers SDA. Only add this if the client confirms it offers these supports.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Getting onto the NDIS and plan reviews after ABI",
+        "why": "BISA and Synapse cover applying, eligibility and appeals. This is informational, so mention it briefly and link to the existing guide.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Transport support after brain injury",
+        "why": "Synapse lists Transport Support as a Core Supports category. Many people with ABI cannot drive after the injury.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Seizures after brain injury",
+        "why": "'ndis epilepsy' (110/mo) and 'epilepsy ndis' (70/mo) are related. Only mention seizure support if the client confirms its workers and nurses deliver it.",
+        "keywords": [
+          "ndis epilepsy",
+          "epilepsy ndis"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "acquired brain injury ndis support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "abi disability",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: NDIS support for acquired brain injury, definition paragraph"
+      },
+      {
+        "keyword": "acquired brain injury services",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: What support looks like day to day, and meta description"
+      },
+      {
+        "keyword": "ndis epilepsy",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Support needs after ABI: a quick guide, as a table row only if the client confirms seizure support"
+      }
+    ],
+    "recommended": {
+      "title": "Acquired Brain Injury NDIS Support Sydney | Abundance",
+      "meta": "Acquired brain injury NDIS support in Sydney and Perth: routines, personal care and community access from a small, consistent team. Registered NDIS provider.",
+      "h1": "Acquired Brain Injury NDIS Support in Sydney and Perth"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "NDIS support for acquired brain injury",
+        "what": "Add one sentence that names ABI as a disability the NDIS recognises, so 'abi disability' sits naturally next to the existing definition. Keep the answer-first definition as the lead."
+      },
+      {
+        "action": "improve",
+        "section": "What support looks like day to day",
+        "what": "Name the acquired brain injury services delivered under their NDIS category names (Assistance with Daily Living, Assistance with Social and Community Participation). Mention community access briefly and link to /services/participate-in-community."
+      },
+      {
+        "action": "add",
+        "section": "Communication changes after brain injury",
+        "what": "Explain how workers follow the speech pathologist's strategies for word-finding, slower processing and following conversations. Describe only practices the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "When ABI support needs nursing or high intensity care",
+        "what": "Explain when a brain injury brings health needs that call for nurse oversight, and how the nurse's plan guides workers. Mention it briefly and link to /blog/ndis-high-intensity-support-criteria and /services/community-nursing-care."
+      },
+      {
+        "action": "improve",
+        "section": "After rehabilitation: how soon support starts",
+        "what": "Keep the discharge timing answer. Mention the discharge planner process briefly and link to /for-referrers/hospital-discharge-planners rather than covering hospital-to-home support in full."
+      },
+      {
+        "action": "improve",
+        "section": "Funding for brain injury support",
+        "what": "Add a short table with columns NDIS budget, what it covers for ABI, example support, drawn only from the existing Core Supports and Capacity Building facts. Link transport mentions to /services/assist-travel-transport."
+      },
+      {
+        "action": "add",
+        "section": "Living arrangements after brain injury",
+        "what": "Add this only if the client confirms it offers SIL or supports people in SDA. Otherwise skip the section and record it as a client decision."
+      },
+      {
+        "action": "improve",
+        "section": "ABI support locations",
+        "what": "Mention the Sydney and Perth coverage briefly and link to /locations rather than listing suburbs on this page."
+      },
+      {
+        "action": "add",
+        "section": "What families say",
+        "what": "Add real reviews from the connected Google Business Profile that mention brain injury support, and state the 10 years in business as a trust line. Do not write placeholder testimonials."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema (serviceType acquired brain injury NDIS support, areaServed Sydney and Perth, provider Organization) and BreadcrumbList. Add FAQPage that mirrors the 6 visible FAQs word for word, with no street address."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is acquired brain injury covered by the NDIS?",
+        "a": "Yes, for people who acquire the injury before 65 and meet the access requirements. The NDIS funds support workers, therapy, equipment and other supports related to the disability. If the injury is covered by a compensation scheme, such as a motor accident or workplace scheme, that scheme may fund the supports instead."
+      },
+      {
+        "q": "Is a stroke an acquired brain injury?",
+        "a": "Yes. A stroke damages the brain by interrupting its blood supply, so it is one cause of acquired brain injury. Other causes include trauma, lack of oxygen, infection, tumours and alcohol or drug use. Support starts from how the injury affects daily life, not from what caused it."
+      },
+      {
+        "q": "Which NDIS budget pays for brain injury support?",
+        "a": "Brain injury support is funded mostly from the NDIS Core Supports budget, with therapy funded from Capacity Building. Abundance Healthcare Group charges within the NDIA's current price limits and lists every support in the service agreement, so you can see where each dollar of the plan is going."
+      },
+      {
+        "q": "Will the same workers attend?",
+        "a": "That is the aim. We build a small team so the therapy strategies are applied the same way every day. When someone is away, the replacement is a worker who has already read the written routine and the therapy recommendations, so the person does not have to relearn the day."
+      },
+      {
+        "q": "Can support start straight after rehab?",
+        "a": "Yes, if we know the discharge date. Tell us as early as possible. Before discharge, we meet the person, read the therapy plan and brief the workers, so support begins on the first day home. We reply to enquiries about capacity within one business day."
+      },
+      {
+        "q": "Can you support behaviours of concern after a brain injury?",
+        "a": "Yes. We support people whose behaviour has changed after injury, working to a behaviour support plan written by a registered practitioner. We do not write those plans ourselves. We review each referral to make sure we can keep everyone safe, and we use a restrictive practice only if a current, authorised plan includes it."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "synapse.org.au",
+        "note": "Maps every brain injury service to its NDIS support category, including SIL, SDA and transport, so readers see exactly which budget pays for what."
+      },
+      {
+        "domain": "braininjurysa.org.au",
+        "note": "Answers the eligibility, application, plan and appeal questions families ask first, and translates its services into NDIS terms."
+      },
+      {
+        "domain": "aruma.com.au",
+        "note": "Opens with a clear 'what is an ABI' section, then lists services including Supported Independent Living and therapeutic supports."
+      },
+      {
+        "domain": "focuscare.com.au",
+        "note": "Shows testimonials with AggregateRating and Review schema plus FAQPage markup, which gives stronger visible and structured trust signals."
+      },
+      {
+        "domain": "kangaroocare.com.au",
+        "note": "Goes deepest on complex and high intensity needs, covering communication, cognitive and mobility challenges in their own sections across 1,969 words."
+      }
+    ]
+  },
+  "aiUsd": 0.18,
+  "reportAt": "2026-12-21T23:32:16.094Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
