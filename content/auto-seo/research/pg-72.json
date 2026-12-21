@@ -1,0 +1,1463 @@
+{
+  "pageId": "pg-72",
+  "path": "/services/community-nursing-care",
+  "keyword": "ndis community nursing care at home",
+  "createdAt": "2026-12-21T23:12:23.285Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585934",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://advancecareagency.com.au/community-nursing-services-sydney/",
+      "domain": "advancecareagency.com.au",
+      "title": "NDIS Community Nursing Care",
+      "position": 1
+    },
+    {
+      "url": "https://wisehealthcare.com.au/community-nursing-care",
+      "domain": "wisehealthcare.com.au",
+      "title": "NDIS Community Nursing Care",
+      "position": 2
+    },
+    {
+      "url": "https://www.westernsupportservices.com.au/ndis-community-nursing-care-melbourne/",
+      "domain": "westernsupportservices.com.au",
+      "title": "NDIS Community Nursing Care Services in Melbourne",
+      "position": 3
+    },
+    {
+      "url": "https://careau.com.au/how-ndis-high-intensity-community-nursing-supports-participants-with-complex-medical-needs-at-home/",
+      "domain": "careau.com.au",
+      "title": "NDIS High Intensity Community Nursing for Complex ...",
+      "position": 4
+    },
+    {
+      "url": "https://pearlhomecare.com.au/service/community-nursing-services/",
+      "domain": "pearlhomecare.com.au",
+      "title": "Community Nursing Services | In-Home Clinical Support",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "nursing community",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis nurses",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis nursing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skilled nursing care facilities",
+      "volume": 170,
+      "difficulty": 38,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vicna agency",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wise west connect",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community nursing care",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "community nursing services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis community nursing care",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis nursing services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "specialist nursing services",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis community nursing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nursewise",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "24/7 nursing agency",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "start nursing services",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0505,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585934",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T23:16:48.874Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://advancecareagency.com.au/community-nursing-services-sydney/",
+        "domain": "advancecareagency.com.au",
+        "title": "NDIS Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://wisehealthcare.com.au/community-nursing-care",
+        "domain": "wisehealthcare.com.au",
+        "title": "NDIS Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.westernsupportservices.com.au/ndis-community-nursing-care-melbourne/",
+        "domain": "westernsupportservices.com.au",
+        "title": "NDIS Community Nursing Care Services in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://careau.com.au/how-ndis-high-intensity-community-nursing-supports-participants-with-complex-medical-needs-at-home/",
+        "domain": "careau.com.au",
+        "title": "NDIS High Intensity Community Nursing for Complex ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://pearlhomecare.com.au/service/community-nursing-services/",
+        "domain": "pearlhomecare.com.au",
+        "title": "Community Nursing Services | In-Home Clinical Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://accessiblecare.com.au/ndis-community-nursing-adelaide-compassionate-clinical-care-at-home/",
+        "domain": "accessiblecare.com.au",
+        "title": "NDIS Community Nursing Adelaide - Accessible Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "own"
+      },
+      {
+        "position": 8,
+        "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+        "domain": "athomecare.au",
+        "title": "In Home Disability Nursing Services Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://qcah.com.au/difference-between-home-care-and-community-nursing-ndis/",
+        "domain": "qcah.com.au",
+        "title": "Home Care vs Community Nursing NDIS | Key Differences",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.phomecare.com.au/home-nursing-care/",
+        "domain": "phomecare.com.au",
+        "title": "Specialized Home Nursing Care NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://solvecare.com.au/ndis-community-nursing-what-is-covered-and-how-can-it-support-you-at-home/",
+        "domain": "solvecare.com.au",
+        "title": "NDIS Community Nursing: A Guide to Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://compassionwings.com.au/blog/home-care-vs-community-nursing-under-ndis-whats-difference/",
+        "domain": "compassionwings.com.au",
+        "title": "Home Care vs Community Nursing Under NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://ndsc.com.au/services/community-nursing-care",
+        "domain": "ndsc.com.au",
+        "title": "NDIS community nursing care - NDSC",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://alpinecaregroup.com.au/what-is-ndis-community-nursing-care-guide-wa-perth/",
+        "domain": "alpinecaregroup.com.au",
+        "title": "What Is NDIS Community Nursing Care? A Simple Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://alphacommunitycare.com.au/services/community-nursing-care/",
+        "domain": "alphacommunitycare.com.au",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://healathome.com.au/what-is-ndis-community-nursing-in-melbourne/",
+        "domain": "healathome.com.au",
+        "title": "NDIS Community Nursing Care Melbourne | Heal at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://ekaacare.com.au/community-nursing-care/",
+        "domain": "ekaacare.com.au",
+        "title": "NDIS Community Nursing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://healsoul.com.au/services/community-nursing-care/",
+        "domain": "healsoul.com.au",
+        "title": "NDIS Community Nursing Care in Melbourne & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://ambienceforliving.com.au/ndis-community-nursing-care/",
+        "domain": "ambienceforliving.com.au",
+        "title": "NDIS Community Nursing Care - Ambience for Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://guardiandisabilityservices.com.au/blog/community-nursing-care-compassionate-in-home-nursing-support/",
+        "domain": "guardiandisabilityservices.com.au",
+        "title": "Community Nursing Care | Compassionate In-Home Nursing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://pearlhomecare.com.au/service/community-nursing-services/",
+        "domain": "pearlhomecare.com.au",
+        "title": "Community Nursing Services | In-Home Clinical Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://careable.com.au/services/community-nursing",
+        "domain": "careable.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://blue-iris.com.au/service/community-nursing/",
+        "domain": "blue-iris.com.au",
+        "title": "Community Nursing Services | NDIS Clinical Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://paradisecommunityservices.com.au/ndis-community-nursing-care/",
+        "domain": "paradisecommunityservices.com.au",
+        "title": "NDIS Community Nursing Care Perth | In-Home ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://greaternortherncs.com.au/services/community-nursing-melbourne/",
+        "domain": "greaternortherncs.com.au",
+        "title": "Community Nursing Melbourne — safe, skilled care at home",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://1careconnect.com.au/in-home-disability-care/",
+        "domain": "1careconnect.com.au",
+        "title": "NDIS Home Care Sydney: In Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://focalcareservices.com.au/community-nursing-care/",
+        "domain": "focalcareservices.com.au",
+        "title": "NDIS Community Nursing Care in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.ndis.gov.au/participants/home-and-living",
+        "domain": "ndis.gov.au",
+        "title": "Home and living",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://medihealthconnect.au/community-nursing-care",
+        "domain": "medihealthconnect.au",
+        "title": "NDIS Community Nursing Care | Home Nursing SE QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://aptos.com.au/how-community-nursing-supports-health-and-independence-under-the-ndis/",
+        "domain": "aptos.com.au",
+        "title": "NDIS Community Nursing | In-Home Nursing Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://hildacare.com.au/our-services/ndis-community-nursing-melbourne/",
+        "domain": "hildacare.com.au",
+        "title": "NDIS Community Nursing Melbourne | 4.9★ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://rahacommunitycare.com.au/services/community-nursing-and-in-home-care-services-for-adults-ndis-code-0114",
+        "domain": "rahacommunitycare.com.au",
+        "title": "Community Nursing & In Home Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://a2zcareplus.com.au/ndis-community-nursing-care/",
+        "domain": "a2zcareplus.com.au",
+        "title": "NDIS Community Nursing Care: 7 Things to Know (Easy ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.homecaring.com.au/complex-care/",
+        "domain": "homecaring.com.au",
+        "title": "Complex care at home for NDIS and aged care",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://sadisabilitycare.com.au/community-nursing-adelaide/",
+        "domain": "sadisabilitycare.com.au",
+        "title": "NDIS Community Nursing Adelaide | In-Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.definedcommunitycare.com.au/community-nursing/",
+        "domain": "definedcommunitycare.com.au",
+        "title": "Community Nursing Care in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://greathopeservices.com.au/community-nursing/",
+        "domain": "greathopeservices.com.au",
+        "title": "NDIS Community Nursing Care Services Canberra",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://easability.com.au/blog/community-nursing-how-it-works/",
+        "domain": "easability.com.au",
+        "title": "Community Nursing Australia | NDIS Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://prohealthservices.com.au/services/community-nursing-care/",
+        "domain": "prohealthservices.com.au",
+        "title": "Community Nursing Care at Home in Penrith | NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://wellvibe.com.au/services/community-nursing/",
+        "domain": "wellvibe.com.au",
+        "title": "In Home Nursing Care Services Melbourne - WellVibe",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://compassionwings.com.au/blog/how-home-nursing-care-ndis-can-give-you-a-home-like-feel/",
+        "domain": "compassionwings.com.au",
+        "title": "How In-Home Nursing Care NDIS Can Give You a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.nestedcaregroup.com.au/blog/nursing-care-at-home-perth-support-at-home-ndis",
+        "domain": "nestedcaregroup.com.au",
+        "title": "Nursing Care at Home in Perth: Support at Home and the ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://valuecare.org.au/community-participation-services/community-nursing-services/",
+        "domain": "valuecare.org.au",
+        "title": "Community Nursing Services - Value Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.unitedforcare.com.au/in-home-community-care",
+        "domain": "unitedforcare.com.au",
+        "title": "NDIS In-Home & Community Care For People With Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.newaydisability.com.au/ndis-community-nursing-care-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://belivecare.com.au/service/community-nursing-care/",
+        "domain": "belivecare.com.au",
+        "title": "NDIS Community Nursing Care Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://kindlycareaustralia.com.au/community-nursing-melbourne-vic/",
+        "domain": "kindlycareaustralia.com.au",
+        "title": "Community Nursing Melbourne | 24/7 Nursing Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://daracaregroup.com.au/community-nursing-care/",
+        "domain": "daracaregroup.com.au",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.achievedisabilitycare.com.au/service/community-nursing-care/",
+        "domain": "achievedisabilitycare.com.au",
+        "title": "NDIS Community Nursing Care Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://accessiblecare.com.au/ndis-community-nursing-services-home-based-support-that-fits-your-needs/",
+        "domain": "accessiblecare.com.au",
+        "title": "NDIS Community Nursing Services: Home-Based Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://assistance4you.com.au/services/community-nursing-care/",
+        "domain": "assistance4you.com.au",
+        "title": "Community nursing care | NDIS Services | Assistance For ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.ndns.com.au/programs",
+        "domain": "ndns.com.au",
+        "title": "Funding & Care Programs (Support at Home, CHSP, NDIS)",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://dialcareservices.com.au/community-nursing",
+        "domain": "dialcareservices.com.au",
+        "title": "NDIS Community Nursing Care Services for Vulnerable Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://mycommunityhealth.com.au/ndis-nursing-services-transform-home-care-in-australia/",
+        "domain": "mycommunityhealth.com.au",
+        "title": "NDIS Nursing Services Transform Home Care in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://lifewithpurposehomecare.com.au/community-nursing-care",
+        "domain": "lifewithpurposehomecare.com.au",
+        "title": "Community Nursing Care | NDIS & Aged Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.causewecare.com.au/community-nursing/",
+        "domain": "causewecare.com.au",
+        "title": "Community Nursing | NDIS Home Nursing Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://allaroundfamilycare.com.au/community-nursing-care/",
+        "domain": "allaroundfamilycare.com.au",
+        "title": "NDIS Community Nursing Care Services Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://aussiebridgecare.com.au/community-nursing-care",
+        "domain": "aussiebridgecare.com.au",
+        "title": "NDIS Community Nursing Brisbane | Nurse Home Visits",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://enablingcommunities.com.au/services/community-nursing-care/",
+        "domain": "enablingcommunities.com.au",
+        "title": "NDIS Community Nursing Care Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://wonderlivescare.com.au/supports/community-nursing",
+        "domain": "wonderlivescare.com.au",
+        "title": "Community Nursing Care | Wonder Lives Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://nepevecareservices.com.au/our-services/community-nursing-services/",
+        "domain": "nepevecareservices.com.au",
+        "title": "NDIS Community Nursing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.help4heroes.com.au/services/community-nursing-care/",
+        "domain": "help4heroes.com.au",
+        "title": "Registered NDIS Community Nursing Care In Queensland",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.macquariecare.com.au/community-nursing-care/",
+        "domain": "macquariecare.com.au",
+        "title": "NDIS Community Nursing Care - Macquarie Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://adaptivehomecare.com.au/community-nursing-care-sunshine-coast/",
+        "domain": "adaptivehomecare.com.au",
+        "title": "NDIS Community Nursing Care in Sunshine Coast - Call Us!",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.envisioncare.com.au/community-nursing-care/",
+        "domain": "envisioncare.com.au",
+        "title": "NDIS Community Nursing Care Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://care4community.com.au/in-home-community-support/",
+        "domain": "care4community.com.au",
+        "title": "In-Home & Community Support - Care 4 Community",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://gencareservices.com.au/services/community-nursing",
+        "domain": "gencareservices.com.au",
+        "title": "NDIS Community Nursing Victoria | Gencare",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://riseoncaring.com/community-nursing-care/",
+        "domain": "riseoncaring.com",
+        "title": "NDIS Community Nursing Care at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://kuremara.com.au/ndis-melbourne/in-home-support/",
+        "domain": "kuremara.com.au",
+        "title": "NDIS In-Home Care Support Services Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.nursingandsupportservices.com.au/ndis-community-nursing",
+        "domain": "nursingandsupportservices.com.au",
+        "title": "NDIS Community Nursing Care in Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.newdawnss.com.au/services/community-nursing/",
+        "domain": "newdawnss.com.au",
+        "title": "NDIS Community Nursing Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://nursedcare.com.au/ndis-community-nursing-care-compassionate-in-home-health-support/",
+        "domain": "nursedcare.com.au",
+        "title": "NDIS Community Nursing Care: Expert Home Health Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://compassionwings.com.au/advanced-nursing-care-adelaide-sa/",
+        "domain": "compassionwings.com.au",
+        "title": "Expert NDIS Community Nursing Care Serivces in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.ultimate247care.com.au/community-nursing-care",
+        "domain": "ultimate247care.com.au",
+        "title": "Community Nursing Care Perth | NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://aussielifecare.com.au/service/ndis-nursing-care-services/",
+        "domain": "aussielifecare.com.au",
+        "title": "In Home Nursing Care in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://weempowerdisability.com.au/ndis-community-nursing-mpowering-participants/",
+        "domain": "weempowerdisability.com.au",
+        "title": "NDIS Community Nursing: Empowering Participants ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://mhcare.com.au/community-nursing-melbourne/",
+        "domain": "mhcare.com.au",
+        "title": "NDIS Community Nursing Melbourne | MHCare Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.idealcommunitycare.com.au/service/community-nursing-care/",
+        "domain": "idealcommunitycare.com.au",
+        "title": "Community Nursing Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.carein.com.au/services/community-nursing-care",
+        "domain": "carein.com.au",
+        "title": "Community Nursing Care | Care In NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://care1st.com.au/ndis-community-nursing.php",
+        "domain": "care1st.com.au",
+        "title": "NDIS Community Nursing Services in Melbourne - Care1st",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://7dayscare.com.au/ndis-services/daily-living-home-care/home-health-nursing-services/",
+        "domain": "7dayscare.com.au",
+        "title": "NDIS Home Nursing Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://msrcare.com.au/complete-guide-to-ndis-community-nursing-care-australia/",
+        "domain": "msrcare.com.au",
+        "title": "Complete Guide to NDIS Community Nursing Care Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://ourcommunityourcare.com.au/community-nursing-service/",
+        "domain": "ourcommunityourcare.com.au",
+        "title": "NDIS Community Nursing Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://melbournecareability.com.au/services/community-nursing/",
+        "domain": "melbournecareability.com.au",
+        "title": "NDIS Community Nursing Care at Home | Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://medihealthconnect.au/brisbane",
+        "domain": "medihealthconnect.au",
+        "title": "Community & Home Nursing Brisbane | NDIS Nurses",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.aussiecareservices.com.au/community-nursing",
+        "domain": "aussiecareservices.com.au",
+        "title": "Community Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.sasupport.com.au/community-nursing/",
+        "domain": "sasupport.com.au",
+        "title": "Community Nursing – SA Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://careau.com.au/community-nursing-ndis-victoria-in-home-expert-care-tips/",
+        "domain": "careau.com.au",
+        "title": "Community Nursing NDIS Victoria: Expert Care in Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://completeconnect.ndisprovidersaustralia.com.au/home-care/",
+        "domain": "completeconnect.ndisprovidersaustralia.com.au",
+        "title": "NDIS Home Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://happyinthehome.org/ndis",
+        "domain": "happyinthehome.org",
+        "title": "Support at Home (Australia-Wide) & NDIS Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://nursingcentredcareaustralia.com.au/in-home-supports/daily-personal-activities/",
+        "domain": "nursingcentredcareaustralia.com.au",
+        "title": "Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://multichoicehealthcare.com.au/homecare-nursing-services.php",
+        "domain": "multichoicehealthcare.com.au",
+        "title": "NDIS Homecare Nursing Services Perth | Complex Care at ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://australianfamilysupport.com.au/ndis-community-nursing-adelaide-sa/",
+        "domain": "australianfamilysupport.com.au",
+        "title": "Community Nursing Adelaide | NDIS Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://netacare.org.au/help-at-home",
+        "domain": "netacare.org.au",
+        "title": "Donate",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://velvetcare.com.au/services/community-nursing-care/",
+        "domain": "velvetcare.com.au",
+        "title": "NDIS Community Nursing Care in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://westcoasthealthservices.com.au/ndis-community-nursing-care-perth/",
+        "domain": "westcoasthealthservices.com.au",
+        "title": "NDIS Community Nursing Perth – Caring Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://nationaldisabilityservicesaustralia.au/community-nursing-care.php",
+        "domain": "nationaldisabilityservicesaustralia.au",
+        "title": "Community Nursing Care for NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://wecarevitality.com.au/nursing-and-clinical-care/",
+        "domain": "wecarevitality.com.au",
+        "title": "Nursing & Clinical Care at Home | NDIS 0114",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://www.bcd.org.au/news/athomenursing",
+        "domain": "bcd.org.au",
+        "title": "Nursing Services at Home: Support for Your Loved One ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 7
+  },
+  "chosen": [
+    "https://advancecareagency.com.au/community-nursing-services-sydney/",
+    "https://wisehealthcare.com.au/community-nursing-care",
+    "https://www.westernsupportservices.com.au/ndis-community-nursing-care-melbourne/",
+    "https://careau.com.au/how-ndis-high-intensity-community-nursing-supports-participants-with-complex-medical-needs-at-home/",
+    "https://pearlhomecare.com.au/service/community-nursing-services/"
+  ],
+  "chosenAt": "2026-12-21T23:16:48.991Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/services/community-nursing-care",
+    "ok": true,
+    "title": "NDIS Community Nursing Care at Home | Abundance Healthcare",
+    "meta": "NDIS community nursing care at home from registered nurses in Sydney and Perth: wound, catheter, PEG, continence and medication care. Group 0114.",
+    "h1": "NDIS Community Nursing Care at Home",
+    "headings": [
+      "H1: NDIS Community Nursing Care at Home",
+      "H2: What NDIS community nursing care covers",
+      "H2: Nursing care our registered nurses provide",
+      "H3: Wound care",
+      "H3: Catheter care and changes",
+      "H3: Enteral feeding and PEG management",
+      "H3: Continence and bowel care",
+      "H3: Medication management",
+      "H3: Clinical assessment and care planning",
+      "H2: Does this need a nurse or a support worker?",
+      "H2: Who the nurses are",
+      "H2: How NDIS nursing is funded",
+      "H2: How quickly a nurse can visit",
+      "H2: What a first nursing visit involves",
+      "H2: Clinical governance and what happens if something changes",
+      "H2: Care plan reviews and reporting to coordinators",
+      "H2: Where our community nurses visit",
+      "H2: NDIS nursing questions"
+    ],
+    "words": 2027,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://advancecareagency.com.au/community-nursing-services-sydney/",
+      "ok": true,
+      "title": "NDIS Community Nursing Care - Advance Care Agency",
+      "meta": "Professional NDIS community nursing services in Sydney. Supporting your health goals and daily living so you can thrive comfortably in your own home. Contact Us.",
+      "h1": "NDIS Community Nursing Care Services Sydney",
+      "headings": [
+        "H1: NDIS Community Nursing Care Services Sydney",
+        "H2: Community Nursing Care Focused on Comfort, Health & Independence",
+        "H2: Our Community Nursing Services in Sydney",
+        "H3: Medication Management",
+        "H3: Wound Care & Dressing Changes",
+        "H3: Continence Assessment & Care",
+        "H3: Catheter Care & Support",
+        "H3: Diabetes Management Support",
+        "H3: PEG Feeding & Enteral Nutrition",
+        "H3: Post-Hospital & Recovery Nursing Care",
+        "H3: In-Home Clinical Nursing Services",
+        "H2: Benefits of Choosing Us as Your Community Nursing Care Provider",
+        "H3: Reduce Hospital Visits",
+        "H3: Gain Greater Independence",
+        "H3: Personalised Clinical Support",
+        "H3: Ongoing Health Monitoring",
+        "H3: Support for Families & Carers",
+        "H3: Flexible Nursing Care Plans",
+        "H2: How We Ensure Quality Community Nursing Care for You",
+        "H3: Intake Assessment & Support Discussion",
+        "H3: Individualised Nursing Care Planning",
+        "H3: Allocation of Suitable Nursing Staff",
+        "H3: In-home Clinical Support Provision",
+        "H3: Periodic Health Assessment",
+        "H2: Frequently Asked Questions (FAQ's)",
+        "H2: Book a Free NDIS Consultation"
+      ],
+      "words": 1593,
+      "faqs": 8,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "LocalBusiness",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "DayOfWeek",
+        "AggregateRating",
+        "Review",
+        "Person",
+        "product"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://wisehealthcare.com.au/community-nursing-care",
+      "ok": true,
+      "title": "NDIS Community Nursing Melbourne | Wise Healthcare",
+      "meta": "In-home NDIS nursing support in Melbourne — clinical care, medication support, wound care and complex health needs by registered nurses.",
+      "h1": "NDIS Community Nursing Care",
+      "headings": [
+        "H1: NDIS Community Nursing Care",
+        "H2: Community nursing, delivered with care",
+        "H3: What&#x27;s included",
+        "H2: Clinical care, delivered with compassion",
+        "H2: Training for your support team",
+        "H2: Who this service is for",
+        "H2: Safe, accountable clinical practice",
+        "H2: Getting started",
+        "H3: Talk to us today",
+        "H4: Other Services",
+        "H2: How we support you with NDIS Community Nursing Care",
+        "H3: Personalised Assessment",
+        "H3: Tailored Support Plan",
+        "H3: Matched, Vetted Workers",
+        "H3: Ongoing Reviews & Flexibility",
+        "H2: Frequently asked questions",
+        "H2: Ready to get started with NDIS Community Nursing Care?"
+      ],
+      "words": 729,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "PropertyValue",
+        "PostalAddress",
+        "LocalBusiness",
+        "WebSite",
+        "Service",
+        "State",
+        "Audience",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.westernsupportservices.com.au/ndis-community-nursing-care-melbourne/",
+      "ok": true,
+      "title": "NDIS Community Nursing Care Melbourne | Western Support",
+      "meta": "In Melbourne, Western Support provides community nursing care where they help with their medication and see to their clinical needs &amp; requirements. Call us.",
+      "h1": "NDIS Community Nursing Care Services in Melbourne",
+      "headings": [
+        "H1: NDIS Community Nursing Care Services in Melbourne",
+        "H2: Benefits of Community Nursing Care Services",
+        "H3: Basic medical care such as checking temperature and blood pressure",
+        "H3: Skin care and personal hygiene",
+        "H3: Palliative care",
+        "H3: Administering injections and medications",
+        "H3: Wound management",
+        "H3: Checking overall health",
+        "H3: Support with post-operative needs",
+        "H3: Curating a nursing care plan",
+        "H3: Medical condition and symptom management",
+        "H3: Assistance with clinical needs",
+        "H3: Assistance with daily living activities",
+        "H2: Why Choose Western Support Services?",
+        "H3: Have A Question?",
+        "H3: Get A Quote"
+      ],
+      "words": 668,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Service",
+        "LocalBusiness",
+        "PostalAddress",
+        "AdministrativeArea"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://careau.com.au/how-ndis-high-intensity-community-nursing-supports-participants-with-complex-medical-needs-at-home/",
+      "ok": true,
+      "title": "NDIS High Intensity Community Nursing for Complex Medical Needs",
+      "meta": "Discover how NDIS high intensity community nursing provides specialised care and support for participants with complex medical needs at home.",
+      "h1": "How NDIS High Intensity Community Nursing Supports Participants with Complex Medical Needs at Home",
+      "headings": [
+        "H5: Table of Contents",
+        "H1: How NDIS High Intensity Community Nursing Supports Participants with Complex Medical Needs at Home",
+        "H2: What Is NDIS High Intensity Community Nursing?",
+        "H2: Key Medical Areas Covered Under High Intensity Nursing",
+        "H2: The Benefits of Nurse-Led Disability Support at Home",
+        "H2: Funding and Eligibility: How to Get NDIS Support",
+        "H2: Choosing the Right High Intensity Nursing Provider in Melbourne",
+        "H3: Frequently Asked Questions",
+        "H2: What makes community nursing different from standard disability support?",
+        "H2: Can my current support workers be trained to do high-intensity tasks?",
+        "H2: How does the NDIS decide if nursing is a disability support or a health issue?",
+        "H2: Can I get high-intensity nursing if I live in a shared SIL house?",
+        "H2: How often does a NDIS clinical care plan need to be updated?",
+        "H2: What happens if my medical equipment breaks at home?",
+        "H2: Partnering with Care Au for Complex Clinical Care",
+        "H3: Leave a Comment Cancel Reply",
+        "H5: Find Blog",
+        "H5: Social share"
+      ],
+      "words": 1610,
+      "faqs": 1,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://pearlhomecare.com.au/service/community-nursing-services/",
+      "ok": true,
+      "title": "Community Nursing Services | In-Home Clinical Support - Pearl Home Care",
+      "meta": "Community nursing services at home including clinical assessments, wound care and health monitoring for safer, more independent living.",
+      "h1": "Community Nursing Care",
+      "headings": [
+        "H1: Community Nursing Care",
+        "H1: Community Nursing Care",
+        "H4: find your local pearl home care",
+        "H3: Nursing Support in Your Home",
+        "H3: Qualified and Professional Wrap-Around Supports",
+        "H3: How to Access Community Nursing Supports",
+        "H3: Community Nursing Services and Training",
+        "H5: More Ways We Can Assist You",
+        "H5: Our NDIS Services",
+        "H2: What is the NDIS?",
+        "H2: Speak with Someone Who Understands",
+        "H2: Need 24/7 In-Home Support?",
+        "H4: Community Nursing Care"
+      ],
+      "words": 833,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is the deepest in this set at 2,027 words, with 7 FAQs, the only comparison table and a full clinical heading tree, so on topics and structure it already leads all five ranking competitors. Its clearest gaps are zero structured data, where 4 of 5 competitors carry LocalBusiness, Service, FAQPage or BreadcrumbList schema, plus no visible years of experience or reviews, and a few services competitors name, such as diabetes support, injections and health monitoring.",
+    "scoreNow": 76,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "The page covers 6 core nursing tasks plus funding, timing, governance and reviews, but misses diabetes support, injections, health monitoring and shared living (SIL) nursing that 2 to 3 of 5 competitors name."
+      },
+      {
+        "area": "Keywords used",
+        "points": 16,
+        "max": 20,
+        "reason": "The primary term is in the title, H1 and opening copy, and 7 of the 8 relevant listed keywords appear, but 'specialist nursing services' (70) is absent and 'ndis nurses' (260) appears only in the singular."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs against a competitor high of 8 (advancecareagency.com.au), while 3 of 5 competitors have 1 or none, though shared house nursing and equipment failure questions from careau.com.au are not answered."
+      },
+      {
+        "area": "Depth and length",
+        "points": 10,
+        "max": 10,
+        "reason": "At 2,027 words the page is longer than every competitor (the longest has 1,610 and three are under 850) and adds specifics they lack, such as registration group 0114 and the October 2019 funding change."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 14,
+        "max": 15,
+        "reason": "The page has 12 H2s, 6 H3s and the only table in the set (nurse versus support worker), against 0 tables on all 5 competitors, but there is no cost factors or funding table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page carries no schema, while 4 of 5 competitors carry BreadcrumbList, 3 carry LocalBusiness or Service and 2 carry FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page shows NDIS Commission registration, group 0114, AHPRA registration and Worker Screening, but not the 10 years in business, and has no reviews against advancecareagency.com.au's AggregateRating."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition and eligibility of NDIS community nursing",
+        "evidence": "H2: What NDIS community nursing care covers"
+      },
+      {
+        "topic": "Wound care",
+        "evidence": "H3: Wound care"
+      },
+      {
+        "topic": "Catheter care",
+        "evidence": "H3: Catheter care and changes"
+      },
+      {
+        "topic": "PEG and enteral feeding",
+        "evidence": "H3: Enteral feeding and PEG management"
+      },
+      {
+        "topic": "Continence and bowel care",
+        "evidence": "H3: Continence and bowel care"
+      },
+      {
+        "topic": "Medication management",
+        "evidence": "H3: Medication management"
+      },
+      {
+        "topic": "Nurse versus support worker task split, with a table",
+        "evidence": "H2: Does this need a nurse or a support worker?"
+      },
+      {
+        "topic": "Funding under Core Supports and NDIS price limits",
+        "evidence": "H2: How NDIS nursing is funded"
+      },
+      {
+        "topic": "Nurse credentials and NDIS registration",
+        "evidence": "H2: Who the nurses are"
+      },
+      {
+        "topic": "Clinical governance and incident reporting",
+        "evidence": "H2: Clinical governance and what happens if something changes"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the service and FAQs",
+        "why": "4 of 5 competitors carry schema and our page carries none, so the service, area served and the 7 visible FAQs are not described to search engines.",
+        "keywords": [
+          "ndis community nursing care at home"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible experience and proof",
+        "why": "advancecareagency.com.au shows ratings and reviews, and the page never states the 10 years in business that the client has confirmed.",
+        "keywords": [
+          "ndis nursing services"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Diabetes and injection support (confirm with client)",
+        "why": "advancecareagency.com.au has a diabetes management H3, and westernsupportservices.com.au covers administering injections, which neither of our nursing H3s mentions.",
+        "keywords": [
+          "community nursing services"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Ongoing health monitoring between visits",
+        "why": "Advance Care has an 'Ongoing Health Monitoring' H3 and Western Support covers vital signs and checking overall health, and 'nursing community' has 1,300 searches.",
+        "keywords": [
+          "nursing community",
+          "community nursing care"
+        ],
+        "volume": 1300,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Nursing in shared living (SIL) homes (confirm with client)",
+        "why": "careau.com.au answers whether high intensity nursing is available in a shared SIL house, and our page does not mention it.",
+        "keywords": [
+          "ndis community nursing"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Specialist nursing framing",
+        "why": "'specialist nursing services' is the only commercial keyword in the list (70 searches) and the page does not use it.",
+        "keywords": [
+          "specialist nursing services"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "What happens if equipment fails at home",
+        "why": "careau.com.au answers this in its FAQ, and it is a real decision question for catheter and PEG participants.",
+        "keywords": [
+          "ndis nursing"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Support for families and carers",
+        "why": "Advance Care has a dedicated H3 for families and carers, and Wise Healthcare a 'Who this service is for' H2, while our page covers family only inside the first visit section.",
+        "keywords": [
+          "community nursing care"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis community nursing care",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and opening paragraph"
+      },
+      {
+        "keyword": "ndis nurses",
+        "volume": 260,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2: Who the nurses are"
+      },
+      {
+        "keyword": "ndis nursing",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2: How NDIS nursing is funded"
+      },
+      {
+        "keyword": "nursing community",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2: Where our community nurses visit"
+      },
+      {
+        "keyword": "ndis nursing services",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "H2: Nursing care our registered nurses provide"
+      },
+      {
+        "keyword": "ndis community nursing",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2: What NDIS community nursing care covers"
+      },
+      {
+        "keyword": "community nursing services",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Opening paragraph"
+      },
+      {
+        "keyword": "community nursing care",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Meta description and FAQ"
+      },
+      {
+        "keyword": "specialist nursing services",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Nursing care our registered nurses provide"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Community Nursing Care at Home Sydney | Abundance",
+      "meta": "NDIS community nursing care at home from AHPRA registered nurses in Sydney and Perth: wound, catheter, PEG, continence and medication care. Group 0114.",
+      "h1": "NDIS Community Nursing Care at Home in Sydney and Perth"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add Service schema with provider Organization and areaServed for Greater Sydney and the Perth metropolitan area, with no streetAddress. Also add BreadcrumbList (Home, Services, Community Nursing Care) and FAQPage that mirrors the 7 visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Who the nurses are",
+        "what": "State the 10 years in business next to the NDIS Commission registration, and use 'NDIS nurses' naturally in the sentence about AHPRA registration. Add real Google Business Profile reviews only if the client supplies them."
+      },
+      {
+        "action": "improve",
+        "section": "Nursing care our registered nurses provide",
+        "what": "Introduce the six tasks as the specialist nursing services we deliver at home. If the client confirms it, add an H3 on diabetes support and injections given by a nurse."
+      },
+      {
+        "action": "add",
+        "section": "Checking health between nursing visits",
+        "what": "Explain answer first how nurses monitor a participant's health, what support workers report and when the nurse is called, using only processes the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "Can a nurse visit a shared living home?",
+        "what": "If the client confirms it, explain in 40 to 60 words how nursing works in SIL or shared homes and how house staff are trained to the nurse's plan."
+      },
+      {
+        "action": "improve",
+        "section": "How quickly a nurse can visit",
+        "what": "Keep the hospital discharge sentence short. Mention briefly and link to /for-referrers/hospital-discharge-planners rather than expanding hospital to home content here."
+      },
+      {
+        "action": "improve",
+        "section": "How NDIS nursing is funded",
+        "what": "Add a short table of what affects the cost of a visit (nurse qualification, time of day, travel, report writing), with a 'guide only, not a quote' note and no invented figures."
+      },
+      {
+        "action": "improve",
+        "section": "Where our community nurses visit",
+        "what": "Mention the service areas briefly and link to /locations. Do not target suburb or council terms owned by the location pages."
+      },
+      {
+        "action": "improve",
+        "section": "NDIS nursing questions",
+        "what": "Add a question on what happens if catheter or PEG equipment fails at home, answered from the client's confirmed process."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does the NDIS fund community nursing care at home?",
+        "a": "Yes, when the need is ongoing and comes from the disability. The NDIS has funded disability-related health supports since October 2019. A pressure injury in someone with paraplegia, a feeding tube after a brain injury, or a catheter changed on a schedule can qualify. Care that treats an illness, such as care straight after surgery, stays with the health system."
+      },
+      {
+        "q": "Does this task need a nurse or a support worker?",
+        "a": "A nurse is needed when a task requires clinical judgement, changes from visit to visit, or is restricted to nurses. A trained support worker can carry out a stable, planned routine once a nurse has written the plan and checked the worker is competent. Most complex plans use both, with the nurse staying responsible for the plan."
+      },
+      {
+        "q": "Which NDIS budget pays for nursing?",
+        "a": "Nursing is funded as a disability-related health support, usually from the Core Supports budget. The NDIA sets price limits by the nurse's qualification and the time of day. We charge within the current NDIS pricing schedule and list each item in the service agreement before the first visit. Plan managed, self managed and NDIA managed participants can use us."
+      },
+      {
+        "q": "What if my plan has no nursing funding?",
+        "a": "Your support coordinator can request nursing funding with evidence that the need is ongoing and caused by the disability. A nursing assessment is often the strongest evidence, and we can provide one. Notes from our care plan reviews also give the NDIA the evidence in one place when nursing hours need to go up or down."
+      },
+      {
+        "q": "How quickly can a nurse visit?",
+        "a": "We reply to nursing enquiries within one business day. A first assessment visit is then booked for the earliest time a nurse is available in the participant's area, and urgent needs such as a hospital discharge date are given priority. We tell you the realistic date, not the hoped-for one, so you can plan around it."
+      },
+      {
+        "q": "Are your nurses registered?",
+        "a": "Yes. Care is led by registered nurses who hold current registration with the Nursing and Midwifery Board of Australia, managed through AHPRA, and anyone can check a nurse on the public register. Our nurses also hold an NDIS Worker Screening clearance, and Abundance Healthcare Group is registered with the NDIS Commission for nursing under registration group 0114."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "advancecareagency.com.au",
+        "note": "It runs the most complete commercial page in the set, with 8 FAQs, LocalBusiness schema with AggregateRating and Review, and named service H3s for diabetes and post-hospital recovery."
+      },
+      {
+        "domain": "wisehealthcare.com.au",
+        "note": "Its page is short at 729 words, but it carries Service, Audience, FAQPage and BreadcrumbList schema and a clear 'Who this service is for' section."
+      },
+      {
+        "domain": "westernsupportservices.com.au",
+        "note": "It lists concrete nursing tasks such as checking temperature and blood pressure, injections and palliative care as separate H3s, and backs them with Service and LocalBusiness schema."
+      },
+      {
+        "domain": "careau.com.au",
+        "note": "Its FAQ answers practical questions our page skips, including nursing in shared SIL houses, how often care plans are updated and what happens when equipment breaks."
+      },
+      {
+        "domain": "pearlhomecare.com.au",
+        "note": "It explains how to access community nursing supports and how nurses train support workers in a simple wrap-around format, though with only 833 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1794,
+  "reportAt": "2026-12-21T23:17:55.462Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
