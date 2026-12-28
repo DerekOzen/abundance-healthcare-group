@@ -1,0 +1,812 @@
+{
+  "pageId": "pg-85",
+  "path": "/who-we-support/progressive-neurological",
+  "keyword": "ndis support for ms parkinson s huntington s",
+  "createdAt": "2026-12-28T23:22:08.394Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595498",
+  "serpDone": true,
+  "location": {
+    "code": 9193715,
+    "name": "Parkinson, QLD"
+  },
+  "competitors": [
+    {
+      "url": "https://www.selectability.com.au/could-you-be-eligible-for-ndis-funding/",
+      "domain": "selectability.com.au",
+      "title": "Could you be eligible for NDIS funding?",
+      "position": 3
+    },
+    {
+      "url": "https://tascare.org.au/ndis-ms-and-neurological-conditions-tasmania/",
+      "domain": "tascare.org.au",
+      "title": "NDIS Support for MS, MND and Parkinson's in Tasmania",
+      "position": 4
+    },
+    {
+      "url": "https://mndnsw.org.au/index.php?view=article&id=608%3Aneurological-leaders-gather-to-influence-ndis-&option=com_content&Itemid=138",
+      "domain": "mndnsw.org.au",
+      "title": "NEUROLOGICAL LEADERS GATHER TO INFLUENCE NDIS",
+      "position": 5
+    },
+    {
+      "url": "https://supportnetwork.com.au/living-well-with-multiple-sclerosis-quality-support-through-the-ndis/",
+      "domain": "supportnetwork.com.au",
+      "title": "Living Well With MS: Quality Support Through the NDIS",
+      "position": 6
+    },
+    {
+      "url": "https://www.disabilitysupportguide.com.au/information/article/does-parkinsons-disease-qualify-for-ndis-support",
+      "domain": "disabilitysupportguide.com.au",
+      "title": "Does Parkinson's disease qualify for NDIS support?",
+      "position": 8
+    }
+  ],
+  "keywords": [],
+  "costUsd": 0.048,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595498",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T23:26:25.803Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://dataresearch.ndis.gov.au/media/2793/download?attachment",
+        "domain": "dataresearch.ndis.gov.au",
+        "title": "Participants with a neurodegenerative condition in the NDIS",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/progressive-neurological/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Support for MS, Parkinson's and Huntington's Disease",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://www.selectability.com.au/could-you-be-eligible-for-ndis-funding/",
+        "domain": "selectability.com.au",
+        "title": "Could you be eligible for NDIS funding?",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://tascare.org.au/ndis-ms-and-neurological-conditions-tasmania/",
+        "domain": "tascare.org.au",
+        "title": "NDIS Support for MS, MND and Parkinson's in Tasmania",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://mndnsw.org.au/index.php?view=article&id=608%3Aneurological-leaders-gather-to-influence-ndis-&option=com_content&Itemid=138",
+        "domain": "mndnsw.org.au",
+        "title": "NEUROLOGICAL LEADERS GATHER TO INFLUENCE NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://supportnetwork.com.au/living-well-with-multiple-sclerosis-quality-support-through-the-ndis/",
+        "domain": "supportnetwork.com.au",
+        "title": "Living Well With MS: Quality Support Through the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://dev01.dataresearch.ndis.gov.au/media/2795/download?attachment",
+        "domain": "dev01.dataresearch.ndis.gov.au",
+        "title": "contents",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.disabilitysupportguide.com.au/information/article/does-parkinsons-disease-qualify-for-ndis-support",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "Does Parkinson's disease qualify for NDIS support?",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://agedcarepath.com.au/journeys/ndis-progressive-conditions",
+        "domain": "agedcarepath.com.au",
+        "title": "NDIS for Progressive Conditions | Aged Care Pathways NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://brightwatergroup.com/disability/our-expertise/neurological-conditions",
+        "domain": "brightwatergroup.com",
+        "title": "Neurological Conditions Support | NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://carevo.com.au/conditions/multiple-sclerosis",
+        "domain": "carevo.com.au",
+        "title": "Multiple Sclerosis (MS) and the NDIS: Eligibility and Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://functionalcapacityassessments.com.au/list-of-ndis-disabilities/",
+        "domain": "functionalcapacityassessments.com.au",
+        "title": "List of NDIS Disabilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://mswa.org.au/neurological-conditions",
+        "domain": "mswa.org.au",
+        "title": "Neurological conditions",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://maplecommunity.com.au/disability-support-services/parkinsons-disease-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Parkinson's Disease Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://newgrowthgroup.com.au/blog/ndis-plan-for-progressive-conditions/",
+        "domain": "newgrowthgroup.com.au",
+        "title": "Getting the Right NDIS Plan for Progressive Conditions",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.aph.gov.au/DocumentStore.ashx?id=77e45865-042c-4663-8dbe-b3d6a22bba56&subId=716667",
+        "domain": "aph.gov.au",
+        "title": "Multiple Sclerosis Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://huntingtonsaustralia.au/introducing-the-ndis-hd-planner-pathway/",
+        "domain": "huntingtonsaustralia.au",
+        "title": "Introducing the NDIS HD Planner Pathway",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.huntingtonsvic.org.au/support-and-services/ndis-support/",
+        "domain": "huntingtonsvic.org.au",
+        "title": "NDIS Support | Huntington's Victoria",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://steadway.com.au/huntingtons-disease/",
+        "domain": "steadway.com.au",
+        "title": "NDIS Services for Huntington's Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.huntingtonsvic.org.au/support-and-services/ndis-support/",
+        "domain": "huntingtonsvic.org.au",
+        "title": "NDIS Support | Huntington's Victoria",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://hdna.com.au/for-hd-families/support-services-national-disability-insurance-scheme/",
+        "domain": "hdna.com.au",
+        "title": "NDIS and Aged Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://supportnetwork.com.au/choosing-support-that-helps-you-live-well-with-multiple-sclerosis/",
+        "domain": "supportnetwork.com.au",
+        "title": "Multiple Sclerosis Support: NDIS Care & Daily Living Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.onerehabilitationservice.com.au/understanding-the-ndis-and-centrelink/",
+        "domain": "onerehabilitationservice.com.au",
+        "title": "Understanding the NDIS and Centrelink | ONE Rehab",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.novida.com.au/conditions/multiple-system-atrophy",
+        "domain": "novida.com.au",
+        "title": "Multiple System Atrophy (MSA) — NDIS Support Guide - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tpdclaimslawyers.com.au/knowledgebase/how-to-claim-tpd-for-neurological-conditions-ms-parkinsons/",
+        "domain": "tpdclaimslawyers.com.au",
+        "title": "TPD Claims For Neurological Conditions | MS & Parkinson's",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://huntingtonsaustralia.au/introducing-the-ndis-hd-planner-pathway/",
+        "domain": "huntingtonsaustralia.au",
+        "title": "Introducing the NDIS HD Planner Pathway",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://carevo.com.au/conditions/huntingtons-disease",
+        "domain": "carevo.com.au",
+        "title": "Huntington's Disease Support in Australia: 94 NDIS Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://mswa.org.au/news-and-articles/social-welfare-for-neurological-conditions",
+        "domain": "mswa.org.au",
+        "title": "NDIS and beyond: Social welfare for neurological conditions",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.phomecare.com.au/2022/07/13/neurological-disorders-ndis-support/",
+        "domain": "phomecare.com.au",
+        "title": "Neurological Disorders NDIS Support - Best NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.beyondhealthservices.com.au/blogs/disability-knowlege",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Disability knowledge",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://maplecommunity.com.au/disability-support-services/huntingtons-disease-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Huntington's Disease Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.novida.com.au/guides/participants/ndis-funding-for-huntingtons-disease",
+        "domain": "novida.com.au",
+        "title": "NDIS Funding & Budget for Huntington's Disease - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://maplecommunity.com.au/disability-support-services/multiple-sclerosis-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Support & Care for people with Multiple Sclerosis (MS)",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 2
+  },
+  "chosen": [
+    "https://www.selectability.com.au/could-you-be-eligible-for-ndis-funding/",
+    "https://tascare.org.au/ndis-ms-and-neurological-conditions-tasmania/",
+    "https://mndnsw.org.au/index.php?view=article&id=608%3Aneurological-leaders-gather-to-influence-ndis-&option=com_content&Itemid=138",
+    "https://supportnetwork.com.au/living-well-with-multiple-sclerosis-quality-support-through-the-ndis/",
+    "https://www.disabilitysupportguide.com.au/information/article/does-parkinsons-disease-qualify-for-ndis-support"
+  ],
+  "chosenAt": "2026-12-28T23:26:27.197Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support/progressive-neurological",
+    "ok": true,
+    "title": "NDIS Support for MS, Parkinson's, Huntington's | Abundance",
+    "meta": "NDIS support at home for MS, Parkinson",
+    "h1": "NDIS Support for MS, Parkinson's and Huntington's Disease",
+    "headings": [
+      "H1: NDIS Support for MS, Parkinson's and Huntington's Disease",
+      "H2: Support for progressive neurological conditions",
+      "H3: Multiple sclerosis",
+      "H3: Parkinson's disease",
+      "H3: Huntington's disease",
+      "H2: How support changes as a condition progresses",
+      "H2: What to add to a plan, and when",
+      "H2: A team that notices change",
+      "H2: NDIS funding and the age 65 rule",
+      "H2: Increasing hours without a long wait",
+      "H2: Starting support",
+      "H2: Falls, swallowing and medication timing",
+      "H2: Preparing for plan reassessment",
+      "H2: Where we support progressive conditions",
+      "H2: Progressive condition questions"
+    ],
+    "words": 1504,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.selectability.com.au/could-you-be-eligible-for-ndis-funding/",
+      "ok": false,
+      "error": "The site answered 530"
+    },
+    {
+      "url": "https://tascare.org.au/ndis-ms-and-neurological-conditions-tasmania/",
+      "ok": true,
+      "title": "NDIS Support for MS, MND and Parkinson's in Tasmania | Tascare",
+      "meta": "NDIS support for MS, MND, Parkinson&#039;s, Huntington&#039;s and muscular dystrophy in Tasmania: when to apply, good days and bad days, heat, and local help.",
+      "h1": "NDIS support for MS, MND, Parkinson's and similar conditions in Tasmania",
+      "headings": [
+        "H1: NDIS support for MS, MND, Parkinson's and similar conditions in Tasmania",
+        "H2: The short answer",
+        "H2: Do not wait until it is a crisis",
+        "H2: Good days and bad days",
+        "H2: What support can look like",
+        "H2: Hot days and MS",
+        "H2: Medicine that has to be on time",
+        "H2: A plan that can change",
+        "H2: Free help in Tasmania",
+        "H2: How Tascare can help",
+        "H2: Common questions",
+        "H3: Is MS covered by the NDIS?",
+        "H3: Is Parkinson&#039;s covered by the NDIS?",
+        "H3: Is MND covered by the NDIS?",
+        "H3: What happens to my NDIS plan when I turn 65?",
+        "H3: What if my condition gets worse during my plan?",
+        "H2: Keep reading",
+        "H2: Want to talk it through?",
+        "H2: Make this page easier to use",
+        "H3: Language",
+        "H3: Quick settings",
+        "H3: Text size",
+        "H3: Reading",
+        "H3: Colour & screen"
+      ],
+      "words": 935,
+      "faqs": 1,
+      "schemaTypes": [
+        "LocalBusiness",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "PostalAddress",
+        "State",
+        "GeoCoordinates",
+        "AdministrativeArea",
+        "WebSite",
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://mndnsw.org.au/index.php?view=article&id=608%3Aneurological-leaders-gather-to-influence-ndis-&option=com_content&Itemid=138",
+      "ok": true,
+      "title": "NEUROLOGICAL LEADERS GATHER TO INFLUENCE NDIS",
+      "meta": "information, support and education for people with all types of motor neurone disease, their families and carers in New South Wales, ACT and NT. Fundraising fo",
+      "h1": "Articles",
+      "headings": [
+        "H1: Articles",
+        "H1: NEUROLOGICAL LEADERS GATHER TO INFLUENCE NDIS"
+      ],
+      "words": 452,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supportnetwork.com.au/living-well-with-multiple-sclerosis-quality-support-through-the-ndis/",
+      "ok": true,
+      "title": "Living Well With MS: Quality Support Through the NDIS",
+      "meta": "We will be looking further into what NDIS support for multiple sclerosis patients entails in their everyday lives.",
+      "h1": "Living Well With Multiple Sclerosis: Quality Support Through the NDIS",
+      "headings": [
+        "H1: Living Well With Multiple Sclerosis: Quality Support Through the NDIS",
+        "H2: Living Well With Multiple Sclerosis: Quality Support Through the NDIS",
+        "H2: What the NDIS Means for People Living With MS",
+        "H2: Everyday Support That Can Make Life Easier",
+        "H2: Allied Health and Therapy Support",
+        "H2: The Role of Support Workers",
+        "H2: Choice and Control in Everyday Support .",
+        "H2: Different Experiences of MS",
+        "H2: Living Well With the Right Support",
+        "H2: Conclusion",
+        "H2: About the Author",
+        "H3: Michelle Flynn",
+        "H2: Related articles",
+        "H3: Working After a Brain Injury: Navigating Employment for TBI Survivors",
+        "H3: Maintaining a Healthy and Active Lifestyle While Living with Multiple Sclerosis",
+        "H3: Staying Independent at Work While Living With Multiple Sclerosis",
+        "H2: Need extra help? We are always available for you.",
+        "H3: Find NDIS provider in Australia"
+      ],
+      "words": 1453,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.disabilitysupportguide.com.au/information/article/does-parkinsons-disease-qualify-for-ndis-support",
+      "ok": true,
+      "title": "Does Parkinson’s disease qualify for NDI... | Disability Support Guide",
+      "meta": "Parkinson&#8217;s Awareness Month kicks off in April and it&#8217;s important to know where support is available.",
+      "h1": "",
+      "headings": [
+        "H3: Parkinson&#8217;s Awareness Month kicks off in April and it&#8217;s important to know where support is available.",
+        "H2: Misconceptions about Parkinson’s disease",
+        "H2: Treatments and support available for people with Parkinson’s disease",
+        "H3: Popular tags"
+      ],
+      "words": 1161,
+      "faqs": 0,
+      "schemaTypes": [
+        "NewsArticle",
+        "WebPage",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page covers MS, Parkinson's and Huntington's in more depth than any ranking competitor: 1,504 words against 452 to 1,453, six FAQs against a maximum of one, and a change-to-support planner table. Its clearest gaps are zero schema while Tascare carries 12 types, a truncated meta description, and missing topics competitors use, such as hot days with MS, allied health coordination and choice and control.",
+    "scoreNow": 72,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "Covers all three conditions, the age 65 rule, plan reassessment and falls, swallowing and medication risks, but lacks hot-day MS planning (Tascare), allied health coordination and choice and control (Support Network) and Parkinson's misconceptions (Disability Support Guide)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The primary keyword is in the title and H1, but the meta description is cut off at 'NDIS support at home for MS, Parkinson', and no keyword volumes were supplied to confirm supporting terms."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "Six FAQs against one on Tascare and none on the other three competitors, though 'what happens to my plan when I turn 65' is answered only in body copy, not as its own FAQ."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "1,504 words, longer than every competitor (935, 452, 1,453 and 1,161), with specific detail such as medication timing and dated reassessment evidence."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "One H1, 13 H2s, 3 H3s and 1 planner table, matching Tascare's single table, but FAQ questions are not marked up as H3 headings as Tascare's are."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while Tascare uses 12 types including Service, LocalBusiness and BreadcrumbList, and two other competitors use Organization and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Shows the NDIS registration ID 4-JCLD6XE and registered nurse oversight, but does not mention the 10 years in business, has no named author or reviewer (Support Network shows one) and has no reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Condition-by-condition support for MS, Parkinson's and Huntington's",
+        "evidence": "H3: Multiple sclerosis, H3: Parkinson's disease, H3: Huntington's disease"
+      },
+      {
+        "topic": "How support grows as the condition progresses",
+        "evidence": "H2: How support changes as a condition progresses"
+      },
+      {
+        "topic": "Change-to-support planner table",
+        "evidence": "H2: What to add to a plan, and when (table: Change, Support to add, Who delivers it)"
+      },
+      {
+        "topic": "NDIS eligibility and the age 65 rule",
+        "evidence": "H2: NDIS funding and the age 65 rule"
+      },
+      {
+        "topic": "Increasing hours between plan reviews",
+        "evidence": "H2: Increasing hours without a long wait"
+      },
+      {
+        "topic": "Medication timing for Parkinson's",
+        "evidence": "H2: Falls, swallowing and medication timing ('a late dose can leave a person unable to move')"
+      },
+      {
+        "topic": "Evidence for plan reassessment",
+        "evidence": "H2: Preparing for plan reassessment"
+      },
+      {
+        "topic": "Nurse-reviewed observation by a consistent team",
+        "evidence": "H2: A team that notices change"
+      },
+      {
+        "topic": "Service area across Greater Sydney and Perth",
+        "evidence": "H2: Where we support progressive conditions"
+      },
+      {
+        "topic": "Registration trust signal",
+        "evidence": "Registered NDIS provider, Reg ID 4-JCLD6XE"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Hot weather and MS heat sensitivity planning",
+        "why": "Tascare gives this its own H2 ('Hot days and MS'); our page mentions heat sensitivity in a single sentence. No volume data supplied.",
+        "keywords": [
+          "ms heat sensitivity support",
+          "ndis ms support"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Allied health and therapy working alongside support workers",
+        "why": "Support Network has an H2 on allied health and therapy support; our page names therapists only in passing.",
+        "keywords": [
+          "ndis therapy support multiple sclerosis"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choice and control over workers and routines",
+        "why": "Support Network covers choice and control in its own H2; it is a core decision factor for people choosing a provider.",
+        "keywords": [
+          "choice and control ndis ms"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "What happens to an existing plan at 65, as an FAQ",
+        "why": "Tascare answers this as a separate FAQ H3; our page covers it only in body copy.",
+        "keywords": [
+          "ndis plan when i turn 65"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Good days and bad days rostering",
+        "why": "Tascare has an H2 on good and bad days; our page mentions flexible hours only inside the MS paragraph.",
+        "keywords": [
+          "ndis support multiple sclerosis flexible hours"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Common misconceptions about Parkinson's and the NDIS",
+        "why": "Disability Support Guide ranks with a misconceptions section about Parkinson's and NDIS eligibility.",
+        "keywords": [
+          "does parkinson's qualify for ndis",
+          "is parkinson's covered by ndis"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Huntington's cognitive and behaviour changes in daily support",
+        "why": "Huntington's searches need a stronger section; no competitor covers it well, so this is information gain. Our page gives Huntington's only three sentences.",
+        "keywords": [
+          "huntington's disease ndis support"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Page schema (Service, FAQPage, BreadcrumbList)",
+        "why": "Tascare carries 12 schema types and 3 of 4 competitors carry some markup; our page has none.",
+        "keywords": [
+          "ndis support for ms parkinson s huntington s"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis support for ms parkinson s huntington s",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "ndis support for multiple sclerosis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Multiple sclerosis section"
+      },
+      {
+        "keyword": "is ms covered by the ndis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ (rephrase 'Does the NDIS cover MS?')"
+      },
+      {
+        "keyword": "is parkinson's covered by the ndis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ and age 65 section"
+      },
+      {
+        "keyword": "young onset parkinson's ndis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H3: Parkinson's disease"
+      },
+      {
+        "keyword": "huntington's disease ndis support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Huntington's disease"
+      },
+      {
+        "keyword": "progressive neurological conditions ndis",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: Support for progressive neurological conditions"
+      },
+      {
+        "keyword": "ndis plan reassessment progressive condition",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Preparing for plan reassessment"
+      },
+      {
+        "keyword": "parkinson's medication timing support",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Falls, swallowing and medication timing"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Support for MS, Parkinson's, Huntington's | Abundance",
+      "meta": "NDIS support at home for MS, Parkinson's and Huntington's disease in Sydney and Perth. Nurse-reviewed plans, medication timing and replies in one business day.",
+      "h1": "NDIS Support for MS, Parkinson's and Huntington's Disease"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Huntington's disease",
+        "what": "Expand to cover how workers support thinking, behaviour, swallowing and weight changes day to day, and how the team stays consistent. Use the phrase 'Huntington's disease NDIS support' once naturally."
+      },
+      {
+        "action": "improve",
+        "section": "Multiple sclerosis",
+        "what": "Add a short answer-first paragraph on hot days: how shifts, outings and showering are rescheduled around heat sensitivity and fatigue. Work in 'NDIS support for multiple sclerosis'."
+      },
+      {
+        "action": "add",
+        "section": "Working with your therapists",
+        "what": "Explain how support workers carry out the physiotherapist's, occupational therapist's and speech pathologist's plans between visits, drawing on the planner table. Stick to facts already on the page."
+      },
+      {
+        "action": "add",
+        "section": "Choosing your workers and your routine",
+        "what": "Describe how the person chooses shift times around their best times of day and keeps the same small team. Do not add guarantees the client has not confirmed."
+      },
+      {
+        "action": "improve",
+        "section": "NDIS funding and the age 65 rule",
+        "what": "Open with a 40-60 word direct answer on whether Parkinson's is covered by the NDIS and correct the common misconception that diagnosis after 65 still qualifies."
+      },
+      {
+        "action": "improve",
+        "section": "Progressive condition questions",
+        "what": "Mark each question up as an H3 and add an FAQ on what happens to an existing plan at 65. Mirror every visible Q&A verbatim in FAQPage schema."
+      },
+      {
+        "action": "improve",
+        "section": "How support changes as a condition progresses",
+        "what": "Keep the existing brief mention of MND and link to /who-we-support/motor-neurone-disease. Mention high intensity criteria briefly and link to /blog/ndis-high-intensity-support-criteria rather than expanding them here."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema (provider Abundance Healthcare Group, areaServed Greater Sydney and Perth, no street address), BreadcrumbList (Home > Who We Support > Progressive Neurological Conditions) and FAQPage matching the visible FAQs."
+      },
+      {
+        "action": "improve",
+        "section": "A team that notices change",
+        "what": "Add the client-supplied 10 years in business, once confirmed for publication, beside the NDIS registration ID, and a named clinical reviewer if the client provides one."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Parkinson's covered by the NDIS?",
+        "a": "Yes, if you apply before you turn 65 and meet the access requirements. Many people are diagnosed with Parkinson's after 65 and use the aged care system instead. People who are already NDIS participants can choose to stay in the scheme after 65, and their support can keep growing as needs change."
+      },
+      {
+        "q": "Does the NDIS cover multiple sclerosis?",
+        "a": "Yes, where the person applies before 65 and MS has a significant and permanent impact on daily life. The NDIS can fund personal care, help at home, continence supports, equipment, therapy and community access related to the disability, with hours that flex around good and bad days."
+      },
+      {
+        "q": "Is Huntington's disease covered by the NDIS?",
+        "a": "Yes. Huntington's disease is permanent and progressive, so people who apply before 65 and meet the access requirements can receive NDIS funding for personal care, therapy, equipment and other disability supports. Most people need a consistent team who know them well and a plan that grows steadily."
+      },
+      {
+        "q": "What happens to my NDIS plan when I turn 65?",
+        "a": "If you are already an NDIS participant, you can choose to stay in the scheme after 65 and keep your supports. People who first need support at 65 or over are not eligible for the NDIS and use the aged care system, starting with an assessment arranged through My Aged Care."
+      },
+      {
+        "q": "Can support increase between plan reviews?",
+        "a": "Yes. You or your coordinator can request a plan reassessment with evidence of the change. Flexible Core funding can sometimes cover extra hours before the reassessment is finished, as long as the budget will last. We confirm within one business day whether we can staff the increase and show you the arithmetic first."
+      },
+      {
+        "q": "Do your workers manage medication timing for Parkinson's?",
+        "a": "Yes. Medication times are written into the shift routine, and workers prompt or assist with packed medication at those times, because a late dose can leave a person unable to move. A registered nurse reviews the medication plan after any change from the neurologist or GP."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "tascare.org.au",
+        "note": "Uses 12 schema types and gives MS heat sensitivity, good and bad days, and the age 65 plan question their own headings and FAQ H3s."
+      },
+      {
+        "domain": "supportnetwork.com.au",
+        "note": "Shows a named author with a byline and covers allied health, support workers and choice and control as separate sections."
+      },
+      {
+        "domain": "disabilitysupportguide.com.au",
+        "note": "Directly answers whether Parkinson's qualifies for the NDIS and corrects common misconceptions, matching question-style searches."
+      },
+      {
+        "domain": "mndnsw.org.au",
+        "note": "Ranks on domain authority with a thin 452-word news article and offers little to copy beyond Article schema."
+      }
+    ]
+  },
+  "aiUsd": 0.178,
+  "reportAt": "2026-12-28T23:27:34.231Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
