@@ -2,9 +2,9 @@
   "pageId": "pg-62",
   "path": "/blog/level-3-support-coordination",
   "keyword": "level 3 support coordination when you need a specialist",
-  "createdAt": "2026-12-21T22:50:51.836Z",
+  "createdAt": "2026-12-28T22:45:53.397Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585820",
+  "serpTaskId": "se:249595429",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -121,17 +121,17 @@
       "source": "competitor"
     }
   ],
-  "costUsd": 0.0498,
+  "costUsd": 0.012,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585820",
+  "seTaskId": "249595429",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T22:55:55.603Z",
+    "at": "2026-12-28T22:50:56.104Z",
     "rows": [
       {
         "position": 1,
@@ -177,30 +177,30 @@
       },
       {
         "position": 7,
-        "url": "https://vhcc.au/specialist-support-coordination-level-3/",
-        "domain": "vhcc.au",
-        "title": "Specialist Support Coordination: When Might Level 3 ... - VHCC",
-        "kind": "competitor"
-      },
-      {
-        "position": 8,
         "url": "https://www.unitedfoundation.org.au/level-3-support-coordination",
         "domain": "unitedfoundation.org.au",
         "title": "Level 3 Support Coordination | NDIS Support & Access",
         "kind": "competitor"
       },
       {
+        "position": 8,
+        "url": "https://vhcc.au/specialist-support-coordination-level-3/",
+        "domain": "vhcc.au",
+        "title": "Specialist Support Coordination: When Might Level 3 ... - VHCC",
+        "kind": "competitor"
+      },
+      {
         "position": 9,
-        "url": "https://www.kismet.healthcare/guides/ndis/ndis-specialist-support-coordination",
-        "domain": "kismet.healthcare",
-        "title": "NDIS Specialist Support Coordination: Level 3 Guide",
+        "url": "https://centreofhope.com.au/level-3-support-coordination-complete-guide-2026/",
+        "domain": "centreofhope.com.au",
+        "title": "Level 3 Support Coordination NSW: Who Qualifies & Cost ...",
         "kind": "competitor"
       },
       {
         "position": 10,
-        "url": "https://centreofhope.com.au/level-3-support-coordination-complete-guide-2026/",
-        "domain": "centreofhope.com.au",
-        "title": "Level 3 Support Coordination NSW: Who Qualifies & Cost ...",
+        "url": "https://www.affectivecare.com.au/specialist-support-coordination-level-3/",
+        "domain": "affectivecare.com.au",
+        "title": "Specialist Support Coordination Level 3: When Complex ...",
         "kind": "competitor"
       },
       {
@@ -212,142 +212,142 @@
       },
       {
         "position": 12,
-        "url": "https://arbias.org.au/specialist-support-coordination-level-3/",
-        "domain": "arbias.org.au",
-        "title": "NDIS Specialist Support Coordination: Level 3",
-        "kind": "competitor"
+        "url": "https://www.ndiscommission.gov.au/workforce/your-career-disability/career-development/inclusion-and-accessibility/support",
+        "domain": "ndiscommission.gov.au",
+        "title": "Support coordination",
+        "kind": "directory"
       },
       {
         "position": 13,
-        "url": "https://magnumsupports.com.au/blog/specialist-support-coordination-when-you-need-it",
-        "domain": "magnumsupports.com.au",
-        "title": "Specialist Support Coordination Explained: When You ...",
+        "url": "https://maplecommunity.com.au/the-3-levels-of-a-support-coordinator/",
+        "domain": "maplecommunity.com.au",
+        "title": "The 3 Levels of a Support Coordinator",
         "kind": "competitor"
       },
       {
         "position": 14,
-        "url": "https://www.bluebaysupport.com.au/post/when-is-ndis-specialist-support-coordination-level-3-relevant",
-        "domain": "bluebaysupport.com.au",
-        "title": "When Is NDIS Specialist Support Coordination Level 3 ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 15,
-        "url": "https://ablewa.com.au/services/ndis-specialist-support-coordination/",
-        "domain": "ablewa.com.au",
-        "title": "NDIS Level 3 Specialist Support Coordination in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 16,
         "url": "https://myintegra.com.au/ndis-support-coordination/level-3-specialist-support-coordination/",
         "domain": "myintegra.com.au",
         "title": "NDIS Level 3 Specialist Support Coordination",
         "kind": "competitor"
       },
       {
-        "position": 17,
+        "position": 15,
+        "url": "https://www.auscarecs.com.au/services/ndis-support-coordination-services/level-3-specialist-support-coordination/",
+        "domain": "auscarecs.com.au",
+        "title": "Level 3 Specialist Support Coordination -",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
         "url": "https://2binclusive.com.au/blog/understanding-specialist-support-coordination-level-3-under-the-ndis",
         "domain": "2binclusive.com.au",
         "title": "Specialist Support Coordination",
         "kind": "competitor"
       },
       {
-        "position": 18,
+        "position": 17,
         "url": "https://abundancehealthcaregroup.com.au/blog/level-3-support-coordination/",
         "domain": "abundancehealthcaregroup.com.au",
         "title": "Level 3 Support Coordination: When You Need a Specialist",
         "kind": "own"
       },
       {
+        "position": 18,
+        "url": "https://www.bluebaysupport.com.au/post/when-is-ndis-specialist-support-coordination-level-3-relevant",
+        "domain": "bluebaysupport.com.au",
+        "title": "When Is NDIS Specialist Support Coordination Level 3 ...",
+        "kind": "competitor"
+      },
+      {
         "position": 19,
-        "url": "https://hyrecoordination.com.au/ndis-specialist-support-coordination/",
-        "domain": "hyrecoordination.com.au",
-        "title": "NDIS Specialist Support Coordination (Level 3) in Melbourne",
+        "url": "https://ablewa.com.au/services/ndis-specialist-support-coordination/",
+        "domain": "ablewa.com.au",
+        "title": "NDIS Level 3 Specialist Support Coordination in Perth",
         "kind": "competitor"
       },
       {
         "position": 20,
-        "url": "https://hyrecoordination.com.au/ndis-specialist-support-coordination/",
-        "domain": "hyrecoordination.com.au",
-        "title": "NDIS Specialist Support Coordination (Level 3) in Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
-        "url": "https://caretoheal.com.au/support-coordination-level-2-3-melbourne-vic/",
-        "domain": "caretoheal.com.au",
-        "title": "Support Coordination Level 2 & 3 Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 22,
         "url": "https://tspforall.com.au/faq?category=8",
         "domain": "tspforall.com.au",
         "title": "Frequently asked questions",
         "kind": "competitor"
       },
       {
+        "position": 21,
+        "url": "https://hyrecoordination.com.au/ndis-specialist-support-coordination/",
+        "domain": "hyrecoordination.com.au",
+        "title": "NDIS Specialist Support Coordination (Level 3) in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://magnumsupports.com.au/blog/specialist-support-coordination-when-you-need-it",
+        "domain": "magnumsupports.com.au",
+        "title": "Specialist Support Coordination Explained: When You ...",
+        "kind": "competitor"
+      },
+      {
         "position": 23,
+        "url": "https://arbias.org.au/specialist-support-coordination-level-3/",
+        "domain": "arbias.org.au",
+        "title": "NDIS Specialist Support Coordination: Level 3",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
         "url": "https://alignedhorizons.com.au/specialist-support-coordination-level-3/",
         "domain": "alignedhorizons.com.au",
         "title": "Specialist Support Coordination (Level 3)",
         "kind": "competitor"
       },
       {
-        "position": 24,
-        "url": "https://www.1careprovider.com.au/service/specialist-support-coordination/",
-        "domain": "1careprovider.com.au",
-        "title": "Specialist Support Coordination | NDIS Level 3 Support",
-        "kind": "competitor"
-      },
-      {
         "position": 25,
-        "url": "https://compasscare.net.au/ndis-support-coordination-vs-specialist-support-coordination/",
-        "domain": "compasscare.net.au",
-        "title": "NDIS Support Coordination vs Specialist",
-        "kind": "competitor"
-      },
-      {
-        "position": 26,
         "url": "https://coability.com.au/specialist-support-coordination/",
         "domain": "coability.com.au",
         "title": "Specialist Support Coordination NDIS | Complex Needs ...",
         "kind": "competitor"
       },
       {
-        "position": 27,
-        "url": "https://www.first2care.com.au/post/what-is-specialist-support-coordination",
-        "domain": "first2care.com.au",
-        "title": "What is Specialist Support Coordination?",
-        "kind": "competitor"
-      },
-      {
-        "position": 28,
+        "position": 26,
         "url": "https://www.ordinarylife.com.au/specialist-support-coordination-level-3/",
         "domain": "ordinarylife.com.au",
         "title": "Specialist Support Coordination Level 3 | Ordinary Life",
         "kind": "competitor"
       },
       {
+        "position": 27,
+        "url": "https://caretoheal.com.au/support-coordination-level-2-3-melbourne-vic/",
+        "domain": "caretoheal.com.au",
+        "title": "Support Coordination Level 2 & 3 Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://rubixsupport.com.au/level-2-3-support-coordination-services-melbourne/",
+        "domain": "rubixsupport.com.au",
+        "title": "Support Coordination Melbourne | Level 2 & 3",
+        "kind": "competitor"
+      },
+      {
         "position": 29,
-        "url": "https://madetohelp.com.au/services/level-3-specialist-support-coordination",
-        "domain": "madetohelp.com.au",
-        "title": "Level 3 specialist support coordination",
+        "url": "https://couragesupportservices.com.au/guides/support-coordination-levels/",
+        "domain": "couragesupportservices.com.au",
+        "title": "The 3 Levels of NDIS Support Coordination | Courage",
         "kind": "competitor"
       },
       {
         "position": 30,
-        "url": "https://perthealthcare.com.au/ndis-specialist-support-coordination/",
-        "domain": "perthealthcare.com.au",
-        "title": "NDIS Specialist Support Coordination | PHASE",
+        "url": "https://tqn.care/blog/ndis-support-coordination-levels/",
+        "domain": "tqn.care",
+        "title": "NDIS Specialist Support Coordination: Practical Guide",
         "kind": "competitor"
       },
       {
         "position": 31,
-        "url": "https://couragesupportservices.com.au/guides/support-coordination-levels/",
-        "domain": "couragesupportservices.com.au",
-        "title": "The 3 Levels of NDIS Support Coordination",
+        "url": "https://centralcoastcare.com.au/support-coordination.html",
+        "domain": "centralcoastcare.com.au",
+        "title": "Level 2 and 3 Support Coordination",
         "kind": "competitor"
       },
       {
@@ -359,107 +359,107 @@
       },
       {
         "position": 33,
-        "url": "https://interactionservices.org/resource/about-ndis-specialist-support-coordination/",
-        "domain": "interactionservices.org",
-        "title": "About NDIS Specialist Support Coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 34,
-        "url": "https://centralcoastcare.com.au/support-coordination.html",
-        "domain": "centralcoastcare.com.au",
-        "title": "Level 2 and 3 Support Coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 35,
         "url": "https://www.lumisupport.com.au/blog/ndis-specialist-support-coordinator",
         "domain": "lumisupport.com.au",
         "title": "When Do You Need an NDIS Specialist Support ...",
         "kind": "competitor"
       },
       {
-        "position": 36,
-        "url": "https://gencareservices.com.au/services/specialist-support-coordination",
-        "domain": "gencareservices.com.au",
-        "title": "Specialist Support Coordination | NDIS Level 3",
-        "kind": "competitor"
+        "position": 34,
+        "url": "https://www.youtube.com/watch?v=8uR2NHRaumY",
+        "domain": "youtube.com",
+        "title": "When Complex NDIS Situations Need Intensive Support",
+        "kind": "directory"
       },
       {
-        "position": 37,
+        "position": 35,
         "url": "https://l3sc.com.au/specialist-support-coordination",
         "domain": "l3sc.com.au",
         "title": "Level 3 specialist support coordination",
         "kind": "competitor"
       },
       {
-        "position": 38,
+        "position": 36,
+        "url": "https://www.alignedassist.com.au/ndis-resources-melbourne/ndis-support-coordination-guide/",
+        "domain": "alignedassist.com.au",
+        "title": "NDIS Support Coordination | Guide and 2028 Changes",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
         "url": "https://supportd.com.au/glossary/support-coordination-levels",
         "domain": "supportd.com.au",
         "title": "The 3 Levels of NDIS Support Coordination Explained",
         "kind": "competitor"
       },
       {
+        "position": 38,
+        "url": "https://interactionservices.org/resource/about-ndis-specialist-support-coordination/",
+        "domain": "interactionservices.org",
+        "title": "About NDIS Specialist Support Coordination",
+        "kind": "competitor"
+      },
+      {
         "position": 39,
+        "url": "https://gencareservices.com.au/services/specialist-support-coordination",
+        "domain": "gencareservices.com.au",
+        "title": "Specialist Support Coordination | NDIS Level 3",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.affectivecare.com.au/levels-of-ndis-support-coordination/",
+        "domain": "affectivecare.com.au",
+        "title": "Levels of NDIS Support Coordination: Choosing the Right ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
         "url": "https://optimisingabilities.com.au/our-services/specialist-support-coordination/",
         "domain": "optimisingabilities.com.au",
         "title": "Specialist Support Coordination",
         "kind": "competitor"
       },
       {
-        "position": 40,
-        "url": "https://psupportservices.com.au/blog/the-three-levels-of-ndis-support-coordination-explained/",
-        "domain": "psupportservices.com.au",
-        "title": "The Three Levels of NDIS Support Coordination Explained",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://thehopegivingcare.com.au/blog/what-are-the-3-levels-of-ndis-support-coordination/",
-        "domain": "thehopegivingcare.com.au",
-        "title": "Levels Of NDIS Support Coordination Explained",
-        "kind": "competitor"
-      },
-      {
         "position": 42,
+        "url": "https://psupportservices.com.au/blog/what-is-specialist-support-coordination/",
+        "domain": "psupportservices.com.au",
+        "title": "What Is Specialist Support Coordination? Level 3 Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://bridge2disabilitycare.com.au/blog/support-coordination-levels-explained-level-1-2-3/",
+        "domain": "bridge2disabilitycare.com.au",
+        "title": "Understanding NDIS Support Coordination Levels",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.moradisability.com.au/level-3-specialist-support-coordination",
+        "domain": "moradisability.com.au",
+        "title": "NDIS Level 3 Specialist Support Coordination Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://abilitysupportplus.com.au/when-is-specialist-support-coordination-required/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "When Is Specialist Support Coordination Required?",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
         "url": "https://gooddoers.com.au/support-coordination/specialist-support-coordination/",
         "domain": "gooddoers.com.au",
         "title": "Specialist Support Coordination Melbourne | NDIS Level 3",
         "kind": "competitor"
       },
       {
-        "position": 43,
-        "url": "https://centreofhope.com.au/services/level-3-specialist-support-coordination/",
-        "domain": "centreofhope.com.au",
-        "title": "Level 3 Specialist Support Coordination Sydney & NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
-        "url": "https://supportd.com.au/glossary/support-coordination-levels",
-        "domain": "supportd.com.au",
-        "title": "The 3 Levels of NDIS Support Coordination Explained",
-        "kind": "competitor"
-      },
-      {
-        "position": 45,
+        "position": 47,
         "url": "https://inclusiveminds.com.au/specialist-support-coordination",
         "domain": "inclusiveminds.com.au",
         "title": "Specialist Support Coordination (Level 3) | Inclusive Minds",
-        "kind": "competitor"
-      },
-      {
-        "position": 46,
-        "url": "https://www.facebook.com/StrongFoundationSupport/videos/support-coordinators-are-paid-from-a-specific-part-of-your-ndis-plan-the-money-c/827219296765717/",
-        "domain": "facebook.com",
-        "title": "Support Coordinators are paid from a specific part of your NDIS ...",
-        "kind": "directory"
-      },
-      {
-        "position": 47,
-        "url": "https://disabilityplanservices.com.au/blog/ndis-specialist-support-coordination/",
-        "domain": "disabilityplanservices.com.au",
-        "title": "NDIS Specialist Support Coordination",
         "kind": "competitor"
       },
       {
@@ -471,17 +471,17 @@
       },
       {
         "position": 49,
-        "url": "https://www.newdawnss.com.au/services/support-coordination/",
-        "domain": "newdawnss.com.au",
-        "title": "NDIS Support Coordination Melbourne | Levels 2 & 3",
+        "url": "https://www.accessfoundation.com.au/blog/what-is-level-3-support-coordination",
+        "domain": "accessfoundation.com.au",
+        "title": "What is Level 3 Support Coordination? - Access Foundation",
         "kind": "competitor"
       },
       {
         "position": 50,
-        "url": "https://www.ndis.gov.au/understanding-ndis/people-help-you/what-ndis-partner",
-        "domain": "ndis.gov.au",
-        "title": "What is an NDIS partner",
-        "kind": "directory"
+        "url": "https://www.envisioncare.com.au/specialised-support-coordinator/",
+        "domain": "envisioncare.com.au",
+        "title": "NDIS Support Coordination Melbourne | Envision Healthcare",
+        "kind": "competitor"
       },
       {
         "position": 51,
@@ -492,23 +492,23 @@
       },
       {
         "position": 52,
-        "url": "https://www.accessfoundation.com.au/blog/what-is-level-3-support-coordination",
-        "domain": "accessfoundation.com.au",
-        "title": "What is Level 3 Support Coordination? - Access Foundation",
+        "url": "https://www.supportagency.com.au/services/specialist-support-coordination/",
+        "domain": "supportagency.com.au",
+        "title": "Specialist Support Coordination",
         "kind": "competitor"
       },
       {
         "position": 53,
-        "url": "https://www.envisioncare.com.au/specialised-support-coordinator/",
-        "domain": "envisioncare.com.au",
-        "title": "NDIS Support Coordination Melbourne | Envision Healthcare",
+        "url": "https://disabilityplanservices.com.au/blog/ndis-specialist-support-coordination/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "NDIS Specialist Support Coordination",
         "kind": "competitor"
       },
       {
         "position": 54,
-        "url": "https://www.newaydisability.com.au/ndis-level-3-support-coordination-melbourne/",
-        "domain": "newaydisability.com.au",
-        "title": "NDIS Level 3 Support Coordination Melbourne",
+        "url": "https://veyora.com.au/blogs/ndis-glossary/specialist-support-coordination",
+        "domain": "veyora.com.au",
+        "title": "Specialist Support Coordination (Level 3) - Veyora",
         "kind": "competitor"
       },
       {
@@ -520,65 +520,65 @@
       },
       {
         "position": 56,
-        "url": "https://360sc.com.au/level-3-support-coordination",
-        "domain": "360sc.com.au",
-        "title": "Level 3 Support Coordination",
+        "url": "https://www.newaydisability.com.au/ndis-level-3-support-coordination-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Level 3 Support Coordination Melbourne",
         "kind": "competitor"
       },
       {
         "position": 57,
-        "url": "https://www.supportagency.com.au/services/specialist-support-coordination/",
-        "domain": "supportagency.com.au",
-        "title": "Specialist Support Coordination",
+        "url": "https://idealcareservices.com.au/level-3-support-coordination/",
+        "domain": "idealcareservices.com.au",
+        "title": "Level 3 Support Coordination - Ideal Care Services",
         "kind": "competitor"
       },
       {
         "position": 58,
-        "url": "https://supportchain.com.au/ndis-specialist-support-coordination/",
-        "domain": "supportchain.com.au",
-        "title": "NDIS Specialist Support Coordination Melbourne",
+        "url": "https://tifa.com.au/resources/support-coordination-vs-specialist",
+        "domain": "tifa.com.au",
+        "title": "Support Coordination vs Specialist ...",
         "kind": "competitor"
       },
       {
         "position": 59,
+        "url": "https://www.facebook.com/StrongFoundationSupport/videos/support-coordinators-are-paid-from-a-specific-part-of-your-ndis-plan-the-money-c/827219296765717/",
+        "domain": "facebook.com",
+        "title": "Support Coordinators are paid from a specific part of your NDIS ...",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
         "url": "https://medihealthconnect.au/specialist-support-coordination",
         "domain": "medihealthconnect.au",
         "title": "NDIS Specialist Support Coordination | Level 3 SE QLD",
         "kind": "competitor"
       },
       {
-        "position": 60,
+        "position": 61,
         "url": "https://vertexdisabilitysupport.com.au/specialist-support-coordination-melbourne/",
         "domain": "vertexdisabilitysupport.com.au",
         "title": "Specialist Support Coordination Melbourne | NDIS Level 3 ...",
         "kind": "competitor"
       },
       {
-        "position": 61,
-        "url": "https://www.alignedassist.com.au/ndis-resources-melbourne/ndis-support-coordination-guide/",
-        "domain": "alignedassist.com.au",
-        "title": "NDIS Support Coordination | Guide and 2028 Changes",
-        "kind": "competitor"
-      },
-      {
         "position": 62,
-        "url": "https://idealcareservices.com.au/when-can-ndis-participant-access-specialist-support-coordination/",
-        "domain": "idealcareservices.com.au",
-        "title": "Specialist Support Coordination NDIS. When Can You Access ...",
+        "url": "https://diversitycareaustralia.com.au/blog/specialist-support-coordination/",
+        "domain": "diversitycareaustralia.com.au",
+        "title": "What Is Specialist Support Coordination? Check How It ...",
         "kind": "competitor"
       },
       {
         "position": 63,
-        "url": "https://veyora.com.au/blogs/ndis-glossary/specialist-support-coordination",
-        "domain": "veyora.com.au",
-        "title": "Specialist Support Coordination (Level 3) - Veyora",
+        "url": "https://www.achora.com.au/ndis-support-coordination/level-3-specialist-support-coordination/",
+        "domain": "achora.com.au",
+        "title": "Level 3 Specialist Support Coordination",
         "kind": "competitor"
       },
       {
         "position": 64,
-        "url": "https://atlasdisability.com.au/level-3-coordination",
-        "domain": "atlasdisability.com.au",
-        "title": "Level 3 Support Coordination",
+        "url": "https://www.hihvic.com.au/who-needs-level-3-specialist-support-coordination",
+        "domain": "hihvic.com.au",
+        "title": "Who Needs Level 3 Specialist Support Coordination?",
         "kind": "competitor"
       },
       {
@@ -597,37 +597,37 @@
       },
       {
         "position": 67,
-        "url": "https://www.achora.com.au/ndis-support-coordination/level-3-specialist-support-coordination/",
-        "domain": "achora.com.au",
-        "title": "Specialist Support Coordination (Level 3)",
+        "url": "https://360sc.com.au/level-3-support-coordination",
+        "domain": "360sc.com.au",
+        "title": "Level 3 Support Coordination",
         "kind": "competitor"
       },
       {
         "position": 68,
-        "url": "https://www.hihvic.com.au/who-needs-level-3-specialist-support-coordination",
-        "domain": "hihvic.com.au",
-        "title": "Who Needs Level 3 Specialist Support Coordination?",
-        "kind": "competitor"
-      },
-      {
-        "position": 69,
-        "url": "https://tifa.com.au/resources/support-coordination-vs-specialist",
-        "domain": "tifa.com.au",
-        "title": "Support Coordination vs Specialist ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 70,
         "url": "https://support-coordinators.com.au/specialist-support-coordinators/",
         "domain": "support-coordinators.com.au",
         "title": "Find Level 3 Specialist Support Coordination Providers",
         "kind": "competitor"
       },
       {
-        "position": 71,
+        "position": 69,
         "url": "https://myintegra.com.au/blog/specialist-support-coordination-level-3-services/",
         "domain": "myintegra.com.au",
         "title": "Specialist Support Coordination Level 3 Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.forefrontcommunitycare.com.au/resources/what-is-support-coordination/",
+        "domain": "forefrontcommunitycare.com.au",
+        "title": "What Is NDIS Support Coordination? Levels 1, 2 and 3",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://splendidcoordination.com.au/support-coordination",
+        "domain": "splendidcoordination.com.au",
+        "title": "NDIS Support Coordination Levels 1–3 | Splendid",
         "kind": "competitor"
       },
       {
@@ -646,188 +646,188 @@
       },
       {
         "position": 74,
-        "url": "https://unitylift.com.au/ndis-specialist-support-coordination-level-3/",
-        "domain": "unitylift.com.au",
-        "title": "NDIS Specialist Support Coordination (Level 3) -",
-        "kind": "competitor"
-      },
-      {
-        "position": 75,
-        "url": "https://splendidcoordination.com.au/support-coordination",
-        "domain": "splendidcoordination.com.au",
-        "title": "NDIS Support Coordination Levels 1–3 | Splendid",
-        "kind": "competitor"
-      },
-      {
-        "position": 76,
-        "url": "https://communitysupportsquad.com.au/specialist-support-coordination/",
-        "domain": "communitysupportsquad.com.au",
-        "title": "Specialist Support Coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 77,
         "url": "https://supportpath.com.au/guides/support-coordination",
         "domain": "supportpath.com.au",
         "title": "What Is NDIS Support Coordination? - SupportPath",
         "kind": "competitor"
       },
       {
-        "position": 78,
+        "position": 75,
+        "url": "https://unitylift.com.au/ndis-specialist-support-coordination-level-3/",
+        "domain": "unitylift.com.au",
+        "title": "NDIS Specialist Support Coordination (Level 3) -",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
         "url": "https://mercydisabilitycare.com.au/support-coordination-l2-l3-melbourne-vic/",
         "domain": "mercydisabilitycare.com.au",
         "title": "NDIS Support Coordination L2 & L3 in Melbourne",
         "kind": "competitor"
       },
       {
-        "position": 79,
-        "url": "https://www.youtube.com/watch?v=EgsFr9-R_3M",
-        "domain": "youtube.com",
-        "title": "What is a Support Coordinator? | NDIS Explained in Simple ...",
-        "kind": "directory"
-      },
-      {
-        "position": 80,
-        "url": "https://mercydisabilitycare.com.au/support-coordination-l2-l3-melbourne-vic/",
-        "domain": "mercydisabilitycare.com.au",
-        "title": "NDIS Support Coordination L2 & L3 in Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 81,
-        "url": "https://psupportservices.com.au/blog/what-is-specialist-support-coordination/",
-        "domain": "psupportservices.com.au",
-        "title": "What Is Specialist Support Coordination? Level 3 Explained",
-        "kind": "competitor"
-      },
-      {
-        "position": 82,
-        "url": "https://www.forefrontcommunitycare.com.au/resources/what-is-support-coordination/",
-        "domain": "forefrontcommunitycare.com.au",
-        "title": "What Is NDIS Support Coordination? Levels 1, 2 and 3",
-        "kind": "competitor"
-      },
-      {
-        "position": 83,
-        "url": "https://navigatewell.com.au/specialist-support-coordination/",
-        "domain": "navigatewell.com.au",
-        "title": "Specialist Support Coordination (Level 3) – Navigate Well",
-        "kind": "competitor"
-      },
-      {
-        "position": 84,
-        "url": "https://blossomcommunitycare.com.au/specialist-support-coordination/",
-        "domain": "blossomcommunitycare.com.au",
-        "title": "Specialist Support Coordination (Level 3)",
-        "kind": "competitor"
-      },
-      {
-        "position": 85,
-        "url": "https://goalcoach.com.au/blog/guide-to-ndis-specialist-support-coordination-goal-coach/",
-        "domain": "goalcoach.com.au",
-        "title": "Guide to NDIS specialist support coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 86,
-        "url": "https://compasscare.net.au/specialist-support-coordination/",
-        "domain": "compasscare.net.au",
-        "title": "NDIS Level 3 Specialist Support Coordination in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 87,
-        "url": "https://nolimitscare.com.au/level-3-support-coordinator-melbourne/",
-        "domain": "nolimitscare.com.au",
-        "title": "Level 3 Support Coordination Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 88,
-        "url": "https://ucwb.org.au/understanding-the-different-support-coordination-types/",
-        "domain": "ucwb.org.au",
-        "title": "Understanding the Different Support Coordination Types",
-        "kind": "competitor"
-      },
-      {
-        "position": 89,
-        "url": "https://disabilitynavigators.com/level-3-specialist-support-coordination",
-        "domain": "disabilitynavigators.com",
-        "title": "Level 3 Specialist Support Coordination | Disability Navigators",
-        "kind": "competitor"
-      },
-      {
-        "position": 90,
-        "url": "https://selectivesupport.com.au/services/specialist-support-coordination/",
-        "domain": "selectivesupport.com.au",
-        "title": "Specialist Support Coordination Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 91,
-        "url": "https://l3sc.com.au/support-coordination",
-        "domain": "l3sc.com.au",
-        "title": "Level 2 Support Coordination for NDIS Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
-        "url": "https://connectioncaresupports.com.au/level-3-specialist-support-coordination/",
-        "domain": "connectioncaresupports.com.au",
-        "title": "Level 3 – Specialist Support Coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
-        "url": "https://www.youtube.com/watch?v=mLLJ_iofMVY",
-        "domain": "youtube.com",
-        "title": "How to Become an NDIS Support Coordinator",
-        "kind": "directory"
-      },
-      {
-        "position": 94,
-        "url": "https://disabilityplanservices.com.au/blog/specialist-support-coordination/",
-        "domain": "disabilityplanservices.com.au",
-        "title": "Applying Specialist Support Coordination",
-        "kind": "competitor"
-      },
-      {
-        "position": 95,
-        "url": "https://tchcare.com.au/blog/support-coordination-level-3-specialist-support-coordination-a-complete-guide-for-ndis-participants",
-        "domain": "tchcare.com.au",
-        "title": "Specialist Support Coordination Level 3 for complex NDIS ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 96,
-        "url": "https://lumincare.com.au/news/specialist-support-coordination-when-you-need-it-and-how-to-get-it-mwz9",
-        "domain": "lumincare.com.au",
-        "title": "Specialist Support Coordination: When You Need It and ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 97,
+        "position": 77,
         "url": "https://www.supportcoordinationsa.com.au/service-page/level-3-specialist-support-coordination",
         "domain": "supportcoordinationsa.com.au",
         "title": "Level 3-Specialist Support Coordination",
         "kind": "competitor"
       },
       {
+        "position": 78,
+        "url": "https://blossomcommunitycare.com.au/specialist-support-coordination/",
+        "domain": "blossomcommunitycare.com.au",
+        "title": "Specialist Support Coordination (Level 3)",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://goalcoach.com.au/blog/guide-to-ndis-specialist-support-coordination-goal-coach/",
+        "domain": "goalcoach.com.au",
+        "title": "Guide to NDIS specialist support coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://navigatewell.com.au/specialist-support-coordination/",
+        "domain": "navigatewell.com.au",
+        "title": "Specialist Support Coordination (Level 3) – Navigate Well",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://kindercaring.com.au/resources/support-coordination",
+        "domain": "kindercaring.com.au",
+        "title": "NDIS Support Coordination Guide | Levels 1-3 Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://nolimitscare.com.au/ndis-level-3-support-coordination-a-complete-guide-for-participants/",
+        "domain": "nolimitscare.com.au",
+        "title": "NDIS Level 3 Support Coordination: A Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.imploy.com.au/healthcare/resources/what-makes-level-3-support-coordinators-unique",
+        "domain": "imploy.com.au",
+        "title": "What Makes Level 3 Support Coordinators Unique? - Imploy",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://disabilitynavigators.com/level-3-specialist-support-coordination",
+        "domain": "disabilitynavigators.com",
+        "title": "Level 3 Specialist Support Coordination | Disability Navigators",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://myaccesscare.com.au/specialised-support-coordination-level-3/",
+        "domain": "myaccesscare.com.au",
+        "title": "Specialised Support Coordination (Level 3)",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://ucwb.org.au/understanding-the-different-support-coordination-types/",
+        "domain": "ucwb.org.au",
+        "title": "NDIS Support Coordination Types Explained | UCWB",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://l3sc.com.au/support-coordination",
+        "domain": "l3sc.com.au",
+        "title": "Level 2 Support Coordination for NDIS Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://connectioncaresupports.com.au/level-3-specialist-support-coordination/",
+        "domain": "connectioncaresupports.com.au",
+        "title": "Level 3 – Specialist Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://disabilityplanservices.com.au/blog/specialist-support-coordination/",
+        "domain": "disabilityplanservices.com.au",
+        "title": "Applying Specialist Support Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=mLLJ_iofMVY",
+        "domain": "youtube.com",
+        "title": "How to Become an NDIS Support Coordinator",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://selectivesupport.com.au/specialist-support-coordination/",
+        "domain": "selectivesupport.com.au",
+        "title": "Specialist Support Coordination Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://uds.com.au/levels-of-support-coordination/",
+        "domain": "uds.com.au",
+        "title": "Understanding the Different Levels of Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://tchcare.com.au/blog/support-coordination-level-3-specialist-support-coordination-a-complete-guide-for-ndis-participants",
+        "domain": "tchcare.com.au",
+        "title": "Specialist Support Coordination Level 3 for complex NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://lumincare.com.au/news/specialist-support-coordination-when-you-need-it-and-how-to-get-it-mwz9",
+        "domain": "lumincare.com.au",
+        "title": "Specialist Support Coordination: When You Need It and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=EgsFr9-R_3M",
+        "domain": "youtube.com",
+        "title": "What is a Support Coordinator? | NDIS Explained in Simple ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://idealcareservices.com.au/when-can-ndis-participant-access-specialist-support-coordination/",
+        "domain": "idealcareservices.com.au",
+        "title": "Specialist Support Coordination NDIS. When Can You Access ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://ndicare.com.au/",
+        "domain": "ndicare.com.au",
+        "title": "NDiCare",
+        "kind": "competitor"
+      },
+      {
         "position": 98,
-        "url": "https://mysc.com.au/your-guide-to-specialist-support-coordination-all-you-need-to-know/",
-        "domain": "mysc.com.au",
-        "title": "Your Guide to Specialist Support Coordination: All You ...",
+        "url": "https://astalty.com.au/articles/what-are-the-three-levels-of-support-coordination",
+        "domain": "astalty.com.au",
+        "title": "Exploring the 3 Levels of Support Coordination Services",
         "kind": "competitor"
       },
       {
         "position": 99,
-        "url": "https://www.affectivecare.com.au/ndis-support-coordination/",
-        "domain": "affectivecare.com.au",
-        "title": "NDIS Support Coordination Explained: Levels, Eligibility, ...",
+        "url": "https://www.disabilitysupportguide.com.au/information/article/when-would-i-need-specialist-support-coordination",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "When would I need specialist support coordination?",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 18
+    "ownPosition": 17
   },
   "chosen": [
     "https://centreofhope.com.au/ndis-support-coordination-levels-explained/",
@@ -836,7 +836,7 @@
     "https://plancare.com.au/news/support-coordination-everything-you-need-to-know",
     "https://teamdsc.com.au/resources/ask-dsc-what-qualifications-does-a-specialist-support-coordinator-ssc-need/"
   ],
-  "chosenAt": "2026-12-21T22:55:56.143Z",
+  "chosenAt": "2026-12-28T22:50:56.911Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/blog/level-3-support-coordination",
@@ -904,7 +904,7 @@
         "H3: Will support coordination change under the NDIS reforms?",
         "H2: How Centre of Hope Can Help"
       ],
-      "words": 2823,
+      "words": 2835,
       "faqs": 0,
       "schemaTypes": [
         "Article",
@@ -924,8 +924,44 @@
     },
     {
       "url": "https://www.hihvic.com.au/level-3-specialist-ndis-support-coordination",
-      "ok": false,
-      "error": "The site answered 403"
+      "ok": true,
+      "title": "Level 3 Specialist NDIS Support Coordination Melbourne | Hand in Hand",
+      "meta": "Struggling with complex NDIS needs? Hand in Hand offers Level 3 Specialist Support Coordination in Melbourne—expert help for high-risk, multi-agency, and psychosocial challenges. Free consultation available.",
+      "h1": "Level 3 Specialist NDIS Support Coordination in Melbourne",
+      "headings": [
+        "H1: Level 3 Specialist NDIS Support Coordination in Melbourne",
+        "H2: Expert Support for Complex NDIS Needs",
+        "H2: What Is Level 3 Specialist Support Coordination?",
+        "H2: Support for Complex NDIS Participants in Melbourne",
+        "H2: Why Choose Hand in Hand?",
+        "H2: What You Can Expect from Our Level 3 NDIS Support",
+        "H2: Who This Service Is For",
+        "H2: What Sets Us Apart",
+        "H4: &quot;Hand in Hand Support Coordination is a great service provider and highly recommend them to everyone.&quot;",
+        "H4: &quot;Hand in Hand Support Coordination gets results and makes seemingly impossible changes happen. I know that even",
+        "H4: &quot;Able to have open communication with my coordinator, discuss issues and concerns, and ask any questions.&quot;",
+        "H4: &quot;Hand in Hand Support Coordination explains any details well, and information on what is going to be next is co",
+        "H4: &quot;I enjoy the approachable and efficient service delivery.&quot;",
+        "H4: &quot;This provider has a great knowledge about NDIS (services, legislation, processes, programs) and skills to use ",
+        "H2: Our Process",
+        "H3: Free Consultation",
+        "H3: Personalised 1-on-1 Planning",
+        "H3: Expert Coordinator Matching",
+        "H2: Our Positive Behaviour Support-Informed Approach",
+        "H3: Core PBS-Aligned Principles:",
+        "H2: Frequently Asked Questions",
+        "H3: What’s the difference between Level 2 and Level 3 Support Coordination?",
+        "H3: Can I request Level 3 Specialist Support Coordination in my NDIS plan?",
+        "H3: Do you work with mental health-related disabilities or psychosocial participants?",
+        "H2: Ready to take the next step?",
+        "H4: Useful Links",
+        "H4: Support Coordination Services",
+        "H4: Policies and Forms"
+      ],
+      "words": 1199,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
     },
     {
       "url": "https://hunterprimarycare.com.au/health-professionals/level-3-ndis-support-coordination/",
@@ -1004,50 +1040,50 @@
     }
   ],
   "report": {
-    "summary": "The page is a strong first-hand explainer of Level 3 support coordination, covering the three levels, NDIA funding triggers, hospital discharge and how to make the case. Competitors beat it on structure, schema and breadth: centreofhope.com.au uses 3 tables, H3 subsections and cost and change-of-level content, and teamdsc.com.au covers coordinator qualifications in depth.",
-    "scoreNow": 61,
+    "summary": "The page is a strong, experience-led explainer for level 3 support coordination, with a three-level comparison table, a clear funding-triggers section and 6 FAQs, and at 1,844 words it is longer than most ranking pages. It trails centreofhope.com.au (2,835 words, 3 tables, H3 sub-structure, full schema) on cost, qualifications, changing level or coordinator mid-plan and upcoming reforms, and it carries no schema and no named author.",
+    "scoreNow": 66,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
-        "points": 18,
+        "points": 19,
         "max": 25,
-        "reason": "Covers 7 core topics, including the level comparison, funding triggers, the specialist role, discharge, step-down and evidence, but lacks dedicated sections on cost, qualifications, changing level mid-plan and choosing a coordinator, which 1 to 2 of the 4 competitors each cover."
+        "reason": "Covers levels, funding triggers, the coordinator's role, time limits and how to request Level 3. It misses cost or pricing basis (2 of 5 competitors), coordinator qualifications (2 of 5), changing level or coordinator mid-plan (1 of 5) and 2027 to 2028 reforms (2 of 5)."
       },
       {
         "area": "Keywords used",
-        "points": 14,
+        "points": 15,
         "max": 20,
-        "reason": "'level 3 support coordination' (210) is in the title, H1 and body, but 'level 3 support coordinator' (170), 'level 2 support coordination' (140) and 'ndis cos' (90) are not used as exact phrases."
+        "reason": "'level 3 support coordination' (210) and 'specialist support coordination' are in the title, H1 and body. 'level 3 support coordinator' (170) is not used verbatim, and 'level 2 support coordination' (140) and 'ndis cos' (90) are absent."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 8,
         "max": 10,
-        "reason": "6 FAQs, against centreofhope.com.au's 6 FAQ H3s and 0 on the other 3 competitors, but none cover changing coordinator, switching from Level 2 to Level 3 or how long funding lasts."
+        "reason": "It has 6 visible FAQs. Competitors range from 0 to 6 FAQ headings, with centreofhope at 6 and hihvic at 3, but its FAQs do not cover how long funding lasts, changing coordinator or switching level mid-plan."
       },
       {
         "area": "Depth and length",
-        "points": 7,
+        "points": 8,
         "max": 10,
-        "reason": "1,844 words, compared with 2,823 (centreofhope), 1,503 (plancare) and 1,254 (teamdsc), so it is mid-pack with strong specifics but shorter than the leading explainer."
+        "reason": "At 1,844 words it beats hihvic (1,199), plancare (1,503) and teamdsc (1,254), but it falls short of centreofhope (2,835) on cost and reform detail."
       },
       {
         "area": "Structure (headings, tables, comparison)",
-        "points": 9,
+        "points": 10,
         "max": 15,
-        "reason": "1 table and 9 H2s with no H3s, and the first H2 repeats the H1, while centreofhope uses 3 tables and 37 headings with H3 subsections per level."
+        "reason": "There are 9 H2s and 1 comparison table, but no H3s. The first H2 repeats the H1 word for word, while centreofhope uses 3 tables and about 20 H3 subsections."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema detected, while all 4 competitors carry Organization schema and 3 carry Article or NewsArticle, with BreadcrumbList and Person on 2."
+        "reason": "No schema was detected, while 4 of 5 competitors carry Article or NewsArticle, BreadcrumbList and Organization, and 2 of them add Person."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
-        "points": 5,
+        "points": 6,
         "max": 10,
-        "reason": "States it is a nurse-led registered NDIS provider and draws on first-hand practice, but has no named author byline, no last-updated date and no mention of the 10 years in operation, while 2 competitors show a Person author."
+        "reason": "The page states 'nurse-led registered NDIS provider' and shows first-hand experience. It has no named author byline, no last-updated date and no mention of 10 years in business, while teamdsc and centreofhope name a Person author."
       }
     ],
     "have": [
@@ -1056,46 +1092,57 @@
         "evidence": "Level 3 support coordination, which the NDIS calls specialist support coordination, is funded when a participant's situation has become complex enough..."
       },
       {
-        "topic": "Comparison of Levels 1, 2 and 3",
-        "evidence": "H2: The three levels, and what actually separates them (table: What it does / Typical situation)"
+        "topic": "Comparison of the three levels",
+        "evidence": "H2: The three levels, and what actually separates them (table: Level 1 Support Connection, Level 2 Coordination of Supports, Level 3 Specialist Support Coordination)"
       },
       {
-        "topic": "When the NDIA funds Level 3",
-        "evidence": "H2: When the NDIA funds Level 3, with a list of triggers including hospital, housing, justice, mental health and child protection"
+        "topic": "Circumstances that attract Level 3 funding",
+        "evidence": "H2: When the NDIA funds Level 3 (hospital admission, housing instability, justice, mental health, provider breakdown, child protection, newly acquired disability)"
       },
       {
         "topic": "Role of a specialist support coordinator",
         "evidence": "H2: What a specialist support coordinator actually does"
       },
       {
-        "topic": "Hospital discharge delays",
+        "topic": "Expertise expected of a Level 3 coordinator",
+        "evidence": "commonly from allied health, mental health or clinical backgrounds. There is no single mandated qualification"
+      },
+      {
+        "topic": "Hospital discharge as a trigger",
         "evidence": "H2: Hospital discharge, where this comes up most"
       },
       {
-        "topic": "Time-limited funding and step-down to Level 2",
+        "topic": "Time-limited nature and step-down to Level 2",
         "evidence": "H2: Why Level 3 is meant to be time limited"
       },
       {
         "topic": "Building the evidence case for Level 3",
-        "evidence": "H2: How to get Level 3 considered"
+        "evidence": "H2: How to get Level 3 considered (document breakdowns, name services, get it in writing, raise before the plan is written)"
       },
       {
-        "topic": "Brief note on coordinator expertise",
-        "evidence": "There is no single mandated qualification, but the agency's position is that the person should have specific expertise relevant to the barriers in play."
-      },
-      {
-        "topic": "Conflict of interest under the NDIS Practice Standards",
+        "topic": "Conflict of interest under NDIS Practice Standards",
         "evidence": "Under the NDIS Practice Standards they are expected to manage conflicts of interest and act in the participant's interest"
       },
       {
         "topic": "FAQ section",
-        "evidence": "H2: Frequently asked questions (6 questions)"
+        "evidence": "H2: Frequently asked questions (6 FAQs, starting with 'What is the difference between Level 2 and Level 3 support coordination?')"
       }
     ],
     "missing": [
       {
+        "topic": "How Level 3 is funded and what drives the cost",
+        "why": "Covered by centreofhope (a Cost H3 under each level) and hihvic. Readers comparing levels expect to know how the hourly rate is set. Keep it informational, using the NDIA price limit framework without inventing figures.",
+        "keywords": [
+          "support coordination hourly rate"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
         "topic": "Level 3 support coordinator qualifications and expectations",
-        "why": "'level 3 support coordinator' has 170 monthly searches, and teamdsc.com.au builds its whole page on SSC qualifications, registration and duty of care. Our page covers this in one sentence.",
+        "why": "'level 3 support coordinator' has 170 searches. teamdsc builds its whole page on qualifications and centreofhope covers who delivers it. Our page only has one paragraph on this.",
         "keywords": [
           "level 3 support coordinator"
         ],
@@ -1105,12 +1152,12 @@
         "priority": "high"
       },
       {
-        "topic": "Level 2 versus Level 3 in depth (Coordination of Supports)",
-        "why": "'level 2 support coordination' has 140 monthly searches and 'ndis cos' 90. 3 of 4 competitors give Level 2 its own H2 with sub-sections.",
+        "topic": "Level 2 support coordination (Coordination of Supports) explained in its own section",
+        "why": "'level 2 support coordination' has 140 searches and 'ndis cos' has 90. All 3 level-explainer competitors give Level 2 its own H2, while our page only covers it in a table row.",
         "keywords": [
           "level 2 support coordination",
-          "support coordination level 2",
-          "ndis cos"
+          "ndis cos",
+          "support coordination level 2"
         ],
         "volume": 140,
         "intent": "informational",
@@ -1118,64 +1165,63 @@
         "priority": "high"
       },
       {
-        "topic": "How Level 3 is funded and priced (price limits explained)",
-        "why": "centreofhope.com.au has a Cost H3 under each level. 'support coordination hourly rate' (70) is commercial, so on this blog it should only be explained factually from the NDIS Pricing Arrangements, with no offer attached.",
-        "keywords": [
-          "support coordination hourly rate"
-        ],
-        "volume": 70,
-        "intent": "informational",
-        "competitorsHaving": 1,
-        "priority": "medium"
-      },
-      {
-        "topic": "Switching from Level 2 to Level 3 and changing level mid-plan",
-        "why": "centreofhope.com.au answers 'Can I change my level mid-plan?' and 'How do I switch from Level 2 to Level 3?'. Our page only touches on this in one line.",
-        "keywords": [
-          "level 3 support coordination",
-          "level 2 support coordination"
-        ],
-        "volume": 210,
-        "intent": "informational",
-        "competitorsHaving": 1,
-        "priority": "medium"
-      },
-      {
-        "topic": "Changing your support coordinator",
-        "why": "centreofhope.com.au has an FAQ on this, and plancare.com.au covers what to look for in a coordinator and where to find one.",
-        "keywords": [
-          "level 3 support coordinator"
-        ],
-        "volume": 170,
-        "intent": "informational",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "How long specialist support coordination funding lasts",
-        "why": "This is an FAQ on centreofhope.com.au. Our time-limited section explains the logic but gives no direct answer-first statement.",
+        "topic": "Switching from Level 2 to Level 3 mid-plan",
+        "why": "centreofhope has the FAQs 'Can I change my level mid-plan?' and 'How do I switch from Level 2 to Level 3?', and hihvic asks whether you can request Level 3. Our page mentions this in only one sentence.",
         "keywords": [
           "level 3 support coordination"
         ],
         "volume": 210,
         "intent": "informational",
-        "competitorsHaving": 1,
+        "competitorsHaving": 2,
         "priority": "medium"
       },
       {
-        "topic": "Registration requirements for specialist support coordinators",
-        "why": "teamdsc.com.au covers the extra expectations on registered providers and upcoming registration changes. These must be verified from official NDIS sources before writing.",
+        "topic": "How long support coordination funding lasts",
+        "why": "This is a centreofhope FAQ, and plancare covers plan duration considerations. It fits our time-limited section.",
+        "keywords": [
+          "level 3 support coordination"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Changing your support coordinator",
+        "why": "Covered by a centreofhope FAQ and by plancare's 'What do I want in a support coordinator?'. Our page touches on expectations of the coordinator but gives no route to change.",
         "keywords": [
           "level 3 support coordinator"
         ],
         "volume": 170,
         "intent": "informational",
         "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "NDIS reforms and registration changes affecting support coordination",
+        "why": "centreofhope has 'What's Changing in 2027 and 2028' and teamdsc has 'Mandatory registration is coming'. This adds freshness.",
+        "keywords": [
+          "level 3 support coordination"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Official NDIA activity breakdown by level",
+        "why": "centreofhope uses a dedicated table, 'Official Activities by Level', which adds a second extractable comparison.",
+        "keywords": [
+          "level 2 support coordination"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 1,
         "priority": "low"
       },
       {
-        "topic": "Which level do I need (decision checklist)",
-        "why": "centreofhope.com.au has an H2 with 3 H3 questions on complexity, confidence and risk. Our page has no self-check block.",
+        "topic": "What to do if coordination is not funded in your plan",
+        "why": "plancare has the H2 'I need a support coordinator, but I don't have it funded in my NDIS plan'. This extends our reassessment advice.",
         "keywords": [
           "level 3 support coordination"
         ],
@@ -1191,7 +1237,7 @@
         "volume": 210,
         "intent": "informational",
         "inPage": true,
-        "where": "title, H1, opening sentence"
+        "where": "title, H1, opening paragraph"
       },
       {
         "keyword": "level 3 support coordinator",
@@ -1205,141 +1251,145 @@
         "volume": 140,
         "intent": "informational",
         "inPage": false,
-        "where": "H3 under the three levels section and the Level 2 vs Level 3 FAQ"
-      },
-      {
-        "keyword": "level 2: support coordination",
-        "volume": 140,
-        "intent": "informational",
-        "inPage": false,
-        "where": "comparison table row label"
+        "where": "new H3 under the three levels section and in the Level 2 vs Level 3 FAQ"
       },
       {
         "keyword": "support coordination level 2",
         "volume": 70,
         "intent": "informational",
         "inPage": false,
-        "where": "step-down section"
+        "where": "step-down sentence in 'Why Level 3 is meant to be time limited'"
       },
       {
         "keyword": "ndis cos",
         "volume": 90,
         "intent": "informational",
         "inPage": false,
-        "where": "three levels section, defining Coordination of Supports (CoS)"
+        "where": "Level 2 H3, as 'Coordination of Supports (CoS)'"
+      },
+      {
+        "keyword": "support coordination hourly rate",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new 'How Level 3 is funded' section, explaining that rates follow NDIA price limits, with no figures invented"
       },
       {
         "keyword": "level 2 support",
         "volume": 110,
         "intent": "informational",
         "inPage": false,
-        "where": "switching from Level 2 to Level 3 section"
+        "where": "Level 2 H3 body copy"
       }
     ],
     "recommended": {
       "title": "Level 3 Support Coordination Sydney | Abundance Healthcare",
-      "meta": "Level 3 support coordination explained: when the NDIA funds a specialist support coordinator, how it differs from Level 2, and how to build the case for it.",
-      "h1": "Level 3 Support Coordination: When You Need a Specialist"
+      "meta": "Level 3 support coordination explained: when the NDIA funds a specialist, how it differs from Levels 1 and 2, and how to build the case at reassessment.",
+      "h1": "Level 3 Support Coordination: When Complex Needs Call for a Specialist"
     },
     "contentPlan": [
       {
         "action": "improve",
         "section": "Level 3 Support Coordination: When Complex Needs Call for a Specialist",
-        "what": "Remove this duplicate H2 that repeats the H1 and replace it with a short 'Key takeaways' block of 3 to 4 answer-first points. Add a named author with credentials and a visible last-updated date, using only details the client confirms."
+        "what": "Remove this duplicate H2, which repeats the H1, or rename it 'What Level 3 support coordination is'. Lead it with a 40-60 word definition and add a visible author byline and last-updated date."
       },
       {
         "action": "improve",
         "section": "The three levels, and what actually separates them",
-        "what": "Add H3s for Level 1, Level 2 (Coordination of Supports, CoS) and Level 3, and use the exact phrase 'level 2 support coordination'. Add a 'Who it suits' column to the table."
+        "what": "Add H3s for Level 1, Level 2 (Coordination of Supports, CoS) and Level 3 under the table. Use 'level 2 support coordination' naturally in the Level 2 H3."
       },
       {
         "action": "add",
-        "section": "What qualifications does a Level 3 support coordinator need?",
-        "what": "Open with a 40 to 60 word answer: there is no single mandated qualification, but the NDIA expects expertise relevant to the barriers, commonly from allied health, mental health or clinical backgrounds. Verify registration expectations from official NDIS sources before adding them."
+        "section": "How Level 3 is funded and what affects the hourly rate",
+        "what": "Explain that coordination is funded under Capacity Building and that hourly rates follow the NDIA's published price limits, which differ by level. Do not quote figures unless they are verified from the current Pricing Arrangements."
       },
       {
         "action": "add",
-        "section": "Moving from Level 2 to Level 3 mid-plan",
-        "what": "Explain requesting a plan reassessment when things deteriorate, and the role of the current coordinator in starting it. Draw from the existing text and expand it with what evidence to gather."
+        "section": "What qualifications should a level 3 support coordinator have?",
+        "what": "Expand on the existing point that there is no single mandated qualification and that allied health, mental health or clinical backgrounds are common. Add the registered provider expectations, then mention briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you."
       },
       {
         "action": "add",
-        "section": "How Level 3 is funded",
-        "what": "Explain that Level 3 is funded under Capacity Building supports and charged against the NDIS Pricing Arrangements and Price Limits. Point readers to the current official document without quoting any figures, and do not pitch a rate."
-      },
-      {
-        "action": "add",
-        "section": "Choosing or changing your specialist coordinator",
-        "what": "Cover what to look for: relevant expertise, honest provider knowledge, conflict-of-interest handling and visible progress on named barriers. Explain that participants can raise concerns or change coordinator."
+        "section": "Can you move from Level 2 to Level 3 mid-plan?",
+        "what": "Answer first: request a plan reassessment with evidence, which the current coordinator can usually initiate. Expand the existing one-line mention into a short step list."
       },
       {
         "action": "improve",
         "section": "Hospital discharge, where this comes up most",
-        "what": "Mention briefly and link to /for-referrers/hospital-discharge-planners using its KET anchor, rather than expanding hospital-to-home content here."
+        "what": "Keep the explanation of sequencing delays. Mention briefly and link to /for-referrers/hospital-discharge-planners for discharge planners, instead of adding referrer service copy here."
       },
       {
         "action": "improve",
         "section": "What a specialist support coordinator actually does",
-        "what": "Mention briefly and link to /for-referrers/specialist-support-coordinators for coordinators placing participants. Link to /services/community-nursing-care where clinical nursing at home is mentioned. Use KET anchors only."
+        "what": "Where clinical nursing at home is mentioned, mention briefly and link to /services/community-nursing-care. Where coordinators placing participants are relevant, link to /for-referrers/specialist-support-coordinators."
       },
       {
         "action": "improve",
         "section": "Why Level 3 is meant to be time limited",
-        "what": "Lead with a direct statement of how long Level 3 typically runs, as a plan-period decision made by the NDIA. Mention motor neurone disease briefly and link to /who-we-support/motor-neurone-disease."
+        "what": "Add a short table of 'What progress looks like at reassessment', covering barriers named, barriers cleared and the step-down to support coordination level 2. Link the MND example to /who-we-support/motor-neurone-disease."
       },
       {
         "action": "add",
-        "section": "Structured data",
-        "what": "Add Article schema with author, datePublished and dateModified, plus BreadcrumbList and Organization. Add FAQPage only if it mirrors the visible FAQs verbatim."
+        "section": "What is changing for support coordination",
+        "what": "Add a short, dated summary of announced NDIS reform and registration changes, citing NDIA or NDIS Commission sources. Include only confirmed facts."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked questions",
+        "what": "Add FAQs on how long Level 3 funding lasts and how to change your coordinator. Add Article, BreadcrumbList, Organization and Person schema, with FAQPage mirroring the visible questions verbatim."
       }
     ],
     "faq": [
       {
-        "q": "What is Level 3 support coordination?",
-        "a": "Level 3 support coordination, which the NDIS calls specialist support coordination, is funded when a participant's situation is complex enough that ordinary coordination cannot hold it together. Typical situations involve multiple services, serious risk, a crisis or systems that fail to join up. It is a higher level of skill, not simply more hours."
+        "q": "What is level 3 support coordination?",
+        "a": "Level 3 support coordination, which the NDIS calls specialist support coordination, is funded when a participant's situation is complex enough that ordinary coordination cannot hold it together. Typical triggers are multiple services, serious risk, a crisis, or systems that keep failing to join up. It is a higher level of skill, not simply more hours."
       },
       {
-        "q": "What is the difference between Level 2 and Level 3 support coordination?",
-        "a": "Level 2, Coordination of Supports, builds and manages a mix of supports and assumes the system can work with enough organising. Level 3 assumes it cannot. It reduces barriers and risk in a complex environment, delivered by a practitioner with relevant expertise, often where there is a crisis or several systems are involved."
+        "q": "Can I choose Level 3 support coordination myself?",
+        "a": "No. The NDIA decides whether to fund Level 3 and writes it into your plan. You can make the case for it by documenting what has broken down, naming every service involved, and getting written support from a treating team, hospital social worker or current coordinator. Raise it before the plan is written."
       },
       {
-        "q": "Who decides whether I get Level 3 funding?",
-        "a": "The NDIA decides and writes it into your plan. You cannot choose it yourself, but you can make the case for it. The agency responds to evidence of risk and system failure, such as admissions, provider notices, missed supports and written statements from treating teams, rather than to a description of how difficult things feel."
-      },
-      {
-        "q": "What qualifications does a Level 3 support coordinator need?",
-        "a": "There is no single mandated qualification. The NDIA's position is that a specialist support coordinator should have expertise relevant to the barriers in play. This commonly comes from allied health, mental health or clinical backgrounds, because the role calls for professional expertise rather than administrative skill."
+        "q": "What qualifications does a Level 3 coordinator need?",
+        "a": "There is no single mandated qualification. The NDIA expects a Level 3 coordinator to bring professional expertise rather than administrative skill, commonly from allied health, mental health or clinical backgrounds. The agency's position is that the person should have specific expertise relevant to the barriers in the participant's situation."
       },
       {
         "q": "Is Level 3 support coordination permanent?",
-        "a": "No. Specialist support coordination is designed to be temporary. The aim is to stabilise the situation and then step the participant down to Level 2, or out of coordination altogether. Where complexity is genuinely ongoing it can continue, but each new plan should explain why, with evidence of what has changed."
+        "a": "No. Specialist support coordination is designed to be temporary. The intent is to stabilise a situation and then step the participant down to Level 2, or out of coordination altogether. If complexity is genuinely ongoing, the evidence at reassessment needs to say so and describe the trajectory, not just the current state."
       },
       {
         "q": "Can I move from Level 2 to Level 3 during my plan?",
-        "a": "Yes. If your plan funds Level 2 and your situation has deteriorated, you can request a plan reassessment rather than waiting out the term. Your current coordinator can usually start that process. Document what has broken down, name every service involved and get written support from people who can see the situation."
+        "a": "Yes, if your situation has deteriorated. You can request a plan reassessment rather than waiting out the plan term, and your current coordinator can usually initiate that. The NDIA responds to evidence of risk and system failure, such as admissions, provider notices, missed supports and tenancy warnings, with dates and consequences."
+      },
+      {
+        "q": "Does a specialist support coordinator deliver my supports?",
+        "a": "No. The coordinator removes the obstacles stopping an arrangement from holding, but does not deliver the supports themselves. Under the NDIS Practice Standards they must manage conflicts of interest and act in your interest. That means being straight about options rather than steering work toward related services."
       }
     ],
     "competitorNotes": [
       {
         "domain": "centreofhope.com.au",
-        "note": "Uses 3 tables, H3 subsections for each level including cost, a 'which level do I need' checklist and 6 FAQ H3s, with Article, Person and BreadcrumbList schema."
+        "note": "Gives each level its own H2 with 'What It Is', 'Who It's For' and 'Cost' H3s, uses 3 tables including an official NDIA activities breakdown, and covers 2027 to 2028 reforms across 2,835 words with Article and Person schema."
+      },
+      {
+        "domain": "hihvic.com.au",
+        "note": "Answers 'Can I request Level 3' and psychosocial eligibility in FAQs, and adds visible participant testimonials as trust signals."
       },
       {
         "domain": "hunterprimarycare.com.au",
-        "note": "Ranks with a very long page (28,076 words extracted) aimed at health professionals, which signals the referrer audience for Level 3 even though it has no headings."
+        "note": "Ranks on sheer page size and domain authority, and carries BreadcrumbList and Organization schema."
       },
       {
         "domain": "plancare.com.au",
-        "note": "Answers practical choice questions our page skips: what to look for in a support coordinator, where to find one, and what to do if coordination is not funded."
+        "note": "Covers practical next steps our page lacks: what to do when coordination is not funded, what to look for in a coordinator, and where to find one."
       },
       {
         "domain": "teamdsc.com.au",
-        "note": "Owns the qualifications angle with dedicated sections on registration expectations, duty of care and upcoming mandatory registration, backed by Person author schema."
+        "note": "Owns the qualifications question with a dedicated article covering registered provider expectations, duty of care and mandatory registration, backed by Person author schema."
       }
     ]
   },
-  "aiUsd": 0.1879,
-  "reportAt": "2026-12-21T22:57:05.845Z",
+  "aiUsd": 0.1873,
+  "reportAt": "2026-12-28T22:51:58.736Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
