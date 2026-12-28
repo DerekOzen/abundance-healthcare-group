@@ -2,9 +2,9 @@
   "pageId": "pg-76",
   "path": "/services",
   "keyword": "complex care services under the ndis",
-  "createdAt": "2026-12-21T23:18:01.532Z",
+  "createdAt": "2026-12-28T23:03:30.757Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585946",
+  "serpTaskId": "se:249595471",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -24,25 +24,32 @@
       "position": 2
     },
     {
-      "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
-      "domain": "independenceaustralia.com.au",
-      "title": "What is complex care and SIL?",
-      "position": 4
-    },
-    {
       "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
       "domain": "unitedforcare.com.au",
       "title": "NDIS Complex Care in Sydney",
-      "position": 5
+      "position": 4
     },
     {
       "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
       "domain": "supportnetwork.com.au",
-      "title": "NDIS Complex Care Guide",
+      "title": "NDIS Complex Care: A Complete Guide to Funding ...",
+      "position": 5
+    },
+    {
+      "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+      "domain": "maplecommunity.com.au",
+      "title": "NDIS Complex Support Needs Pathway Guide",
       "position": 6
     }
   ],
   "keywords": [
+    {
+      "keyword": "ndis provider sydney",
+      "volume": 480,
+      "difficulty": 29,
+      "intent": "navigational",
+      "source": "competitor"
+    },
     {
       "keyword": "complex care",
       "volume": 260,
@@ -58,13 +65,6 @@
       "source": "competitor"
     },
     {
-      "keyword": "complex bowel care",
-      "volume": 90,
-      "difficulty": 0,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
       "keyword": "ndis complex support needs pathway",
       "volume": 70,
       "difficulty": 0,
@@ -72,31 +72,31 @@
       "source": "competitor"
     },
     {
-      "keyword": "complex needs",
+      "keyword": "ndis service sydney",
       "volume": 70,
-      "difficulty": 0,
-      "intent": "informational",
+      "difficulty": 38,
+      "intent": "navigational",
       "source": "competitor"
     },
     {
-      "keyword": "individualised care",
-      "volume": 50,
-      "difficulty": 0,
-      "intent": "informational",
+      "keyword": "ndis support services sydney",
+      "volume": 70,
+      "difficulty": 26,
+      "intent": "navigational",
       "source": "competitor"
     }
   ],
-  "costUsd": 0.049,
+  "costUsd": 0.0244,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585946",
+  "seTaskId": "249595471",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T23:21:59.002Z",
+    "at": "2026-12-28T23:07:21.246Z",
     "rows": [
       {
         "position": 1,
@@ -121,226 +121,226 @@
       },
       {
         "position": 4,
-        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
-        "domain": "independenceaustralia.com.au",
-        "title": "What is complex care and SIL?",
-        "kind": "competitor"
-      },
-      {
-        "position": 5,
         "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
         "domain": "unitedforcare.com.au",
         "title": "NDIS Complex Care in Sydney",
         "kind": "competitor"
       },
       {
-        "position": 6,
+        "position": 5,
         "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
         "domain": "supportnetwork.com.au",
-        "title": "NDIS Complex Care Guide",
+        "title": "NDIS Complex Care: A Complete Guide to Funding ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Support Needs Pathway Guide",
         "kind": "competitor"
       },
       {
         "position": 7,
-        "url": "https://www.ghca.com.au/disability-services/complex-care/",
-        "domain": "ghca.com.au",
-        "title": "Complex Care Support for NDIS Participants | GHCA",
-        "kind": "competitor"
-      },
-      {
-        "position": 8,
-        "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
-        "domain": "maplecommunity.com.au",
-        "title": "What Is The NDIS Complex Support Needs Allowance?",
-        "kind": "competitor"
-      },
-      {
-        "position": 9,
-        "url": "https://montessoricare.com.au/disability-care/complex-care/",
-        "domain": "montessoricare.com.au",
-        "title": "Complex Care NDIS Support Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 10,
         "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/adult-complex-care/",
         "domain": "athomecare.au",
         "title": "NDIS Complex Care Support Services For Adults",
         "kind": "competitor"
       },
       {
+        "position": 8,
+        "url": "https://kangaroocare.com.au/how-to-choose-the-right-ndis-complex-care-provider-in-melbourne/",
+        "domain": "kangaroocare.com.au",
+        "title": "How to Choose the Right NDIS Complex Care Provider in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.kandacare.com.au/disability-services/complex-care/",
+        "domain": "kandacare.com.au",
+        "title": "Complex Care | Disability Support and Home Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.ghca.com.au/disability-services/complex-care/",
+        "domain": "ghca.com.au",
+        "title": "Complex Care Support for NDIS Participants | GHCA",
+        "kind": "competitor"
+      },
+      {
         "position": 11,
+        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
+        "domain": "independenceaustralia.com.au",
+        "title": "What is complex care and SIL?",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://havencare.com.au/complex-care-support-brisbane-qld/",
+        "domain": "havencare.com.au",
+        "title": "Complex Care Services Brisbane | High Care Support & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://gracequalitycare.com.au/blog/ndis-support-for-complex-care/",
+        "domain": "gracequalitycare.com.au",
+        "title": "Understanding Complex Care Under the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
         "url": "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/",
         "domain": "reconnectss.com.au",
         "title": "Navigating Complex NDIS Support: Your Essential Guide",
         "kind": "competitor"
       },
       {
-        "position": 12,
-        "url": "https://complexhighcareds.com.au/",
-        "domain": "complexhighcareds.com.au",
-        "title": "Complex High Care | NDIS Registered Provider in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 13,
-        "url": "https://abundancehealthcaregroup.com.au/who-we-support/complex-high-intensity/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Complex Care for High Intensity Needs",
-        "kind": "own"
-      },
-      {
-        "position": 14,
-        "url": "https://www.conceptcare.com.au/navigating-ndis-and-complex-care-services/",
-        "domain": "conceptcare.com.au",
-        "title": "Navigating NDIS and Complex Care Services: What You ...",
-        "kind": "competitor"
-      },
-      {
         "position": 15,
-        "url": "https://kangaroocare.com.au/the-ultimate-2026-guide-to-complex-ndis-care-services-in-brisbane/",
-        "domain": "kangaroocare.com.au",
-        "title": "The Ultimate 2026 Guide to Complex NDIS Care Services ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 16,
-        "url": "https://www.osanability.com.au/ndis/understanding-complex-care-needs-in-the-ndis/",
-        "domain": "osanability.com.au",
-        "title": "Understanding Complex Care Needs in the NDIS",
-        "kind": "competitor"
-      },
-      {
-        "position": 17,
         "url": "https://helpathandsupport.com.au/complex-care-melbourne/",
         "domain": "helpathandsupport.com.au",
         "title": "Complex Care Melbourne – High Intensity NDIS Supports ...",
         "kind": "competitor"
       },
       {
+        "position": 16,
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/complex-high-intensity/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Complex Care for High Intensity Needs",
+        "kind": "own"
+      },
+      {
+        "position": 17,
+        "url": "https://www.osanability.com.au/ndis/understanding-complex-care-needs-in-the-ndis/",
+        "domain": "osanability.com.au",
+        "title": "Understanding Complex Care Needs in the NDIS",
+        "kind": "competitor"
+      },
+      {
         "position": 18,
-        "url": "https://carevo.com.au/services/complex-care/success",
-        "domain": "carevo.com.au",
-        "title": "Success NDIS Complex Care Providers - 10 Listed",
-        "kind": "competitor"
-      },
-      {
-        "position": 19,
-        "url": "https://kuremara.com.au/ndis-provider-in-sydney/complex-care-sydney/",
-        "domain": "kuremara.com.au",
-        "title": "Complex Care Sydney | High-Intensity NDIS Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
-        "url": "https://completenursing.com.au/what-is-complex-care/",
-        "domain": "completenursing.com.au",
-        "title": "What Is Complex Care? High Intensity NDIS Support ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
-        "url": "https://www.homecaring.com.au/complex-care/",
-        "domain": "homecaring.com.au",
-        "title": "Complex care at home for NDIS and aged care",
-        "kind": "competitor"
-      },
-      {
-        "position": 22,
         "url": "https://www.ndiscommission.gov.au/provider-registration/complex-care-support-services-pty-ltd",
         "domain": "ndiscommission.gov.au",
         "title": "COMPLEX CARE & SUPPORT SERVICES PTY LTD",
         "kind": "directory"
       },
       {
+        "position": 19,
+        "url": "https://www.homecaring.com.au/complex-care/",
+        "domain": "homecaring.com.au",
+        "title": "Complex care at home for NDIS and aged care",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.ndiscommission.gov.au/provider-registration/complex-care-support-services-pty-ltd",
+        "domain": "ndiscommission.gov.au",
+        "title": "COMPLEX CARE & SUPPORT SERVICES PTY LTD",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://bluebutterflycare.com.au/complex-care/",
+        "domain": "bluebutterflycare.com.au",
+        "title": "Complex Care NDIS | Nurse Led Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://supportnetwork.com.au/what-complex-care-actually-costs-in-australia-high-intensity-rates-explained/",
+        "domain": "supportnetwork.com.au",
+        "title": "What Complex Care Actually Costs in Australia",
+        "kind": "competitor"
+      },
+      {
         "position": 23,
-        "url": "https://complexcarecontinuum.com.au/what-is-complex-care-ndis/",
-        "domain": "complexcarecontinuum.com.au",
-        "title": "What Is Complex Care? NDIS Meaning & Care at Home, ...",
+        "url": "https://kangaroocare.com.au/which-is-the-best-ndis-provider-in-melbourne-for-complex-care/",
+        "domain": "kangaroocare.com.au",
+        "title": "Which Is the Best NDIS Provider in Melbourne for Complex ...",
         "kind": "competitor"
       },
       {
         "position": 24,
+        "url": "https://www.conceptcare.com.au/navigating-ndis-and-complex-care-services/",
+        "domain": "conceptcare.com.au",
+        "title": "Navigating NDIS and Complex Care Services: What You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://complexhighcareds.com.au/",
+        "domain": "complexhighcareds.com.au",
+        "title": "Complex High Care | NDIS Registered Provider in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://carevo.com.au/services/complex-care/adelaide",
+        "domain": "carevo.com.au",
+        "title": "Adelaide NDIS Complex Care Providers - 10 Listed",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://careassure.com.au/complex-care-services/",
+        "domain": "careassure.com.au",
+        "title": "NDIS Complex Care & High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://kuremara.com.au/ndis-provider-in-sydney/complex-care-sydney/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Sydney | High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
         "url": "https://totalqualitydisabilitycare.com.au/complex-care/",
         "domain": "totalqualitydisabilitycare.com.au",
         "title": "Complex Care",
         "kind": "competitor"
       },
       {
-        "position": 25,
+        "position": 30,
+        "url": "https://www.abbacare.com.au/services-townsville/ndis-services-townsville/community-nursing-complex-care-support-townsville",
+        "domain": "abbacare.com.au",
+        "title": "Community Nursing & Complex Care/Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://resilientlifecare.com.au/service-complex-care",
+        "domain": "resilientlifecare.com.au",
+        "title": "24/7 Complex Care NDIS Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
         "url": "https://www.mmtcare.com.au/support-complex-disability",
         "domain": "mmtcare.com.au",
         "title": "Complex & High-Intensity NDIS Support",
         "kind": "competitor"
       },
       {
-        "position": 26,
-        "url": "https://supportnetwork.com.au/complex-care-services/",
-        "domain": "supportnetwork.com.au",
-        "title": "Complex Care Services at Home",
-        "kind": "competitor"
-      },
-      {
-        "position": 27,
-        "url": "https://greensummercare.com.au/understanding-complex-care-needs-in-the-ndis/",
-        "domain": "greensummercare.com.au",
-        "title": "Understanding Complex Care Needs in the NDIS",
-        "kind": "competitor"
-      },
-      {
-        "position": 28,
-        "url": "https://abundancehealthcaregroup.com.au/blog/what-complex-care-means-ndis-plan/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "What Complex Care Means in an NDIS Plan",
-        "kind": "own"
-      },
-      {
-        "position": 29,
-        "url": "https://supportedcare.au/complex-care",
-        "domain": "supportedcare.au",
-        "title": "Complex Care & High Intensity Support | Nurse-Led NDIS ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 30,
-        "url": "https://therapycare.com.au/daily-living/complex-care/",
-        "domain": "therapycare.com.au",
-        "title": "NDIS Complex Care and High Intensity Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 31,
-        "url": "https://www.regalhealth.com.au/our-services/ndis/complex-support/",
-        "domain": "regalhealth.com.au",
-        "title": "NDIS Complex Support Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 32,
-        "url": "https://mysupportandcare.com.au/ComplexCare.dc.html",
-        "domain": "mysupportandcare.com.au",
-        "title": "Complex Care & High Intensity NDIS Support Melbourne",
-        "kind": "competitor"
-      },
-      {
         "position": 33,
-        "url": "https://careassure.com.au/complex-care-services-adelaide/",
-        "domain": "careassure.com.au",
-        "title": "NDIS Complex Care and High Intensity Supports Adelaide",
+        "url": "https://maplecommunity.com.au/ndis-complex-care-vs-supported-independent-living-sil-whats-the-difference/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS SIL vs Complex Care | Funding, Supports & Eligibility",
         "kind": "competitor"
       },
       {
         "position": 34,
-        "url": "https://independentabilitycare.com.au/services/24-hour-complex-care-support/",
-        "domain": "independentabilitycare.com.au",
-        "title": "Complex Care NDIS | 24-Hour Support for Complex Needs",
-        "kind": "competitor"
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/complex-high-intensity/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Complex Care for High Intensity Needs",
+        "kind": "own"
       },
       {
         "position": 35,
-        "url": "https://ngalicare.com.au/ndis-24-7-complex-care-and-support-melbourne-vic/",
-        "domain": "ngalicare.com.au",
-        "title": "24/7 Complex Care NDIS Melbourne - Ngali Care",
+        "url": "https://supportedcare.au/complex-care",
+        "domain": "supportedcare.au",
+        "title": "Complex Care & High Intensity Support | Nurse-Led NDIS ...",
         "kind": "competitor"
       },
       {
@@ -352,59 +352,59 @@
       },
       {
         "position": 37,
-        "url": "https://maplecommunity.com.au/core-supports/complex-care/",
-        "domain": "maplecommunity.com.au",
-        "title": "NDIS Complex Care Support for High Intensity Needs",
+        "url": "https://treasuredc.com.au/general/ndis-complex-care-services/",
+        "domain": "treasuredc.com.au",
+        "title": "What NDIS Complex Care Services Cover",
         "kind": "competitor"
       },
       {
         "position": 38,
+        "url": "https://complexcarecontinuum.com.au/what-is-complex-care-ndis/",
+        "domain": "complexcarecontinuum.com.au",
+        "title": "What Is Complex Care? NDIS Meaning & Care at Home, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
         "url": "https://hildacare.com.au/our-services/complex-care-ndis/",
         "domain": "hildacare.com.au",
         "title": "Complex Care NDIS | High Intensity Support Explained",
         "kind": "competitor"
       },
       {
-        "position": 39,
-        "url": "https://gracequalitycare.com.au/blog/complex-ndis-care-supports/",
-        "domain": "gracequalitycare.com.au",
-        "title": "Complex NDIS Care Explained | Supports Working Together",
-        "kind": "competitor"
-      },
-      {
         "position": 40,
-        "url": "https://accordanceaustralia.com.au/services/ndis-complex-care-providers-melbourne/",
-        "domain": "accordanceaustralia.com.au",
-        "title": "NDIS Complex Care Providers Melbourne",
+        "url": "https://therapycare.com.au/daily-living/complex-care/",
+        "domain": "therapycare.com.au",
+        "title": "NDIS Complex Care and High Intensity Support",
         "kind": "competitor"
       },
       {
         "position": 41,
-        "url": "https://tqn.care/high-care/",
-        "domain": "tqn.care",
-        "title": "NDIS High Intensity & Complex Care Support",
+        "url": "https://www.regalhealth.com.au/our-services/ndis/complex-support/",
+        "domain": "regalhealth.com.au",
+        "title": "NDIS Complex Support Services",
         "kind": "competitor"
       },
       {
         "position": 42,
-        "url": "https://v2.famycare.com.au/services/nursing-complex-care-7",
-        "domain": "v2.famycare.com.au",
-        "title": "Nursing & Complex Care - NDIS service - Famycare",
+        "url": "https://ngalicare.com.au/ndis-24-7-complex-care-and-support-melbourne-vic/",
+        "domain": "ngalicare.com.au",
+        "title": "24/7 Complex Care NDIS Melbourne - Ngali Care",
         "kind": "competitor"
       },
       {
         "position": 43,
-        "url": "https://www.disabilitysupportguide.com.au/talking-disability/the-expanding-role-of-complex-care-providers-in-disability-care-and-support",
-        "domain": "disabilitysupportguide.com.au",
-        "title": "The expanding role of complex care provi...",
+        "url": "https://royaltyhealthcare.com.au/complex-care/",
+        "domain": "royaltyhealthcare.com.au",
+        "title": "NDIS Complex Care Brisbane | NDIS High Intensity Supports",
         "kind": "competitor"
       },
       {
         "position": 44,
-        "url": "https://supportedindependentliving.com.au/complex-care/",
-        "domain": "supportedindependentliving.com.au",
-        "title": "NDIS Complex Care - Supported Independent Living",
-        "kind": "competitor"
+        "url": "https://www.health.vic.gov.au/allied-health-workforce/allied-health-and-disability",
+        "domain": "health.vic.gov.au",
+        "title": "Allied health and disability",
+        "kind": "directory"
       },
       {
         "position": 45,
@@ -415,386 +415,393 @@
       },
       {
         "position": 46,
-        "url": "https://www.monarchcommunityhealthservices.com.au/complex-care-outcomes-that-matter-every-day.aspx",
-        "domain": "monarchcommunityhealthservices.com.au",
-        "title": "Complex Care Outcomes That Matter Every Day",
+        "url": "https://tqn.care/high-care/",
+        "domain": "tqn.care",
+        "title": "NDIS High Intensity & Complex Care Support",
         "kind": "competitor"
       },
       {
         "position": 47,
-        "url": "https://www.newaydisability.com.au/ndis-high-complex-care-melbourne/",
-        "domain": "newaydisability.com.au",
-        "title": "NDIS Complex & High-Intensity Support Melbourne",
+        "url": "https://supportedindependentliving.com.au/complex-care/",
+        "domain": "supportedindependentliving.com.au",
+        "title": "NDIS Complex Care - Supported Independent Living",
         "kind": "competitor"
       },
       {
         "position": 48,
-        "url": "https://kuremara.com.au/services/complex-care-brisbane/",
-        "domain": "kuremara.com.au",
-        "title": "Complex Care Brisbane | High-Intensity NDIS Support",
+        "url": "https://brightlillyhealthcare.com.au/service/ndis-nursing-complex-support/",
+        "domain": "brightlillyhealthcare.com.au",
+        "title": "NDIS Nursing & Complex Care Support",
         "kind": "competitor"
       },
       {
         "position": 49,
-        "url": "https://salaciahealth.com.au/all-ndis-complex-care/",
-        "domain": "salaciahealth.com.au",
-        "title": "All NDIS Complex Care | Salacia Health",
+        "url": "https://www.primacycare.com.au/services/complex-care",
+        "domain": "primacycare.com.au",
+        "title": "NDIS Complex Care Support in Victoria",
         "kind": "competitor"
       },
       {
         "position": 50,
-        "url": "https://helpathandsupport.com.au/disability-services/complex-care-support-24-7/",
-        "domain": "helpathandsupport.com.au",
-        "title": "Complex Care Support 24/7",
-        "kind": "competitor"
+        "url": "https://www.health.gov.au/our-work/ypirac/ndis?language=en",
+        "domain": "health.gov.au",
+        "title": "Younger people and the NDIS",
+        "kind": "directory"
       },
       {
         "position": 51,
-        "url": "https://www.beyondhealthservices.com.au/pages/ndis-complex-care",
-        "domain": "beyondhealthservices.com.au",
-        "title": "NDIS Complex Care Support",
+        "url": "https://helpathandsupport.com.au/complex-care-perth/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Complex Care Perth | NDIS High-Intensity ...",
         "kind": "competitor"
       },
       {
         "position": 52,
-        "url": "https://assistsupportservices.com.au/essential-guide-to-complex-care-assistance-support-ndis/",
-        "domain": "assistsupportservices.com.au",
-        "title": "Essential Guide to Complex Care Assistance Support NDIS",
+        "url": "https://centralcoastcare.com.au/articles/complex-care-meaning.html",
+        "domain": "centralcoastcare.com.au",
+        "title": "Complex Care: What It Really Means and Why It Matters",
         "kind": "competitor"
       },
       {
         "position": 53,
-        "url": "https://www.carechoice.com.au/complex-care/",
-        "domain": "carechoice.com.au",
-        "title": "Complex Care and High-Intensity Support - CareChoice",
-        "kind": "competitor"
-      },
-      {
-        "position": 54,
-        "url": "https://choicehealth.com.au/high-intensity-supports-ndis-supporting-complex-care-with-confidence/",
-        "domain": "choicehealth.com.au",
-        "title": "High Intensity Supports NDIS: Supporting Complex Care ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 55,
-        "url": "https://carevo.com.au/services/complex-care",
-        "domain": "carevo.com.au",
-        "title": "Complex Care Nursing at Home in Australia",
-        "kind": "competitor"
-      },
-      {
-        "position": 56,
-        "url": "https://aihcs.com.au/allied-services/complex-care/",
-        "domain": "aihcs.com.au",
-        "title": "Complex and High Needs Care Work Sydney - Allied Health",
-        "kind": "competitor"
-      },
-      {
-        "position": 57,
-        "url": "https://cnhcqld.com.au/complex-disability-care/",
-        "domain": "cnhcqld.com.au",
-        "title": "Complex Disability Care QLD",
-        "kind": "competitor"
-      },
-      {
-        "position": 58,
-        "url": "https://www.conceptcare.com.au/discovering-the-benefits-of-complex-care-support/",
-        "domain": "conceptcare.com.au",
-        "title": "Discovering the Benefits of Complex Care Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 59,
-        "url": "https://vserveaustralia.com.au/complex-care/",
-        "domain": "vserveaustralia.com.au",
-        "title": "High Intensity Supports and Complex Care Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
-        "url": "https://www.disabilityinsights.com.au/articles/ndis-complex-care-a-comprehensive-guide/",
-        "domain": "disabilityinsights.com.au",
-        "title": "NDIS Complex Care - A Comprehensive Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 61,
-        "url": "https://timelessservicesvic.com.au/ndis-support-complex-care/",
-        "domain": "timelessservicesvic.com.au",
-        "title": "NDIS complex care support in Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 62,
-        "url": "https://universalcarers.com.au/services/complex-care",
-        "domain": "universalcarers.com.au",
-        "title": "Complex Care | NDIS Support - Universal Carers",
-        "kind": "competitor"
-      },
-      {
-        "position": 63,
-        "url": "https://assistabilityaustralia.com.au/ndis-services/complex-care/",
-        "domain": "assistabilityaustralia.com.au",
-        "title": "Complex Care Disability Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 64,
-        "url": "https://empowermentcaresupport.com.au/complex-nursing-care/",
-        "domain": "empowermentcaresupport.com.au",
-        "title": "Complex Nursing Care | Skilled NDIS ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 65,
-        "url": "https://www.disabilitychoicematter.com.au/high-intensity-and-complex-care/",
-        "domain": "disabilitychoicematter.com.au",
-        "title": "High Intensity Supports & Complex Care | NDIS Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 66,
-        "url": "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
-        "domain": "cohealth.org.au",
-        "title": "Exceptionally complex support needs program",
-        "kind": "competitor"
-      },
-      {
-        "position": 67,
-        "url": "https://ndis-provider.com.au/ndis-complex-care-sydney/",
-        "domain": "ndis-provider.com.au",
-        "title": "NDIS Complex Care Services Sydney, NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 68,
-        "url": "https://diversitysupportcare.com.au/complex-care/",
-        "domain": "diversitysupportcare.com.au",
-        "title": "Complex Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 69,
-        "url": "https://focuscare.com.au/services/disability-support/complex-and-high-needs",
-        "domain": "focuscare.com.au",
-        "title": "Disability Support for Complex and High Needs - Focus Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 70,
-        "url": "https://focuscare.com.au/services/disability-support/complex-and-high-needs",
-        "domain": "focuscare.com.au",
-        "title": "Disability Support for Complex and High Needs - Focus Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 71,
-        "url": "https://carestreamssupport.com.au/complex-care-services/",
-        "domain": "carestreamssupport.com.au",
-        "title": "Complex Care Services Canberra | Registered NDIS Provider",
-        "kind": "competitor"
-      },
-      {
-        "position": 72,
-        "url": "https://iwcs.com.au/services/nursing-complex-care",
-        "domain": "iwcs.com.au",
-        "title": "Nursing & Complex Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 73,
-        "url": "https://supportnetwork.com.au/complex-care/",
-        "domain": "supportnetwork.com.au",
-        "title": "Complex Care | Complex Support Needs",
-        "kind": "competitor"
-      },
-      {
-        "position": 74,
-        "url": "https://tqn.care/high-care/melbourne/",
-        "domain": "tqn.care",
-        "title": "NDIS Complex Care Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 75,
-        "url": "https://www.amoscare.com.au/ndis-complex-support-a-participants-guide-to-high-needs-care/",
-        "domain": "amoscare.com.au",
-        "title": "NDIS Complex Support: a participant's guide to high-needs ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 76,
-        "url": "https://kuremara.com.au/ndis-melbourne/complex-care-melbourne/",
-        "domain": "kuremara.com.au",
-        "title": "Complex Care Melbourne | High-Intensity NDIS Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 77,
-        "url": "https://www.unitedforcare.com.au/post/why-complex-care-is-essential-for-an-effective-in-home-care-service",
-        "domain": "unitedforcare.com.au",
-        "title": "Complex Care Explained",
-        "kind": "competitor"
-      },
-      {
-        "position": 78,
         "url": "https://completenursing.com.au/complex-disability-care/",
         "domain": "completenursing.com.au",
         "title": "Complex Care and High Intensity NDIS Support in Melbourne",
         "kind": "competitor"
       },
       {
+        "position": 54,
+        "url": "https://salaciahealth.com.au/all-ndis-complex-care/",
+        "domain": "salaciahealth.com.au",
+        "title": "All NDIS Complex Care | Salacia Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://halefoundation.com.au/benefits-of-ndis-comprehensive-and-complex-24-7-care-for-individuals-with-high-needs/",
+        "domain": "halefoundation.com.au",
+        "title": "The Benefits of NDIS Comprehensive and Complex 24/7 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://accordanceaustralia.com.au/services/ndis-complex-care-providers-melbourne/",
+        "domain": "accordanceaustralia.com.au",
+        "title": "NDIS Complex Care Providers Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://accessiblecare.com.au/high-intensity-supports-ndis-a-compassionate-guide-to-complex-care-in-2026/",
+        "domain": "accessiblecare.com.au",
+        "title": "High Intensity Supports NDIS: A Compassionate Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.circlesc.com.au/resources/ndis-complex-care-a-guide-for-support-coordinators",
+        "domain": "circlesc.com.au",
+        "title": "NDIS Complex Care: A Guide for Support Coordinators",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://providers.dffh.vic.gov.au/complex-needs",
+        "domain": "providers.dffh.vic.gov.au",
+        "title": "Complex needs - DFFH Service Providers",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://horizoncommunityservices.au/complex-care-services/",
+        "domain": "horizoncommunityservices.au",
+        "title": "Complex Care Services & Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://kuremara.com.au/ndis-melbourne/complex-care-melbourne/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Melbourne | High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.beyondhealthservices.com.au/pages/ndis-complex-care",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS Complex Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://kangaroocare.com.au/which-ndis-provider-in-melbourne-offers-24-7-complex-care-support/",
+        "domain": "kangaroocare.com.au",
+        "title": "Which NDIS Provider in Melbourne Offers 24/7 Complex ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://keypointcaresolutions.au/services/complex-care/",
+        "domain": "keypointcaresolutions.au",
+        "title": "NDIS High Intensity Support in Cranbourne | Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.carechoice.com.au/complex-care/",
+        "domain": "carechoice.com.au",
+        "title": "Complex Care and High-Intensity Support - CareChoice",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.snservices.com.au/adult-complex-care",
+        "domain": "snservices.com.au",
+        "title": "Adult Complex Care | NDIS Providers Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.newaydisability.com.au/ndis-high-complex-care-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Complex & High-Intensity Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://choicehealth.com.au/high-intensity-supports-ndis-supporting-complex-care-with-confidence/",
+        "domain": "choicehealth.com.au",
+        "title": "High Intensity Supports NDIS: Supporting Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://gracequalitycare.com.au/blog/complex-ndis-care-supports/",
+        "domain": "gracequalitycare.com.au",
+        "title": "Complex NDIS Care Explained | Supports Working Together",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://assistabilityaustralia.com.au/ndis-services/complex-care/",
+        "domain": "assistabilityaustralia.com.au",
+        "title": "Complex Care Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+        "domain": "maplecommunity.com.au",
+        "title": "What Is The NDIS Complex Support Needs Allowance?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.disabilitysupportguide.com.au/talking-disability/the-expanding-role-of-complex-care-providers-in-disability-care-and-support",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "The expanding role of complex care provi...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://focuscare.com.au/services/disability-support/complex-and-high-needs",
+        "domain": "focuscare.com.au",
+        "title": "Disability Support for Complex and High Needs - Focus Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://theneuroverse.com.au/services.html",
+        "domain": "theneuroverse.com.au",
+        "title": "NDIS Complex Care Services SE Melbourne - The Neuroverse",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://empowermentcaresupport.com.au/complex-nursing-care/",
+        "domain": "empowermentcaresupport.com.au",
+        "title": "Complex Nursing Care | Skilled NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://aihcs.com.au/allied-services/complex-care/",
+        "domain": "aihcs.com.au",
+        "title": "Complex and High Needs Care Work Sydney - Allied Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://carevo.com.au/services/complex-care",
+        "domain": "carevo.com.au",
+        "title": "Complex Care Nursing at Home in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://cnhcqld.com.au/complex-disability-care/",
+        "domain": "cnhcqld.com.au",
+        "title": "Complex Disability Care QLD",
+        "kind": "competitor"
+      },
+      {
         "position": 79,
-        "url": "https://unityability.com/what-is-complex-care-ndis/",
-        "domain": "unityability.com",
-        "title": "What Is Complex Care Under the NDIS?",
+        "url": "https://www.disabilitychoicematter.com.au/high-intensity-and-complex-care/",
+        "domain": "disabilitychoicematter.com.au",
+        "title": "High Intensity Supports & Complex Care | NDIS Services",
         "kind": "competitor"
       },
       {
         "position": 80,
-        "url": "https://complexcs.com.au/frequently-asked-questions/",
-        "domain": "complexcs.com.au",
-        "title": "Frequently Asked Questions",
+        "url": "https://timelessservicesvic.com.au/ndis-support-complex-care/",
+        "domain": "timelessservicesvic.com.au",
+        "title": "NDIS complex care support in Melbourne",
         "kind": "competitor"
       },
       {
         "position": 81,
-        "url": "https://complexcarecontinuum.com.au/complex-care-ndis-perth-guide/",
-        "domain": "complexcarecontinuum.com.au",
-        "title": "Complex Care NDIS Perth | Complete Guide to High Intensity",
+        "url": "https://supportnetwork.com.au/complex-care-services/",
+        "domain": "supportnetwork.com.au",
+        "title": "Complex Care Services at Home",
         "kind": "competitor"
       },
       {
         "position": 82,
-        "url": "https://www.advancedisabilitymanagement.com.au/complex-care-support/",
-        "domain": "advancedisabilitymanagement.com.au",
-        "title": "Complex Care Support - Advanced Disability Management",
+        "url": "https://universalcarers.com.au/services/complex-care",
+        "domain": "universalcarers.com.au",
+        "title": "Complex Care | NDIS Support - Universal Carers",
         "kind": "competitor"
       },
       {
         "position": 83,
+        "url": "https://supportd.com.au/glossary/complex-support-needs",
+        "domain": "supportd.com.au",
+        "title": "Complex support needs and the NDIS complex support pathway",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://diversitysupportcare.com.au/complex-care/",
+        "domain": "diversitysupportcare.com.au",
+        "title": "Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://careassure.com.au/complex-care-services-adelaide/",
+        "domain": "careassure.com.au",
+        "title": "NDIS Complex Care and High Intensity Supports Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.amoscare.com.au/ndis-complex-support-a-participants-guide-to-high-needs-care/",
+        "domain": "amoscare.com.au",
+        "title": "NDIS Complex Support: a participant's guide to high-needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.alignedassist.com.au/ndis-services-melbourne/complex-nursing-care-melbourne/",
+        "domain": "alignedassist.com.au",
+        "title": "Complex Nursing Care Melbourne | Registered NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/ndis-support-budgets-and-types",
+        "domain": "ndis.gov.au",
+        "title": "NDIS support budgets and types",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://helpathandsupport.com.au/complex-care-sydney/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Complex Care Sydney | 24/7 NDIS Nursing & Clinical ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://iwcs.com.au/services/nursing-complex-care",
+        "domain": "iwcs.com.au",
+        "title": "Nursing & Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://independentabilitycare.com.au/services/24-hour-complex-care-support/",
+        "domain": "independentabilitycare.com.au",
+        "title": "Complex Care NDIS | 24-Hour Support for Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://handsforcommunity.com.au/blog/what-is-complex-nursing-care/",
+        "domain": "handsforcommunity.com.au",
+        "title": "What Is Complex Nursing Care? Services, Support & Benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
         "url": "https://www.wholecaresolutions.com.au/services/complex-care",
         "domain": "wholecaresolutions.com.au",
         "title": "Complex Care - Whole Care Solutions NDIS Platform",
         "kind": "competitor"
       },
       {
-        "position": 84,
+        "position": 94,
+        "url": "https://carestreamssupport.com.au/complex-care-services/",
+        "domain": "carestreamssupport.com.au",
+        "title": "Complex Care Services Canberra | Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://tqn.care/blog/complex-needs-disability/",
+        "domain": "tqn.care",
+        "title": "Complex High Care Disability Services: Practical Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
         "url": "https://www.conceptcare.com.au/services/complex-care/",
         "domain": "conceptcare.com.au",
         "title": "Complex Care Service Provider | High Care Disability",
         "kind": "competitor"
       },
       {
-        "position": 85,
-        "url": "https://superiorqualitycare.com.au/supporting-complex-needs",
-        "domain": "superiorqualitycare.com.au",
-        "title": "Supporting NDIS Participants With Complex Needs",
-        "kind": "competitor"
-      },
-      {
-        "position": 86,
-        "url": "https://completechoice.com.au/high-intensity-complex-care/",
-        "domain": "completechoice.com.au",
-        "title": "High Intensity & Complex Care Adelaide",
-        "kind": "competitor"
-      },
-      {
-        "position": 87,
-        "url": "https://complexconnect.com.au/specialist-coordination",
-        "domain": "complexconnect.com.au",
-        "title": "Specialist Support Coordination Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 88,
-        "url": "https://csacareservices.com/complex-care/",
-        "domain": "csacareservices.com",
-        "title": "NDIS Complex Care Support Canberra & NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 89,
-        "url": "https://ccarehome.org/ndis-complex-care-at-home/",
-        "domain": "ccarehome.org",
-        "title": "What Is NDIS Complex Care At Home? Benefits & Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 90,
-        "url": "https://supportnetwork.com.au/complex-care-at-home-in-hospital-or-in-residential-care-making-the-call/",
-        "domain": "supportnetwork.com.au",
-        "title": "Complex Care: Home, Hospital or Residential?",
-        "kind": "competitor"
-      },
-      {
-        "position": 91,
-        "url": "https://www.complexcss.com.au/services",
-        "domain": "complexcss.com.au",
-        "title": "Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
-        "url": "https://complexcarecontinuum.com.au/services-ndis-complex-care-services/",
-        "domain": "complexcarecontinuum.com.au",
-        "title": "NDIS Support Services Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
-        "url": "https://complexhighcare.com.au/ur-values/",
-        "domain": "complexhighcare.com.au",
-        "title": "Overview - Complex High Care Disability Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 94,
-        "url": "https://assistsupportservices.com.au/complex-care-support-explained-for-ndis-participants/",
-        "domain": "assistsupportservices.com.au",
-        "title": "Complex Care Support Explained for NDIS Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 95,
-        "url": "https://helpathandsupport.com.au/complex-care-and-high-intensity-support-explained/",
-        "domain": "helpathandsupport.com.au",
-        "title": "Don't Go It Alone: Complex Care and High Intensity ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 96,
-        "url": "https://www.conceptcare.com.au/understanding-the-different-types-of-complex-care-support-services/",
-        "domain": "conceptcare.com.au",
-        "title": "Different Types of Complex Care Support Services and ...",
-        "kind": "competitor"
-      },
-      {
         "position": 97,
-        "url": "https://carecircle.org.au/ndis-services-and-disability-support-in-high-intensity-complex-care/",
-        "domain": "carecircle.org.au",
-        "title": "High Intensity & Complex Care - Carecircle.org.au",
+        "url": "https://kuremara.com.au/services/complex-care-brisbane/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Brisbane | High-Intensity NDIS Support",
         "kind": "competitor"
       },
       {
         "position": 98,
-        "url": "https://carecircle.au/ndis-services-and-disability-support-in-high-intensity-complex-care/",
-        "domain": "carecircle.au",
-        "title": "High Intensity & Complex Care - Carecircle.au",
+        "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/24-7-disability-care/",
+        "domain": "athomecare.au",
+        "title": "24/7 Disability Care Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://completechoice.com.au/high-intensity-complex-care/",
+        "domain": "completechoice.com.au",
+        "title": "High Intensity & Complex Care Adelaide",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 13
+    "ownPosition": 16
   },
   "chosen": [
     "https://aptos.com.au/what-is-complex-care-in-the-ndis-and-who-is-it-for/",
     "https://www.complexcare.com.au/ndis-services/",
-    "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
     "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
-    "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/"
+    "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
+    "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/"
   ],
-  "chosenAt": "2026-12-21T23:21:59.114Z",
+  "chosenAt": "2026-12-28T23:07:21.711Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/services",
@@ -888,39 +895,6 @@
       "tables": 0
     },
     {
-      "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
-      "ok": true,
-      "title": "What is complex care and SIL? | Independence Australia",
-      "meta": "Independence Australia discusses complex care and the questions to ask when looking for a complex care provider",
-      "h1": "What is complex care?",
-      "headings": [
-        "H1: What is complex care?",
-        "H2: When might you need complex care?",
-        "H2: What questions should I ask a potential complex care provider?",
-        "H2: Does a support provider need special skills to provide complex care?",
-        "H3: Tailored NDIS Support",
-        "H2: Tailored NDIS Support",
-        "H2: How to provide support to a family member who requires complex care?"
-      ],
-      "words": 881,
-      "faqs": 0,
-      "schemaTypes": [
-        "Article",
-        "WebPage",
-        "ReadAction",
-        "ImageObject",
-        "BreadcrumbList",
-        "ListItem",
-        "WebSite",
-        "SearchAction",
-        "EntryPoint",
-        "PropertyValueSpecification",
-        "Organization",
-        "Person"
-      ],
-      "tables": 0
-    },
-    {
       "url": "https://www.unitedforcare.com.au/in-home-care/ndis-complex-care",
       "ok": true,
       "title": "NDIS Complex Care in Sydney | NDIS Home Care Service Provider",
@@ -1003,82 +977,137 @@
         "ImageObject"
       ],
       "tables": 0
+    },
+    {
+      "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+      "ok": true,
+      "title": "NDIS Complex Support Needs Pathway Guide",
+      "meta": "Explore how the NDIS supports people with complex needs through holistic care, specialist planners, and coordinated supports.",
+      "h1": "Supporting People with NDIS Complex Needs: Comprehensive Complex Care Services",
+      "headings": [
+        "H2: Supporting People with NDIS Complex Needs: Comprehensive Complex Care Services",
+        "H1: Supporting People with NDIS Complex Needs: Comprehensive Complex Care Services",
+        "H2: The NDIS Complex Support Needs Pathway",
+        "H2: Supporting Complex Needs With Holistic Care",
+        "H3: Why Integration Matters in Complex Care",
+        "H2: Key Elements of Effective Complex Care",
+        "H3: Advanced Personal Care",
+        "H3: High Intensity and Clinical Supports",
+        "H3: Allied Health and Therapeutic Services",
+        "H3: Mental Health and Behaviour Support",
+        "H3: Multidisciplinary Coordination",
+        "H3: Person-Centred Planning",
+        "H2: Complex Care Is Personal",
+        "H3: Putting You at the Centre",
+        "H3: Respecting Choice and Control",
+        "H3: Communicating in Ways That Work",
+        "H3: Creating Meaningful Daily Routines",
+        "H3: Including Family and Community",
+        "H2: Frequently Asked Questions About Complex Needs",
+        "H3: 1. How do I know if I (or someone I support) should be on the NDIS Complex Support Needs Pathway?",
+        "H3: 2. What is the difference between complex needs and high-intensity supports in the NDIS?",
+        "H3: 3. What’s the role of a Specialist Support Coordinator in complex care?",
+        "H3: 4. Can complex care be provided in any environment, or only at home?",
+        "H3: 5. Does having complex needs mean I need 24/7 support?",
+        "H2: Complex Care Support For Me, For You, For Everyone",
+        "H3: Latest news",
+        "H3: Video tours: step inside our Stanmore and Campbelltown SIL homes",
+        "H3: Ross&#8217;s story: 9 years with Maple",
+        "H3: Changing NDIS providers: your service agreement, notice periods and 5 steps"
+      ],
+      "words": 1421,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
     }
   ],
   "report": {
-    "summary": "The page already beats the five ranking competitors on structure and decision support, with six FAQs against a competitor maximum of one, the only comparison table in the set, and a clear referral-to-first-shift process at 1,080 words. Its weak points are zero schema while four of five competitors carry Organization, Article or FAQPage markup, no visible proof (reviews, years in business, author), and thin coverage of who needs complex care, how to choose a provider and the complex support needs pathway.",
-    "scoreNow": 67,
+    "summary": "The /services page already covers more of the commercial decision than any ranking competitor, with five named NDIS supports, a which-service table (the only table in the set), funding, a four-step start process and 6 FAQs, where competitors carry 0 to 1. Its main gaps are zero schema against up to 12 types on competitor pages, no plain definition of complex care or of who needs it, thin trust proof, and weak Sydney wording for the NDIS support services terms.",
+    "scoreNow": 66,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
-        "points": 19,
+        "points": 20,
         "max": 25,
-        "reason": "The page covers all five registered supports, funding, plan management types and onboarding, but it lacks who complex care is for (4 of 5 competitors), how to choose a provider (3 of 5) and the role of support coordination (2 of 5)."
+        "reason": "The page covers 5 services, funding, plan management types and onboarding, but it does not define complex care, explain who needs it, or cover the complex support needs pathway or support coordination, which 3 of 5 competitors cover."
       },
       {
         "area": "Keywords used",
-        "points": 13,
+        "points": 12,
         "max": 20,
-        "reason": "The primary keyword is in the title, H1 and opening sentence, and complex care (260) and complex bowel care (90) appear, but complex needs (70), individualised care (50) and the NDIS complex support needs pathway (70) are absent."
+        "reason": "The primary keyword appears verbatim in the title, H1 and first paragraph, but 'ndis support services sydney' (70) and 'ndis service sydney' (70) do not appear as phrases or close variants in the body."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 9,
         "max": 10,
-        "reason": "The page has six visible commercial FAQs against 0 for four competitors and 1 for unitedforcare.com.au, though none covers who qualifies for complex care or how to compare providers."
+        "reason": "The page has 6 commercial FAQs, against 0 on 4 competitors and 1 on unitedforcare.com.au. It does not yet answer what complex care is or who qualifies."
       },
       {
         "area": "Depth and length",
-        "points": 8,
+        "points": 7,
         "max": 10,
-        "reason": "At 1,080 words the page beats the competitor average of about 905 words, but it is behind supportnetwork.com.au's 1,767-word guide on eligibility and provider choice."
+        "reason": "The page has 1080 words, above the 5-page competitor average of about 1013 but below supportnetwork.com.au (1767) and maplecommunity.com.au (1421)."
       },
       {
         "area": "Structure (headings, tables, comparison)",
         "points": 13,
         "max": 15,
-        "reason": "The page has six purposeful H2/H3 headings and 1 real service-selector table, against 0 tables across all five competitors, but it has no table comparing complex care with standard support."
+        "reason": "The page has a clean H1 with 5 H2s and 2 H3s, and the only comparison table among the 6 pages. Its H2s are not phrased as the questions buyers ask."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "The page has no schema types, while 4 of 5 competitors carry BreadcrumbList and WebPage, 3 carry Organization and Person, and unitedforcare.com.au carries FAQPage."
+        "reason": "The page has no schema, while 4 of 5 competitors carry BreadcrumbList or Organization and unitedforcare.com.au carries FAQPage."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 5,
         "max": 10,
-        "reason": "NDIS registration and the nurse-led model are stated repeatedly, but the page does not mention the 10 years in business and has no reviews (unitedforcare.com.au shows 3) and no named author or reviewer (supportnetwork.com.au names one)."
+        "reason": "NDIS registration and nurse-led oversight are stated, but the 10 years in business, reviews and a named reviewer are missing, while unitedforcare.com.au shows 3 reviews and supportnetwork.com.au shows an author."
       }
     ],
     "have": [
       {
-        "topic": "Primary keyword in title, H1 and lead",
+        "topic": "Primary keyword in H1 and lead",
         "evidence": "H1: Complex Care Services Under the NDIS; 'Abundance Healthcare Group provides complex care services under the NDIS in Sydney and Perth.'"
       },
       {
         "topic": "Full list of registered supports",
-        "evidence": "H2: Every support we are registered to deliver (five supports listed)"
+        "evidence": "H2: Every support we are registered to deliver"
       },
       {
         "topic": "Clinical and high intensity supports",
-        "evidence": "H3: Clinical and high intensity supports, including complex bowel care, PEG feeds, catheter care"
+        "evidence": "H3: Clinical and high intensity supports (PEG feeds, catheter care, complex bowel care)"
       },
       {
-        "topic": "Everyday supports with nurse oversight",
+        "topic": "Everyday supports with nurse backup",
         "evidence": "H3: Everyday supports with clinical backup"
       },
       {
-        "topic": "Service selector table with registration groups",
-        "evidence": "H2: How to tell which service a plan needs (table: support, who delivers it, budget, registration group)"
+        "topic": "Which-service comparison table with registration groups",
+        "evidence": "H2: How to tell which service a plan needs (table: 0104, 0114, 0107, 0125, 0108)"
       },
       {
-        "topic": "NDIS funding and plan management types",
-        "evidence": "H2: How our services are funded in an NDIS plan (NDIA managed, plan managed, self managed)"
+        "topic": "Funding and plan management types",
+        "evidence": "H2: How our services are funded in an NDIS plan (NDIA managed, plan managed and self managed)"
       },
       {
-        "topic": "Onboarding process with timing",
+        "topic": "Onboarding process with response time",
         "evidence": "H2: Starting a service: referral to first shift (capacity answer within one business day)"
       },
       {
@@ -1086,14 +1115,18 @@
         "evidence": "H2: Common questions about our NDIS services (6 questions)"
       },
       {
-        "topic": "Capability honesty",
-        "evidence": "'If you need something we do not provide, such as tracheostomy or ventilator support, we tell you at the first conversation.'"
+        "topic": "NDIS registration honesty",
+        "evidence": "'We do not list a support here unless we are registered for it and have trained staff to provide it.'"
+      },
+      {
+        "topic": "Nurse versus support worker decision",
+        "evidence": "FAQ: Do I need a nurse or a support worker?"
       }
     ],
     "missing": [
       {
-        "topic": "Structured data for the service page",
-        "why": "4 of 5 competitors carry BreadcrumbList/WebPage schema, 3 carry Organization, and 1 carries FAQPage. Our page has none, although it already has 6 visible FAQs to mirror.",
+        "topic": "Service, FAQPage, BreadcrumbList and Organization schema",
+        "why": "0 schema types on our page. 4 of 5 competitors carry BreadcrumbList or Organization, and 1 carries FAQPage.",
         "keywords": [
           "complex care services under the ndis"
         ],
@@ -1103,79 +1136,91 @@
         "priority": "high"
       },
       {
-        "topic": "Who complex care services are for",
-        "why": "4 of 5 competitors have a 'who might need complex care' or 'complex support needs' section. The term complex needs has 70 searches and is not on the page.",
+        "topic": "Sydney wording for NDIS support services",
+        "why": "'ndis support services sydney' and 'ndis service sydney' each have 70 searches a month, are navigational, and are not used on the page. unitedforcare.com.au uses Sydney in its H1 and H2.",
         "keywords": [
-          "complex needs",
-          "complex care"
+          "ndis support services sydney",
+          "ndis service sydney"
         ],
         "volume": 70,
-        "intent": "commercial",
-        "competitorsHaving": 4,
+        "intent": "navigational",
+        "competitorsHaving": 1,
         "priority": "high"
       },
       {
-        "topic": "Choosing a complex care provider",
-        "why": "independenceaustralia.com.au, supportnetwork.com.au and aptos.com.au all cover questions to ask or why skilled providers matter. This is provider-selection intent that belongs on a money page.",
+        "topic": "One-line definition of complex care services",
+        "why": "'complex care' has 260 searches a month and 4 of 5 competitors open with a definition. The full explanation is owned by /blog/what-complex-care-means-ndis-plan, so this page needs one sentence and a link.",
         "keywords": [
           "complex care"
         ],
         "volume": 260,
-        "intent": "commercial",
-        "competitorsHaving": 3,
+        "intent": "informational",
+        "competitorsHaving": 4,
         "priority": "high"
       },
       {
-        "topic": "Visible trust proof",
-        "why": "unitedforcare.com.au shows 3 named reviews and supportnetwork.com.au shows a named author. Our page states registration but does not mention the 10 years in business or show any reviewer.",
+        "topic": "Who complex care services suit",
+        "why": "4 of 5 competitors have a 'who needs complex care' section. Our page names services but not the participants they suit, and /who-we-support owns the detail.",
         "keywords": [
           "complex care services under the ndis"
         ],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "high"
+        "competitorsHaving": 4,
+        "priority": "medium"
       },
       {
-        "topic": "Complex support needs pathway",
-        "why": "The term has 70 searches with navigational intent. Participants on this NDIA pathway are the core audience, and our page does not mention it.",
+        "topic": "Years of experience and registration proof block",
+        "why": "The notes confirm 10 years in business and NDIS registration. Competitors show reviews (unitedforcare.com.au) and named authors (supportnetwork.com.au, aptos.com.au).",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "NDIS complex support needs pathway mention",
+        "why": "This term has 70 searches a month and is navigational. maplecommunity.com.au has an H2 on it, but the topic is informational, so a brief mention and a link are enough.",
         "keywords": [
           "ndis complex support needs pathway"
         ],
         "volume": 70,
         "intent": "navigational",
-        "competitorsHaving": 0,
-        "priority": "medium"
-      },
-      {
-        "topic": "Individualised, nurse-written care plans",
-        "why": "The term individualised care has 50 searches. Competitors stress tailored support (independenceaustralia.com.au H2 'Tailored NDIS Support'), and our nurse's plan step is a stronger version of that claim that is not yet named.",
-        "keywords": [
-          "individualised care"
-        ],
-        "volume": 50,
-        "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 1,
         "priority": "medium"
       },
       {
         "topic": "Working with support coordinators",
-        "why": "aptos.com.au has an H2 on the role of support coordination and supportnetwork.com.au covers it in its application section. Our page mentions the coordinator only once, in the funding section.",
-        "keywords": [
-          "complex care services under the ndis"
-        ],
+        "why": "3 of 5 competitors cover support coordination. Our page names the coordinator only once, in the funding section.",
+        "keywords": [],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choosing a complex care provider",
+        "why": "supportnetwork.com.au, aptos.com.au and unitedforcare.com.au each have a 'why choose' or 'choosing a provider' section. Ours is implied but has no heading.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Where services are delivered",
+        "why": "unitedforcare.com.au has a 'Where We Deliver Care' section with suburbs. Our page links to service areas once. /locations owns the detail, so a brief mention and a link are enough.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
         "priority": "low"
       },
       {
-        "topic": "Complex care versus standard NDIS support",
-        "why": "supportnetwork.com.au lists the key distinctions between complex and standard care. A short comparison would extend our existing table and help readers decide.",
-        "keywords": [
-          "complex care"
-        ],
-        "volume": 260,
+        "topic": "Real reviews from participants or families",
+        "why": "unitedforcare.com.au shows 3 named reviews. These must come from the connected Google Business Profile and must never be written by us.",
+        "keywords": [],
+        "volume": null,
         "intent": "commercial",
         "competitorsHaving": 1,
         "priority": "low"
@@ -1187,142 +1232,140 @@
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "title, H1, opening sentence"
+        "where": "title, H1, first paragraph"
+      },
+      {
+        "keyword": "ndis support services sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2: Every support we are registered to deliver (opening sentence)"
+      },
+      {
+        "keyword": "ndis service sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "FAQ: Which NDIS services does Abundance Healthcare Group provide?"
       },
       {
         "keyword": "complex care",
         "volume": 260,
         "intent": "informational",
         "inPage": true,
-        "where": "new H2 on who our complex care services are for, opening line"
-      },
-      {
-        "keyword": "complex bowel care",
-        "volume": 90,
-        "intent": "informational",
-        "inPage": true,
-        "where": "Clinical and high intensity supports section"
-      },
-      {
-        "keyword": "complex needs",
-        "volume": 70,
-        "intent": "informational",
-        "inPage": false,
-        "where": "new H2 on who our services are for, and one FAQ"
+        "where": "one-sentence definition under the H1, linking to /blog/what-complex-care-means-ndis-plan"
       },
       {
         "keyword": "ndis complex support needs pathway",
         "volume": 70,
         "intent": "navigational",
         "inPage": false,
-        "where": "funding section, one sentence with a short explanation"
-      },
-      {
-        "keyword": "individualised care",
-        "volume": 50,
-        "intent": "informational",
-        "inPage": false,
-        "where": "Starting a service section, assessment step"
+        "where": "one line in the funding section, linking to /who-we-support"
       }
     ],
     "recommended": {
-      "title": "Complex Care Services Under the NDIS | Abundance Healthcare",
-      "meta": "Nurse-led complex care services under the NDIS: high intensity supports, community nursing, personal care, community access and transport, all NDIS registered.",
+      "title": "Complex Care Services Under the NDIS, Sydney | Abundance",
+      "meta": "Complex care services under the NDIS in Sydney and Perth: high intensity supports, community nursing, personal care, community access and transport, nurse-led.",
       "h1": "Complex Care Services Under the NDIS"
     },
     "contentPlan": [
       {
-        "action": "add",
-        "section": "Who our complex care services are for",
-        "what": "Open with a one-sentence definition of complex care, then describe the participants with complex needs that the five supports serve, such as people with feeding tubes, catheters or complex bowel care routines. Mention the definition briefly and link to /blog/what-complex-care-means-ndis-plan, and link to /who-we-support/complex-high-intensity for high intensity profiles."
+        "action": "improve",
+        "section": "Complex Care Services Under the NDIS (intro)",
+        "what": "Add one plain sentence defining complex care services as NDIS supports that carry clinical risk and need a nurse's plan. Mention complex care briefly and link to /blog/what-complex-care-means-ndis-plan."
+      },
+      {
+        "action": "improve",
+        "section": "Every support we are registered to deliver",
+        "what": "Open the section answer-first with a sentence that names our NDIS support services in Sydney and Perth, so 'ndis support services sydney' reads naturally."
       },
       {
         "action": "add",
-        "section": "What to ask a complex care provider before you sign",
-        "what": "Write an answer-first checklist built from facts already on the page: registration for each support, who writes the clinical plan, worker sign-off before the first shift, and honesty about supports the provider cannot deliver. Answer each point for Abundance."
+        "section": "Who our complex care services suit",
+        "what": "Add 3 to 4 sentences on participants who need a nurse-written plan, such as people with PEG feeds, catheters or complex bowel care. Mention briefly and link to /who-we-support and /who-we-support/complex-high-intensity."
+      },
+      {
+        "action": "add",
+        "section": "Why families and coordinators choose a nurse-led provider",
+        "what": "Add a short trust block stating 10 years in business, NDIS registration and a single team for nursing and support work. Leave space for real Google Business Profile reviews, to be supplied by the client."
       },
       {
         "action": "improve",
         "section": "How our services are funded in an NDIS plan",
-        "what": "Add one sentence explaining that participants on the NDIS complex support needs pathway use the same budgets, and that a nurse's assessment can support their reassessment. Also expand the coordinator's role into a short paragraph on working with support coordinators."
-      },
-      {
-        "action": "improve",
-        "section": "Starting a service: referral to first shift",
-        "what": "In the assessment step, state that the registered nurse writes an individualised care plan for each participant, so the term individualised care is used where it is true."
+        "what": "Add a line on how we work with support coordinators. Mention the NDIS complex support needs pathway briefly and link to /who-we-support, without explaining the pathway here."
       },
       {
         "action": "improve",
         "section": "How to tell which service a plan needs",
-        "what": "Add a second small table, or extra rows, contrasting complex care with standard NDIS support by who delivers the support, who supervises it and what triggers a nurse. Use only the delivery facts already stated on the page."
-      },
-      {
-        "action": "add",
-        "section": "Why families and referrers choose us",
-        "what": "Add a trust block stating NDIS registration and 10 years in business, plus space for real Google reviews once supplied. Do not add review text until the client provides it. Mention referrer needs briefly and link to /for-referrers."
+        "what": "Rephrase the H2 as a question, such as 'Which NDIS service does my plan need?', and keep the table directly under it so it can be lifted as an answer."
       },
       {
         "action": "improve",
         "section": "Starting a service: referral to first shift",
-        "what": "Keep the existing links to the service areas and who we support pages, and make sure /locations carries the area detail rather than this page naming suburbs."
+        "what": "Mention briefly and link to /referral for referrals and /for-referrers for coordinators and discharge planners. Keep the four steps as they are."
       },
       {
         "action": "add",
         "section": "Schema",
-        "what": "Add Service schema (provider Organization, areaServed, no street address), BreadcrumbList, and FAQPage mirroring the visible FAQs verbatim."
+        "what": "Add Service schema listing the 5 supports with areaServed Sydney and Perth and no street address. Add FAQPage mirroring the 6 visible FAQs word for word, plus BreadcrumbList and an Organization reference."
+      },
+      {
+        "action": "improve",
+        "section": "Common questions about our NDIS services",
+        "what": "Add an FAQ on what complex care services under the NDIS include, and an FAQ on where we deliver them that links to /locations for suburb detail."
       }
     ],
     "faq": [
       {
-        "q": "Who are your complex care services under the NDIS for?",
-        "a": "They are for NDIS participants whose daily support carries clinical risk, such as complex bowel care, PEG feeds, catheter care, set injections or mealtime support for severe swallowing difficulty. A registered nurse assesses each participant and writes the plan, and trained support workers deliver it, with a nurse available to call."
+        "q": "What are complex care services under the NDIS?",
+        "a": "They are NDIS supports that carry clinical risk and need a nurse's plan. At Abundance Healthcare Group these are high intensity daily personal activities and community nursing care, backed by personal care, community participation and transport from workers who know the participant's clinical plan and have a nurse to call."
       },
       {
-        "q": "What should I ask a complex care provider before choosing one?",
-        "a": "Ask whether each support you need is on their NDIS registration, who writes the clinical plan, and whether workers are trained and signed off before the first shift. We only deliver registered supports we have trained staff for, and we tell you at the first conversation if we cannot help."
+        "q": "Which NDIS services does Abundance Healthcare Group provide in Sydney?",
+        "a": "We provide high intensity daily personal activities, community nursing care, personal care, community participation and transport. All five are on our NDIS registration and are delivered in participants' homes and communities across Greater Sydney and the Perth metropolitan area. Most participants use two or three of these supports on one roster."
       },
       {
         "q": "Do I need a nurse or a support worker?",
-        "a": "A nurse is needed when a task requires clinical judgement or is restricted to nurses, such as changing a catheter or dressing a wound. A trained support worker can carry out a stable clinical routine once a nurse has written the plan. Everyday care such as showering, dressing and meals needs a support worker only."
+        "a": "A nurse is needed when a task requires clinical judgement or is restricted to nurses, such as changing a catheter or dressing a wound. A trained support worker can carry out a stable clinical routine once a nurse has written the plan. Everyday care, outings and transport need a support worker only."
       },
       {
-        "q": "Which plan management types do you work with?",
-        "a": "We work with NDIA managed, plan managed and self managed funding. Most of our services are paid from the Core Supports budget. We charge at or below the NDIA's current price limits, and the service agreement lists each support item, its rate and the roster before the first shift begins."
+        "q": "Which NDIS budget pays for complex care services?",
+        "a": "Personal care and high intensity support come from Core Supports under Assistance with Daily Life. Nursing is funded as a disability-related health support. Community participation has its own Core category, and transport comes from the transport budget or is claimed as activity based transport. We work with NDIA managed, plan managed and self managed funding."
       },
       {
-        "q": "How quickly can a complex care service start?",
-        "a": "We give a capacity answer within one business day of an enquiry or referral. A registered nurse then assesses the participant and writes the plans, and you approve a service agreement. Everyday supports can begin soon after the agreement. Clinical supports start once each worker is signed off on the plan."
+        "q": "How quickly can a service start?",
+        "a": "We reply to an enquiry or referral within one business day with a clear answer on capacity. A registered nurse then assesses the participant and writes the plans, and you approve the roster and rates. Everyday supports can begin soon after the agreement. Clinical supports begin once each worker is signed off on the plan."
       },
       {
-        "q": "Are there complex supports you do not provide?",
-        "a": "Yes. We only deliver supports that appear on our NDIS registration and that we have trained staff for. If you need something we do not provide, such as tracheostomy or ventilator support, we tell you at the first conversation so you can arrange it elsewhere without delay."
+        "q": "Do you provide supports you are not registered for?",
+        "a": "No. We only deliver supports that appear on our NDIS registration and that we have trained staff for. If you need something we do not provide, such as tracheostomy or ventilator support, we tell you at the first conversation so you can look for the right provider without losing time."
       }
     ],
     "competitorNotes": [
       {
-        "domain": "supportnetwork.com.au",
-        "note": "Its 1,767-word guide covers eligibility, how to apply, common application mistakes, choosing a provider and self-managed versus plan-managed funding, with a named author for credibility."
-      },
-      {
         "domain": "unitedforcare.com.au",
-        "note": "It targets Sydney directly in the H1, shows 3 named customer reviews and a service area list, and carries FAQPage schema."
+        "note": "It uses Sydney in its H1 and an H2, shows 3 named reviews and a 'Where We Deliver Care' section, and carries FAQPage schema."
       },
       {
-        "domain": "independenceaustralia.com.au",
-        "note": "It answers provider-selection questions directly, such as what to ask a complex care provider and whether staff need special skills, and supports this with Article, Organization and Person schema."
+        "domain": "supportnetwork.com.au",
+        "note": "At 1767 words it is the longest page, covering eligibility, application mistakes and choosing a provider, with a named author byline."
+      },
+      {
+        "domain": "maplecommunity.com.au",
+        "note": "It has a dedicated H2 on the NDIS complex support needs pathway and 5 question-style H3s on complex versus high intensity needs."
       },
       {
         "domain": "aptos.com.au",
-        "note": "It explains who might need complex care and the role of support coordination in plain language, with Article and BreadcrumbList schema."
+        "note": "It opens with a plain definition of complex care and covers who needs it and the role of support coordination, with Article, Organization and Person schema."
       },
       {
         "domain": "complexcare.com.au",
-        "note": "It benefits from an exact-match brand domain, but its page is thin at 395 words and gives little reason to outrank a detailed service page."
+        "note": "It ranks mainly on its brand name and offers only 395 words, so it is the easiest competitor to outperform on substance."
       }
     ]
   },
-  "aiUsd": 0.1835,
-  "reportAt": "2026-12-21T23:23:07.915Z",
+  "aiUsd": 0.1811,
+  "reportAt": "2026-12-28T23:08:23.117Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
