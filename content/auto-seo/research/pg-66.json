@@ -2,9 +2,9 @@
   "pageId": "pg-66",
   "path": "/",
   "keyword": "nurse-led ndis provider sydney & perth",
-  "createdAt": "2026-12-21T23:00:51.618Z",
+  "createdAt": "2026-12-28T22:47:50.140Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585904",
+  "serpTaskId": "se:249595432",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -15,143 +15,73 @@
       "url": "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
       "domain": "nursenextdoor.com.au",
       "title": "NDIS Disability Support in Perth North",
-      "position": 1
+      "position": 2
     },
     {
-      "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
-      "domain": "athomecare.au",
-      "title": "In Home Disability Nursing Services Perth",
+      "url": "https://www.myrtlenursing.com.au/compassionate-registered-ndis-provider-in-perth-wa/",
+      "domain": "myrtlenursing.com.au",
+      "title": "Registered NDIS Provider in Perth",
       "position": 3
+    },
+    {
+      "url": "https://perthdisabilitycare.com.au/",
+      "domain": "perthdisabilitycare.com.au",
+      "title": "Perth Disability Care - Specialist Nursing Care. Trusted by the ...",
+      "position": 4
+    },
+    {
+      "url": "https://hopevalleycare.com.au/care.html",
+      "domain": "hopevalleycare.com.au",
+      "title": "Nurse-led NDIS support in Perth - Hope Valley Care",
+      "position": 6
     },
     {
       "url": "https://kangaroocare.com.au/home-version-2/",
       "domain": "kangaroocare.com.au",
       "title": "Registered NDIS - Kangaroo Care",
-      "position": 4
-    },
-    {
-      "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
-      "domain": "blog.ellesoncare.com.au",
-      "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
-      "position": 5
-    },
-    {
-      "url": "https://www.goodnurse.com.au/",
-      "domain": "goodnurse.com.au",
-      "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care ...",
-      "position": 6
+      "position": 7
     }
   ],
   "keywords": [
     {
-      "keyword": "nurse assist",
-      "volume": 3600,
-      "difficulty": 3,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurse in home",
-      "volume": 480,
-      "difficulty": 1,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurse in the home",
-      "volume": 480,
-      "difficulty": 1,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurses for home",
-      "volume": 480,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurses home care",
-      "volume": 480,
+      "keyword": "disabilities nurse",
+      "volume": 110,
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "home nursing care",
-      "volume": 390,
+      "keyword": "disability nurse",
+      "volume": 110,
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "nursing at home care",
-      "volume": 390,
+      "keyword": "disability nurses",
+      "volume": 110,
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "essential nursing and disability services",
-      "volume": 320,
+      "keyword": "disability nursing",
+      "volume": 110,
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "nurse assist 24/7",
-      "volume": 320,
-      "difficulty": 3,
-      "intent": "transactional",
-      "source": "competitor"
-    },
-    {
-      "keyword": "ndis nursing",
-      "volume": 260,
+      "keyword": "disabled nurses",
+      "volume": 110,
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "nurse service",
-      "volume": 210,
-      "difficulty": 18,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurse services",
-      "volume": 210,
-      "difficulty": 16,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nursing help",
-      "volume": 210,
-      "difficulty": 10,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nursing services",
-      "volume": 210,
+      "keyword": "nurse with disability",
+      "volume": 110,
       "difficulty": 0,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "in home nursing care",
-      "volume": 170,
-      "difficulty": 0,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "in home nurse",
-      "volume": 140,
-      "difficulty": 3,
       "intent": "informational",
       "source": "competitor"
     },
@@ -163,415 +93,359 @@
       "source": "competitor"
     },
     {
-      "keyword": "ndis nursing services",
-      "volume": 70,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "specialist nursing services",
-      "volume": 70,
-      "difficulty": 1,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "hire private nurses",
+      "keyword": "linda care",
       "volume": 50,
-      "difficulty": 16,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "private care nurse",
-      "volume": 50,
-      "difficulty": 4,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "private nurse hire",
-      "volume": 50,
-      "difficulty": 16,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "private nurse to hire",
-      "volume": 50,
-      "difficulty": 17,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nurses for home service",
-      "volume": 40,
-      "difficulty": 9,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "private nursing services",
-      "volume": 40,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "custodial nursing",
-      "volume": 10,
-      "difficulty": 0,
+      "difficulty": 22,
       "intent": "informational",
       "source": "competitor"
     }
   ],
-  "costUsd": 0.0271,
+  "costUsd": 0.049,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585904",
+  "seTaskId": "249595432",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T23:05:57.268Z",
+    "at": "2026-12-28T22:51:08.825Z",
     "rows": [
       {
         "position": 1,
+        "url": "https://abundancehealthcaregroup.com.au/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
+        "kind": "own"
+      },
+      {
+        "position": 2,
         "url": "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
         "domain": "nursenextdoor.com.au",
         "title": "NDIS Disability Support in Perth North",
         "kind": "competitor"
       },
       {
-        "position": 2,
-        "url": "https://abundancehealthcaregroup.com.au/locations/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Service Areas, Sydney and Perth",
-        "kind": "own"
-      },
-      {
         "position": 3,
-        "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
-        "domain": "athomecare.au",
-        "title": "In Home Disability Nursing Services Perth",
+        "url": "https://www.myrtlenursing.com.au/compassionate-registered-ndis-provider-in-perth-wa/",
+        "domain": "myrtlenursing.com.au",
+        "title": "Registered NDIS Provider in Perth",
         "kind": "competitor"
       },
       {
         "position": 4,
-        "url": "https://kangaroocare.com.au/home-version-2/",
-        "domain": "kangaroocare.com.au",
-        "title": "Registered NDIS - Kangaroo Care",
+        "url": "https://perthdisabilitycare.com.au/",
+        "domain": "perthdisabilitycare.com.au",
+        "title": "Perth Disability Care - Specialist Nursing Care. Trusted by the ...",
         "kind": "competitor"
       },
       {
         "position": 5,
-        "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
-        "domain": "blog.ellesoncare.com.au",
-        "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
-        "kind": "competitor"
+        "url": "https://www.facebook.com/Caremmunity/posts/nurse-led-care-wherever-you-are-from-adelaide-to-perth-sydney-melbourne-and-bris/1134551805604261/",
+        "domain": "facebook.com",
+        "title": "Nurse-led care, wherever you are. From Adelaide to Perth ...",
+        "kind": "directory"
       },
       {
         "position": 6,
-        "url": "https://www.goodnurse.com.au/",
-        "domain": "goodnurse.com.au",
-        "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 7,
         "url": "https://hopevalleycare.com.au/care.html",
         "domain": "hopevalleycare.com.au",
         "title": "Nurse-led NDIS support in Perth - Hope Valley Care",
         "kind": "competitor"
       },
       {
+        "position": 7,
+        "url": "https://kangaroocare.com.au/home-version-2/",
+        "domain": "kangaroocare.com.au",
+        "title": "Registered NDIS - Kangaroo Care",
+        "kind": "competitor"
+      },
+      {
         "position": 8,
-        "url": "https://lindacare.com.au/ndis-community-nursing-care/",
-        "domain": "lindacare.com.au",
-        "title": "NDIS Community Nursing Care in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 9,
-        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Community Nursing Care at Home",
-        "kind": "own"
-      },
-      {
-        "position": 13,
-        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Community Nursing Care at Home",
-        "kind": "own"
-      },
-      {
-        "position": 14,
-        "url": "https://belovednursingcare.com.au/ndis/",
-        "domain": "belovednursingcare.com.au",
-        "title": "Registered NDIS Provider",
-        "kind": "competitor"
-      },
-      {
-        "position": 15,
-        "url": "https://kinnex.com.au/directory",
-        "domain": "kinnex.com.au",
-        "title": "NDIS Provider Directory - Kinnex",
-        "kind": "competitor"
-      },
-      {
-        "position": 16,
-        "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
-        "domain": "austcareprofessionals.com.au",
-        "title": "Registered NDIS support services provider in Perth & Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 17,
-        "url": "https://apollocareservices.com.au/",
-        "domain": "apollocareservices.com.au",
-        "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 18,
-        "url": "https://brightlillyhealthcare.com.au/registered-ndis-provider-in-perth/",
-        "domain": "brightlillyhealthcare.com.au",
-        "title": "Registered NDIS Provider in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 19,
-        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/western-australia-wa/northern-suburbs-perth/city-of-vincent/",
-        "domain": "ndisprovider.nurselinkhealthcare.com.au",
-        "title": "Registered NDIS Provider in City of Vincent",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
-        "url": "https://www.facebook.com/61566916141503/reels/",
-        "domain": "facebook.com",
-        "title": "Kind Touch Care Provider",
-        "kind": "directory"
-      },
-      {
-        "position": 21,
-        "url": "https://ekaacare.com.au/ndis-nursing-sydney/",
-        "domain": "ekaacare.com.au",
-        "title": "NDIS Nursing Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 22,
-        "url": "https://www.inspirationalcare.com.au/services",
-        "domain": "inspirationalcare.com.au",
-        "title": "Our NDIS Services | Nurse-Led Disability Care Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 23,
         "url": "https://www.nhhc.com.au/",
         "domain": "nhhc.com.au",
         "title": "Nightingale Home Healthcare",
         "kind": "competitor"
       },
       {
-        "position": 24,
-        "url": "https://www.vitalitycommunitycare.com.au/service-nursing",
-        "domain": "vitalitycommunitycare.com.au",
-        "title": "Community Nursing | NDIS Support",
+        "position": 9,
+        "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
+        "domain": "blog.ellesoncare.com.au",
+        "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for ...",
         "kind": "competitor"
       },
       {
-        "position": 25,
-        "url": "https://www.nursenextdoor.com.au/locations/perth-north-east-ndis-disability-support",
-        "domain": "nursenextdoor.com.au",
-        "title": "NDIS Disability Support in Perth North East",
+        "position": 13,
+        "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+        "domain": "athomecare.au",
+        "title": "In Home Disability Nursing Services Perth",
         "kind": "competitor"
       },
       {
-        "position": 26,
-        "url": "https://completeconnect.ndisprovidersaustralia.com.au/community-nursing/",
-        "domain": "completeconnect.ndisprovidersaustralia.com.au",
-        "title": "Community Nursing",
+        "position": 14,
+        "url": "https://lindacare.com.au/ndis-community-nursing-care/",
+        "domain": "lindacare.com.au",
+        "title": "NDIS Community Nursing Care in Perth",
         "kind": "competitor"
       },
       {
-        "position": 27,
-        "url": "https://vitalitynursing.com.au/",
-        "domain": "vitalitynursing.com.au",
-        "title": "Vitality Nursing & Disability Services - Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 28,
-        "url": "https://enableu.com.au/locations/ndis-provider-perth/",
-        "domain": "enableu.com.au",
-        "title": "Local NDIS Provider Perth | Disability Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 29,
+        "position": 15,
         "url": "https://www.goodnurse.com.au/home",
         "domain": "goodnurse.com.au",
         "title": "NDIS Provider & Nurse-Led Home Care Westmead",
         "kind": "competitor"
       },
       {
-        "position": 30,
-        "url": "https://providercentre.com.au/features/nursing-care/",
-        "domain": "providercentre.com.au",
-        "title": "NDIS Nursing Care Providers",
+        "position": 16,
+        "url": "https://belovednursingcare.com.au/ndis/",
+        "domain": "belovednursingcare.com.au",
+        "title": "Registered NDIS Provider",
         "kind": "competitor"
       },
       {
-        "position": 31,
-        "url": "https://hexacare.com.au/services/",
-        "domain": "hexacare.com.au",
-        "title": "NDIS Support Services in Sydney | Nurse-Led - HexaCare",
+        "position": 17,
+        "url": "https://kinnex.com.au/directory",
+        "domain": "kinnex.com.au",
+        "title": "NDIS Providers List and Directory by State - Kinnex",
         "kind": "competitor"
       },
       {
-        "position": 32,
-        "url": "https://gahss.com.au/community-nursing-care/",
-        "domain": "gahss.com.au",
-        "title": "NDIS Community Nursing Care In Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 33,
-        "url": "https://ahanacare.com.au/",
-        "domain": "ahanacare.com.au",
-        "title": "Ahanacare: Registered NDIS Service Provider Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 34,
-        "url": "https://prevailcare.com.au/ndis-services/",
-        "domain": "prevailcare.com.au",
-        "title": "NDIS Support Services in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 35,
-        "url": "https://supportd.com.au/nursing/perth",
-        "domain": "supportd.com.au",
-        "title": "NDIS Nursing Perth: Compare 5 Providers by Suburb - Supportd",
-        "kind": "competitor"
-      },
-      {
-        "position": 36,
-        "url": "https://lindacare.com.au/",
-        "domain": "lindacare.com.au",
-        "title": "Lindacare: NDIS Provider Perth | Registered NDIS Provider",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://newlightabilityservices.com.au/our-services/community-nursing/",
-        "domain": "newlightabilityservices.com.au",
-        "title": "NDIS Community Nursing Perth, WA",
-        "kind": "competitor"
-      },
-      {
-        "position": 38,
-        "url": "https://abundancehealthcaregroup.com.au/nursing-agency/perth/",
+        "position": 18,
+        "url": "https://abundancehealthcaregroup.com.au/services/community-nursing-care/",
         "domain": "abundancehealthcaregroup.com.au",
-        "title": "Nursing Agency Perth, Home Nursing",
+        "title": "NDIS Community Nursing Care at Home",
         "kind": "own"
       },
       {
-        "position": 39,
-        "url": "https://provider24.com.au/category/daily-living/",
-        "domain": "provider24.com.au",
-        "title": "Daily Living Support Providers",
+        "position": 19,
+        "url": "https://austcareprofessionals.com.au/service/ndis-support-coordinator-services/",
+        "domain": "austcareprofessionals.com.au",
+        "title": "Registered NDIS support services provider in Perth & Sydney",
         "kind": "competitor"
       },
       {
-        "position": 40,
-        "url": "https://brightlillyhealthcare.com.au/",
-        "domain": "brightlillyhealthcare.com.au",
-        "title": "Bright Lilly Healthcare: Registered NDIS Provider in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/new-south-wales-nsw/greater-metropolitan-outer-sydney/",
+        "position": 20,
+        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/western-australia-wa/northern-suburbs-perth/city-of-vincent/",
         "domain": "ndisprovider.nurselinkhealthcare.com.au",
-        "title": "24/7 Registered NDIS Provider in Greater Sydney (NSW)",
+        "title": "Registered NDIS Provider in City of Vincent",
         "kind": "competitor"
       },
       {
-        "position": 42,
-        "url": "https://moonlightcare.com.au/",
-        "domain": "moonlightcare.com.au",
-        "title": "NDIS Support Services - Empowering Lives with Moonlight Care",
+        "position": 21,
+        "url": "https://www.inspirationalcare.com.au/services",
+        "domain": "inspirationalcare.com.au",
+        "title": "Our NDIS Services | Nurse-Led Disability Care Sydney",
         "kind": "competitor"
       },
       {
-        "position": 43,
+        "position": 22,
         "url": "https://nurseassist247.com.au/",
         "domain": "nurseassist247.com.au",
         "title": "NDIS Disability Support Rockingham, Mandurah, Kwinana ...",
         "kind": "competitor"
       },
       {
+        "position": 23,
+        "url": "https://vitalitynursing.com.au/",
+        "domain": "vitalitynursing.com.au",
+        "title": "Vitality Nursing & Disability Services - Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://ekaacare.com.au/ndis-nursing-sydney/",
+        "domain": "ekaacare.com.au",
+        "title": "NDIS Nursing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.infoqore.com.au/directory.html?controller=search&categoryId=833&orderBy=distance%20asc&reload=1&start=320",
+        "domain": "infoqore.com.au",
+        "title": "NDIS Community Nursing Care - Business Listings",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/61592139533840/posts/looking-for-support-you-can-truly-rely-onfinding-the-right-ndis-provider-in-pert/122107569969404651/",
+        "domain": "facebook.com",
+        "title": "NDIS support in Perth with compassionate nurse-led care",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://enableu.com.au/ndis-provider/ndis-nursing-services/",
+        "domain": "enableu.com.au",
+        "title": "NDIS Nursing Service | A Local & Trusted Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.vitalitycommunitycare.com.au/service-nursing",
+        "domain": "vitalitycommunitycare.com.au",
+        "title": "Community Nursing | NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://ahanacare.com.au/",
+        "domain": "ahanacare.com.au",
+        "title": "Ahanacare: Registered NDIS Service Provider Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://brightlillyhealthcare.com.au/",
+        "domain": "brightlillyhealthcare.com.au",
+        "title": "Bright Lilly Healthcare: Registered NDIS Provider in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://apollocareservices.com.au/",
+        "domain": "apollocareservices.com.au",
+        "title": "Apollo Care Services: NDIS Provider Sydney & Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://prevailcare.com.au/ndis-services/",
+        "domain": "prevailcare.com.au",
+        "title": "NDIS Support Services in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.nursenextdoor.com.au/locations/perth-north-east-ndis-disability-support",
+        "domain": "nursenextdoor.com.au",
+        "title": "NDIS Disability Support in Perth North East",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://supportd.com.au/nursing/perth",
+        "domain": "supportd.com.au",
+        "title": "NDIS Nursing Perth: Compare 5 Providers by Suburb - Supportd",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://hexacare.com.au/ndis-support-in-merrylands-parramatta/",
+        "domain": "hexacare.com.au",
+        "title": "NDIS Support in Merrylands & Parramatta - HexaCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.ctdnursingdisability.com.au/",
+        "domain": "ctdnursingdisability.com.au",
+        "title": "CTD Nursing & Disability Services – NDIS Health Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://knightingale.com.au/ndis-supports/locations/perth/",
+        "domain": "knightingale.com.au",
+        "title": "NDIS Support Workers in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.goodnurse.com.au/ndis",
+        "domain": "goodnurse.com.au",
+        "title": "NDIS Provider Westmead & Western Sydney - Good Nurse",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://providercentre.com.au/features/support-coordinator/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Support Coordination Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://newlightabilityservices.com.au/our-services/community-nursing/",
+        "domain": "newlightabilityservices.com.au",
+        "title": "NDIS Community Nursing Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://completeconnect.ndisprovidersaustralia.com.au/community-nursing/",
+        "domain": "completeconnect.ndisprovidersaustralia.com.au",
+        "title": "24/7 Community Nursing",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://gahss.com.au/community-nursing-care/",
+        "domain": "gahss.com.au",
+        "title": "NDIS Community Nursing Care In Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://lindacare.com.au/",
+        "domain": "lindacare.com.au",
+        "title": "Lindacare: NDIS Provider Perth | Registered NDIS Provider",
+        "kind": "competitor"
+      },
+      {
         "position": 44,
+        "url": "https://abundancehealthcaregroup.com.au/locations/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Service Areas, Sydney and Perth",
+        "kind": "own"
+      },
+      {
+        "position": 45,
+        "url": "https://www.admirecare.net.au/registered-ndis-service-provider",
+        "domain": "admirecare.net.au",
+        "title": "Registered NDIS Provider in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
         "url": "https://moonlightcare.com.au/",
         "domain": "moonlightcare.com.au",
         "title": "NDIS Support Services - Empowering Lives with Moonlight Care",
         "kind": "competitor"
       },
       {
-        "position": 45,
-        "url": "https://infoqore.com.au/directory.html?controller=search&categoryId=843&orderBy=distance%20asc&reload=1&start=900",
-        "domain": "infoqore.com.au",
-        "title": "NDIS Household Tasks - Business Listings",
-        "kind": "competitor"
-      },
-      {
-        "position": 46,
+        "position": 47,
         "url": "https://www.nobilitycare.com.au/services",
         "domain": "nobilitycare.com.au",
         "title": "NDIS Services: SIL, SDA, Nursing & Daily Support",
         "kind": "competitor"
       },
       {
-        "position": 47,
-        "url": "https://serenelife.com.au/locations/nsw/",
-        "domain": "serenelife.com.au",
-        "title": "NDIS Provider In Greater Sydney - Serene Life",
-        "kind": "competitor"
-      },
-      {
         "position": 48,
-        "url": "https://showcarehealth.com.au/supported-living/",
-        "domain": "showcarehealth.com.au",
-        "title": "Supported Living – SHOW CARE",
-        "kind": "competitor"
-      },
-      {
-        "position": 49,
-        "url": "https://www.nursenextdoor.com.au/locations/cottesloe-western-australia-ndis-disability-support",
-        "domain": "nursenextdoor.com.au",
-        "title": "NDIS Disability Support in Cottesloe",
-        "kind": "competitor"
-      },
-      {
-        "position": 50,
         "url": "https://www.cfcareproviders.com.au/ndis-services/",
         "domain": "cfcareproviders.com.au",
         "title": "NDIS Services - Client Focused Care Providers",
         "kind": "competitor"
       },
       {
+        "position": 49,
+        "url": "https://enableu.com.au/locations/ndis-provider-perth/",
+        "domain": "enableu.com.au",
+        "title": "Local NDIS Provider Perth | Disability Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://showcarehealth.com.au/supported-living/",
+        "domain": "showcarehealth.com.au",
+        "title": "Supported Living – SHOW CARE",
+        "kind": "competitor"
+      },
+      {
         "position": 51,
-        "url": "https://austcareprofessionals.com.au/service-areas/",
-        "domain": "austcareprofessionals.com.au",
-        "title": "Our NDIS Service Areas in Perth & Sydney",
+        "url": "https://serenelife.com.au/locations/nsw/",
+        "domain": "serenelife.com.au",
+        "title": "NDIS Provider In Greater Sydney - Serene Life",
         "kind": "competitor"
       },
       {
@@ -583,351 +457,316 @@
       },
       {
         "position": 53,
+        "url": "https://hexacare.com.au/services/",
+        "domain": "hexacare.com.au",
+        "title": "NDIS Support Services in Sydney | Nurse-Led - HexaCare",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://nurseassist247.com.au/disability-support-provider-services/",
+        "domain": "nurseassist247.com.au",
+        "title": "Disability Support Provider: 10 Essential NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
         "url": "http://emeraldblue.com.au/services/ndis-2/",
         "domain": "emeraldblue.com.au",
         "title": "NDIS - Emerald Blue Care Partners",
         "kind": "competitor"
       },
       {
-        "position": 54,
-        "url": "https://completeconnect.ndisprovidersaustralia.com.au/home-care/",
-        "domain": "completeconnect.ndisprovidersaustralia.com.au",
-        "title": "NDIS Home Care Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 55,
-        "url": "https://abundancehealthcaregroup.com.au/services/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "Complex Care Services Under the NDIS",
-        "kind": "own"
-      },
-      {
         "position": 56,
-        "url": "https://nursedcare.com.au/",
-        "domain": "nursedcare.com.au",
-        "title": "Nursed Care - Registered NDIS Provider",
+        "url": "https://austcareprofessionals.com.au/service-areas/",
+        "domain": "austcareprofessionals.com.au",
+        "title": "Our NDIS Service Areas in Perth & Sydney",
         "kind": "competitor"
       },
       {
         "position": 57,
-        "url": "https://truewisecare.com.au/",
-        "domain": "truewisecare.com.au",
-        "title": "https://truewisecare.com.au/",
+        "url": "https://mycarelinkau.com/provider/matthew-breaden",
+        "domain": "mycarelinkau.com",
+        "title": "NDIS Provider Directory Solutions - My Care Link Australia",
         "kind": "competitor"
       },
       {
         "position": 58,
-        "url": "https://lindacare.com.au/home-registered-ndis-service-provider-perth/",
-        "domain": "lindacare.com.au",
-        "title": "NDIS Provider Sydney NSW",
+        "url": "https://goodcaredisability.com.au/home",
+        "domain": "goodcaredisability.com.au",
+        "title": "Registered NDIS Provider in Western Sydney | GoodCare",
         "kind": "competitor"
       },
       {
         "position": 59,
-        "url": "https://dnaserviceprovider.com.au/business-directory/page/197/?wpbdp_view=all_listings&wpbdp_sort=field-modified",
-        "domain": "dnaserviceprovider.com.au",
-        "title": "Business Directory",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
-        "url": "https://www.synergycarelink.com/ndis-provider-nsw",
-        "domain": "synergycarelink.com",
-        "title": "Registered NDIS Provider Sydney & NSW - Synergy Care Link",
-        "kind": "competitor"
-      },
-      {
-        "position": 61,
-        "url": "https://providercentre.com.au/features/consumables/",
-        "domain": "providercentre.com.au",
-        "title": "NDIS Consumables Providers",
-        "kind": "competitor"
-      },
-      {
-        "position": 62,
-        "url": "https://providerhq.com.au/directory/",
-        "domain": "providerhq.com.au",
-        "title": "Directory Archive — ProviderHQ",
-        "kind": "competitor"
-      },
-      {
-        "position": 63,
-        "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/new-south-wales-nsw/sydney-inner-metropolitan/city-of-sydney/",
-        "domain": "ndisprovider.nurselinkhealthcare.com.au",
-        "title": "Registered NDIS Provider in the City of Sydney Council",
-        "kind": "competitor"
-      },
-      {
-        "position": 64,
-        "url": "https://provider24.com.au/explore/",
-        "domain": "provider24.com.au",
-        "title": "Explore & Find Provider",
-        "kind": "competitor"
-      },
-      {
-        "position": 65,
-        "url": "https://metaabilitycare.com.au/services/community-nursing",
-        "domain": "metaabilitycare.com.au",
-        "title": "Community Nursing | Meta Ability Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 66,
-        "url": "https://providerguide.com.au/providers",
-        "domain": "providerguide.com.au",
-        "title": "Providers | NDIS PROVIDER SEARCH",
-        "kind": "competitor"
-      },
-      {
-        "position": 67,
         "url": "https://brightlillyhealthcare.com.au/disability-service-provider-in-perth/",
         "domain": "brightlillyhealthcare.com.au",
         "title": "Disability Service Provider Perth",
         "kind": "competitor"
       },
       {
-        "position": 68,
-        "url": "https://www.supportselect.com.au/search_results",
-        "domain": "supportselect.com.au",
-        "title": "NDIS Service Providers - Find & Compare Disability care ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 69,
-        "url": "https://abundancehealthcaregroup.com.au/nursing-agency/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Nursing Agency for Care at Home",
-        "kind": "own"
-      },
-      {
-        "position": 70,
-        "url": "https://prd.healthdirect.gov.au/australian-health-services/all-services/nursing-service/708170008",
-        "domain": "prd.healthdirect.gov.au",
-        "title": "https://prd.healthdirect.gov.au/australian-health-...",
-        "kind": "directory"
-      },
-      {
-        "position": 71,
-        "url": "https://carelookup.com.au/explore/",
-        "domain": "carelookup.com.au",
-        "title": "Explore - Care Lookup",
-        "kind": "competitor"
-      },
-      {
-        "position": 72,
-        "url": "https://lindacare.com.au/services/",
-        "domain": "lindacare.com.au",
-        "title": "Disability Support Services in Perth, Sydney & Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 73,
+        "position": 60,
         "url": "https://ndisprovider.nurselinkhealthcare.com.au/locations-we-serve/western-australia-wa/eastern-suburbs-perth-hills/",
         "domain": "ndisprovider.nurselinkhealthcare.com.au",
         "title": "Registered NDIS Provider in Eastern Suburbs / Perth Hills",
         "kind": "competitor"
       },
       {
-        "position": 74,
-        "url": "https://www.carerpages.com.au/health-care-listings",
-        "domain": "carerpages.com.au",
-        "title": "Carers - Find & Compare Health Care Professionals",
+        "position": 61,
+        "url": "https://completeconnect.ndisprovidersaustralia.com.au/home-care/",
+        "domain": "completeconnect.ndisprovidersaustralia.com.au",
+        "title": "NDIS Home Care Services",
         "kind": "competitor"
       },
       {
-        "position": 75,
-        "url": "https://mosthighcare.com.au/",
-        "domain": "mosthighcare.com.au",
-        "title": "Disability Support Services Providers in Perth, Western ...",
+        "position": 62,
+        "url": "https://providercentre.com.au/ndis-providers-perth/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Providers in Perth | Compare 17 ...",
         "kind": "competitor"
       },
       {
-        "position": 76,
-        "url": "https://nursedcare.com.au/services/",
+        "position": 63,
+        "url": "https://truewisecare.com.au/",
+        "domain": "truewisecare.com.au",
+        "title": "https://truewisecare.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://nursedcare.com.au/",
         "domain": "nursedcare.com.au",
-        "title": "Community Support Services for Disability | Nursed",
+        "title": "Nursed Care - Registered NDIS Provider",
         "kind": "competitor"
       },
       {
-        "position": 77,
-        "url": "https://www.disabilityproviders.com/providers",
-        "domain": "disabilityproviders.com",
-        "title": "NDIS Providers by Location & Category | Disability Providers",
+        "position": 65,
+        "url": "https://abundancehealthcaregroup.com.au/nursing-agency/perth/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Nursing Agency Perth, Home Nursing",
+        "kind": "own"
+      },
+      {
+        "position": 66,
+        "url": "https://www.facebook.com/61566916141503/reels/",
+        "domain": "facebook.com",
+        "title": "Kind Touch Care Provider",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.synergycarelink.com/ndis-provider-nsw",
+        "domain": "synergycarelink.com",
+        "title": "Registered NDIS Provider Sydney & NSW - Synergy Care Link",
         "kind": "competitor"
       },
       {
-        "position": 78,
-        "url": "https://provider24.com.au/category/health-therapies/",
-        "domain": "provider24.com.au",
-        "title": "Health & Therapies",
-        "kind": "competitor"
-      },
-      {
-        "position": 79,
-        "url": "https://metaabilitycare.com.au/services/complex-clinical-care",
+        "position": 68,
+        "url": "https://metaabilitycare.com.au/services/community-nursing",
         "domain": "metaabilitycare.com.au",
-        "title": "Complex Clinical Care | Meta Ability Care",
+        "title": "Community Nursing | Meta Ability Care",
         "kind": "competitor"
       },
       {
-        "position": 80,
+        "position": 69,
+        "url": "https://lindacare.com.au/services/",
+        "domain": "lindacare.com.au",
+        "title": "Disability Support Services in Perth, Sydney & Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://providerhq.com.au/directory/",
+        "domain": "providerhq.com.au",
+        "title": "Directory Archive — ProviderHQ",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://providerguide.com.au/index.php/ndis-providers/wa/perth",
+        "domain": "providerguide.com.au",
+        "title": "NDIS providers in Perth WA 6000",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
         "url": "https://brightlillyhealthcare.com.au/service-areas/",
         "domain": "brightlillyhealthcare.com.au",
         "title": "Service Areas and Locations",
         "kind": "competitor"
       },
       {
-        "position": 81,
-        "url": "https://abundancehealthcaregroup.com.au/who-we-support/",
+        "position": 73,
+        "url": "https://carelookup.com.au/explore/",
+        "domain": "carelookup.com.au",
+        "title": "Explore - Care Lookup",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.supportselect.com.au/search_results",
+        "domain": "supportselect.com.au",
+        "title": "NDIS Service Providers - Find & Compare Disability care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://abundancehealthcaregroup.com.au/services/assist-personal-activities/",
         "domain": "abundancehealthcaregroup.com.au",
-        "title": "Who We Support, Complex NDIS Needs",
+        "title": "NDIS Personal Care in Sydney and Perth",
         "kind": "own"
       },
       {
+        "position": 76,
+        "url": "https://providercentre.com.au/features/group-and-centre-based-activities/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Group and Centred Based Activities Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://mosthighcare.com.au/",
+        "domain": "mosthighcare.com.au",
+        "title": "Disability Support Services Providers in Perth, Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://nursedcare.com.au/services/",
+        "domain": "nursedcare.com.au",
+        "title": "Community Support Services for Disability | Nursed",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.disabilityproviders.com/providers",
+        "domain": "disabilityproviders.com",
+        "title": "NDIS Providers by Location & Category | Disability Providers",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://dnaserviceprovider.com.au/business-directory/page/14/?wpbdp_view=all_listings&l=n&wpbdp_sort=field-50",
+        "domain": "dnaserviceprovider.com.au",
+        "title": "Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://metaabilitycare.com.au/services/complex-clinical-care",
+        "domain": "metaabilitycare.com.au",
+        "title": "Complex Clinical Care | Meta Ability Care",
+        "kind": "competitor"
+      },
+      {
         "position": 82,
-        "url": "https://www.synergycarelink.com/ndis-provider-perth",
-        "domain": "synergycarelink.com",
-        "title": "Registered NDIS Provider Perth - Synergy Care Link",
+        "url": "https://providerhq.com.au/services/domestic-care/",
+        "domain": "providerhq.com.au",
+        "title": "NDIS Domestic Care Providers - ProviderHQ",
         "kind": "competitor"
       },
       {
         "position": 83,
-        "url": "https://ndissupportcoordination.com.au/locations/specialist-support-coordination-sydney",
-        "domain": "ndissupportcoordination.com.au",
-        "title": "Registered NDIS Provider Perth & Sydney",
-        "kind": "competitor"
+        "url": "https://abundancehealthcaregroup.com.au/nursing-agency/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Nursing Agency for Care at Home",
+        "kind": "own"
       },
       {
         "position": 84,
-        "url": "https://ndisprovidersaustralia.com.au/listings/",
-        "domain": "ndisprovidersaustralia.com.au",
-        "title": "Listings - NDIS Providers Australia",
-        "kind": "competitor"
-      },
-      {
-        "position": 85,
-        "url": "https://www.carelocate.com.au/search",
-        "domain": "carelocate.com.au",
-        "title": "Find NDIS Providers - CareLocate",
-        "kind": "competitor"
-      },
-      {
-        "position": 86,
-        "url": "https://www.mycarelinkau.com/provider/disability-care-and-support-pty-ltd",
-        "domain": "mycarelinkau.com",
-        "title": "My Care Link Australia | NDIS Provider Directory Solutions",
-        "kind": "competitor"
-      },
-      {
-        "position": 87,
-        "url": "https://providercentre.com.au/features/advocacy-and-peer-support-services/",
-        "domain": "providercentre.com.au",
-        "title": "NDIS Advocacy and Peer Support Services Providers",
-        "kind": "competitor"
-      },
-      {
-        "position": 88,
         "url": "https://carelookup.com.au/explore-alternate-2/",
         "domain": "carelookup.com.au",
         "title": "Explore Alternate - Care Lookup",
         "kind": "competitor"
       },
       {
-        "position": 89,
-        "url": "https://www.ndis-providers.com.au/",
-        "domain": "ndis-providers.com.au",
-        "title": "https://www.ndis-providers.com.au/",
+        "position": 85,
+        "url": "https://providercentre.com.au/features/nursing-care/",
+        "domain": "providercentre.com.au",
+        "title": "NDIS Nursing Care Providers",
         "kind": "competitor"
       },
       {
-        "position": 90,
-        "url": "https://dignityfirstaustralia.com/providers",
-        "domain": "dignityfirstaustralia.com",
-        "title": "Find a provider - Dignity First Australia",
+        "position": 86,
+        "url": "https://ndissupportcoordination.com.au/locations/specialist-support-coordination-sydney",
+        "domain": "ndissupportcoordination.com.au",
+        "title": "Registered NDIS Provider Perth & Sydney",
         "kind": "competitor"
       },
       {
-        "position": 91,
-        "url": "https://caretank.com.au/providers/disability-ndis",
-        "domain": "caretank.com.au",
-        "title": "Disability & NDIS Providers | CareTank",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
-        "url": "https://www.icuwell.com.au/resources",
-        "domain": "icuwell.com.au",
-        "title": "Disability Support Resources - ICUWell",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
+        "position": 87,
         "url": "https://ndisprovidersnearme.com.au/",
         "domain": "ndisprovidersnearme.com.au",
         "title": "https://ndisprovidersnearme.com.au/",
         "kind": "competitor"
       },
       {
-        "position": 94,
+        "position": 88,
+        "url": "https://www.supportswipe.com.au/providers",
+        "domain": "supportswipe.com.au",
+        "title": "NDIS provider directory · SupportSwipe - Swipe. Match. Work.",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
         "url": "https://happywink.com.au/providers",
         "domain": "happywink.com.au",
         "title": "Find NDIS, aged care and support providers across Australia",
         "kind": "competitor"
       },
       {
-        "position": 95,
-        "url": "https://providercentre.com.au/listing-category/professional-services/",
-        "domain": "providercentre.com.au",
-        "title": "Other NDIS Services & Products",
+        "position": 90,
+        "url": "https://www.ndis-providers.com.au/",
+        "domain": "ndis-providers.com.au",
+        "title": "https://www.ndis-providers.com.au/",
         "kind": "competitor"
       },
       {
-        "position": 96,
-        "url": "https://brightlillyhealthcare.com.au/disability-support-services/",
-        "domain": "brightlillyhealthcare.com.au",
-        "title": "NDIS Disability Support Services in Perth",
+        "position": 91,
+        "url": "https://ndisprovidersaustralia.com.au/listings/",
+        "domain": "ndisprovidersaustralia.com.au",
+        "title": "Listings - NDIS Providers Australia",
         "kind": "competitor"
       },
       {
-        "position": 97,
-        "url": "https://provider24.com.au/category/allied-health/",
-        "domain": "provider24.com.au",
-        "title": "Allied Health Services | Comprehensive Support for ...",
-        "kind": "competitor"
+        "position": 92,
+        "url": "https://abundancehealthcaregroup.com.au/services/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Complex Care Services Under the NDIS",
+        "kind": "own"
       },
       {
-        "position": 98,
+        "position": 93,
         "url": "https://mycarelinkau.com/provider/anfe-community-care",
         "domain": "mycarelinkau.com",
         "title": "Find NDIS Providers in Australia | My Care Link Australia",
         "kind": "competitor"
       },
       {
-        "position": 99,
+        "position": 94,
+        "url": "https://providercentre.com.au/listing-category/professional-services/",
+        "domain": "providercentre.com.au",
+        "title": "Other NDIS Services & Products",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
         "url": "https://mycarelinkau.com/provider/teamhealth",
         "domain": "mycarelinkau.com",
         "title": "Find NDIS Providers in Australia",
         "kind": "competitor"
-      },
-      {
-        "position": 100,
-        "url": "https://www.mycarelinkau.com/services/nursing/carnes-hill",
-        "domain": "mycarelinkau.com",
-        "title": "NDIS Support & Services - My Care Link Australia",
-        "kind": "competitor"
       }
     ],
-    "ownPosition": 2
+    "ownPosition": 1
   },
   "chosen": [
     "https://www.nursenextdoor.com.au/locations/perth-north-western-australia-ndis-disability-support",
-    "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
-    "https://kangaroocare.com.au/home-version-2/",
-    "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
-    "https://www.goodnurse.com.au/"
+    "https://www.myrtlenursing.com.au/compassionate-registered-ndis-provider-in-perth-wa/",
+    "https://perthdisabilitycare.com.au/",
+    "https://hopevalleycare.com.au/care.html",
+    "https://kangaroocare.com.au/home-version-2/"
   ],
-  "chosenAt": "2026-12-21T23:05:57.888Z",
+  "chosenAt": "2026-12-28T22:51:09.332Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/",
@@ -986,27 +825,27 @@
         "H3: Can you provide 24/7 support for complex needs?",
         "H3: Do I need to sign a lock-in contract?",
         "H2: Delivering a WOW Customer Experience",
-        "H4: yong cheng",
-        "H4: Comrade",
-        "H4: Wilson DMJC",
-        "H4: Lisa Withers",
-        "H4: Jess Hay",
-        "H4: Margaret Azzopardi",
-        "H4: Kylie Demmer",
-        "H4: Sameena Begum",
-        "H4: Lisa Mackie",
-        "H4: Brayden Hulett",
-        "H4: Debbie Jones",
-        "H4: Abdul kareem",
-        "H4: Michelle Hindley",
-        "H4: Abdul Kareem baasashwan",
-        "H4: Leanne Smith",
-        "H4: Lynley Hill",
-        "H4: Zaklina Todorovic",
         "H4: Kerry Elms",
+        "H4: Abdul Kareem baasashwan",
+        "H4: Sameena Begum",
+        "H4: Lynley Hill",
+        "H4: Lisa Mackie",
+        "H4: Jess Hay",
+        "H4: Zaklina Todorovic",
         "H4: HEATHER KAPA",
-        "H4: Yvonne Elvish",
-        "H4: Neil Akerstrom"
+        "H4: Michelle Hindley",
+        "H4: yong cheng",
+        "H4: Margaret Azzopardi",
+        "H4: Brayden Hulett",
+        "H4: Abdul kareem",
+        "H4: Kate M",
+        "H4: Comrade",
+        "H4: Debbie Jones",
+        "H4: sameena begum",
+        "H4: Neil Akerstrom",
+        "H4: Lisa Withers",
+        "H4: Wilson DMJC",
+        "H4: Yvonne Elvish"
       ],
       "words": 4259,
       "faqs": 0,
@@ -1023,22 +862,46 @@
       "tables": 0
     },
     {
-      "url": "https://athomecare.au/locations/western-australia/perth/in-home-nursing-care/",
+      "url": "https://www.myrtlenursing.com.au/compassionate-registered-ndis-provider-in-perth-wa/",
       "ok": true,
-      "title": "In-Home Disability Nursing Care Services Perth| NDIS Registered",
-      "meta": "At Home Care is a registered NDIS service provider that offers Perth in-home nursing services for adults &amp; children with complex disabilities across WA.",
-      "h1": "In Home Disability Nursing Care Services Perth",
+      "title": "Registered NDIS Provider in Perth | Myrtle Nursing Services",
+      "meta": "Registered NDIS Provider in Perth | Myrtle Nursing Services Compassionate, participant-centred disability support and nurse-led clinical care delivered…",
+      "h1": "Registered NDIS Provider in Perth | Myrtle Nursing Services",
       "headings": [
-        "H1: In Home Disability Nursing Care Services Perth",
-        "H2: In-home nursing Perth",
-        "H2: Our Perth disability nursing services include:",
-        "H2: Home nursing from locals in your area",
-        "H2: Strong relationships with specialist services",
-        "H3: Service with heart",
-        "H2: Get in touch with us today",
-        "H2: How can we help you?"
+        "H1: Registered NDIS Provider in Perth | Myrtle Nursing Services",
+        "H2: About Myrtle",
+        "H2: Dedicated Disability Support & Nursing Care",
+        "H2: Our Core Values",
+        "H3: Compassion First",
+        "H3: Tailored Support",
+        "H3: Uncompromising Quality",
+        "H2: Our Services",
+        "H2: Comprehensive Services from a Trusted NDIS Provider in Perth",
+        "H3: Support Coordinator NDIS Services",
+        "H3: Personal Care & Daily Living",
+        "H3: Community Access & Social Participation",
+        "H3: Nursing Care at Home",
+        "H2: Our Values",
+        "H2: Specialized High- Intensity Daily Personal Activities in Perth",
+        "H3: Medication Management",
+        "H3: Enteral (PEG) Feeding",
+        "H3: Catheter & Continence Support",
+        "H3: Complex Wound Management",
+        "H3: Stoma Care",
+        "H3: Diabetes Support",
+        "H2: Supported Independent Living (SIL) Accommodations",
+        "H2: Registered NDIS Supports",
+        "H2: Our Registered NDIS Services in Perth",
+        "H2: Immediate Service Capacity Available — Zero Waiting Lists",
+        "H2: Begin Your Journey with a Dedicated NDIS Provider in Perth",
+        "H2: Serving the Entire Perth Metropolitan Area",
+        "H3: Central & North",
+        "H3: South & Coastal",
+        "H3: East & Hills",
+        "H2: Begin Your Journey with a Dedicated NDIS Provider in Perth",
+        "H2: Begin Your Journey with a Dedicated NDIS Provider in Perth"
       ],
-      "words": 914,
+      "words": 940,
       "faqs": 0,
       "schemaTypes": [
         "WebPage",
@@ -1051,9 +914,78 @@
         "EntryPoint",
         "PropertyValueSpecification",
         "Organization",
-        "QuantitativeValue",
-        "Person"
+        "MedicalBusiness",
+        "PostalAddress"
       ],
+      "tables": 0
+    },
+    {
+      "url": "https://perthdisabilitycare.com.au/",
+      "ok": true,
+      "title": "Perth Disability Care - Specialist Nursing Care. Trusted by the Community.",
+      "meta": "Perth Disability Care provides caring, reliable disability support services in Perth, helping NDIS participants with personal care, daily living and community support.",
+      "h1": "PERTH DISABILITY CARE",
+      "headings": [
+        "H1: PERTH DISABILITY CARE",
+        "H2: Specialist Nursing Care in Perth You Can Trust",
+        "H3: Nurse-led continence and community nursing services across Perth, delivering safe, evidence-based and compassionate ",
+        "H2: Welcome to Perth Disability Care",
+        "H2: Who We Support",
+        "H3: Funding Options",
+        "H3: National Disability Insurance Scheme (NDIS)",
+        "H3: Disability Support for Older Australians (DSOA)",
+        "H3: Catastrophic Injuries Support (CIS) Scheme",
+        "H3: Support at Home Programs",
+        "H3: Private Funding",
+        "H3: Not Sure If We Can Help?",
+        "H2: Our Services",
+        "H3: Continence Services",
+        "H3: Community Nursing Services",
+        "H3: Other Nursing Services",
+        "H2: Why choose Perth Disability Care",
+        "H3: Nurse-Led Clinical Expertise",
+        "H3: NDIS & CIS Approved Provider",
+        "H3: Complex Care Specialists",
+        "H3: Evidence-Based Nursing",
+        "H3: Person-Centred Home Nursing Care",
+        "H3: Mobile Nursing Across Perth",
+        "H2: We Come to You",
+        "H4: CALL US",
+        "H4: EMAIL US"
+      ],
+      "words": 576,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ReadAction",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hopevalleycare.com.au/care.html",
+      "ok": true,
+      "title": "NDIS and home care | Hope Valley Care",
+      "meta": "Nurse-led NDIS home care and Starlink installation support across Perth metro. Hope Valley Care Pty. Ltd.",
+      "h1": "Nurse-led NDIS support in Perth",
+      "headings": [
+        "H1: Nurse-led NDIS support in Perth",
+        "H2: Community nursing",
+        "H2: High-intensity personal care",
+        "H2: Complex care",
+        "H2: Supported Independent Living",
+        "H2: Daily living and household",
+        "H2: Community and transport",
+        "H2: Who this is for"
+      ],
+      "words": 217,
+      "faqs": 0,
+      "schemaTypes": [],
       "tables": 0
     },
     {
@@ -1110,138 +1042,53 @@
         "Organization"
       ],
       "tables": 0
-    },
-    {
-      "url": "https://blog.ellesoncare.com.au/post/ndis-complex-care-provider-perth-nurse-led-support-for-high-intensity-needs",
-      "ok": true,
-      "title": "NDIS Complex Care Provider Perth: Nurse-Led Support for High-Intensity Needs - Elleson Care",
-      "meta": "Searching for a trusted ndis complex care provider perth? Discover how our nurse-led support ensures clinical safety for high-intensity needs at home.",
-      "h1": "NDIS Complex Care Provider Perth: Nurse-Led Support for High-Intensity Needs",
-      "headings": [
-        "H1: NDIS Complex Care Provider Perth: Nurse-Led Support for High-Intensity Needs",
-        "H2: Table of Contents",
-        "H2: Key Takeaways",
-        "H2: Table of Contents",
-        "H2: What Constitutes NDIS Complex Care in Perth?",
-        "H3: High Intensity Daily Personal Activities Explained",
-        "H3: Psychosocial and Behavioural Complexity",
-        "H2: Specialised Clinical Supports: Beyond Basic Disability Assistance",
-        "H3: Tracheostomy and Respiratory Management",
-        "H3: Diabetes and Medication Administration",
-        "H2: Complex Care vs. Standard Support: A Comparison for Perth Families",
-        "H3: Staff Qualifications and Training Standards",
-        "H3: Clinical Governance and Accountability",
-        "H2: How to Choose the Right Complex Care Provider in Perth",
-        "H3: The Value of Nurse-Led Management",
-        "H3: Local Knowledge and Community Connections",
-        "H2: Elleson Care: Nurse-Led Complex Disability Support in Western Australia",
-        "H3: Our Clinical Expertise and Specialties",
-        "H3: A Compassionate Partner in Your Care Journey",
-        "H2: Securing Your Future with Clinical Excellence",
-        "H2: Frequently Asked Questions",
-        "H3: What is considered \"complex care\" under the NDIS?",
-        "H3: Does NDIS complex care require a Registered Nurse?",
-        "H3: Can I receive 24/7 complex care support in my Perth home?",
-        "H3: How do I change my NDIS plan to include high-intensity supports?",
-        "H3: What training do Elleson Care staff receive for clinical tasks?",
-        "H3: Who is eligible for complex bowel and catheter care funding?",
-        "H3: How does Elleson Care manage clinical emergencies at home?",
-        "H3: Does Elleson Care provide support for both NDIS and Aged Care participants?",
-        "H2: More Articles",
-        "H3: Support at home for people with schizophrenia",
-        "H3: Mental health nursing in the home: care and assessments",
-        "H3: How to Manage a Team of NDIS Support Workers"
-      ],
-      "words": 3134,
-      "faqs": 1,
-      "schemaTypes": [
-        "Article",
-        "Organization",
-        "ImageObject",
-        "WebPage",
-        "BreadcrumbList",
-        "ListItem",
-        "FAQPage",
-        "Question",
-        "Answer"
-      ],
-      "tables": 0
-    },
-    {
-      "url": "https://www.goodnurse.com.au/",
-      "ok": true,
-      "title": "Good Nurse | NDIS Provider & Nurse-Led Home Care Westmead",
-      "meta": "Registered NDIS provider in Westmead. Nurse-led disability support, community nursing, wound care and Support at Home aged care across Western Sydney.",
-      "h1": "Nurse-Led NDIS & Home Care in Western Sydney",
-      "headings": [
-        "H1: Nurse-Led NDIS & Home Care in Western Sydney",
-        "H2: The Best Personalised Home Care Services",
-        "H2: Our Services",
-        "H4: Home Support",
-        "H4: Lifestyle Support",
-        "H4: Complex Health Services",
-        "H3: How to get started",
-        "H2: About Us",
-        "H2: Common questions",
-        "H2: Contact Us",
-        "H2: Follow us on social media"
-      ],
-      "words": 850,
-      "faqs": 6,
-      "schemaTypes": [
-        "WebSite",
-        "MedicalBusiness",
-        "PostalAddress",
-        "Place"
-      ],
-      "tables": 0
     }
   ],
   "report": {
-    "summary": "The home page already beats most ranking competitors on structure and clarity, with a needs-to-support table, 7 FAQs, a published NDIS Registration ID and a clear referrer section. Its gaps are no schema at all, an H1 that leaves out the nurse-led angle from its primary keyword, no visible years of experience, and thinner coverage than Nurse Next Door (4,259 words) and Elleson Care (3,134 words) on overnight support, choice of worker and clinical task depth.",
-    "scoreNow": 68,
+    "summary": "The home page already beats most ranking competitors on structure and decision support, with a support-type table, 7 visible FAQs, a published NDIS Registration ID and a nurse-led positioning that matches the keyword, at 1,563 words against a competitor range of 217 to 4,259. Its biggest gaps are zero schema (4 of 5 competitors carry it), a narrow list of named clinical tasks compared with Myrtle Nursing and Kangaroo Care, and trust proof that links out to Google reviews instead of showing any on the page.",
+    "scoreNow": 70,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
         "points": 19,
         "max": 25,
-        "reason": "The page covers 4 support groups and 6 condition groups. Competitors also cover respite and overnight support (2 of 5), named clinical tasks such as tracheostomy, stoma and seizure care (2 of 5) and a how to get started process (1 of 5), which the page only touches on."
+        "reason": "The page covers 4 support groups, 6 conditions, referrers and both cities, but it names only 4 clinical tasks (tube feeding, bowel, catheter, wound care), while Myrtle lists 6 and Kangaroo Care lists 8, including tracheostomy, ventilator, stoma and seizure care."
       },
       {
         "area": "Keywords used",
-        "points": 14,
+        "points": 15,
         "max": 20,
-        "reason": "The title and the first H2 carry nurse-led NDIS provider, but the H1 drops nurse-led. Nursing terms such as ndis nursing (260) and specialist nursing services (70) appear only as loose variants."
+        "reason": "'Nurse-led NDIS provider' sits in the title, the meta and an H2, and 'registered NDIS provider', 'NDIS service provider' and 'NDIS support provider' appear in the body, but the H1 drops 'nurse-led' and the 110-volume term 'disability nursing' is not used."
       },
       {
         "area": "Questions answered (FAQs)",
-        "points": 8,
+        "points": 9,
         "max": 10,
-        "reason": "7 FAQs against 8 on Elleson Care and 6 on Good Nurse, but the page misses choice of support worker, contract terms and getting started, which Nurse Next Door and Elleson answer."
+        "reason": "There are 7 visible FAQs, against 0 formal FAQ sections across the 5 competitors (Nurse Next Door has 5 question headings), though nothing yet answers choice of worker or 24/7 support."
       },
       {
         "area": "Depth and length",
-        "points": 7,
+        "points": 8,
         "max": 10,
-        "reason": "1,563 words sits above 3 competitors (914, 850 and 610 words) but well below Nurse Next Door at 4,259 and Elleson Care at 3,134."
+        "reason": "At 1,563 words the page is longer than 4 of 5 competitors (217 to 940 words) but well short of Nurse Next Door's 4,259 words."
       },
       {
         "area": "Structure (headings, tables, comparison)",
         "points": 13,
         "max": 15,
-        "reason": "18 headings and 1 real comparison table, while none of the 5 competitors use a table. There is no key takeaways block or step-by-step intake section."
+        "reason": "It has a clear 10 H2 and 7 H3 hierarchy and 1 real comparison table, while all 5 competitors have 0 tables; it has no repair-style decision table for overnight or roster options."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema detected, while all 5 competitors have it, including LocalBusiness and Service on Nurse Next Door, MedicalBusiness on Good Nurse and FAQPage on Elleson Care."
+        "reason": "The page has no schema, while 4 of 5 competitors carry Organization schema and Nurse Next Door adds LocalBusiness, Service and AdministrativeArea."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
-        "points": 7,
+        "points": 6,
         "max": 10,
-        "reason": "Registration ID 4-JCLD6XE and the RN oversight are strong, but 10 years in business is not stated and no reviews are shown on the page, while Nurse Next Door displays 21 named reviewers."
+        "reason": "Registration ID 4-JCLD6XE and nurse oversight are shown, but the page displays 0 reviews against 21 named reviewers on Nurse Next Door, and the 10 years in business is not stated."
       }
     ],
     "have": [
@@ -1251,68 +1098,69 @@
       },
       {
         "topic": "Four support groups with links to service pages",
-        "evidence": "H2: Complex and clinical supports we deliver (H3s: high intensity, community nursing, daily personal care, community access)"
+        "evidence": "H2: Complex and clinical supports we deliver (H3s: high intensity, community nursing, daily personal care, community access and transport)"
       },
       {
-        "topic": "Support selector table with registration groups",
-        "evidence": "H2: Which NDIS support do you need? (table: 0104, 0114, 0107, 0108)"
+        "title": "",
+        "topic": "Support type comparison table with registration groups",
+        "evidence": "H2: Which NDIS support do you need? (table mapping needs to 0104, 0114, 0107, 0108)"
       },
       {
         "topic": "NDIS registration proof",
         "evidence": "H3: Registered with the NDIS Commission, Registration ID 4-JCLD6XE"
       },
       {
-        "topic": "RN clinical governance",
+        "topic": "Registered nurse oversight of every plan",
         "evidence": "H3: A registered nurse behind every complex plan"
       },
       {
         "topic": "Capacity response promise",
-        "evidence": "H3: A straight answer on capacity, reply within one business day"
+        "evidence": "H3: A straight answer on capacity: reply within one business day with a yes, a no or a start date"
+      },
+      {
+        "topic": "Conditions supported",
+        "evidence": "H2: Who we support (MND, progressive neurological, spinal cord injury, ABI, psychosocial, cerebral palsy)"
       },
       {
         "topic": "Referrer pathway",
         "evidence": "H2: For support coordinators and hospital discharge planners"
       },
       {
-        "topic": "Conditions supported",
-        "evidence": "H2: Who we support (MND, MS, Parkinson's, SCI, ABI, psychosocial, cerebral palsy)"
-      },
-      {
-        "topic": "Service areas Sydney and Perth",
+        "topic": "Sydney and Perth coverage",
         "evidence": "H2: Where we deliver care across Sydney and Perth"
       },
       {
-        "topic": "Pre-enquiry FAQs",
+        "topic": "Commercial FAQs",
         "evidence": "H2: Questions people ask before choosing an NDIS provider (7 questions)"
       }
     ],
     "missing": [
       {
-        "topic": "Page schema (Organization, MedicalBusiness or LocalBusiness, Service, FAQPage, BreadcrumbList)",
-        "why": "All 5 competitors carry schema, and our page has none",
+        "topic": "Page-specific schema (Organization or LocalBusiness with areaServed Sydney and Perth, Service, FAQPage mirroring the visible FAQs)",
+        "why": "4 of 5 ranking competitors carry schema and this page has none, so its registration, areas and FAQs are not described in structured form",
         "keywords": [
           "nurse-led ndis provider sydney & perth"
         ],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 5,
+        "competitorsHaving": 4,
         "priority": "high"
       },
       {
-        "topic": "Primary keyword in the H1",
-        "why": "Our H1 omits nurse-led. Good Nurse and Elleson Care both put nurse-led in the H1",
+        "topic": "Fuller summary of the clinical tasks handled (for example stoma, tracheostomy, seizure management, diabetes and medication support, where the client confirms them)",
+        "why": "Myrtle Nursing lists 6 high intensity tasks, Kangaroo Care 8 and Perth Disability Care leads with continence; our page names 4 tasks only",
         "keywords": [
-          "nurse-led ndis provider sydney & perth",
-          "nurse-led ndis provider"
+          "complex care ndis provider",
+          "high intensity supports"
         ],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 3,
         "priority": "high"
       },
       {
-        "topic": "Visible experience: 10 years in business",
-        "why": "Trust signal competitors lean on, and the client has confirmed it",
+        "topic": "Real reviews shown on the page",
+        "why": "Nurse Next Door shows 21 named reviewers and Kangaroo Care has a recipient testimonials section; our page links to Google without showing any review",
         "keywords": [
           "registered ndis provider"
         ],
@@ -1322,65 +1170,56 @@
         "priority": "high"
       },
       {
-        "topic": "Overnight, respite and round the clock support scenario",
-        "why": "Nurse Next Door has a respite and overnight H3 and a 24/7 FAQ, and Elleson has a 24/7 FAQ. We may only state case by case confirmation",
+        "topic": "Disability nursing explained in a nurse-led context",
+        "why": "'disability nursing', 'disability nurse' and 'disability nurses' each have 110 searches a month and the page does not use the terms; Perth Disability Care and Hope Valley lead with nurse-led nursing wording",
         "keywords": [
-          "overnight ndis support"
+          "disability nursing",
+          "disability nurse",
+          "disability nurses"
         ],
-        "volume": null,
-        "intent": "commercial",
+        "volume": 110,
+        "intent": "informational",
         "competitorsHaving": 2,
         "priority": "medium"
       },
       {
-        "topic": "How to get started: enquiry to first shift steps",
-        "why": "Good Nurse has a How to get started section, and Nurse Next Door has a book a consult section",
+        "topic": "Overnight, respite and round the clock support answer",
+        "why": "Nurse Next Door has an H3 on respite and overnight support and an FAQ on 24/7 complex support; our page covers overnight in one line inside capacity",
+        "keywords": [
+          "nurse-led ndis provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Supported Independent Living (only if the client offers it)",
+        "why": "Myrtle Nursing, Hope Valley Care and Kangaroo Care all list SIL; the page is silent, and the offer must be confirmed with the client before anything is written",
         "keywords": [
           "ndis provider sydney and perth"
         ],
         "volume": null,
-        "intent": "transactional",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Problem and scenario set (hospital discharge with a feeding tube, needs changing month to month, told care is too complex)",
-        "why": "The rulebook requires 6+ scenarios on the home page. The page mentions them in one paragraph only",
-        "keywords": [
-          "complex care at home"
-        ],
-        "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Named clinical task list (brief, linking to /clinical-capabilities)",
-        "why": "Kangaroo Care lists 8 clinical specialties and Elleson covers tracheostomy and diabetes. Mention briefly and link, since /clinical-capabilities owns the topic",
-        "keywords": [
-          "specialist nursing services"
-        ],
-        "volume": 70,
-        "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Nursing in the home summary linking to the nursing agency pages",
-        "why": "High volume nursing terms are in the list. Mention briefly and link to /nursing-agency and /services/community-nursing-care",
-        "keywords": [
-          "ndis nursing"
-        ],
-        "volume": 260,
-        "intent": "informational",
         "competitorsHaving": 3,
         "priority": "medium"
       },
       {
-        "topic": "Choice and continuity of support workers",
-        "why": "Nurse Next Door FAQ: Can I choose my own support worker? The client must confirm the policy before it is published",
+        "topic": "Years of experience",
+        "why": "The Nifty notes confirm 10 years in business, but the page does not state it; competitors build trust through about and values sections (Myrtle, Perth Disability Care)",
         "keywords": [
-          "ndis support provider"
+          "registered ndis provider"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choice and flexibility questions (choosing a support worker, contract terms)",
+        "why": "Nurse Next Door answers 'Can I choose my own support worker?' and 'Do I need to sign a lock-in contract?'; the answers need client-supplied facts",
+        "keywords": [
+          "ndis service provider"
         ],
         "volume": null,
         "intent": "commercial",
@@ -1388,19 +1227,8 @@
         "priority": "low"
       },
       {
-        "topic": "Service agreement and contract terms",
-        "why": "Nurse Next Door FAQ: Do I need to sign a lock-in contract? The client must confirm the terms",
-        "keywords": [
-          "ndis service agreement"
-        ],
-        "volume": null,
-        "intent": "commercial",
-        "competitorsHaving": 1,
-        "priority": "low"
-      },
-      {
-        "topic": "Key takeaways summary near the top",
-        "why": "Elleson Care opens with Key Takeaways, which gives a liftable synopsis",
+        "topic": "Worker clinical training as a named strength",
+        "why": "Kangaroo Care has a 'Clinical Training Program' heading; our page mentions nurses training workers only inside paragraphs",
         "keywords": [
           "nurse-led ndis provider"
         ],
@@ -1415,36 +1243,29 @@
         "keyword": "nurse-led ndis provider sydney & perth",
         "volume": null,
         "intent": "commercial",
-        "inPage": true,
-        "where": "title, H1, opening paragraph"
+        "inPage": false,
+        "where": "title, H1 (as 'Nurse-Led NDIS Provider in Sydney and Perth') and the opening sentence"
       },
       {
         "keyword": "nurse-led ndis provider",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H1 and the first H2 section"
+        "where": "H1 and the 'Why families and coordinators choose a nurse-led provider' section"
       },
       {
         "keyword": "ndis provider sydney and perth",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "opening paragraph and meta"
+        "where": "H1 and opening paragraph"
       },
       {
         "keyword": "registered ndis provider",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "Registered with the NDIS Commission H3 and FAQ"
-      },
-      {
-        "keyword": "ndis support provider",
-        "volume": null,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "Who we are section"
+        "where": "Registered with the NDIS Commission section and first FAQ"
       },
       {
         "keyword": "ndis service provider",
@@ -1454,142 +1275,149 @@
         "where": "Who we are section"
       },
       {
-        "keyword": "ndis provider near me",
+        "keyword": "ndis support provider",
         "volume": null,
-        "intent": "local",
+        "intent": "commercial",
         "inPage": true,
-        "where": "served by area coverage in the locations section, not rewritten as near me"
+        "where": "Who we are section"
       },
       {
-        "keyword": "ndis nursing",
-        "volume": 260,
+        "keyword": "complex care provider",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "FAQ on complex care provider vs general provider"
+      },
+      {
+        "keyword": "disability nursing",
+        "volume": 110,
         "intent": "informational",
         "inPage": false,
-        "where": "one sentence in the nurse-led section linking to /nursing-agency"
+        "where": "one sentence in 'A registered nurse behind every complex plan'"
       },
       {
-        "keyword": "specialist nursing services",
-        "volume": 70,
-        "intent": "commercial",
+        "keyword": "disability nurse",
+        "volume": 110,
+        "intent": "informational",
         "inPage": false,
-        "where": "community nursing H3 copy, linking to /services/community-nursing-care"
+        "where": "one sentence in the nurse-led H2 section"
       },
       {
-        "keyword": "complex care at home",
-        "volume": null,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "new scenarios section"
+        "keyword": "disability nurses",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Why families and coordinators choose a nurse-led provider"
       }
     ],
     "recommended": {
       "title": "Nurse-Led NDIS Provider Sydney & Perth | Abundance",
-      "meta": "Nurse-led NDIS provider in Sydney and Perth for complex and clinical care. Registered nurses plan every case and we confirm capacity within one business day.",
+      "meta": "Nurse-led NDIS provider in Sydney and Perth. Registered nurses plan complex care: high intensity supports, community nursing, personal care. Enquire today.",
       "h1": "Nurse-Led NDIS Provider in Sydney and Perth for Complex and Clinical Care"
     },
     "contentPlan": [
       {
         "action": "improve",
-        "section": "H1: NDIS Provider in Sydney and Perth for Complex and Clinical Care",
-        "what": "Change the H1 to Nurse-Led NDIS Provider in Sydney and Perth for Complex and Clinical Care, and keep the opening paragraph answer-first with the service and both cities."
-      },
-      {
-        "action": "improve",
-        "section": "A nurse-led NDIS provider for people with high and complex needs",
-        "what": "Add the client-confirmed fact of 10 years in business. Add one sentence on NDIS nursing in the home that links to /nursing-agency, without targeting its keyword."
+        "section": "NDIS Provider in Sydney and Perth for Complex and Clinical Care (H1)",
+        "what": "Add 'Nurse-Led' to the H1 so it carries the primary keyword, and open the first paragraph with 'Abundance Healthcare Group is a nurse-led NDIS provider in Sydney and Perth' as a one-sentence definition."
       },
       {
         "action": "add",
-        "section": "Is this what is happening for you?",
-        "what": "Write 6 short answer-first scenarios drawn from the page's own cases: coming home from hospital with a feeding tube, needs changing month to month, told the care is too complex, a new overnight roster, a coordinator needing a fast yes or no, and a clinical task the current provider will not take on. Each scenario links to the service page that owns the fix."
+        "section": "Schema graph",
+        "what": "Add Organization or LocalBusiness schema with areaServed Greater Sydney and Perth metropolitan area, the NDIS Registration ID, sameAs to the Google Business Profile, a Service per support group, and FAQPage matching the 7 visible FAQs word for word."
       },
       {
         "action": "improve",
         "section": "Complex and clinical supports we deliver",
-        "what": "Mention briefly that the RN team handles named clinical tasks, linking to /clinical-capabilities for the full list rather than listing tasks here. Use the phrase specialist nursing services in the community nursing H3."
-      },
-      {
-        "action": "add",
-        "section": "How to start with us",
-        "what": "Write a 4 step list using only facts already on the page: enquire or refer, capacity confirmed within one business day, RN assessment and plan, workers trained and written updates. Link to /referral."
-      },
-      {
-        "action": "add",
-        "section": "Key takeaways",
-        "what": "Add 3 to 4 bullet points under the intro: registered nurse-led, Registration ID 4-JCLD6XE, a capacity answer within one business day, and Sydney and Perth coverage."
+        "what": "Add a short line listing the further clinical tasks the client confirms it is registered for, then mention briefly and link to /clinical-capabilities rather than detailing each task here."
       },
       {
         "action": "improve",
-        "section": "Questions people ask before choosing an NDIS provider",
-        "what": "Add questions on choosing support workers, service agreement terms and overnight care once the client confirms the facts. Keep every answer 40 to 60 words and answer-first."
-      },
-      {
-        "action": "improve",
-        "section": "Where we deliver care across Sydney and Perth",
-        "what": "Check that the hub links to /locations-nsw and /locations/wa are present. Mention briefly and link to /locations for the full area list, without adding suburb keywords that belong to other pages."
+        "section": "Why families and coordinators choose a nurse-led provider",
+        "what": "State the 10 years in business and add one natural sentence on disability nursing, for example that registered disability nurses write and review each clinical plan."
       },
       {
         "action": "add",
-        "section": "Schema (no visible heading)",
-        "what": "Add Organization, MedicalBusiness with areaServed for Sydney and Perth, Service for the four supports, BreadcrumbList, and FAQPage mirroring the visible FAQs word for word. Confirm with the client whether the Campbelltown address is shown on the Business Profile before adding streetAddress."
+        "section": "Overnight and round the clock care",
+        "what": "Add a short answer-first block on how overnight and 24 hour rosters are assessed case by case, using only the capacity facts already on the page, and confirm any respite offer with the client first."
       },
       {
         "action": "improve",
         "section": "What clients and referrers say on Google",
-        "what": "Once the Google Business Profile is connected, show real reviews quoted exactly from it. Never paraphrase or invent reviews."
+        "what": "Show a small number of real reviews pulled from the connected Google Business Profile with names as published, keeping the link to read all reviews."
+      },
+      {
+        "action": "improve",
+        "section": "Where we deliver care across Sydney and Perth",
+        "what": "Keep the summary short and mention briefly and link to /locations-nsw and /locations/wa for regional detail, instead of adding Perth suburb lists like Myrtle Nursing does."
+      },
+      {
+        "action": "improve",
+        "section": "For support coordinators and hospital discharge planners",
+        "what": "Name the written clinical training and sign-off of workers as a step in the intake process, and keep the link to /for-referrers and /referral."
+      },
+      {
+        "action": "add",
+        "section": "Questions people ask before choosing an NDIS provider",
+        "what": "Add questions on choosing a support worker and on contract terms only once the client supplies the facts; do not answer them before then."
+      },
+      {
+        "action": "improve",
+        "section": "Who we support",
+        "what": "Keep each condition linked to its own page under /who-we-support and avoid expanding condition detail here, so the home page does not compete with those pages."
       }
     ],
     "faq": [
       {
         "q": "Is Abundance Healthcare Group a registered NDIS provider?",
-        "a": "Yes. Abundance Healthcare Group is registered with the NDIS Quality and Safeguards Commission under Registration ID 4-JCLD6XE. Our registration groups include high intensity personal activities and community nursing care, and anyone can confirm them on the Commission's public register before choosing a provider."
+        "a": "Yes. Abundance Healthcare Group is registered with the NDIS Quality and Safeguards Commission, Registration ID 4-JCLD6XE. Our registration groups include high intensity personal activities and community nursing care, and anyone can confirm them on the Commission's public register before choosing a provider in Sydney or Perth."
       },
       {
         "q": "What does nurse-led mean for an NDIS provider?",
-        "a": "It means a registered nurse assesses each participant, writes a plan for every clinical task, trains the support workers and reviews the plan after any hospital stay or change in health. That gives families and coordinators one clinically qualified person who is accountable for the care plan."
+        "a": "It means a registered nurse is accountable for the care plan. A nurse assesses each participant, writes a plan for every clinical task, trains the support workers and reviews the plan after any hospital stay or change in health, so tasks are done the same way every shift."
       },
       {
-        "q": "How quickly will you tell me if you can take a referral?",
-        "a": "We reply to every enquiry within one business day with a yes, a no or a start date. We do not accept a referral we cannot staff safely, so you find out early whether trained workers are available for the participant's suburb, supports and hours."
+        "q": "What makes a complex care provider different from a general NDIS provider?",
+        "a": "A complex care provider has registered nurses who assess participants, write clinical plans and train workers for tasks such as tube feeding, bowel care and catheter care. A general provider delivers everyday support and usually refers clinical tasks elsewhere, which can leave gaps when needs change."
       },
       {
-        "q": "Can you provide overnight or round the clock care?",
-        "a": "Overnight and round the clock rosters are confirmed case by case. They need several trained workers living near the participant, so the answer depends on the suburb, the supports and the hours. Send us the details and we will confirm within one business day."
+        "q": "Do you have capacity for a new high intensity or overnight participant?",
+        "a": "It depends on the suburb, the supports and the hours. We answer every enquiry within one business day with a yes, a no or a start date. Overnight and round the clock rosters are confirmed case by case, and we do not accept a referral we cannot staff safely."
       },
       {
         "q": "Which parts of Sydney and Perth do you cover?",
-        "a": "We cover Greater Sydney and the Perth metropolitan area. In Sydney we work from our Campbelltown office across the west, south west, south, inner city, east and north. Give us the participant's suburb and we will confirm whether trained workers are available there."
+        "a": "We cover Greater Sydney and the Perth metropolitan area. In Sydney we work from our Campbelltown office across the west, south west, south, inner city, east and north. Give us the suburb and we will confirm whether trained workers are available there before you commit."
       },
       {
-        "q": "What clinical tasks can your support workers do?",
-        "a": "Trained workers deliver high intensity tasks such as PEG feeds, complex bowel care and catheter care under a nurse's plan. Registered nurses handle wound care, catheter changes, nurse-only medication management and clinical assessment. Everyday showering, dressing, meals and transfers are done by workers who know the clinical plan."
+        "q": "How are your supports funded in an NDIS plan?",
+        "a": "Mostly from the Core Supports budget. Personal care and high intensity support come under Assistance with Daily Life, and each support we deliver is matched to its registration group, such as 0104 for high intensity personal activities and 0114 for community nursing care."
       }
     ],
     "competitorNotes": [
       {
         "domain": "nursenextdoor.com.au",
-        "note": "Uses 4,259 words, 21 named reviews, a respite and overnight section and LocalBusiness, Service and Person schema to show breadth and social proof."
+        "note": "At 4,259 words with 21 named reviewers, a respite and overnight section, 5 decision questions and LocalBusiness, Service and AdministrativeArea schema, it out-builds our page on depth, visible proof and structured data."
       },
       {
-        "domain": "athomecare.au",
-        "note": "Puts the city and in-home nursing in its H1 and title and adds BreadcrumbList and Organization schema."
+        "domain": "myrtlenursing.com.au",
+        "note": "It names 6 specific high intensity tasks, including stoma care and diabetes support, as separate H3s and adds an SIL section, giving a broader clinical task picture than our 4 named tasks."
+      },
+      {
+        "domain": "perthdisabilitycare.com.au",
+        "note": "It leads every heading with nurse-led and continence nursing language and a 'Nurse-Led Clinical Expertise' trust block, matching nursing-term searches our page does not use."
+      },
+      {
+        "domain": "hopevalleycare.com.au",
+        "note": "Its H1 is exactly 'Nurse-led NDIS support in Perth', a tighter keyword match than our H1, although the page is only 217 words."
       },
       {
         "domain": "kangaroocare.com.au",
-        "note": "Lists 8 named clinical specialties, including ventilator, tracheostomy, seizure and stoma care, as separate headings."
-      },
-      {
-        "domain": "blog.ellesoncare.com.au",
-        "note": "Opens with key takeaways, compares complex care with standard support and answers 8 questions with FAQPage schema."
-      },
-      {
-        "domain": "goodnurse.com.au",
-        "note": "Has nurse-led in the H1 and a How to get started section, backed by MedicalBusiness schema."
+        "note": "It lists 8 named clinical specialties, including ventilator and tracheostomy care, and a clinical training program, which signals advanced clinical capability more clearly than our page does."
       }
     ]
   },
-  "aiUsd": 0.323,
-  "reportAt": "2026-12-21T23:07:02.332Z",
+  "aiUsd": 0.2216,
+  "reportAt": "2026-12-28T22:52:28.620Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
