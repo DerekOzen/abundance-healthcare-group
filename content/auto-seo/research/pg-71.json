@@ -2,9 +2,9 @@
   "pageId": "pg-71",
   "path": "/services/assist-travel-transport",
   "keyword": "ndis transport services and travel assistance",
-  "createdAt": "2026-12-21T23:07:15.158Z",
+  "createdAt": "2026-12-28T22:57:27.678Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585931",
+  "serpTaskId": "se:249595447",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -18,9 +18,9 @@
       "position": 1
     },
     {
-      "url": "https://circleofhope.com.au/transportation/",
-      "domain": "circleofhope.com.au",
-      "title": "NDIS Transportation Providers in Sydney, NSW - Circle of Hope",
+      "url": "https://www.achievedisabilitycare.com.au/service/assist-travel-transport/",
+      "domain": "achievedisabilitycare.com.au",
+      "title": "NDIS Transport Services & Travel Assistance in Perth",
       "position": 2
     },
     {
@@ -30,16 +30,16 @@
       "position": 3
     },
     {
-      "url": "https://valuecare.org.au/ndis-assist-travel-transport/",
-      "domain": "valuecare.org.au",
-      "title": "NDIS Assist Travel & Transport Services - Value Care",
+      "url": "https://www.newaydisability.com.au/ndis-assist-travel-and-transport-melbourne/",
+      "domain": "newaydisability.com.au",
+      "title": "NDIS Transport Providers",
       "position": 4
     },
     {
-      "url": "https://caringlotus.com.au/ndis-services/assistance-with-travel-and-transport/",
-      "domain": "caringlotus.com.au",
-      "title": "NDIS Transport Services Melbourne & Geelong",
-      "position": 7
+      "url": "https://halletsdisability.com.au/understanding-ndis-transport-services-for-safe-and-independent-travel/",
+      "domain": "halletsdisability.com.au",
+      "title": "NDIS Transport Services for Safe Travel | Hallets",
+      "position": 5
     }
   ],
   "keywords": [
@@ -51,13 +51,6 @@
       "source": "competitor"
     },
     {
-      "keyword": "access sydney community transport",
-      "volume": 320,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
       "keyword": "ndis transport providers",
       "volume": 260,
       "difficulty": 0,
@@ -65,10 +58,10 @@
       "source": "competitor"
     },
     {
-      "keyword": "easylink transport",
-      "volume": 210,
+      "keyword": "transport service for disabled",
+      "volume": 260,
       "difficulty": 0,
-      "intent": "navigational",
+      "intent": "informational",
       "source": "competitor"
     },
     {
@@ -93,24 +86,10 @@
       "source": "competitor"
     },
     {
-      "keyword": "ndis taxi service",
-      "volume": 90,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "ndis taxi services",
-      "volume": 90,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "ngo transport",
-      "volume": 90,
-      "difficulty": 14,
-      "intent": "navigational",
+      "keyword": "assistance with travel",
+      "volume": 70,
+      "difficulty": 25,
+      "intent": "informational",
       "source": "competitor"
     },
     {
@@ -119,40 +98,19 @@
       "difficulty": 0,
       "intent": "navigational",
       "source": "competitor"
-    },
-    {
-      "keyword": "ndis taxi",
-      "volume": 50,
-      "difficulty": 0,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "ops transportation",
-      "volume": 50,
-      "difficulty": 38,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "skoot transport",
-      "volume": 50,
-      "difficulty": 6,
-      "intent": "commercial",
-      "source": "competitor"
     }
   ],
-  "costUsd": 0.0502,
+  "costUsd": 0.0246,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585931",
+  "seTaskId": "249595447",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T23:11:34.947Z",
+    "at": "2026-12-28T23:01:42.590Z",
     "rows": [
       {
         "position": 1,
@@ -163,9 +121,9 @@
       },
       {
         "position": 2,
-        "url": "https://circleofhope.com.au/transportation/",
-        "domain": "circleofhope.com.au",
-        "title": "NDIS Transportation Providers in Sydney, NSW - Circle of Hope",
+        "url": "https://www.achievedisabilitycare.com.au/service/assist-travel-transport/",
+        "domain": "achievedisabilitycare.com.au",
+        "title": "NDIS Transport Services & Travel Assistance in Perth",
         "kind": "competitor"
       },
       {
@@ -177,24 +135,24 @@
       },
       {
         "position": 4,
-        "url": "https://valuecare.org.au/ndis-assist-travel-transport/",
-        "domain": "valuecare.org.au",
-        "title": "NDIS Assist Travel & Transport Services - Value Care",
+        "url": "https://www.newaydisability.com.au/ndis-assist-travel-and-transport-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Transport Providers",
         "kind": "competitor"
       },
       {
         "position": 5,
-        "url": "https://helpathandsupport.com.au/transport-services-adelaide/",
-        "domain": "helpathandsupport.com.au",
-        "title": "NDIS Transport Adelaide – Safe Door to Door Support",
+        "url": "https://halletsdisability.com.au/understanding-ndis-transport-services-for-safe-and-independent-travel/",
+        "domain": "halletsdisability.com.au",
+        "title": "NDIS Transport Services for Safe Travel | Hallets",
         "kind": "competitor"
       },
       {
         "position": 6,
-        "url": "https://abundancehealthcaregroup.com.au/services/assist-travel-transport/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "NDIS Transport Services and Travel Assistance",
-        "kind": "own"
+        "url": "https://valuecare.org.au/ndis-assist-travel-transport/",
+        "domain": "valuecare.org.au",
+        "title": "NDIS Assist Travel & Transport Services - Value Care",
+        "kind": "competitor"
       },
       {
         "position": 7,
@@ -205,94 +163,94 @@
       },
       {
         "position": 8,
-        "url": "https://halletsdisability.com.au/understanding-ndis-transport-services-for-safe-and-independent-travel/",
-        "domain": "halletsdisability.com.au",
-        "title": "NDIS Transport Services for Safe Travel | Hallets",
+        "url": "https://helpathandsupport.com.au/transport-services-adelaide/",
+        "domain": "helpathandsupport.com.au",
+        "title": "NDIS Transport Adelaide – Safe Door to Door Support",
         "kind": "competitor"
       },
       {
         "position": 9,
-        "url": "https://communitycarehub.com.au/specialised-services/assist-travel-transport/",
-        "domain": "communitycarehub.com.au",
-        "title": "NDIS Transport Providers | Western Sydney | CCH",
+        "url": "https://www.primalcareservices.com.au/ndis-assist-travel-transport-melbourne/",
+        "domain": "primalcareservices.com.au",
+        "title": "NDIS Travel and Transport Assistance in Melbourne",
         "kind": "competitor"
       },
       {
         "position": 13,
-        "url": "https://resicaresa.com.au/services/travel-transport",
-        "domain": "resicaresa.com.au",
-        "title": "NDIS Transport & Travel Support Adelaide",
-        "kind": "competitor"
-      },
-      {
-        "position": 14,
-        "url": "https://lovinghearts.com.au/transport-assistance/",
-        "domain": "lovinghearts.com.au",
-        "title": "NDIS Transport Gold Coast - Loving Hearts Care Group",
-        "kind": "competitor"
-      },
-      {
-        "position": 15,
-        "url": "https://www.achievedisabilitycare.com.au/service/assist-travel-transport/",
-        "domain": "achievedisabilitycare.com.au",
-        "title": "NDIS Transport Services & Travel Assistance in Perth",
-        "kind": "competitor"
-      },
-      {
-        "position": 16,
         "url": "https://www.osanability.com.au/ndis/provider/transportation-assistance/",
         "domain": "osanability.com.au",
         "title": "NDIS Transportation Assistance",
         "kind": "competitor"
       },
       {
-        "position": 17,
-        "url": "https://www.westernsupportservices.com.au/ndis-assist-travel-transport-melbourne/",
-        "domain": "westernsupportservices.com.au",
-        "title": "NDIS Travel & Transport Assistance Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 18,
+        "position": 14,
         "url": "https://elkahsa.com.au/assist-travel-transport/",
         "domain": "elkahsa.com.au",
         "title": "NDIS Assist Travel and Transport in Brisbane & Logan",
         "kind": "competitor"
       },
       {
+        "position": 15,
+        "url": "https://ubuntusupportservices.com.au/services/assist-travel-transport",
+        "domain": "ubuntusupportservices.com.au",
+        "title": "NDIS Travel & Transport Assistance Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://communitycarehub.com.au/specialised-services/assist-travel-transport/",
+        "domain": "communitycarehub.com.au",
+        "title": "NDIS Transport Providers | Western Sydney | CCH",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.virtuouscareservices.com.au/ndis-assist-travel-and-transport-support/",
+        "domain": "virtuouscareservices.com.au",
+        "title": "NDIS Assist Travel and Transport Services | Safe & Simple ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.westernsupportservices.com.au/ndis-assist-travel-transport-melbourne/",
+        "domain": "westernsupportservices.com.au",
+        "title": "NDIS Travel & Transport Assistance Melbourne",
+        "kind": "competitor"
+      },
+      {
         "position": 19,
-        "url": "https://advancesupportservices.com.au/disability-support-services/transport-assistance/",
-        "domain": "advancesupportservices.com.au",
-        "title": "Transport Assistance",
+        "url": "https://abenursing.com.au/blog/ndis-travel-transport-assistance-adelaide/",
+        "domain": "abenursing.com.au",
+        "title": "NDIS Transport Assistance Adelaide: What's Covered?",
         "kind": "competitor"
       },
       {
         "position": 20,
-        "url": "https://thisabilitycare.com.au/travel-transport-assistance-adelaide/",
-        "domain": "thisabilitycare.com.au",
-        "title": "NDIS Travel and Transport Assistance Adelaide",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
-        "url": "https://australiadisabilityservices.com.au/disability-transport-melbourne/",
-        "domain": "australiadisabilityservices.com.au",
-        "title": "NDIS Transport Services Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 22,
-        "url": "https://advancecareagency.com.au/ndis-services/assist-travel-transport/",
-        "domain": "advancecareagency.com.au",
-        "title": "NDIS Assist- Travel / Transport Service",
-        "kind": "competitor"
-      },
-      {
-        "position": 23,
         "url": "https://nightingaleconnect.com.au/assistance-with-travel-transport-ipswich/",
         "domain": "nightingaleconnect.com.au",
         "title": "Assistance with Travel/Transport Ipswich",
         "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://procareservices.com.au/ndis-transport-assistance/",
+        "domain": "procareservices.com.au",
+        "title": "NDIS Transport Assistance Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://inclusivecare.com.au/assistance-with-travel-transport/",
+        "domain": "inclusivecare.com.au",
+        "title": "NDIS Travel and Transport Assistance Perth Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.facebook.com/fb-answers/ndis-transport-assistance-adelaide/",
+        "domain": "facebook.com",
+        "title": "NDIS Transport Assistance Adelaide",
+        "kind": "directory"
       },
       {
         "position": 24,
@@ -303,72 +261,72 @@
       },
       {
         "position": 25,
+        "url": "https://australiadisabilityservices.com.au/disability-transport-melbourne/",
+        "domain": "australiadisabilityservices.com.au",
+        "title": "NDIS Transport Services Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
         "url": "https://paradisecommunityservices.com.au/assist-travel-transport-support/",
         "domain": "paradisecommunityservices.com.au",
         "title": "NDIS Travel & Transport Support in Perth | Assist Transport",
         "kind": "competitor"
       },
       {
-        "position": 26,
-        "url": "https://www.facebook.com/fb-answers/ndis-transport-assistance-adelaide/",
-        "domain": "facebook.com",
-        "title": "NDIS Transport Assistance Adelaide",
-        "kind": "directory"
+        "position": 27,
+        "url": "https://advancecareagency.com.au/ndis-assist-travel-transport/",
+        "domain": "advancecareagency.com.au",
+        "title": "NDIS Assist Travel & Transport",
+        "kind": "competitor"
       },
       {
-        "position": 27,
+        "position": 28,
         "url": "https://www.sewavictoria.com.au/a-definitive-guide-to-ndis-travel-and-transport-services/",
         "domain": "sewavictoria.com.au",
         "title": "A Definitive Guide to NDIS Travel and Transport Services",
         "kind": "competitor"
       },
       {
-        "position": 28,
-        "url": "https://www.newaydisability.com.au/ndis-assist-travel-and-transport-melbourne/",
-        "domain": "newaydisability.com.au",
-        "title": "NDIS Assist Travel & Transport Melbourne",
-        "kind": "competitor"
-      },
-      {
         "position": 29,
-        "url": "https://helpathandsupport.com.au/transport-services-sydney/",
-        "domain": "helpathandsupport.com.au",
-        "title": "Transport Services Sydney – NDIS Travel Assistance",
+        "url": "https://mycarecss.com/assistance-with-travel-transport/",
+        "domain": "mycarecss.com",
+        "title": "NDIS Assistance with Travel Transport",
         "kind": "competitor"
       },
       {
         "position": 30,
-        "url": "https://www.primalcareservices.com.au/ndis-assist-travel-transport-melbourne/",
-        "domain": "primalcareservices.com.au",
-        "title": "NDIS Travel and Transport Assistance in Melbourne",
+        "url": "https://carecarriage.com.au/service/ndis-transport-assistance/",
+        "domain": "carecarriage.com.au",
+        "title": "NDIS Transport Assistance - Care Carrige",
         "kind": "competitor"
       },
       {
         "position": 31,
-        "url": "https://www.beinghumanability.com.au/ndis-transportation-assistance/",
-        "domain": "beinghumanability.com.au",
-        "title": "NDIS Transport Support & Travel Assistance Services",
+        "url": "https://greathopeservices.com.au/assist-travel-transport/",
+        "domain": "greathopeservices.com.au",
+        "title": "NDIS Travel and Transport Assistance Canberra",
         "kind": "competitor"
       },
       {
         "position": 32,
-        "url": "https://procareservices.com.au/ndis-transport-assistance/",
-        "domain": "procareservices.com.au",
-        "title": "NDIS Transport Assistance Sydney",
+        "url": "https://acmesupportservices.com.au/travel-transport-support",
+        "domain": "acmesupportservices.com.au",
+        "title": "NDIS Travel and Transport Support",
         "kind": "competitor"
       },
       {
         "position": 33,
-        "url": "https://abenursing.com.au/blog/ndis-travel-transport-assistance-adelaide/",
-        "domain": "abenursing.com.au",
-        "title": "NDIS Transport Assistance Adelaide: What's Covered?",
+        "url": "https://thisabilitycare.com.au/travel-and-transport-assistance-prospect/",
+        "domain": "thisabilitycare.com.au",
+        "title": "Reliable NDIS Travel and Transport Assistance Prospect",
         "kind": "competitor"
       },
       {
         "position": 34,
-        "url": "https://nexa-care.com.au/blog/easy-guide-to-receive-ndis-travel-assistance/",
-        "domain": "nexa-care.com.au",
-        "title": "Easy Guide to Receive NDIS Travel Assistance",
+        "url": "https://www.beinghumanability.com.au/ndis-transportation-assistance/",
+        "domain": "beinghumanability.com.au",
+        "title": "NDIS Transport Support & Travel Assistance Services",
         "kind": "competitor"
       },
       {
@@ -380,114 +338,114 @@
       },
       {
         "position": 36,
-        "url": "https://lioncommunityservices.com.au/perth-ndis-assist-perth-travel-transport/",
-        "domain": "lioncommunityservices.com.au",
-        "title": "Perth NDIS Travel and Transportation | Disability Support",
+        "url": "https://nexa-care.com.au/blog/easy-guide-to-receive-ndis-travel-assistance/",
+        "domain": "nexa-care.com.au",
+        "title": "Easy Guide to Receive NDIS Travel Assistance",
         "kind": "competitor"
       },
       {
         "position": 37,
-        "url": "https://greathopeservices.com.au/assist-travel-transport/",
-        "domain": "greathopeservices.com.au",
-        "title": "NDIS Travel and Transport Assistance Canberra",
-        "kind": "competitor"
-      },
-      {
-        "position": 38,
-        "url": "https://www.virtuouscareservices.com.au/our-services/assist-travel-transport/",
-        "domain": "virtuouscareservices.com.au",
-        "title": "NDIS Assist Travel and Transport",
-        "kind": "competitor"
-      },
-      {
-        "position": 39,
-        "url": "https://www.supportfoundation.com.au/transport-travel-support/",
-        "domain": "supportfoundation.com.au",
-        "title": "NDIS Transport & Travel Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 40,
-        "url": "https://fondnesshealth.com.au/assist-travel-transport/",
-        "domain": "fondnesshealth.com.au",
-        "title": "NDIS Travel & Transport Assistance | Fondness Health Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://www.platinumhealthassist.com.au/ndis-assist-travel-transport-melbourne/",
-        "domain": "platinumhealthassist.com.au",
-        "title": "NDIS Travel & Transport Melbourne | Accessible Support ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 42,
-        "url": "https://carecampaustralia.com.au/services/assistance-travel-transport",
-        "domain": "carecampaustralia.com.au",
-        "title": "NDIS Travel and Transport Assistance Melbourne | Care Camp",
-        "kind": "competitor"
-      },
-      {
-        "position": 43,
-        "url": "https://rdgscare.com.au/assist-travel-or-transport/",
-        "domain": "rdgscare.com.au",
-        "title": "Assist Travel or Transport | NDIS Transport Service",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
-        "url": "https://pillarsofcare.com.au/travel-transport-coffs-harbour/",
-        "domain": "pillarsofcare.com.au",
-        "title": "NDIS Travel & Transport Assistance Coffs Harbour",
-        "kind": "competitor"
-      },
-      {
-        "position": 45,
-        "url": "https://doltakcare.com.au/ndis-assist-travel-transport-support-perth/",
-        "domain": "doltakcare.com.au",
-        "title": "NDIS Transport Support Perth - Doltak Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 46,
-        "url": "https://www.waficare.com.au/assist-travel-transport/",
-        "domain": "waficare.com.au",
-        "title": "Assist Travel Transport Support Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 47,
         "url": "https://everestdisability.com.au/assist-travel-transport-support-sydney-nsw/",
         "domain": "everestdisability.com.au",
         "title": "NDIS Transport Assistance Sydney | Transport Support",
         "kind": "competitor"
       },
       {
+        "position": 38,
+        "url": "https://wishingwellcare.com.au/exploring-your-options-ndis-transport-and-travel-services-explained/",
+        "domain": "wishingwellcare.com.au",
+        "title": "NDIS Transport and Travel Services Explained?",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://doltakcare.com.au/ndis-assist-travel-transport-support-perth/",
+        "domain": "doltakcare.com.au",
+        "title": "NDIS Transport Support Perth - Doltak Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://barrierfreedisabilityservices.com.au/assist-travel-transport-melbourne-vic/",
+        "domain": "barrierfreedisabilityservices.com.au",
+        "title": "NDIS Transport Services Melbourne | Registered Provider",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.waficare.com.au/assist-travel-transport/",
+        "domain": "waficare.com.au",
+        "title": "Assist Travel Transport Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.platinumhealthassist.com.au/ndis-assist-travel-transport-melbourne/",
+        "domain": "platinumhealthassist.com.au",
+        "title": "NDIS Travel & Transport Melbourne | Accessible Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://shapracommunityservices.com.au/ndis-assistance-travel-transport-western-sydney/",
+        "domain": "shapracommunityservices.com.au",
+        "title": "NDIS Transport Assistance | NDIS Travel and Transport",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://supportivecare4u.com.au/travel-transport/",
+        "domain": "supportivecare4u.com.au",
+        "title": "NDIS Transport Services Assistance in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://truepathcare.com.au/assist-travel/",
+        "domain": "truepathcare.com.au",
+        "title": "Assist Travel Transport",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://carecampaustralia.com.au/services/assistance-travel-transport",
+        "domain": "carecampaustralia.com.au",
+        "title": "NDIS Travel and Transport Assistance Melbourne | Care Camp",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://pillarsofcare.com.au/travel-transport-coffs-harbour/",
+        "domain": "pillarsofcare.com.au",
+        "title": "NDIS Travel & Transport Assistance Coffs Harbour",
+        "kind": "competitor"
+      },
+      {
         "position": 48,
-        "url": "https://jtidisabilityservices.com.au/ndis-travel-and-transport-assistance/",
-        "domain": "jtidisabilityservices.com.au",
-        "title": "NDIS Travel and Transport Assistance",
+        "url": "https://www.supportfoundation.com.au/transport-travel-support/",
+        "domain": "supportfoundation.com.au",
+        "title": "NDIS Transport & Travel Support",
         "kind": "competitor"
       },
       {
         "position": 49,
-        "url": "https://karisasupportservices.com.au/ndis-transport-assistance-melbourne/",
-        "domain": "karisasupportservices.com.au",
-        "title": "Reliable NDIS Transport Assistance Melbourne",
+        "url": "https://goodcare.au/assistance-with-travel-transport.html",
+        "domain": "goodcare.au",
+        "title": "NDIS Transport Providers Victoria | Travel & Support Care",
         "kind": "competitor"
       },
       {
         "position": 50,
-        "url": "https://www.livingvisionservices.com.au/pages/services/travel-transport-assistance",
-        "domain": "livingvisionservices.com.au",
-        "title": "Travel & Transport Assistance - Living Vision Support Services",
+        "url": "https://helpathandsupport.com.au/transport-services-brisbane/",
+        "domain": "helpathandsupport.com.au",
+        "title": "NDIS Transport Services Brisbane | Safe, Reliable & ...",
         "kind": "competitor"
       },
       {
         "position": 51,
-        "url": "https://barrierfreedisabilityservices.com.au/assist-travel-transport-melbourne-vic/",
-        "domain": "barrierfreedisabilityservices.com.au",
-        "title": "NDIS Transport Services Melbourne | Registered Provider",
+        "url": "https://sanationalds.com.au/assist-travel-transport/",
+        "domain": "sanationalds.com.au",
+        "title": "NDIS Travel & Transport Services Adelaide",
         "kind": "competitor"
       },
       {
@@ -499,9 +457,9 @@
       },
       {
         "position": 53,
-        "url": "https://actualcare.com.au/ndis-transport-providers/",
-        "domain": "actualcare.com.au",
-        "title": "NDIS Transport Providers in Sydney | 250+ Transport Services",
+        "url": "https://karisasupportservices.com.au/ndis-transport-assistance-melbourne/",
+        "domain": "karisasupportservices.com.au",
+        "title": "Reliable NDIS Transport Assistance Melbourne",
         "kind": "competitor"
       },
       {
@@ -513,23 +471,23 @@
       },
       {
         "position": 55,
-        "url": "https://sanationalds.com.au/assist-travel-transport/",
-        "domain": "sanationalds.com.au",
-        "title": "NDIS Travel & Transport Services Adelaide",
+        "url": "https://respectedcare.com.au/travel-transport-assistance/",
+        "domain": "respectedcare.com.au",
+        "title": "NDIS Travel and Transport Assistance Melbourne",
         "kind": "competitor"
       },
       {
         "position": 56,
-        "url": "https://zivacare.com.au/assist-travel-transport-perth/",
-        "domain": "zivacare.com.au",
-        "title": "NDIS Transport Assistance Perth - Ziva Care",
+        "url": "https://actualcare.com.au/ndis-transport-providers/",
+        "domain": "actualcare.com.au",
+        "title": "NDIS Transport Providers in Sydney - Actual Care Australia",
         "kind": "competitor"
       },
       {
         "position": 57,
-        "url": "https://ndis.registeredprovider.com.au/assistance-with-travelandtransport-arrangements",
-        "domain": "ndis.registeredprovider.com.au",
-        "title": "NDIS Assistance with Travel and Transport arrangements",
+        "url": "https://www.nswdc.com.au/assistance-with-travel-and-transport/",
+        "domain": "nswdc.com.au",
+        "title": "NDIS Travel & Transport Assistance Services",
         "kind": "competitor"
       },
       {
@@ -541,323 +499,323 @@
       },
       {
         "position": 59,
-        "url": "https://respectedcare.com.au/travel-transport-assistance/",
-        "domain": "respectedcare.com.au",
-        "title": "NDIS Travel and Transport Assistance Melbourne",
+        "url": "https://allstatescare.com.au/ndis-services-melbourne/ndis-transport-support-melbourne/",
+        "domain": "allstatescare.com.au",
+        "title": "NDIS Transport Support Melbourne | All States Care",
         "kind": "competitor"
       },
       {
         "position": 60,
-        "url": "https://silverribboncare.com.au/services/ndis-transport-service/",
-        "domain": "silverribboncare.com.au",
-        "title": "NDIS transport service",
-        "kind": "competitor"
-      },
-      {
-        "position": 61,
-        "url": "https://www.nswdc.com.au/assistance-with-travel-and-transport/",
-        "domain": "nswdc.com.au",
-        "title": "NDIS Travel & Transport Assistance Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 62,
-        "url": "https://ndis-provider.com.au/ndis-transport-assistance-sydney/",
-        "domain": "ndis-provider.com.au",
-        "title": "NDIS Transport Assistance Services in Sydney, NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 63,
-        "url": "https://www.nswdc.com.au/assistance-with-travel-and-transport/",
-        "domain": "nswdc.com.au",
-        "title": "NDIS Travel & Transport Assistance Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 64,
-        "url": "https://ndis-provider.com.au/ndis-transport-assistance-sydney/",
-        "domain": "ndis-provider.com.au",
-        "title": "NDIS Transport Assistance Services in Sydney, NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 65,
         "url": "https://truehelp.com.au/assist-travel-transport/",
         "domain": "truehelp.com.au",
         "title": "NDIS Assist Travel/Transport - True Help Disability",
         "kind": "competitor"
       },
       {
+        "position": 61,
+        "url": "https://www.virtuouscareservices.com.au/our-services/assist-travel-transport/",
+        "domain": "virtuouscareservices.com.au",
+        "title": "NDIS Assist Travel and Transport",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://venuswa.com.au/assistance-with-transport/",
+        "domain": "venuswa.com.au",
+        "title": "NDIS Assistance with Transport Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://careatngurra.com.au/services/transport/",
+        "domain": "careatngurra.com.au",
+        "title": "NDIS Transport Adelaide | Travel Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.btsservices.com.au/service/assist-travel-and-transport-sydney",
+        "domain": "btsservices.com.au",
+        "title": "Assist Travel and Transport Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://prtcas.com.au/services/transport-assistance",
+        "domain": "prtcas.com.au",
+        "title": "Transport Assistance - NDIS Provider Western Sydney",
+        "kind": "competitor"
+      },
+      {
         "position": 66,
-        "url": "https://nascare.com.au/services/assist-with-travel-transport/",
-        "domain": "nascare.com.au",
-        "title": "NDIS Transport Assistance: Appointments, Daily Travel & ...",
+        "url": "https://ourcommunityourcare.com.au/transport-support/",
+        "domain": "ourcommunityourcare.com.au",
+        "title": "NDIS Transport Assistance Adelaide | Travel Support ...",
         "kind": "competitor"
       },
       {
         "position": 67,
-        "url": "https://westcoasthealthservices.com.au/assist-travel-transport-sinagra/",
-        "domain": "westcoasthealthservices.com.au",
-        "title": "NDIS Travel and Transport Assistance Sinagra ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 68,
-        "url": "https://silverribboncare.com.au/services/ndis-transport-service/",
-        "domain": "silverribboncare.com.au",
-        "title": "NDIS transport service",
-        "kind": "competitor"
-      },
-      {
-        "position": 69,
-        "url": "https://vitalitysupportcare.com.au/travel-transport-support/",
-        "domain": "vitalitysupportcare.com.au",
-        "title": "NDIS Travel & Transport Support Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 70,
-        "url": "https://prtcas.com.au/services/transport-assistance",
-        "domain": "prtcas.com.au",
-        "title": "Transport Assistance - NDIS Provider Western Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 71,
-        "url": "https://www.btsservices.com.au/service/assist-travel-and-transport-sydney",
-        "domain": "btsservices.com.au",
-        "title": "Assist Travel and Transport Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 72,
-        "url": "https://ourcommunityourcare.com.au/transport-support/",
-        "domain": "ourcommunityourcare.com.au",
-        "title": "NDIS Transport Assistance Adelaide | Travel Support ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 73,
-        "url": "https://prtcas.com.au/services/transport-assistance",
-        "domain": "prtcas.com.au",
-        "title": "Transport Assistance - NDIS Provider Western Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 74,
-        "url": "https://homiecare.com.au/assist-travel-transport-adelaide/",
-        "domain": "homiecare.com.au",
-        "title": "NDIS Travel & Transport Assistance Adelaide",
-        "kind": "competitor"
-      },
-      {
-        "position": 75,
-        "url": "https://www.btsservices.com.au/service/assist-travel-and-transport-sydney",
-        "domain": "btsservices.com.au",
-        "title": "Assist Travel and Transport Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 76,
-        "url": "https://www.zealability.com.au/ndis-transport-support-services/",
-        "domain": "zealability.com.au",
-        "title": "NDIS Transport Support Services: Complete Guide for ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 77,
-        "url": "https://ourcommunityourcare.com.au/transport-support/",
-        "domain": "ourcommunityourcare.com.au",
-        "title": "NDIS Transport Assistance Adelaide | Travel Support ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 78,
         "url": "https://lscs.net.au/assist-travel-transport/",
         "domain": "lscs.net.au",
         "title": "NDIS Transport Services Melbourne l NDIS Travel Assistance",
         "kind": "competitor"
       },
       {
-        "position": 79,
-        "url": "https://carersforcare.com.au/ndis-services/travel-and-transportation-support/",
-        "domain": "carersforcare.com.au",
-        "title": "NDIS Travel and Transportation Support in Adelaide",
+        "position": 68,
+        "url": "https://www.abilitycare.com.au/transport",
+        "domain": "abilitycare.com.au",
+        "title": "NDIS Transport & Travel Assistance - Ability Care",
         "kind": "competitor"
       },
       {
-        "position": 80,
-        "url": "https://ngalicare.com.au/ndis-travel-transport-support-melbourne-vic/",
-        "domain": "ngalicare.com.au",
-        "title": "NDIS Transport Assistance Melbourne | Accessible Travel ...",
+        "position": 69,
+        "url": "https://ndis.registeredprovider.com.au/assistance-with-travelandtransport-arrangements",
+        "domain": "ndis.registeredprovider.com.au",
+        "title": "NDIS Assistance with Travel and Transport arrangements",
         "kind": "competitor"
       },
       {
-        "position": 81,
-        "url": "https://beyondlimitcare.com.au/services/assist-travel-transport/",
-        "domain": "beyondlimitcare.com.au",
-        "title": "NDIS Travel & Transport Assistance in Sydney",
+        "position": 70,
+        "url": "https://northwestdisabilityservice.com.au/assist-travel-transport/",
+        "domain": "northwestdisabilityservice.com.au",
+        "title": "Assist Travel Transport - Northwest Disability Services",
         "kind": "competitor"
       },
       {
-        "position": 82,
+        "position": 71,
         "url": "https://enrichinglivescare.com.au/assist-travel-transport/",
         "domain": "enrichinglivescare.com.au",
         "title": "NDIS Travel & Transport Support Melbourne | Reliable Rides",
         "kind": "competitor"
       },
       {
-        "position": 83,
-        "url": "https://accuratecaresupport.com.au/assist-travel-transport/",
-        "domain": "accuratecaresupport.com.au",
-        "title": "NDIS Travel Assistance in Melbourne",
+        "position": 72,
+        "url": "https://carersforcare.com.au/ndis-services/travel-and-transportation-support/",
+        "domain": "carersforcare.com.au",
+        "title": "NDIS Travel and Transportation Support in Adelaide",
         "kind": "competitor"
       },
       {
-        "position": 84,
-        "url": "https://edsadisability.com.au/assist-travel-transport/",
-        "domain": "edsadisability.com.au",
-        "title": "NDIS Transport Adelaide | Travel Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 85,
+        "position": 73,
         "url": "https://incrediblesupport.com.au/assist-travel-transport/",
         "domain": "incrediblesupport.com.au",
         "title": "Assistance With Travel Adelaide | NDIS Transport Support ...",
         "kind": "competitor"
       },
       {
-        "position": 86,
-        "url": "https://thisabilitycare.com.au/travel-and-transport-assistance-prospect/",
-        "domain": "thisabilitycare.com.au",
-        "title": "Reliable NDIS Travel and Transport Assistance Prospect",
+        "position": 74,
+        "url": "https://possibilitiesinlife.com.au/ndis-transport-assistance-perth/",
+        "domain": "possibilitiesinlife.com.au",
+        "title": "NDIS Transport Assistance Perth | Possibilities In Life Pty",
         "kind": "competitor"
       },
       {
-        "position": 87,
-        "url": "https://healthysupportwa.com.au/ndis-assist-travel-support-services-perth/",
-        "domain": "healthysupportwa.com.au",
-        "title": "NDIS Travel Support Services Perth",
+        "position": 75,
+        "url": "https://edsadisability.com.au/assist-travel-transport/",
+        "domain": "edsadisability.com.au",
+        "title": "NDIS Transport Adelaide | Travel Support",
         "kind": "competitor"
       },
       {
-        "position": 88,
-        "url": "https://sameangelscare.com.au/assistance-with-travel-transport/",
-        "domain": "sameangelscare.com.au",
-        "title": "Assistance With Travel Transport",
+        "position": 76,
+        "url": "https://careav.com.au/transport-support",
+        "domain": "careav.com.au",
+        "title": "NDIS Transport Support - Care Avenue",
         "kind": "competitor"
       },
       {
-        "position": 89,
-        "url": "https://goodcare.au/assistance-with-travel-transport.html",
-        "domain": "goodcare.au",
-        "title": "NDIS Transport Providers Victoria | Travel & Support Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 90,
-        "url": "https://www.idealcommunitycare.com.au/service/assistance-with-travel-transport-arrangements/",
-        "domain": "idealcommunitycare.com.au",
-        "title": "Assistance With Travel / Transport Arrangements",
-        "kind": "competitor"
-      },
-      {
-        "position": 91,
+        "position": 77,
         "url": "https://helpathandsupport.com.au/transport-services-melbourne/",
         "domain": "helpathandsupport.com.au",
         "title": "NDIS Transport Services Melbourne | Safe, Reliable & ...",
         "kind": "competitor"
       },
       {
-        "position": 92,
+        "position": 78,
+        "url": "https://paradiseandparadisecare.com.au/transport-assistance/",
+        "domain": "paradiseandparadisecare.com.au",
+        "title": "Transport Assistance | NSW, Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://healthysupportwa.com.au/ndis-assist-travel-support-services-perth/",
+        "domain": "healthysupportwa.com.au",
+        "title": "NDIS Travel Support Services Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://ssdisability.com.au/assist-travel-transport/",
+        "domain": "ssdisability.com.au",
+        "title": "Assist – Travel / Transport - Sydney Support Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.idealcommunitycare.com.au/service/assistance-with-travel-transport-arrangements/",
+        "domain": "idealcommunitycare.com.au",
+        "title": "Assistance With Travel / Transport Arrangements",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
         "url": "https://homeofcareaustralia.com.au/ndis-travel-transport-assistance-melbourne-vic/",
         "domain": "homeofcareaustralia.com.au",
         "title": "NDIS Travel and Transport Assistance Melbourne VIC",
         "kind": "competitor"
       },
       {
-        "position": 93,
+        "position": 83,
+        "url": "https://www.nurturecare.com.au/services/transport-assistance",
+        "domain": "nurturecare.com.au",
+        "title": "NDIS Transport Assistance in Rouse Hill & Kellyville",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
         "url": "https://carematterssupport.com.au/assist-travel-transport-melbourne/",
         "domain": "carematterssupport.com.au",
         "title": "NDIS Transport Assistance Melbourne | Disability Travel ...",
         "kind": "competitor"
       },
       {
-        "position": 94,
+        "position": 85,
         "url": "https://mutualengagementdisability.com.au/service/assist-travel-transport/",
         "domain": "mutualengagementdisability.com.au",
         "title": "Assist Travel/Transport Services | Trusted NDIS Provider",
         "kind": "competitor"
       },
       {
-        "position": 95,
-        "url": "https://nationaldisabilityservicesaustralia.au/assist-travel-transport.php",
-        "domain": "nationaldisabilityservicesaustralia.au",
-        "title": "Assist-travel-transport - National Disability Services Australia",
+        "position": 86,
+        "url": "https://sewafoundations.com.au/assistance-with-travel-and-transport/",
+        "domain": "sewafoundations.com.au",
+        "title": "NDIS Travel Assistance Perth | Disability Transport ...",
         "kind": "competitor"
       },
       {
-        "position": 96,
-        "url": "https://ndssa.com.au/services/assist-travel-transport-vehicle/",
-        "domain": "ndssa.com.au",
-        "title": "NDIS Transport Services - NDSSA",
-        "kind": "competitor"
-      },
-      {
-        "position": 97,
-        "url": "https://abilitysupportplus.com.au/our-services/assist-travel-transport/",
-        "domain": "abilitysupportplus.com.au",
-        "title": "NDIS Travel and Transport Assistance Melbourne",
-        "kind": "competitor"
-      },
-      {
-        "position": 98,
-        "url": "https://ahcssa.com.au/transport-support-adelaide/",
-        "domain": "ahcssa.com.au",
-        "title": "Aged Care & NDIS Transport Assistance Adelaide | AHCS",
-        "kind": "competitor"
-      },
-      {
-        "position": 99,
+        "position": 87,
         "url": "https://westcoasthealthservices.com.au/assist-travel-transport-perth/",
         "domain": "westcoasthealthservices.com.au",
         "title": "Update Google Chrome",
         "kind": "competitor"
       },
       {
-        "position": 100,
+        "position": 88,
+        "url": "https://greensummercare.com.au/ndis-transport-services/",
+        "domain": "greensummercare.com.au",
+        "title": "NDIS Assist Travel & Transport​ Services in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://nationaldisabilityservicesaustralia.au/assist-travel-transport.php",
+        "domain": "nationaldisabilityservicesaustralia.au",
+        "title": "Assist-travel-transport - National Disability Services Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://superiorqualitycare.com.au/assist-travel-transport",
+        "domain": "superiorqualitycare.com.au",
+        "title": "NDIS Transport Providers Brisbane | Travel & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://careflower.com.au/ndis-service/travel-transport-assistance/castle-hill",
+        "domain": "careflower.com.au",
+        "title": "Careflower",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://care2youhealthcare.com.au/assist-travel-transport-penrith/",
+        "domain": "care2youhealthcare.com.au",
+        "title": "Assist Travel Transport Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://ahcssa.com.au/transport-support-adelaide/",
+        "domain": "ahcssa.com.au",
+        "title": "Aged Care & NDIS Transport Assistance Adelaide | AHCS",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.sewavictoria.com.au/ndis-transport-services/",
+        "domain": "sewavictoria.com.au",
+        "title": "NDIS Transport Services in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
         "url": "https://barrierfreedisabilityservices.com.au/assist-travel-transport/",
         "domain": "barrierfreedisabilityservices.com.au",
         "title": "NDIS Transport Services Melbourne | Registered Provider",
         "kind": "competitor"
       },
       {
-        "position": 101,
+        "position": 96,
         "url": "https://comfortlivingcare.org/assistance-with-travel-transport/",
         "domain": "comfortlivingcare.org",
         "title": "Transport to appointments - Comfort Living Care",
         "kind": "competitor"
       },
       {
-        "position": 102,
-        "url": "https://nascare.com.au/assist-with-travel-transport-adelaide/",
+        "position": 97,
+        "url": "https://ndiscommunitysupport.com.au/services/assist-travel-transport",
+        "domain": "ndiscommunitysupport.com.au",
+        "title": "Assist – Travel / Transport | NDIS Community Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://nascare.com.au/blogs/ndis-travel-and-transport/",
         "domain": "nascare.com.au",
-        "title": "NDIS Assist with Travel Transport Adelaide - Reach out today",
+        "title": "Book Your NDIS Travel and Transport in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://abilitysupportplus.com.au/our-services/assist-travel-transport/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "NDIS Travel and Transport Assistance Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://ndssa.com.au/services/assist-travel-transport-vehicle/",
+        "domain": "ndssa.com.au",
+        "title": "NDIS Transport Services - NDSSA",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://assure-ability.com.au/services/transport-assistance/",
+        "domain": "assure-ability.com.au",
+        "title": "NDIS Transport Assistance Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://www.harissonsdisabilitycare.com.au/who-we-serve/assist-travel-transport",
+        "domain": "harissonsdisabilitycare.com.au",
+        "title": "NDIS Travel & Transport Assistance - Harissons Disability Care",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 6
+    "ownPosition": null
   },
   "chosen": [
     "https://helpathandsupport.com.au/disability-services/transport-services/",
-    "https://circleofhope.com.au/transportation/",
+    "https://www.achievedisabilitycare.com.au/service/assist-travel-transport/",
     "https://greaternortherncs.com.au/services/ndis-transport-assistance-melbourne/",
-    "https://valuecare.org.au/ndis-assist-travel-transport/",
-    "https://caringlotus.com.au/ndis-services/assistance-with-travel-and-transport/"
+    "https://www.newaydisability.com.au/ndis-assist-travel-and-transport-melbourne/",
+    "https://halletsdisability.com.au/understanding-ndis-transport-services-for-safe-and-independent-travel/"
   ],
-  "chosenAt": "2026-12-21T23:11:35.455Z",
+  "chosenAt": "2026-12-28T23:01:42.693Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/services/assist-travel-transport",
@@ -941,29 +899,50 @@
       "tables": 0
     },
     {
-      "url": "https://circleofhope.com.au/transportation/",
+      "url": "https://www.achievedisabilitycare.com.au/service/assist-travel-transport/",
       "ok": true,
-      "title": "NDIS Transport Sydney, NSW | NDIS Transport Providers Sydney",
-      "meta": "Reliable NDIS Transport Services In Sydney With Circle Of Hope. We Provide Safe NDIS Transportation For Community, Social, And Daily Life Activities.",
-      "h1": "NDIS Transportation Providers in Sydney, NSW",
+      "title": "NDIS Travel Assistance and Transport Support Services in Perth",
+      "meta": "Access NDIS travel &amp; transport support in Perth for appointments, shopping, community activities &amp; everyday travel, based on your Explore available support.",
+      "h1": "NDIS Transport Services & Travel Assistance in Perth",
       "headings": [
-        "H1: NDIS Transportation Providers in Sydney, NSW",
-        "H2: Our aim is not only to transport you from ‘A to B’, but to be a part of your journey",
-        "H2: Transportation is an important part of everyday life."
+        "H1: NDIS Transport Services & Travel Assistance in Perth",
+        "H2: What Is NDIS Transport and Travel Assistance?",
+        "H2: NDIS Transport Services We Provide in Perth",
+        "H2: Who Can Access NDIS Transport Support?",
+        "H2: Our Assist Travel Transport Services in Perth",
+        "H2: Why Choose Achieve Disability Care",
+        "H2: Benefits of NDIS Transport Assistance",
+        "H2: Our Process: How We Support You",
+        "H2: Wheelchair Accessible Transport in Perth",
+        "H2: Ready to Get Started With NDIS Transport Support?",
+        "H2: Our Service",
+        "H2: Assist Personal Activities",
+        "H2: Assist Travel Transport",
+        "H2: NDIS Disability Employment Services",
+        "H2: Community Participation",
+        "H2: Recreational Activities",
+        "H2: Development & Support Life Skills",
+        "H2: Frequently Asked Questions",
+        "H2: Let’s Findby the Right Support for You",
+        "H3: Address",
+        "H3: Useful Links",
+        "H3: Services"
       ],
-      "words": 482,
-      "faqs": 0,
+      "words": 1897,
+      "faqs": 8,
       "schemaTypes": [
         "WebPage",
         "ReadAction",
+        "ImageObject",
         "BreadcrumbList",
         "ListItem",
         "WebSite",
         "SearchAction",
         "EntryPoint",
         "PropertyValueSpecification",
-        "Organization",
-        "ImageObject"
+        "FAQPage",
+        "Question",
+        "Answer"
       ],
       "tables": 0
     },
@@ -1034,47 +1013,27 @@
       "tables": 0
     },
     {
-      "url": "https://valuecare.org.au/ndis-assist-travel-transport/",
+      "url": "https://www.newaydisability.com.au/ndis-assist-travel-and-transport-melbourne/",
       "ok": true,
-      "title": "NDIS Assist Travel & Transport Services | Value Care",
-      "meta": "Learn how Value Care&#039;s NDIS services can assist travel and transport services support individuals with disabilities in accessing transportation.",
-      "h1": "NDIS Assist Travel/Transport",
+      "title": "Disability Transport Services Melbourne | NDIS Transport Providers - Neway Disability Services",
+      "meta": "",
+      "h1": "Disability Transport Services Melbourne | NDIS Transport Providers",
       "headings": [
-        "H1: NDIS Assist Travel/Transport",
-        "H2: What is NDIS Assist Travel/Transport?",
-        "H2: What Does Assist Travel/Transport Include?",
-        "H2: Who is Eligible for NDIS Assist Travel/Transport?",
-        "H2: Benefits of NDIS Assist Travel/Transport",
-        "H2: Enhanced Independence",
-        "H2: Access to Essential Services",
-        "H2: Inclusive Community Participation",
-        "H2: Tailored Solutions for Diverse Needs",
-        "H2: Time and Cost Savings",
-        "H2: Support for Families and Carers",
-        "H2: Why Choose Value Care?",
-        "H2: Comprehensive Transport Solutions",
-        "H2: Focus on Independence",
-        "H2: Wheelchair-Accessible Fleet",
-        "H2: Scheduled and Convenient Transport",
-        "H2: Trained and Supportive Staff",
-        "H2: Holistic Approach to Support",
-        "H2: How Does NDIS Works",
-        "H2: Step 1",
-        "H2: Access Request",
-        "H2: Step 2",
-        "H2: Eligibility Assessment",
-        "H2: Step 3",
-        "H2: Planning Meeting",
-        "H2: Step 4",
-        "H2: Funding Allocation",
-        "H2: Step 5",
-        "H2: Service Providers",
-        "H2: Step 6",
-        "H2: Plan Review",
-        "H2: Frequently Asked Questions"
+        "H1: Disability Transport Services Melbourne | NDIS Transport Providers",
+        "H2: Support shaped around real life",
+        "H2: Everyday Living Made Easier with Accessible Transportation",
+        "H2: How NDIS Travel Assistance Works & Funding Eligibility",
+        "H2: How NDIS Travel Assistance Works & Funding Eligibility",
+        "H2: For Your Melbourne Transport Needs?",
+        "H2: Our Transport Solutions – A Complete Door-to-Door Service",
+        "H2: What this support includes",
+        "H2: Book Your Next Journey with Neway Today",
+        "H2: Frequently asked questions",
+        "H2: Ready to talk?",
+        "H3: Tell us how we can help"
       ],
-      "words": 1870,
-      "faqs": 0,
+      "words": 1053,
+      "faqs": 5,
       "schemaTypes": [
         "WebPage",
         "ReadAction",
@@ -1085,185 +1044,131 @@
         "SearchAction",
         "EntryPoint",
         "PropertyValueSpecification",
-        "State",
-        "PostalAddress",
-        "ContactPoint"
+        "Organization"
       ],
       "tables": 0
     },
     {
-      "url": "https://caringlotus.com.au/ndis-services/assistance-with-travel-and-transport/",
+      "url": "https://halletsdisability.com.au/understanding-ndis-transport-services-for-safe-and-independent-travel/",
       "ok": true,
-      "title": "NDIS Transport Services Melbourne & Geelong | Caring Lotus",
-      "meta": "Reliable NDIS transport services across Melbourne and Geelong for medical appointments, shopping and social outings, funded from your core supports.",
-      "h1": "NDIS Transport Support | Assistance with Travel and Transport",
-      "headings": [
-        "H1: NDIS Transport Support | Assistance with Travel and Transport",
-        "H2: Getting you where you need to go, reliably and safely",
-        "H2: How NDIS transport funding works",
-        "H3: We are a reliable NDIS transport provider for Melbourne and Geelong",
-        "H4: Healthcare Access:",
-        "H4: Daily Living:",
-        "H4: Social Participation:",
-        "H4: Work and Education:",
-        "H4: Our Service Features:",
-        "H2: How we can best support you",
-        "H3: For Plan Managers / Support Coordinators",
-        "H4: NDIS Registration Groups",
-        "H4: Support Category Details",
-        "H4: Service booking requirements",
-        "H4: Current pricing structure",
-        "H3: Self-managing your NDIS support",
-        "H3: Self-Funding your support",
-        "H3: Supporting families and carers",
-        "H3: Am I eligible?",
-        "H4: NDIS Assistance with Travel and Transport",
-        "H3: Getting Started",
-        "H4: NDIS Assistance with Travel and Transport",
-        "H4: Initial Assessment",
-        "H4: Support Planning",
-        "H4: Service Agreement",
-        "H4: Transport Arrangement",
-        "H4: Regular Review",
-        "H3: Questions about NDIS Assistance with Travel and Transport",
-        "H4: NDIS transport funding and Activity Based Transport",
-        "H3: Excellence in practice",
-        "H4: Award winning care",
-        "H2: Coordinate transport services with confidence",
-        "H3: Reliable transport solutions that meet NDIS requirements",
-        "H2: Get moving on your terms",
-        "H3: Transport that fits your schedule",
-        "H2: Reliable transport when you need it",
-        "H3: Affordable transport support without NDIS funding",
-        "H2: Transport support you can trust",
-        "H3: Safe, reliable travel for your loved one",
-        "H2: Get moving on your terms"
-      ],
-      "words": 2329,
-      "faqs": 1,
-      "schemaTypes": [
-        "Person",
-        "ImageObject",
-        "PropertyValue",
-        "PostalAddress",
-        "GeoCoordinates",
-        "AdministrativeArea",
-        "OpeningHoursSpecification",
-        "Thing",
-        "Offer",
-        "Service",
-        "CommunicateAction",
-        "EntryPoint"
-      ],
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [],
       "tables": 0
     }
   ],
   "report": {
-    "summary": "Our page is one of the most complete in this set: 1,749 words, 6 FAQs and the only comparison table among the ranking pages, which explains transport funding, activity based transport and provider travel. It falls behind on schema (none, while competitors run FAQPage, Service and BreadcrumbList), on visible trust proof such as NDIS registration and 10 years of experience, and on topics competitors use to convert, such as eligibility, inclusions and how each plan management type is claimed.",
-    "scoreNow": 71,
+    "summary": "The page already covers more of what ranking competitors cover than any single competitor does. It has 1,749 words, 14 H2/H3 sections, 6 FAQs and the only comparison table in the set (all 4 competitors have 0). Its main gaps are zero schema while 3 of 4 competitors carry structured data, no dedicated eligibility or wheelchair accessible vehicle sections, missing high volume terms such as \"ndis transportation\" and \"transport service for disabled\", and NDIS registration and 10 years of experience not stated on the page.",
+    "scoreNow": 66,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
-        "points": 21,
+        "points": 20,
         "max": 25,
-        "reason": "The page covers 3 trip types, funding, booking, safety, wheelchair travel and coverage, but lacks eligibility (2 of 5 competitors), an included vs not included list (1 of 5) and a section for plan managers and coordinators (1 of 5)."
+        "reason": "Covers trip types, funding, booking, safety, coverage and clinical travel, but lacks the eligibility section (3 of 4 competitors), the why choose us section (3 of 4) and a dedicated wheelchair accessible vehicle section (3 of 4)."
       },
       {
         "area": "Keywords used",
-        "points": 15,
+        "points": 13,
         "max": 20,
-        "reason": "It uses ndis transport services, ndis transport providers and close variants of ndis transport assistance, but not ndis transportation (480/mo) or ndis taxi terms (90/mo), and the H1 has no location."
+        "reason": "Uses \"ndis transport services\" and \"ndis transport providers\" (140 and 260), but \"ndis transportation\" (480), \"transport service for disabled\" (260), \"ndis transport assistance\" (50) and \"assistance with travel\" (70) do not appear as phrases."
       },
       {
         "area": "Questions answered (FAQs)",
-        "points": 8,
+        "points": 7,
         "max": 10,
-        "reason": "It has 6 FAQs, level with the best competitor (greaternortherncs.com.au, 6) and ahead of the others (0 to 1), but misses competitor questions on out of pocket costs and minimum booking time."
+        "reason": "6 FAQs against 8 at Achieve Disability Care and 6 at GNCS, with no answers on minimum booking length or out of pocket costs, which Help at Hand answers."
       },
       {
         "area": "Depth and length",
-        "points": 9,
+        "points": 8,
         "max": 10,
-        "reason": "At 1,749 words it sits within the competitor range of 482 to 2,378 and is more specific than most, though two competitors run past 2,300 words."
+        "reason": "1,749 words is above the competitor average of about 1,628 (range 1,053 to 2,378), but GNCS goes deeper with 2,378 words and practical examples."
       },
       {
         "area": "Structure (headings, tables, comparison)",
         "points": 13,
         "max": 15,
-        "reason": "It has 13 H2/H3 sections and 1 semantic table, while none of the 5 competitors has a table, but there is no booking requirements or cost factors table under a question heading."
+        "reason": "14 clear H2/H3 headings and 1 real comparison table against 0 tables at every competitor, but there is no table for trip types or for who claims what at booking."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema was detected, while competitors carry FAQPage (1), Service (1), BreadcrumbList (3) and Organization (4)."
+        "reason": "No schema at all, while 3 of 4 competitors use BreadcrumbList or Organization and 2 use FAQPage."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 5,
         "max": 10,
-        "reason": "It names NDIS Worker Screening and its own trained drivers, but it does not state the NDIS registration or the 10 years in business, which competitors such as caringlotus.com.au put in front of readers."
+        "reason": "Mentions NDIS Worker Screening, full licences and own support workers, but never states NDIS Registered status or 10 years in business, and Help at Hand shows AggregateRating."
       }
     ],
     "have": [
       {
-        "topic": "Definition of assist travel and transport in a plan",
+        "topic": "Definition of assist travel and transport",
         "evidence": "H2: What assist travel and transport means in an NDIS plan"
       },
       {
-        "topic": "Trip types: appointments, community, hospital discharge",
+        "topic": "Trip types offered",
         "evidence": "H2: Transport we provide, with H3s Appointments and treatment, Community and social trips, Hospital discharge travel"
       },
       {
-        "topic": "Funding comparison table",
-        "evidence": "H2: Transport funding or a support worker driving: what is the difference? (table of transport funding, activity based transport, provider travel)"
+        "topic": "Transport funding vs activity based transport vs provider travel table",
+        "evidence": "H2: Transport funding or a support worker driving: what is the difference?"
       },
       {
-        "topic": "Driver screening and safety",
-        "evidence": "H2: Drivers, vehicles and safety: full driver licence and NDIS Worker Screening clearance"
+        "topic": "Driver screening and vehicle safety",
+        "evidence": "H2: Drivers, vehicles and safety (full driver licence and NDIS Worker Screening clearance)"
       },
       {
-        "topic": "How transport is paid and priced",
-        "evidence": "H2: How NDIS transport is paid for: charged within the current NDIS pricing schedule, quoted in writing"
+        "topic": "How transport is paid for",
+        "evidence": "H2: How NDIS transport is paid for"
       },
       {
         "topic": "Booking notice and cancellations",
-        "evidence": "H2: Booking times and notice: requests confirmed or declined within one business day"
+        "evidence": "H2: Booking times and notice (confirm or decline within one business day)"
       },
       {
         "topic": "Booking process",
-        "evidence": "H2: Arranging a trip: the five details needed and four steps"
+        "evidence": "H2: Arranging a trip (five details needed, four steps)"
       },
       {
-        "topic": "Wheelchair and clinical travel",
-        "evidence": "H2: Travelling with clinical or mobility needs: wheelchair accessible vehicle confirmed before accepting"
+        "topic": "Clinical and mobility travel",
+        "evidence": "H2: Travelling with clinical or mobility needs"
       },
       {
-        "topic": "Standing bookings and reviews",
+        "topic": "Standing bookings",
         "evidence": "H2: Regular bookings and reviews"
       },
       {
-        "topic": "Sydney and Perth coverage",
-        "evidence": "H2: Transport coverage in Sydney and Perth: Campbelltown base, south west, west, south and inner city"
+        "topic": "Service coverage",
+        "evidence": "H2: Transport coverage in Sydney and Perth (Campbelltown base, Greater Sydney and Perth metro)"
       }
     ],
     "missing": [
       {
         "topic": "Who is eligible for NDIS transport support",
-        "why": "Covered by 2 of 5 competitors as its own H2. Searchers comparing providers want to know if they qualify before they enquire.",
+        "why": "3 of 4 competitors give eligibility its own H2. It is a provider selection question for participants checking whether they can book.",
         "keywords": [
-          "ndis transportation"
+          "ndis transportation",
+          "transport service for disabled"
         ],
         "volume": 480,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 3,
         "priority": "high"
       },
       {
-        "topic": "NDIS registration and experience as trust proof",
-        "why": "The page never states that the business is NDIS registered or has 10 years of experience. caringlotus.com.au and valuecare.org.au both give a why choose us section.",
+        "topic": "Wheelchair accessible vehicle transport",
+        "why": "Achieve has a dedicated H2, Help at Hand an FAQ and GNCS a vehicle and accessibility section. Our page only mentions it inside the clinical needs section.",
         "keywords": [
-          "ndis transport providers"
+          "transport service for disabled",
+          "ndis transport service"
         ],
         "volume": 260,
         "intent": "commercial",
@@ -1271,32 +1176,31 @@
         "priority": "high"
       },
       {
-        "topic": "Taxis vs a support worker driving",
-        "why": "The ndis taxi terms total 230 searches a month and are not addressed. Participants want to know when a support worker trip suits better than a taxi.",
+        "topic": "Why choose Abundance as your NDIS transport provider",
+        "why": "3 of 4 competitors have a why choose us section. Ours never states NDIS Registered status or 10 years in business.",
         "keywords": [
-          "ndis taxi service",
-          "ndis taxi services",
-          "ndis taxi"
+          "ndis transport providers"
         ],
-        "volume": 90,
-        "intent": "commercial",
-        "competitorsHaving": 0,
+        "volume": 260,
+        "intent": "navigational",
+        "competitorsHaving": 3,
         "priority": "high"
       },
       {
-        "topic": "What is included and not included in a trip",
-        "why": "greaternortherncs.com.au uses this to set expectations on waiting time, escorting and equipment.",
+        "topic": "NDIS transport assistance phrasing",
+        "why": "Navigational term with 50 searches a month. It is used in GNCS's H1 and missing from our copy as a phrase.",
         "keywords": [
-          "ndis transport service"
+          "ndis transport assistance",
+          "assistance with travel"
         ],
-        "volume": 140,
-        "intent": "commercial",
-        "competitorsHaving": 1,
+        "volume": 50,
+        "intent": "navigational",
+        "competitorsHaving": 2,
         "priority": "medium"
       },
       {
-        "topic": "Claiming for self-managed, plan-managed and agency-managed plans",
-        "why": "caringlotus.com.au splits claiming by management type and gives plan managers a section of their own. 2 of 5 competitors explain claiming in detail.",
+        "topic": "What is included and not included in a trip",
+        "why": "GNCS covers included vs not included, and Help at Hand answers out of pocket costs. This cuts confusion before booking.",
         "keywords": [
           "ndis transport services"
         ],
@@ -1306,8 +1210,19 @@
         "priority": "medium"
       },
       {
-        "topic": "Out of pocket costs and minimum booking time",
-        "why": "helpathandsupport.com.au answers both as FAQs. Both questions decide whether someone books.",
+        "topic": "Minimum booking length and one-off weekly trips",
+        "why": "Help at Hand answers minimum time and once a week bookings in FAQs. GNCS covers cancellations and changes.",
+        "keywords": [
+          "ndis transport service"
+        ],
+        "volume": 140,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Working with support coordinators and plan managers",
+        "why": "GNCS has a Working with your team section. It is a decision point for coordinators booking on behalf of participants.",
         "keywords": [
           "transport ndis"
         ],
@@ -1318,207 +1233,193 @@
       },
       {
         "topic": "Practical trip examples",
-        "why": "greaternortherncs.com.au shows real-world scenarios. Our page needs a problem and scenario set of at least 4 for a money page.",
+        "why": "GNCS uses a Practical examples section to show real trip scenarios. This adds information gain without inventing facts if drawn from the trip types already offered.",
         "keywords": [
-          "ndis transport assistance"
+          "ndis transportation"
         ],
-        "volume": 50,
+        "volume": 480,
         "intent": "commercial",
         "competitorsHaving": 1,
-        "priority": "medium"
+        "priority": "low"
       },
       {
-        "topic": "Perth transport detail",
-        "why": "The page gives Sydney a full paragraph but Perth only one line. Perth is the second target market.",
+        "topic": "Punctuality and contingency if a worker is delayed",
+        "why": "GNCS covers contingency and punctuality. It is a trust question for dialysis and appointment travel.",
         "keywords": [
           "ndis transport services"
         ],
-        "volume": null,
-        "intent": "local",
-        "competitorsHaving": 0,
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
         "priority": "low"
       }
     ],
     "keywordsToTarget": [
       {
-        "keyword": "ndis transport services and travel assistance",
-        "volume": null,
-        "intent": "commercial",
+        "keyword": "ndis transport services",
+        "volume": 140,
+        "intent": "navigational",
         "inPage": true,
-        "where": "H1 and opening paragraph"
+        "where": "title, H1, opening paragraph"
       },
       {
         "keyword": "ndis transportation",
         "volume": 480,
         "intent": "informational",
         "inPage": false,
-        "where": "New eligibility section and the opening definition sentence"
+        "where": "new section: Who can use our NDIS transport support"
       },
       {
         "keyword": "ndis transport providers",
         "volume": 260,
-        "intent": "commercial",
+        "intent": "navigational",
         "inPage": true,
-        "where": "New why choose us section and coverage section"
+        "where": "new section: Why families choose us as their NDIS transport provider"
       },
       {
-        "keyword": "ndis transport services",
-        "volume": 140,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "Title, H1 and coverage section"
+        "keyword": "transport service for disabled",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section: Wheelchair accessible transport, as a natural sentence (for example \"a transport service for disabled participants\")"
       },
       {
         "keyword": "ndis transport service",
         "volume": 140,
-        "intent": "commercial",
+        "intent": "navigational",
         "inPage": false,
-        "where": "New included vs not included section"
+        "where": "H2: Arranging a trip, opening sentence"
       },
       {
         "keyword": "transport ndis",
         "volume": 140,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "How NDIS transport is paid for (close variant)"
-      },
-      {
-        "keyword": "ndis taxi service",
-        "volume": 90,
-        "intent": "commercial",
+        "intent": "navigational",
         "inPage": false,
-        "where": "New section on taxis vs a support worker driving"
-      },
-      {
-        "keyword": "ndis taxi services",
-        "volume": 90,
-        "intent": "commercial",
-        "inPage": false,
-        "where": "New section on taxis vs a support worker driving"
-      },
-      {
-        "keyword": "ndis taxi",
-        "volume": 50,
-        "intent": "commercial",
-        "inPage": false,
-        "where": "FAQ"
+        "where": "FAQ answer on paying for transport"
       },
       {
         "keyword": "ndis transport assistance",
         "volume": 50,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "Opening paragraph (close variant now), add verbatim in Arranging a trip"
+        "intent": "navigational",
+        "inPage": false,
+        "where": "H2: Transport we provide, opening sentence"
+      },
+      {
+        "keyword": "assistance with travel",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: What assist travel and transport means in an NDIS plan"
       }
     ],
     "recommended": {
-      "title": "NDIS Transport Services Sydney and Perth | Abundance",
-      "meta": "NDIS transport services and travel assistance in Sydney and Perth. Door-to-door trips driven by screened support workers who know your care needs. Enquire now.",
-      "h1": "NDIS Transport Services and Travel Assistance in Sydney and Perth"
+      "title": "NDIS Transport and Travel Assistance Sydney | Abundance",
+      "meta": "NDIS transport services and travel assistance in Sydney and Perth, driven by trained support workers who know each participant's clinical and mobility needs.",
+      "h1": "NDIS Transport Services and Travel Assistance"
     },
     "contentPlan": [
       {
         "action": "add",
-        "section": "Who can use NDIS transportation support",
-        "what": "Open with a 40 to 60 word answer: participants who cannot use public transport without substantial difficulty because of disability. Mention the three funding levels in one line only and link to /blog/ndis-transport-funding-levels for the detail."
+        "section": "Who can use our NDIS transport support",
+        "what": "Answer first: participants who cannot use public transport without substantial difficulty because of disability, using transport funding or community participation funding. Work in \"ndis transportation\". Mention funding levels briefly and link to /blog/ndis-transport-funding-levels instead of explaining the three levels."
       },
       {
         "action": "add",
-        "section": "Taxi or support worker: which suits the trip?",
-        "what": "Explain when an NDIS taxi service paid from transport funding suits and when a trip driven by a support worker who knows the participant's transfers and clinical needs is the better choice. Use only facts already on the page, such as the state taxi subsidy and wheelchair accessible vehicles."
+        "section": "Wheelchair accessible transport",
+        "what": "Explain the difference between transferring to a car seat and travelling seated in the chair. State that a wheelchair accessible vehicle is confirmed before a booking is accepted, using the phrase \"transport service for disabled\" naturally."
       },
       {
         "action": "add",
         "section": "Why families choose us as their NDIS transport provider",
-        "what": "State the NDIS registration and the 10 years in business. Explain that drivers are the participant's own support workers with NDIS Worker Screening. Do not add review counts or awards that have not been supplied."
+        "what": "State NDIS Registered status and 10 years in business. Add our own support workers rather than casual drivers, NDIS Worker Screening and clinical backup, and link to /services/assist-personal-activities where personal care during trips is mentioned."
       },
       {
         "action": "add",
-        "section": "What each trip includes",
-        "what": "Add a semantic table of what is included (pick up, help getting ready, waiting, attending with consent, notes, prescriptions) and what is booked separately, using only inclusions already stated on the page."
+        "section": "What a trip includes and what it does not",
+        "what": "Build a table of included items (worker time, waiting, note taking with consent, kilometres, tolls, parking per the service agreement) and exclusions (family member driving, anything outside the service agreement), all drawn from facts already on the page."
       },
       {
         "action": "improve",
-        "section": "How NDIS transport is paid for",
-        "what": "Add how claiming works for self-managed, plan-managed and agency-managed plans. Answer whether there is any out of pocket cost, without inventing prices. Point plan managers to /referral."
-      },
-      {
-        "action": "improve",
-        "section": "Booking times and notice",
-        "what": "Add a direct answer on minimum booking length and notice, using only terms the client confirms. Keep the one business day response."
-      },
-      {
-        "action": "add",
-        "section": "Common trip situations we handle",
-        "what": "Write at least 4 scenarios in the customer's words, for example a weekly dialysis run, a wheelchair user needing an accessible vehicle and a long trip to a major hospital, each with a short answer and an enquiry step."
+        "section": "Transport we provide",
+        "what": "Open with \"ndis transport assistance\" in the first sentence. Under Community and social trips, mention briefly and link to /services/participate-in-community. Under Hospital discharge travel, mention briefly and link to /for-referrers/hospital-discharge-planners."
       },
       {
         "action": "improve",
         "section": "Transport coverage in Sydney and Perth",
-        "what": "Give Perth the same depth as Sydney. Mention coverage briefly and link to /locations for the full area list and to /locations/wa for Perth, rather than targeting location terms here."
+        "what": "Keep the short coverage summary and the Campbelltown base line. Mention briefly and link to /locations for the full service area list rather than adding suburb detail here."
       },
       {
         "action": "improve",
-        "section": "Hospital discharge travel",
-        "what": "Keep the short description and link to /for-referrers/hospital-discharge-planners instead of expanding hospital to home content here."
+        "section": "Booking times and notice",
+        "what": "Add answer-first lines on whether once a week or one-off trips are accepted and how cancellations follow the service agreement. Confirm with the client any minimum booking length before stating one."
       },
       {
         "action": "add",
-        "section": "Schema",
-        "what": "Add Service schema (serviceType NDIS transport, areaServed Sydney and Perth, no street address), BreadcrumbList, and FAQPage mirroring the visible FAQs word for word."
+        "section": "Working with support coordinators and plan managers",
+        "what": "Explain how coordinators can book trips, how the budget source is confirmed, and that standing bookings are reviewed at plan reassessment. Link to /referral for referrals."
+      },
+      {
+        "action": "improve",
+        "section": "NDIS transport questions",
+        "what": "Add 2 commercial FAQs on out of pocket costs and booking frequency so the set reaches 8, then mark up all visible FAQs verbatim with FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema (page head)",
+        "what": "Add Service schema with areaServed Sydney and Perth (no street address unless the Business Profile shows one), plus Organization, BreadcrumbList and FAQPage that mirror the visible FAQs."
       }
     ],
     "faq": [
       {
         "q": "Does the NDIS pay for transport?",
-        "a": "Yes, for participants who cannot use public transport without substantial difficulty because of their disability. Funding is set at one of three levels, depending on how much the person works, studies or takes part in the community, and is provided as a yearly transport budget the participant can use for their own travel costs."
-      },
-      {
-        "q": "What is the difference between transport funding and activity based transport?",
-        "a": "Transport funding is the participant's own budget for getting around, such as taxis. Activity based transport is a provider's claim for vehicle costs, like kilometres, tolls and parking, when a worker drives the participant as part of a community activity. One plan can include both, and they are claimed separately."
+        "a": "Yes, for participants who cannot use public transport without substantial difficulty because of their disability. Funding is set at one of three levels, depending on how much the person works, studies or takes part in the community. It is provided as a yearly transport budget, and the NDIA takes any state taxi subsidy into account."
       },
       {
         "q": "Can you transport a participant who uses a wheelchair?",
-        "a": "Yes, if the vehicle suits. Tell us whether the person transfers to a car seat or travels seated in the chair. Travelling seated in the chair needs a wheelchair accessible vehicle, and we confirm one is available for that date before we accept the booking, so the trip is never left to chance."
+        "a": "Yes, if the vehicle suits. Tell us whether the person transfers to a car seat or travels seated in the chair. Travelling seated in the chair needs a wheelchair accessible vehicle, and we confirm one is available for that date before we accept the booking."
       },
       {
-        "q": "Who drives the participant?",
-        "a": "Trips are driven by our own support workers, not a pool of casual drivers. Every driver holds a full driver licence and an NDIS Worker Screening clearance, and is briefed on the participant's transfer needs, communication and any clinical risks before the first trip, so they know what to do if something goes wrong."
+        "q": "Can a support worker stay for the appointment?",
+        "a": "Yes. The worker can wait, sit in on the appointment with the participant's consent, take notes for the family and collect prescriptions on the way home. Tell us when you book whether the worker should stay, so we can match the right worker and confirm the cost."
       },
       {
-        "q": "How quickly do you confirm a booking?",
-        "a": "We confirm or decline every request within one business day. Regular trips are the easiest to guarantee, so share the schedule as early as you can. One-off bookings are accepted when a suitable worker is free, and more notice gives more choice of times. Cancellation terms follow the NDIS pricing rules."
+        "q": "How much notice do you need to book a trip?",
+        "a": "Regular trips are the easiest to guarantee, so give us the schedule as early as you can. One-off bookings are accepted when a suitable worker is free, and more notice means more choice of times. We confirm or decline every request within one business day."
       },
       {
-        "q": "How much does NDIS transport cost?",
-        "a": "We charge within the current NDIS pricing schedule. The service agreement shows the hourly rate and any per kilometre cost before the first trip. We do not publish prices because the NDIA sets the limits and they change, so ask and we will quote your trip in writing."
+        "q": "Who drives the vehicle?",
+        "a": "Our own support workers drive, not a pool of casual drivers. Every driver holds a full driver licence and an NDIS Worker Screening clearance. Each one is briefed on the participant's transfer needs, communication and any clinical risks before the first trip, so they know what to do if something goes wrong."
+      },
+      {
+        "q": "How is NDIS transport paid for?",
+        "a": "Trips are paid from transport funding in the Core budget, from the community participation budget as activity based transport, or from a mix of the two. We charge within the current NDIS pricing schedule, and the service agreement shows the hourly rate and any per kilometre cost before the first trip."
       }
     ],
     "competitorNotes": [
       {
         "domain": "helpathandsupport.com.au",
-        "note": "Answers practical booking FAQs on out of pocket costs, minimum time and weekly trips, and carries AggregateRating and Organization schema."
+        "note": "Answers practical booking questions such as minimum time, once a week trips and out of pocket costs, and carries Organization and AggregateRating schema."
       },
       {
-        "domain": "circleofhope.com.au",
-        "note": "Puts Sydney and NDIS transport providers in both its title and H1, giving a clear local provider match despite only 482 words."
+        "domain": "achievedisabilitycare.com.au",
+        "note": "Puts the city in the H1, gives wheelchair accessible transport and eligibility their own H2s, and runs 8 FAQs with FAQPage and BreadcrumbList schema."
       },
       {
         "domain": "greaternortherncs.com.au",
-        "note": "Covers included vs not included, practical examples, contingency and punctuality across 2,378 words, with FAQPage schema."
+        "note": "Goes deepest at 2,378 words, with included vs not included, practical examples, punctuality, working with your team and FAQPage schema."
       },
       {
-        "domain": "valuecare.org.au",
-        "note": "Has a dedicated eligibility H2 and a why choose us section highlighting a wheelchair accessible fleet and trained staff."
+        "domain": "newaydisability.com.au",
+        "note": "Targets \"ndis transport providers\" and disability transport phrasing directly in its H1 and title, with Organization and BreadcrumbList schema."
       },
       {
-        "domain": "caringlotus.com.au",
-        "note": "Speaks directly to plan managers and support coordinators, covering registration groups, support category details and claiming for self-managed plans, with Service and Offer schema."
+        "domain": "halletsdisability.com.au",
+        "note": "No content could be read from this page, so there is nothing to compare."
       }
     ]
   },
-  "aiUsd": 0.1855,
-  "reportAt": "2026-12-21T23:12:40.477Z",
+  "aiUsd": 0.1863,
+  "reportAt": "2026-12-28T23:02:42.623Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
