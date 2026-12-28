@@ -1,0 +1,1629 @@
+{
+  "pageId": "pg-84",
+  "path": "/who-we-support/motor-neurone-disease",
+  "keyword": "mnd support at home motor neurone disease",
+  "createdAt": "2026-12-28T23:18:01.013Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595495",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.mndaustralia.org.au/info/find-services-support/types-of-help-at-home/",
+      "domain": "mndaustralia.org.au",
+      "title": "Types of help at home",
+      "position": 4
+    },
+    {
+      "url": "https://www.mnd.org.au/",
+      "domain": "mnd.org.au",
+      "title": "MND Victoria: MND Support & Care Organisation",
+      "position": 5
+    },
+    {
+      "url": "https://supportnetwork.com.au/motor-neurone-disease-care/",
+      "domain": "supportnetwork.com.au",
+      "title": "Motor Neurone Disease Care",
+      "position": 8
+    },
+    {
+      "url": "https://www.luxecare.com.au/mnd-care-at-home-melbourne",
+      "domain": "luxecare.com.au",
+      "title": "MND Care at Home Melbourne",
+      "position": 9
+    },
+    {
+      "url": "https://www.wishlist.org.au/blog/answers-to-your-questions-about-motor-neurone-disease",
+      "domain": "wishlist.org.au",
+      "title": "Answers to your questions about Motor Neurone Disease",
+      "position": 10
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "mnd",
+      "volume": 33100,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd association",
+      "volume": 5400,
+      "difficulty": 50,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd australia",
+      "volume": 2400,
+      "difficulty": 50,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease australia",
+      "volume": 2400,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd victoria",
+      "volume": 1000,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease association victoria",
+      "volume": 1000,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease victoria",
+      "volume": 1000,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnn",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dmn",
+      "volume": 320,
+      "difficulty": 38,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "macni",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease association qld",
+      "volume": 320,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd queensland",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd wa",
+      "volume": 210,
+      "difficulty": 20,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease sa",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "amnd",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd and me foundation",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd association wa",
+      "volume": 170,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnds",
+      "volume": 170,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease association of wa",
+      "volume": 170,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd charity",
+      "volume": 140,
+      "difficulty": 60,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd foundation",
+      "volume": 140,
+      "difficulty": 60,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mndsa",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd sa",
+      "volume": 110,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd vic",
+      "volume": 110,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mwn",
+      "volume": 110,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd logo",
+      "volume": 90,
+      "difficulty": 48,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease association logo",
+      "volume": 90,
+      "difficulty": 48,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease association of queensland inc",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nmvc",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd palliative care",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease palliative care",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mendl",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mindd foundation",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "minde",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd statistics australia",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd support",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neurone disease support",
+      "volume": 70,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "support for motor neurone disease",
+      "volume": 70,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "motor neuron disease patients",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd charity australia",
+      "volume": 50,
+      "difficulty": 39,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mnd foundation australia",
+      "volume": 50,
+      "difficulty": 49,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndmc",
+      "volume": 40,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0534,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595495",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T23:21:27.936Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.health.gov.au/news/priority-aged-care-for-people-with-motor-neurone-disease?language=en",
+        "domain": "health.gov.au",
+        "title": "Priority aged care for people with Motor Neurone Disease",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.myagedcare.gov.au/news-and-updates/priority-aged-care-people-motor-neurone-disease",
+        "domain": "myagedcare.gov.au",
+        "title": "Priority aged care for people with Motor Neurone Disease",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/priority-aged-care-support-for-australians-with-mnd?language=en",
+        "domain": "health.gov.au",
+        "title": "Priority aged care support for Australians with MND",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.mndaustralia.org.au/info/find-services-support/types-of-help-at-home/",
+        "domain": "mndaustralia.org.au",
+        "title": "Types of help at home",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.mnd.org.au/",
+        "domain": "mnd.org.au",
+        "title": "MND Victoria: MND Support & Care Organisation",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.facebook.com/healthgovau/posts/do-you-or-a-loved-one-have-motor-neurone-disease-mnd-mnd-is-the-name-for-a-group/1368612555443412/",
+        "domain": "facebook.com",
+        "title": "Do you or a loved one have Motor Neurone Disease (MND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.mndaustralia.org.au/info/find-services-support/government-support-and-benefits/",
+        "domain": "mndaustralia.org.au",
+        "title": "Government support and benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://supportnetwork.com.au/motor-neurone-disease-care/",
+        "domain": "supportnetwork.com.au",
+        "title": "Motor Neurone Disease Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.luxecare.com.au/mnd-care-at-home-melbourne",
+        "domain": "luxecare.com.au",
+        "title": "MND Care at Home Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.wishlist.org.au/blog/answers-to-your-questions-about-motor-neurone-disease",
+        "domain": "wishlist.org.au",
+        "title": "Answers to your questions about Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/motor-neurone-disease-mnd-personal-care",
+        "domain": "betterhealth.vic.gov.au",
+        "title": "Motor neurone disease (MND) - personal care",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://mndqld.org.au/IHaveMND",
+        "domain": "mndqld.org.au",
+        "title": "I Have MND | Living with Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.prestigeinhomecare.com.au/service/mnd-care-at-home/",
+        "domain": "prestigeinhomecare.com.au",
+        "title": "MND Care At Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.facebook.com/mndaustralia/videos/what-does-a-level-five-support-at-home-package-actually-provide-to-someone-livin/1712948540840710/",
+        "domain": "facebook.com",
+        "title": "What does a level five Support at Home package actually ...",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.inslifeguard.com.au/motor-neurone-disease-support-at-home-priority-access-to-aged-care-funding",
+        "domain": "inslifeguard.com.au",
+        "title": "Motor Neurone Disease: Support at Home Priority Funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.mndnsw.org.au/what-we-do/support-and-services.html",
+        "domain": "mndnsw.org.au",
+        "title": "Support and Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://palliativecare.org.au/mediarelease/palliative-care-australia-welcomes-faster-support-for-people-living-with-mnd/",
+        "domain": "palliativecare.org.au",
+        "title": "Palliative Care Australia welcomes faster support for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/2rbw3v05sm-motor-neurone-disease-association-of-victoria/commonwealth-home-support-program",
+        "domain": "myagedcare.gov.au",
+        "title": "MOTOR NEURONE DISEASE ASSN OF VICTORIA",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://mndsapathway.com.au/",
+        "domain": "mndsapathway.com.au",
+        "title": "Home » Motor Neurone Disease Clinical Pathways and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://palliativecare.org.au/mediarelease/palliative-care-australia-welcomes-faster-support-for-people-living-with-mnd/",
+        "domain": "palliativecare.org.au",
+        "title": "Palliative Care Australia welcomes faster support for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.aph.gov.au/DocumentStore.ashx?id=61d3ddde-b0a8-4f95-a643-ba099fab7ac7&subId=794626",
+        "domain": "aph.gov.au",
+        "title": "Support at Home Program Inquiry",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://www.facebook.com/senatorpennyqld/posts/under-the-ndis-people-living-with-motor-neurone-disease-are-able-to-access-aroun/1316394867365080/",
+        "domain": "facebook.com",
+        "title": "Under the NDIS people living with Motor Neurone Disease ...",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://www.nursenextdoor.com.au/blog/how-to-help-someone-with-motor-neurone-disease",
+        "domain": "nursenextdoor.com.au",
+        "title": "How to Help Someone With Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/motor-neurone-disease/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "MND Support at Home, Motor Neurone Disease",
+        "kind": "own"
+      },
+      {
+        "position": 25,
+        "url": "https://www.healthdirect.gov.au/partners/motor-neurone-disease-australia",
+        "domain": "healthdirect.gov.au",
+        "title": "MND Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://carevo.com.au/conditions/motor-neurone-disease",
+        "domain": "carevo.com.au",
+        "title": "Find motor neurone disease (MND) support in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.advancedisabilitymanagement.com.au/article/supporting-someone-with-motor-neurone-disease-at-home/",
+        "domain": "advancedisabilitymanagement.com.au",
+        "title": "Motor Neurone Disease Support at Home: A Family Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.facebook.com/mndaustralia/posts/mnd-australia-has-made-a-submission-to-the-senate-inquiry-into-the-support-at-ho/1467767525389667/",
+        "domain": "facebook.com",
+        "title": "MND Australia has made a submission to the Senate ...",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.mndawa.asn.au/page/83/supports-for-providing-personal-and-general-domestic-care",
+        "domain": "mndawa.asn.au",
+        "title": "Supports for Providing Personal and General Domestic Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.prestigeinhomecare.com.au/blog/caring-for-someone-with-motor-neurone-disease-at-home-tips-strategies/",
+        "domain": "prestigeinhomecare.com.au",
+        "title": "Caring for Someone with Motor Neurone Disease at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.agedcareguide.com.au/talking-aged-care/mnd-now-gets-urgent-priority-for-home-care-support",
+        "domain": "agedcareguide.com.au",
+        "title": "MND Now Gets Urgent Priority for Home Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.disabilitygateway.gov.au/node/4916",
+        "domain": "disabilitygateway.gov.au",
+        "title": "MND Connect",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://intensivecareathome.com/urgent-aged-care-reform-why-over-65s-with-mnd-motor-neurone-disease-need-an-ndis-style-model-now/",
+        "domain": "intensivecareathome.com",
+        "title": "Urgent Aged Care Reform: Why Over-65s with MND (Motor ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.health.gov.au/news/priority-aged-care-for-older-people-living-with-motor-neurone-disease?language=en",
+        "domain": "health.gov.au",
+        "title": "Priority aged care for older people living with Motor ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/motor-neurone-disease-mnd-independence-at-home",
+        "domain": "betterhealth.vic.gov.au",
+        "title": "Motor neurone disease (MND) - independence at home",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.classylife.com.au/blog/understanding-and-supporting-those-with-motor-neurone-disease/",
+        "domain": "classylife.com.au",
+        "title": "NDIS Motor Neurone Disease Support Central Coast ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://theageingagenda.com.au/executive/policy/priority-aged-care-access-for-mnd/",
+        "domain": "theageingagenda.com.au",
+        "title": "Priority aged care access for MND - The Ageing Agenda",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.instagram.com/p/DcianX0AXV0/?hl=en",
+        "domain": "instagram.com",
+        "title": "Did you know people living with MND can receive priority ...",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.mndaustralia.org.au/info/living-with-mnd/equipment-and-home-modifications/",
+        "domain": "mndaustralia.org.au",
+        "title": "Equipment and home modifications",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.beaconsupport.com.au/ndis-service-provider/motor-neurone-disease-in-home-care/",
+        "domain": "beaconsupport.com.au",
+        "title": "Caring for Someone with Motor Neurone Disease (MND)",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://mndsa.org.au/resources/carer-toolkit/",
+        "domain": "mndsa.org.au",
+        "title": "Carer Toolkit",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.novida.com.au/guides/participants/ndis-funding-for-motor-neurone-disease",
+        "domain": "novida.com.au",
+        "title": "NDIS Funding & Budget for Motor Neurone Disease - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.mnd.org.au/my-aged-care",
+        "domain": "mnd.org.au",
+        "title": "My Aged Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.mndnsw.org.au/what-we-do/support-and-services.html",
+        "domain": "mndnsw.org.au",
+        "title": "Support and Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://carismaticinhomecare.com.au/services/motor-neurone-disease/",
+        "domain": "carismaticinhomecare.com.au",
+        "title": "Motor Neurone Disease (MND)",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.theaustralian.com.au/health/caring/people-living-with-mnd-to-get-urgent-agedcare-help/news-story/4a2c0c85cc161067eda585ef090eecbb",
+        "domain": "theaustralian.com.au",
+        "title": "People living with MND to get urgent aged-care help",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.mndnsw.asn.au/component/phocadownload/category/9-for-people-living-with-mnd.html?download=369:i-have-mnd-now-what-pdf-198kb",
+        "domain": "mndnsw.asn.au",
+        "title": "I have MND. Now what? - A quick reference list with online ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://daughterlycare.com.au/in-home-care-motor-neurone-disease",
+        "domain": "daughterlycare.com.au",
+        "title": "In Home Care for People living with Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.myguardian.com.au/disability-care/mnd-care-at-home/",
+        "domain": "myguardian.com.au",
+        "title": "MND Care at Home & NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.powertopersuade.org.au/blog/meeting-the-technology-needs-of-older-australians-with-mnd-a-cost-effective-approach/11/2/2020",
+        "domain": "powertopersuade.org.au",
+        "title": "Meeting the technology needs of older Australians with MND",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.youtube.com/watch?v=x10g7feFNzQ",
+        "domain": "youtube.com",
+        "title": "Older Australians with motor neurone disease left out of NDIS",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://www.radianthomecare.com.au/support-for-motor-neuron-disease",
+        "domain": "radianthomecare.com.au",
+        "title": "Support For Motor Neuron Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.mndandme.com.au/what-is-mnd/newly-diagnosed/",
+        "domain": "mndandme.com.au",
+        "title": "Newly Diagnosed",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://vipcare.au/find-information",
+        "domain": "vipcare.au",
+        "title": "Find MND Information | Resources & Guides | VIP Care Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.ideas.org.au/uploads/events/296/Living%20with%20MND%20Brochure%20Interactive.pdf",
+        "domain": "ideas.org.au",
+        "title": "Living with motor neurone disease - ideas",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://helpathandsupport.com.au/motor-neuron-disease-support-work-ndis/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Motor Neuron Disease (MND) Support Work | NDIS Daily ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://intensivecareathome.com/motor-neurone-disease-mnd-national-disability-insurance-scheme-ndis-aged-care-changes-why-intensive-care-at-home-is-the-answer/",
+        "domain": "intensivecareathome.com",
+        "title": "Motor Neurone Disease (MND), National Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://carevo.com.au/blog/motor-neurone-disease-home-planning-fast-track-equipment-high-needs-provider-coordination",
+        "domain": "carevo.com.au",
+        "title": "Motor Neurone Disease Home Planning: Fast-Track ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://kindlycall.au/elderly-motor-neurone-disease-mnd-care-australia",
+        "domain": "kindlycall.au",
+        "title": "Motor Neurone Disease (MND) Care for Elderly Australians",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://maplecommunity.com.au/disability-support-services/motor-neurone-disease-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Motor Neurone Disease Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://community.villagelocal.com.au/c/questions_and_discussion/priority-aged-care-for-people-with-motor-neurone-disease",
+        "domain": "community.villagelocal.com.au",
+        "title": "Priority aged care for people with Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.kyfreepress.com.au/national/australians-with-mnd-will-be-able-to-remain-at-home/",
+        "domain": "kyfreepress.com.au",
+        "title": "Australians with MND will be able to remain at home",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.mnd.org.au/support-for-carers",
+        "domain": "mnd.org.au",
+        "title": "Support for MND Carers",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.beaconsupport.com.au/about-motor-neurone-disease-in-home-support/",
+        "domain": "beaconsupport.com.au",
+        "title": "Motor Neurone Disease In-Home Support | Beacon Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://inspiredcoordination.au/motor-neurone-disease-support/",
+        "domain": "inspiredcoordination.au",
+        "title": "Motor Neurone Disease Support - Inspired Coordination",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://mndsa.org.au/understanding-mnd/living-with-mnd/",
+        "domain": "mndsa.org.au",
+        "title": "Living with MND",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.disabilitygateway.gov.au/taxonomy/term/10741",
+        "domain": "disabilitygateway.gov.au",
+        "title": "motor neurone disease",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.facebook.com/mndnsw/posts/as-a-relatively-uncommon-condition-often-little-is-known-about-motor-neurone-dis/1150848037323009/",
+        "domain": "facebook.com",
+        "title": "Motor Neurone Disease NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.mndawa.asn.au/page/67/information-resources",
+        "domain": "mndawa.asn.au",
+        "title": "Information Resources",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.mndaustralia.org.au/advocacy/our-advocacy-priorities/",
+        "domain": "mndaustralia.org.au",
+        "title": "Our Advocacy Priorities",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://mycare4u.com.au/ndis-support-by-condition/motor-neurone-disease-support-melbourne/",
+        "domain": "mycare4u.com.au",
+        "title": "NDIS Support for Motor Neurone Disease in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=JhHvRGU2O0A",
+        "domain": "youtube.com",
+        "title": "Maintaining independence at home with MND",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.freedom2live.com.au/more-resources-for-people-with-motor-neuron-disease/",
+        "domain": "freedom2live.com.au",
+        "title": "More resources for people with motor neuron disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.facebook.com/mndassociation/videos/our-understanding-my-needs-form-is-now-online-helping-you-record-your-care-needs/1934830764554598/",
+        "domain": "facebook.com",
+        "title": "Our Understanding My Needs form is now online, helping you ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.mycarelinkau.com/conditions/motor-neurone-disease/wahpunga",
+        "domain": "mycarelinkau.com",
+        "title": "Motor Neurone Disease (MND) — NDIS & Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/mndasa/posts/did-you-know-people-living-with-mnd-can-receive-priority-access-to-support-throu/1574079681431168/",
+        "domain": "facebook.com",
+        "title": "Did you know people living with MND can receive priority ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://moonrisedisabilityservices.com.au/assist-in-motor-neuron-disease/",
+        "domain": "moonrisedisabilityservices.com.au",
+        "title": "Update Google Chrome",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.redeema.com.au/blog/understanding-motor-neurone-disease",
+        "domain": "redeema.com.au",
+        "title": "Understanding Motor Neurone Disease",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://maplecommunity.com.au/supporting-someone-with-motor-neurone-disease-mnd/",
+        "domain": "maplecommunity.com.au",
+        "title": "Supporting Someone with Motor Neurone Disease (MND)",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://amaxhomecaregroup.com.au/rehabilitationn-and-healthcare/conditions-supported/motor-neuron-disease-care/",
+        "domain": "amaxhomecaregroup.com.au",
+        "title": "Motor Neuron Disease Care – A Max Home Care Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.classylife.com.au/services/ndis-motor-neurone-disease-mnd-support/",
+        "domain": "classylife.com.au",
+        "title": "Motor Neurone Disease Care (MND)",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.instagram.com/p/DbHmzImCUeS/",
+        "domain": "instagram.com",
+        "title": "Priority Access to Support at Home for Older Australians ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.mndaustralia.org.au/info/living-with-mnd/managing-day-to-day/",
+        "domain": "mndaustralia.org.au",
+        "title": "Managing day to day",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.facebook.com/9NewsQueensland/videos/government-to-subsidise-mnd-drug/1963475865039196/",
+        "domain": "facebook.com",
+        "title": "Australians living with a type of Motor Neurone Disease will ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=k50ImfWiJBE",
+        "domain": "youtube.com",
+        "title": "Taking Care of the Carer | MND | Carers Can Project",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.mndawa.asn.au/page/81/family-carers-information-toolkit",
+        "domain": "mndawa.asn.au",
+        "title": "Family carers information toolkit",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://mndnsw.org.au/component/phocadownload/category/9-for-people-living-with-mnd/1-publications.html?download=486:i-have-mnd-now-what-pdf-415kb&Itemid=357",
+        "domain": "mndnsw.org.au",
+        "title": "I have MND. Now what? - A quick reference list with online ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.disabilitygateway.gov.au/taxonomy/term/10726",
+        "domain": "disabilitygateway.gov.au",
+        "title": "online MND",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.mndawa.asn.au/page/81/family-carers-information-toolkit",
+        "domain": "mndawa.asn.au",
+        "title": "Family carers information toolkit",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://mndnsw.org.au/component/phocadownload/category/9-for-people-living-with-mnd/1-publications.html?download=486:i-have-mnd-now-what-pdf-415kb&Itemid=357",
+        "domain": "mndnsw.org.au",
+        "title": "I have MND. Now what? - A quick reference list with online ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://onejesuscare.com.au/ndis-housing-motor-neurone-disease-mnd-sydney-complete-guide/",
+        "domain": "onejesuscare.com.au",
+        "title": "NDIS Housing for Motor Neurone Disease (MND) in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.governa.ai/blog-posts/mnd-priority-access-support-at-home",
+        "domain": "governa.ai",
+        "title": "Motor Neurone Disease Aged Care: MND Priority Access",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/mndassociation/videos/our-mnd-connect-team-have-provided-emotional-and-practical-support-through-more/2124791774849831/",
+        "domain": "facebook.com",
+        "title": "Our MND Connect team have provided emotional and practical ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.facebook.com/INSLifeGuardAU/videos/for-older-australians-living-with-motor-neurone-disease-mnd-timely-access-to-age/2314226249398206/",
+        "domain": "facebook.com",
+        "title": "MND Priority Access to Support at Home Funding for Older ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=JiBeAR1DXR0",
+        "domain": "youtube.com",
+        "title": "Until there's a cure, there's care",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.mndaustralia.org.au/info/for-health-professionals/mnd-care-approach/",
+        "domain": "mndaustralia.org.au",
+        "title": "MND care approach",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.facebook.com/mndaustralia/videos/requiring-people-living-with-mnd-to-demonstrate-permanence-or-prove-they-have-ex/1806700800463575/",
+        "domain": "facebook.com",
+        "title": "Requiring people living with MND to demonstrate permanence ...",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=l9uOYu5ZI-E",
+        "domain": "youtube.com",
+        "title": "National MND Lived Experience Network",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 24
+  },
+  "chosen": [
+    "https://www.mndaustralia.org.au/info/find-services-support/types-of-help-at-home/",
+    "https://www.mnd.org.au/",
+    "https://supportnetwork.com.au/motor-neurone-disease-care/",
+    "https://www.luxecare.com.au/mnd-care-at-home-melbourne",
+    "https://www.wishlist.org.au/blog/answers-to-your-questions-about-motor-neurone-disease"
+  ],
+  "chosenAt": "2026-12-28T23:21:28.361Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support/motor-neurone-disease",
+    "ok": true,
+    "title": "MND Support at Home, Motor Neurone Disease | Abundance",
+    "meta": "MND support at home in Sydney and Perth: personal care, PEG feeding and overnight care that scales as motor neurone disease progresses. Nurse-led.",
+    "h1": "MND Support at Home for People Living with Motor Neurone Disease",
+    "headings": [
+      "H1: MND Support at Home for People Living with Motor Neurone Disease",
+      "H2: How we support people living with MND",
+      "H2: Care that keeps pace as MND progresses",
+      "H3: Early stage: personal care and mobility",
+      "H3: Swallowing changes and PEG feeding",
+      "H3: Overnight and 24 hour care",
+      "H2: Which supports apply at each stage?",
+      "H2: A small, consistent team with nurse oversight",
+      "H2: NDIS funding for MND, and what happens after 65",
+      "H2: Starting quickly after diagnosis or discharge",
+      "H2: Working with your MND advisor, coordinator and clinic",
+      "H2: Planning for respiratory and swallowing risk",
+      "H2: Reviewing support as needs change",
+      "H2: MND support in Sydney and Perth",
+      "H2: MND care questions"
+    ],
+    "words": 1563,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.mndaustralia.org.au/info/find-services-support/types-of-help-at-home/",
+      "ok": true,
+      "title": "Types of help at home",
+      "meta": "",
+      "h1": "Types of help at home",
+      "headings": [
+        "H1: Types of help at home",
+        "H2: Domestic support",
+        "H2: Home maintenance",
+        "H2: Home modifications",
+        "H2: Transport",
+        "H2: Personal care",
+        "H2: Respite",
+        "H2: Social support",
+        "H2: Government financial support for services",
+        "H2: Super and insurance entitlements",
+        "H2: Keep in touch"
+      ],
+      "words": 1183,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.mnd.org.au/",
+      "ok": true,
+      "title": "MND Support & Care Organisation",
+      "meta": "MND Victoria is the only not-for-profit organisation that has provided direct care and support to Victorians living with MND and their loved ones since 1981.",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://supportnetwork.com.au/motor-neurone-disease-care/",
+      "ok": true,
+      "title": "Motor Neurone Disease Care | Support Network",
+      "meta": "Find practical help with personal care, communication and daily routines while living with motor neurone disease.",
+      "h1": "Motor Neurone Disease Care",
+      "headings": [
+        "H1: Motor Neurone Disease Care",
+        "H2: Support you can arrange",
+        "H3: Personal care and mobility",
+        "H3: Daily living",
+        "H3: Communication",
+        "H3: Clinical support",
+        "H2: Plan ahead for changes in support",
+        "H2: How Support Network works",
+        "H3: Sign up",
+        "H3: Search locally",
+        "H3: Discuss your needs",
+        "H3: Agree on support",
+        "H2: Paying for support",
+        "H3: Private payment",
+        "H3: NDIS",
+        "H3: Support at Home",
+        "H2: Motor Neurone Disease Care in Australia: Real Support for Real People",
+        "H2: The Reality of Living with MND — And Why Personalised Care Matters",
+        "H3: More than the Basic Care — Specialist MND Support That Really Matters",
+        "H3: Beyond Basic Care—Specialist MND Support That Truly Makes a Difference",
+        "H3: More Than Just Care—A Dynamic Approach That Moves With You",
+        "H3: Getting the Right Level of Care—Before You Need It",
+        "H3: We work differently.",
+        "H3: Breaking Through the System—Because You Deserve More Than Just Standard Care",
+        "H3: How Our MND Care Workers Assist with Daily Life—From Mobility to Mental Health",
+        "H3: Abyssal Precision Care with Industry-leading Credentials",
+        "H3: Helping with Daily Living—More Than Just Physical Assistance",
+        "H3: Mobility & Physical Support",
+        "H3: Medical & Clinical Assistance",
+        "H3: Emotional Support & Companionship",
+        "H3: MND Australia: The National Backbone of Support",
+        "H3: State-Based MND Associations: Local, Hands-On Support",
+        "H3: Practical Help for Families: Supporting Loved Ones with MND the Right Way",
+        "H3: But here’s what families should know: you’re not meant to go through this alone.",
+        "H3: The Reality of Family Caregiving—And Why Burnout is Inevitable Without Support",
+        "H3: The Signs These Strategies Aren’t Working",
+        "H3: Preventing Burnout: How Families Can Protect Each Other",
+        "H3: Book Respite Care — Before You Need It In A Panic",
+        "H3: Establish a Care Team — Because Caring for MND Is a Team Effort",
+        "H3: Seek Emotional Support — Because Caregivers Need It, Too"
+      ],
+      "words": 3519,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.luxecare.com.au/mnd-care-at-home-melbourne",
+      "ok": true,
+      "title": "MND Care at Home Melbourne | Luxe Care",
+      "meta": "Nurse-led MND care at home across Melbourne and the Mornington Peninsula. Cognitive support, safety monitoring and clinical medication management. Call 1300 674 886",
+      "h1": "MND Support at Home for People Living with Motor Neurone Disease",
+      "headings": [
+        "H1: MND Support at Home for People Living with Motor Neurone Disease",
+        "H2: Nurse-led, deeply personal care and support that honors the person, the home and the life within it",
+        "H2: Arrange a private consultation Call 1300 674 886",
+        "H2: MND and Support at Home",
+        "H3: Motor neurone disease (MND) is a group of neurological conditions in which the nerve cells that control the muscles ",
+        "H2: Types of Help at Home for People with MND",
+        "H3: We offer three main types of in-home help. You can use one, two or all three, and change the mix as your needs chang",
+        "H3: Respectful, unhurried help with daily routines, delivered by trained support workers who understand MND.",
+        "H3: Showering, bathing, toileting and continence care",
+        "H3: Dressing, grooming and skin care",
+        "H3: Safe transfers and repositioning, including ceiling and mobile hoists",
+        "H3: Help with eating and drinking that follows your speech pathologist&#39;s mealtime plan",
+        "H3: Medication prompts and support",
+        "H3: Morning, evening and overnight support",
+        "H3: Domestic Support Help with the household tasks that take the most energy, so you and your family can focus on each o",
+        "H3: Cleaning, vacuuming and bathroom cleaning",
+        "H3: Laundry, ironing and bed changes",
+        "H3: Meal preparation, including texture-modified meals",
+        "H3: Grocery shopping and errands",
+        "H3: Transport and company at appointments",
+        "H3: Social support and community access",
+        "H3: Home Maintenance",
+        "H3: Keep your home safe, accessible and comfortable as your mobility changes.",
+        "H3: Gardening, lawn mowing and yard tidying",
+        "H3: Minor repairs, light globes and smoke alarm checks",
+        "H3: Clearing pathways and removing trip hazards",
+        "H3: Gutter cleaning and window cleaning",
+        "H3: Help to coordinate ramps, rails and bathroom modifications",
+        "H3: Respite and Carer Support Family carers carry a large load. We provide in-home respite, from a few hours to overnigh",
+        "H3: ​",
+        "H2: Equipment and Assistive Technology for MND",
+        "H3: The right equipment protects your independence and your carers&#39; safety. Your occupational therapist, physiothera",
+        "H3: Mobility: walkers, manual and power wheelchairs, scooters",
+        "H3: Transfers and positioning: hoists, slide sheets, electric beds, pressure-care cushions and recliners",
+        "H3: Bathroom: shower chairs, commodes, grab rails",
+        "H3: Daily living: adaptive cutlery, cups and dressing aids",
+        "H3: Communication: text-to-speech apps, speech-generating devices, eye-gaze systems, voice banking and voice amplifiers",
+        "H3: Breathing support: non-invasive ventilation (for example BiPAP), prescribed by your respiratory team",
+        "H3: Home modifications: ramps, step-free showers, doorway widening",
+        "H3: How to Get Equipment"
+      ],
+      "words": 2557,
+      "faqs": 1,
+      "schemaTypes": [
+        "PropertyValue",
+        "AdministrativeArea",
+        "MedicalWebPage",
+        "WebSite",
+        "MedicalCondition",
+        "MedicalAudience",
+        "Service",
+        "ServiceChannel",
+        "ContactPoint",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.wishlist.org.au/blog/answers-to-your-questions-about-motor-neurone-disease",
+      "ok": true,
+      "title": "Answers to your questions about Motor Neurone Disease",
+      "meta": "",
+      "h1": "Latest News",
+      "headings": [
+        "H1: Latest News",
+        "H1: Answers to your questions about Motor Neurone Disease",
+        "H3: Follow Us!",
+        "H4: CONTACT US",
+        "H4: Enquiries & Donations",
+        "H4: Accommodation Enquiries (24 hours, 7 days a week )",
+        "H4: Address",
+        "H4: QUICK LINKS",
+        "H4: SITE INFO",
+        "H4: WISHLIST"
+      ],
+      "words": 769,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is the most decision-focused result in this set, with 7 FAQs, a stage-by-stage support table, nurse oversight, NDIS funding after 65 and an honest ventilator limit, but at 1,563 words it is shorter than Support Network (3,519) and Luxe Care (2,557). It has no schema, while Luxe Care uses 12 types including MedicalWebPage, Service and FAQPage, and it skips respite, communication technology and domestic or community supports that 2 to 3 competitors list.",
+    "scoreNow": 68,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers personal care, transfers, PEG feeding, nursing, overnight care, funding and coordination, but omits respite and carer support (3 of 4 content competitors), communication and assistive technology (2) and domestic and home support (2)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "'MND support at home', 'mnd support' and 'motor neurone disease support' appear verbatim, but 'support for motor neurone disease' (70) and 'mnd palliative care' (90) do not, and the title has no location."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 7 visible commercial FAQs against a competitor maximum of 1 (Luxe Care), though none covers respite or communication."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "At 1,563 words it is below Support Network (3,519) and Luxe Care (2,557) and above MND Australia (1,183), although it is more specific per section."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "There are 15 headings and 1 real need-to-support table, matching Luxe Care's 1 table. There is no repair-style decision table on hours or roster options."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while Luxe Care has 12 (MedicalWebPage, MedicalCondition, Service, FAQPage) and Support Network has 5."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page shows its NDIS registration ID 4-JCLD6XE and registered nurse oversight, but does not state the 10 years in business and shows no reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "MND support at home, defined answer-first",
+        "evidence": "Abundance Healthcare Group provides MND support at home in Sydney and Perth for people living with motor neurone disease."
+      },
+      {
+        "topic": "Stage-based care progression",
+        "evidence": "H2: Care that keeps pace as MND progresses"
+      },
+      {
+        "topic": "Personal care and mobility with equipment training",
+        "evidence": "H3: Early stage: personal care and mobility"
+      },
+      {
+        "topic": "Swallowing changes and PEG feeding",
+        "evidence": "H3: Swallowing changes and PEG feeding"
+      },
+      {
+        "topic": "Overnight and 24 hour care with honest staffing limits",
+        "evidence": "H3: Overnight and 24 hour care"
+      },
+      {
+        "topic": "Need to support type table",
+        "evidence": "H2: Which supports apply at each stage?"
+      },
+      {
+        "topic": "NDIS funding and the over 65 aged care pathway",
+        "evidence": "H2: NDIS funding for MND, and what happens after 65"
+      },
+      {
+        "topic": "Respiratory and swallowing risk planning, ventilator limit stated",
+        "evidence": "H2: Planning for respiratory and swallowing risk"
+      },
+      {
+        "topic": "Working with MND association advisors, coordinators and clinics",
+        "evidence": "H2: Working with your MND advisor, coordinator and clinic"
+      },
+      {
+        "topic": "Commercial FAQ set",
+        "evidence": "H2: MND care questions (7 questions)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Schema markup (MedicalWebPage, Service, FAQPage, BreadcrumbList)",
+        "why": "0 types on our page against 12 on Luxe Care and 5 on Support Network. The FAQPage markup should mirror the 7 visible FAQs.",
+        "keywords": [
+          "mnd support at home motor neurone disease"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Respite and support for family carers",
+        "why": "MND Australia, Support Network and Luxe Care all have a respite or carer section. Our page mentions it in only one sentence.",
+        "keywords": [
+          "motor neurone disease support",
+          "mnd support"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Communication and assistive technology support",
+        "why": "Luxe Care lists eye-gaze, speech-generating devices and voice banking. Support Network has a Communication H3. Our page covers this only in a table row.",
+        "keywords": [
+          "support for motor neurone disease"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Community access, social support and transport",
+        "why": "MND Australia, Support Network and Luxe Care cover social support or transport. Mention it briefly and link to /services/participate-in-community.",
+        "keywords": [
+          "support for motor neurone disease"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Domestic support and help around the home",
+        "why": "MND Australia and Luxe Care have domestic support and home maintenance sections. Only add this if the client confirms it offers these NDIS supports.",
+        "keywords": [
+          "motor neurone disease support"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Palliative and end of life care at home alongside the palliative team",
+        "why": "'mnd palliative care' and 'motor neurone disease palliative care' have 90 searches each, and no competitor page covers this well. The client must confirm what it offers before any claim is made.",
+        "keywords": [
+          "mnd palliative care",
+          "motor neurone disease palliative care"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Emotional support and carer burnout",
+        "why": "Support Network has 4 H3s on family burnout and emotional support. Our page has one paragraph.",
+        "keywords": [
+          "motor neurone disease support"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Equipment and home modifications the team works with",
+        "why": "Luxe Care has a full equipment section and MND Australia covers home modifications. Our page mentions only the shower chair and hoist.",
+        "keywords": [
+          "support for motor neurone disease"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and trust proof",
+        "why": "Support Network and Luxe Care lead with credentials. Our page does not state the 10 years in business and shows no real reviews.",
+        "keywords": [
+          "mnd support"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "One-sentence definition of MND near the top",
+        "why": "Luxe Care opens with a definition of MND. Rule 2.21 requires the core entity to be defined in one plain sentence.",
+        "keywords": [
+          "motor neurone disease support"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "mnd support at home motor neurone disease",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "support for motor neurone disease",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: How we support people living with MND (first sentence)"
+      },
+      {
+        "keyword": "motor neurone disease support",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2: MND support in Sydney and Perth, and the new respite section"
+      },
+      {
+        "keyword": "mnd support",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "meta description and new carer support section"
+      },
+      {
+        "keyword": "mnd palliative care",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section on palliative care alongside the treating team (only once the client confirms it)"
+      },
+      {
+        "keyword": "motor neurone disease palliative care",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on working with palliative care teams (only once the client confirms it)"
+      },
+      {
+        "keyword": "motor neuron disease patients",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "communication section, as a natural phrase"
+      }
+    ],
+    "recommended": {
+      "title": "Motor Neurone Disease MND Support at Home Sydney | Abundance",
+      "meta": "MND support at home in Sydney and Perth: personal care, PEG feeding and overnight care, led by a registered nurse and reviewed as motor neurone disease changes.",
+      "h1": "MND Support at Home for People Living with Motor Neurone Disease"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How we support people living with MND",
+        "what": "Open with a one-sentence plain definition of motor neurone disease, then work 'support for motor neurone disease' into the answer-first lead."
+      },
+      {
+        "action": "add",
+        "section": "Respite and support for family carers",
+        "what": "Explain in-home respite shifts and rostering that lets carers rest, using only supports the client confirms. Expand the existing 'MND support for families' paragraph into this section."
+      },
+      {
+        "action": "add",
+        "section": "Communication as speech changes",
+        "what": "Describe how workers learn each person's device, eye-gaze system or alphabet board from the speech pathologist. Explain why a consistent team keeps communication easier."
+      },
+      {
+        "action": "add",
+        "section": "Equipment and home set-up we work with",
+        "what": "List the equipment workers are trained on as the occupational therapist introduces it, such as shower chairs, hoists, slide sheets and electric beds. Make clear that the therapists prescribe it."
+      },
+      {
+        "action": "add",
+        "section": "Staying connected outside the home",
+        "what": "Briefly cover community access and social support for people with MND, then mention it briefly and link to /services/participate-in-community."
+      },
+      {
+        "action": "add",
+        "section": "Care alongside your palliative team",
+        "what": "Only after the client confirms the scope, state how workers support comfort and routines alongside the palliative care team, using the term 'mnd palliative care'."
+      },
+      {
+        "action": "improve",
+        "section": "A small, consistent team with nurse oversight",
+        "what": "Add the 10 years in business and the NDIS registration. Add real Google reviews from MND families only if they exist. Mention nursing briefly and link to /services/community-nursing-care."
+      },
+      {
+        "action": "improve",
+        "section": "Starting quickly after diagnosis or discharge",
+        "what": "Keep the ward assessment line, but mention hospital discharge briefly and link to /for-referrers/hospital-discharge-planners rather than expanding it here."
+      },
+      {
+        "action": "improve",
+        "section": "Working with your MND advisor, coordinator and clinic",
+        "what": "Mention briefly and link to /for-referrers/mnd-coordinators with its exact anchor 'For MND Coordinators'. Link the PEG and high intensity reference to /blog/ndis-high-intensity-support-criteria."
+      },
+      {
+        "action": "improve",
+        "section": "MND care questions",
+        "what": "Add FAQs on respite and on communication devices. Add MedicalWebPage, Service, BreadcrumbList and FAQPage schema that mirrors all visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is MND covered by the NDIS?",
+        "a": "Yes, for people who apply before they turn 65 and meet the access requirements. MND is a permanent and progressive condition. The NDIS funds reasonable and necessary supports related to the disability, such as personal care, equipment, therapy and nursing. People who are 65 or over when they first seek support use the aged care system instead."
+      },
+      {
+        "q": "Do your workers manage PEG feeding at home?",
+        "a": "Yes. Workers are trained in enteral feeding and then on the person's own feeding regime, and a registered nurse signs them off before they work alone. The nurse handles tube problems and reviews the stoma site, so families know clinical issues go to a qualified nurse rather than a support worker."
+      },
+      {
+        "q": "Can you provide 24 hour care for MND?",
+        "a": "Sometimes. Round the clock rosters need several trained workers living near the person, so we confirm them case by case and tell you early if we cannot cover the hours. We answer every enquiry within one business day, and we do not accept a roster we cannot sustain."
+      },
+      {
+        "q": "Do you provide ventilator support for people with MND?",
+        "a": "No. We do not currently provide ventilator support, including day to day support for non-invasive ventilation as a high intensity task. If breathing support is part of the plan, or likely to be, tell us at referral so everyone is clear about what we can and cannot cover."
+      },
+      {
+        "q": "How quickly can MND support at home increase?",
+        "a": "Hours can increase as soon as the plan funds them and we have workers available. When function changes, tell us straight away. Our registered nurse reassesses, updates the written plan and retrains workers, and the coordinator can use that report to request an NDIS plan reassessment."
+      },
+      {
+        "q": "Can you work alongside MND NSW or MNDAWA?",
+        "a": "Yes. We work alongside whichever MND association advisor supports you, as well as the support coordinator, the multidisciplinary MND clinic and the GP. Their guidance informs our plans and we report back when something changes. We have no formal arrangement with either organisation."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "luxecare.com.au",
+        "note": "Uses 12 schema types including MedicalWebPage, MedicalCondition and FAQPage, and lists equipment and communication technology in detail."
+      },
+      {
+        "domain": "supportnetwork.com.au",
+        "note": "At 3,519 words it covers family burnout, emotional support, respite and payment options in far more depth than our page."
+      },
+      {
+        "domain": "mndaustralia.org.au",
+        "note": "Lays out every type of help at home, including domestic support, home maintenance, transport, respite and social support, as clear H2 sections."
+      },
+      {
+        "domain": "mnd.org.au",
+        "note": "Ranks on organisational authority for MND support despite returning no crawlable headings or content."
+      },
+      {
+        "domain": "wishlist.org.au",
+        "note": "Ranks with a short 769-word question-answer article, which shows how much demand there is for plain answers about MND."
+      }
+    ]
+  },
+  "aiUsd": 0.1851,
+  "reportAt": "2026-12-28T23:22:27.346Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
