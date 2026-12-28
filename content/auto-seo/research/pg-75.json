@@ -2,9 +2,9 @@
   "pageId": "pg-75",
   "path": "/clinical-capabilities",
   "keyword": "clinical capabilities complex care nursing",
-  "createdAt": "2026-12-21T23:17:35.674Z",
+  "createdAt": "2026-12-28T23:02:48.977Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585943",
+  "serpTaskId": "se:249595468",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -18,42 +18,42 @@
       "position": 1
     },
     {
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/nin.12633",
-      "domain": "onlinelibrary.wiley.com",
-      "title": "Finding meaning in complex care nursing in a hospital setting",
-      "position": 3
-    },
-    {
       "url": "https://www.vu.edu.au/courses/units/nursing-and-complex-care-hnb3141",
       "domain": "vu.edu.au",
-      "title": "Nursing and Complex Care - HNB3141",
-      "position": 4
+      "title": "HNB3141 - Nursing and Complex Care",
+      "position": 2
     },
     {
-      "url": "https://completenursing.com.au/what-is-complex-care/",
-      "domain": "completenursing.com.au",
-      "title": "What Is Complex Care? High Intensity NDIS Support ...",
+      "url": "https://www.cnsa.org.au/asset/5A8E8267-290E-4F37-9EBBC59BE06315D4/?noRedirect=true",
+      "domain": "cnsa.org.au",
+      "title": "Australian Cancer Nursing Capability Framework",
       "position": 6
     },
     {
-      "url": "https://www.qut.edu.au/study/unit?unitCode=NSN913",
-      "domain": "qut.edu.au",
-      "title": "Unit - NSN913 Nursing Therapeutics 4: Complex Care",
+      "url": "https://agedcaredecisions.com.au/support-at-home-clinical-care/",
+      "domain": "agedcaredecisions.com.au",
+      "title": "Receiving Complex Clinical Care While Remaining at Home",
       "position": 8
+    },
+    {
+      "url": "https://supportedcare.au/complex-care",
+      "domain": "supportedcare.au",
+      "title": "Complex Care & High Intensity Support | Nurse-Led NDIS ...",
+      "position": 10
     }
   ],
   "keywords": [],
-  "costUsd": 0.048,
+  "costUsd": 0.024,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585943",
+  "seTaskId": "249595468",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T23:21:08.923Z",
+    "at": "2026-12-28T23:06:27.754Z",
     "rows": [
       {
         "position": 1,
@@ -64,59 +64,59 @@
       },
       {
         "position": 2,
-        "url": "https://www.clinicalexcellence.qld.gov.au/improvement-exchange/extended-nursing-capability-beyond-traditional-boundaries",
-        "domain": "clinicalexcellence.qld.gov.au",
-        "title": "Extended Nursing Capability Beyond Traditional Boundaries",
-        "kind": "directory"
+        "url": "https://www.vu.edu.au/courses/units/nursing-and-complex-care-hnb3141",
+        "domain": "vu.edu.au",
+        "title": "HNB3141 - Nursing and Complex Care",
+        "kind": "competitor"
       },
       {
         "position": 3,
-        "url": "https://onlinelibrary.wiley.com/doi/10.1111/nin.12633",
-        "domain": "onlinelibrary.wiley.com",
-        "title": "Finding meaning in complex care nursing in a hospital setting",
-        "kind": "competitor"
-      },
-      {
-        "position": 4,
-        "url": "https://www.vu.edu.au/courses/units/nursing-and-complex-care-hnb3141",
-        "domain": "vu.edu.au",
-        "title": "Nursing and Complex Care - HNB3141",
-        "kind": "competitor"
-      },
-      {
-        "position": 5,
-        "url": "https://abundancehealthcaregroup.com.au/clinical-capabilities/",
-        "domain": "abundancehealthcaregroup.com.au",
-        "title": "Clinical Capabilities, Complex Care Nursing",
-        "kind": "own"
-      },
-      {
-        "position": 6,
-        "url": "https://completenursing.com.au/what-is-complex-care/",
-        "domain": "completenursing.com.au",
-        "title": "What Is Complex Care? High Intensity NDIS Support ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 7,
         "url": "https://www.goldcoast.health.qld.gov.au/referrals/services/complex-care-nurse-navigation-complex-discharge-service",
         "domain": "goldcoast.health.qld.gov.au",
         "title": "Complex Care (Nurse Navigation / Complex Discharge ...",
         "kind": "directory"
       },
       {
-        "position": 8,
-        "url": "https://www.qut.edu.au/study/unit?unitCode=NSN913",
-        "domain": "qut.edu.au",
-        "title": "Unit - NSN913 Nursing Therapeutics 4: Complex Care",
+        "position": 4,
+        "url": "https://abundancehealthcaregroup.com.au/blog/what-complex-care-means-ndis-plan/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "What Complex Care Means in an NDIS Plan",
+        "kind": "own"
+      },
+      {
+        "position": 5,
+        "url": "https://www.clinicalexcellence.qld.gov.au/improvement-exchange/extended-nursing-capability-beyond-traditional-boundaries",
+        "domain": "clinicalexcellence.qld.gov.au",
+        "title": "Extended Nursing Capability Beyond Traditional Boundaries",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.cnsa.org.au/asset/5A8E8267-290E-4F37-9EBBC59BE06315D4/?noRedirect=true",
+        "domain": "cnsa.org.au",
+        "title": "Australian Cancer Nursing Capability Framework",
         "kind": "competitor"
       },
       {
-        "position": 9,
+        "position": 7,
+        "url": "https://www.health.vic.gov.au/health-system-design-planning/service-capability-frameworks-for-victoria-hs",
+        "domain": "health.vic.gov.au",
+        "title": "Service capability frameworks for Victoria",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
         "url": "https://agedcaredecisions.com.au/support-at-home-clinical-care/",
         "domain": "agedcaredecisions.com.au",
         "title": "Receiving Complex Clinical Care While Remaining at Home",
         "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.heti.nsw.gov.au/education-and-training/our-focus-areas/nursing-and-midwifery/emergency-nursing-capability-framework",
+        "domain": "heti.nsw.gov.au",
+        "title": "Emergency Nursing Capability Framework",
+        "kind": "directory"
       },
       {
         "position": 10,
@@ -127,37 +127,37 @@
       },
       {
         "position": 11,
-        "url": "https://qhacs.com.au/complex-care/",
-        "domain": "qhacs.com.au",
-        "title": "Complex Care | QHACS | Brisbane | Gold Coast | Logan",
-        "kind": "competitor"
-      },
-      {
-        "position": 12,
-        "url": "https://www.heti.nsw.gov.au/education-and-training/our-focus-areas/nursing-and-midwifery/emergency-nursing-capability-framework",
-        "domain": "heti.nsw.gov.au",
-        "title": "Emergency Nursing Capability Framework",
-        "kind": "directory"
-      },
-      {
-        "position": 13,
         "url": "https://havencare.com.au/blog/vital-role-of-registered-nurses-in-complex-care/",
         "domain": "havencare.com.au",
         "title": "The Vital Role of Registered Nurses in Complex Care",
         "kind": "competitor"
       },
       {
-        "position": 14,
+        "position": 12,
+        "url": "https://keypointcaresolutions.au/services/complex-care/",
+        "domain": "keypointcaresolutions.au",
+        "title": "NDIS High Intensity Support in Cranbourne | Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
         "url": "https://erh.org.au/wp-content/uploads/2018/02/0292-Clinical-Nurse-Consultant-Complex-Care-Position-Description.pdf",
         "domain": "erh.org.au",
         "title": "Clinical Nurse Consultant A/B – Complex Care",
         "kind": "competitor"
       },
       {
+        "position": 14,
+        "url": "https://members.acn.edu.au/Public/Public/cpd-centre/CPD-Centre-View.aspx?CPDID=506&iProductCode=CPD003846&Category=CPD",
+        "domain": "members.acn.edu.au",
+        "title": "Aged Care Nursing Capability Standards Bundle",
+        "kind": "competitor"
+      },
+      {
         "position": 15,
-        "url": "https://acmhn.org/Web/Resources/Capabilities-Framework.aspx",
-        "domain": "acmhn.org",
-        "title": "Capabilities Framework - ACMHN",
+        "url": "https://carevo.com.au/services/complex-care",
+        "domain": "carevo.com.au",
+        "title": "Complex Care Nursing at Home in Australia",
         "kind": "competitor"
       },
       {
@@ -169,170 +169,170 @@
       },
       {
         "position": 17,
-        "url": "https://crosscaregroup.com.au/services/complex-care/",
-        "domain": "crosscaregroup.com.au",
-        "title": "Complex Care Nursing: Gold Coast, Brisbane & Logan | CCG",
-        "kind": "competitor"
-      },
-      {
-        "position": 18,
-        "url": "https://keypointcaresolutions.au/services/complex-care/",
-        "domain": "keypointcaresolutions.au",
-        "title": "NDIS High Intensity Support in Cranbourne | Complex Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 19,
         "url": "https://www.sciencedirect.com/science/article/pii/S0260691724001503",
         "domain": "sciencedirect.com",
         "title": "The concept of capability in pre-registration nursing ...",
         "kind": "competitor"
       },
       {
-        "position": 20,
-        "url": "https://members.acn.edu.au/Public/Public/cpd-centre/cpd-view.aspx?CPDID=506&iProductCode=CPD003846&Category=CPD",
-        "domain": "members.acn.edu.au",
-        "title": "Aged Care Nursing Capability Standards Bundle",
+        "position": 18,
+        "url": "https://acmhn.org/Web/Resources/Capabilities-Framework.aspx",
+        "domain": "acmhn.org",
+        "title": "Capabilities Framework - ACMHN",
         "kind": "competitor"
       },
       {
-        "position": 21,
-        "url": "https://www.routeshealthcare.com/complex-care/what-is-complex-care",
-        "domain": "routeshealthcare.com",
-        "title": "What is Complex Care? Specialised Healthcare Support",
-        "kind": "competitor"
-      },
-      {
-        "position": 22,
+        "position": 19,
         "url": "https://metaabilitycare.com.au/services/complex-clinical-care",
         "domain": "metaabilitycare.com.au",
         "title": "Complex Clinical Care | Meta Ability Care",
         "kind": "competitor"
       },
       {
-        "position": 23,
-        "url": "https://www.ghca.com.au/disability-services/complex-care/",
-        "domain": "ghca.com.au",
-        "title": "Complex Care Support for NDIS Participants | GHCA",
+        "position": 20,
+        "url": "https://www.acu.edu.au/handbook/handbook-2022/unit/nrsg633",
+        "domain": "acu.edu.au",
+        "title": "NRSG633 - Clinical Nursing",
         "kind": "competitor"
       },
       {
-        "position": 24,
-        "url": "https://handbook.cqu.edu.au/he/units/view/NURS13141",
-        "domain": "handbook.cqu.edu.au",
-        "title": "Acute Alterations in Health in Complex Care Environments",
-        "kind": "competitor"
-      },
-      {
-        "position": 25,
+        "position": 21,
         "url": "https://www.health.vic.gov.au/media/23740",
         "domain": "health.vic.gov.au",
         "title": "Service capability frameworks in Victoria",
         "kind": "directory"
       },
       {
-        "position": 26,
+        "position": 22,
+        "url": "https://www.routeshealthcare.com/complex-care/what-is-complex-care",
+        "domain": "routeshealthcare.com",
+        "title": "What is Complex Care? Specialised Healthcare Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
         "url": "https://abilitynursingcare.com.au/complex-nursing/",
         "domain": "abilitynursingcare.com.au",
         "title": "Complex Nursing",
         "kind": "competitor"
       },
       {
-        "position": 27,
-        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+governance+and+leadership/clinical+services+capability+framework/clinical+services+capability+framework",
-        "domain": "sahealth.sa.gov.au",
-        "title": "Clinical Services Capability Framework",
-        "kind": "directory"
-      },
-      {
-        "position": 28,
-        "url": "https://www.youtube.com/watch?v=eyXTteKSJPQ",
-        "domain": "youtube.com",
-        "title": "The Blueprint for Complex Care",
-        "kind": "directory"
-      },
-      {
-        "position": 29,
-        "url": "https://supportnetwork.com.au/complex-care/",
-        "domain": "supportnetwork.com.au",
-        "title": "Complex Care | Complex Support Needs",
-        "kind": "competitor"
-      },
-      {
-        "position": 30,
-        "url": "https://www.cnsa.org.au/resource/capability-and-competency-what-is-the-difference.html",
-        "domain": "cnsa.org.au",
-        "title": "Capability and competency: what is the difference?",
-        "kind": "competitor"
-      },
-      {
-        "position": 31,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27356327",
-        "domain": "pubmed.ncbi.nlm.nih.gov",
-        "title": "The Clinical Services Capability Framework",
-        "kind": "competitor"
-      },
-      {
-        "position": 32,
-        "url": "https://leorahealth.com.au/what-is-complex-care-or-high-care/",
-        "domain": "leorahealth.com.au",
-        "title": "What is complex care?",
-        "kind": "competitor"
-      },
-      {
-        "position": 33,
-        "url": "https://www.health.vic.gov.au/allied-health-workforce/credentialling-competency-and-capability-framework",
-        "domain": "health.vic.gov.au",
-        "title": "Credentialling, competency and capability framework",
-        "kind": "directory"
-      },
-      {
-        "position": 34,
-        "url": "https://www.agedcarequality.gov.au/strengthened-quality-standards/clinical-care/comprehensive-care",
-        "domain": "agedcarequality.gov.au",
-        "title": "Outcome 5.4: Comprehensive care",
-        "kind": "directory"
-      },
-      {
-        "position": 35,
-        "url": "https://www.clinicalexcellence.qld.gov.au/improvement-exchange/enhancing-care-for-vulnerable-patients-with-complex-needs",
-        "domain": "clinicalexcellence.qld.gov.au",
-        "title": "Enhancing care for vulnerable patients with complex needs",
-        "kind": "directory"
-      },
-      {
-        "position": 36,
-        "url": "https://www.griffith.edu.au/study/courses/complex-clinical-care-3803NRS",
-        "domain": "griffith.edu.au",
-        "title": "Complex Clinical Care - 3803NRS",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://www.safetyandquality.gov.au/resources/components-comprehensive-care-plan-information-clinicians",
-        "domain": "safetyandquality.gov.au",
-        "title": "Components of the comprehensive care plan - Information for ...",
-        "kind": "directory"
-      },
-      {
-        "position": 38,
+        "position": 24,
         "url": "https://contractcaresupport.com.au/services/nursing-and-complex-care",
         "domain": "contractcaresupport.com.au",
         "title": "Nursing and complex care · ContractCare",
         "kind": "competitor"
       },
       {
-        "position": 39,
-        "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0019/202906/329e8bc1a205918664fab97fe4b0404f7f69fdfd.pdf",
-        "domain": "childrens.health.qld.gov.au",
-        "title": "Child Development Clinical Capabilities Framework",
+        "position": 25,
+        "url": "https://leorahealth.com.au/what-is-complex-care-or-high-care/",
+        "domain": "leorahealth.com.au",
+        "title": "What is complex care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://handsforcommunity.com.au/blog/what-is-complex-nursing-care/",
+        "domain": "handsforcommunity.com.au",
+        "title": "What Is Complex Nursing Care? Services, Support & Benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=eyXTteKSJPQ",
+        "domain": "youtube.com",
+        "title": "The Blueprint for Complex Care",
         "kind": "directory"
       },
       {
-        "position": 40,
+        "position": 28,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27356327",
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "title": "The Clinical Services Capability Framework",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
         "url": "https://www.wolterskluwer.com/en-au/solutions/lippincott-solutions/improve-competency-clinical-practice-ability-framework",
         "domain": "wolterskluwer.com",
         "title": "Support nurses and improve competency with the Clinical ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/resources/clinical+services+capability+framework+-+fundamentals+of+the+framework",
+        "domain": "sahealth.sa.gov.au",
+        "title": "Clinical services capability framework",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.griffith.edu.au/study/courses/complex-clinical-care-3803NRS",
+        "domain": "griffith.edu.au",
+        "title": "Complex Clinical Care - 3803NRS",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.clinicalexcellence.qld.gov.au/improvement-exchange/enhancing-care-for-vulnerable-patients-with-complex-needs",
+        "domain": "clinicalexcellence.qld.gov.au",
+        "title": "Enhancing care for vulnerable patients with complex needs",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://www.agedcarequality.gov.au/strengthened-quality-standards/clinical-care",
+        "domain": "agedcarequality.gov.au",
+        "title": "Standard 5: Clinical care",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://anmf.org.au/resources/digital-health/digital-capability-framework/",
+        "domain": "anmf.org.au",
+        "title": "Digital Capability Framework",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/comprehensive-care-standard/further-information",
+        "domain": "safetyandquality.gov.au",
+        "title": "Further information on comprehensive care",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://documents.parliament.qld.gov.au/tp/2022/5722T326-F111.pdf",
+        "domain": "documents.parliament.qld.gov.au",
+        "title": "Clinical services capability framewoi:kw3,2......",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://training.gov.au/TrainingComponentFiles/HLT/HLTENN005_R3.pdf",
+        "domain": "training.gov.au",
+        "title": "HLTENN005 Contribute to nursing care of a person with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://abundancehealthcaregroup.com.au/clinical-capabilities/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "Clinical Capabilities, Complex Care Nursing",
+        "kind": "own"
+      },
+      {
+        "position": 39,
+        "url": "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/From-competence-to-capability-a-study/991012821586602368",
+        "domain": "researchportal.scu.edu.au",
+        "title": "a study of nurse practitioners in clinical practice",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.unisc.edu.au/study/courses-and-programs/courses/course-library/nur/nur331-contexts-of-practice-complex-care",
+        "domain": "unisc.edu.au",
+        "title": "NUR331 Contexts of Practice: Complex Care",
         "kind": "competitor"
       },
       {
@@ -344,31 +344,31 @@
       },
       {
         "position": 42,
-        "url": "https://documents.parliament.qld.gov.au/tp/2012/5412T819.pdf",
-        "domain": "documents.parliament.qld.gov.au",
-        "title": "Attachments to Service Profi es",
-        "kind": "directory"
+        "url": "https://www.apna.asn.au/hub/primary-times-articles/2017-primary-times-articles/enabling-primary-health-care-nurses-to-work-at-full-capacity-and-within-scope",
+        "domain": "apna.asn.au",
+        "title": "https",
+        "kind": "competitor"
       },
       {
         "position": 43,
-        "url": "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/From-competence-to-capability-a-study/991012821586602368",
-        "domain": "researchportal.scu.edu.au",
-        "title": "a study of nurse practitioners in clinical practice",
+        "url": "https://supportnetwork.com.au/complex-care/",
+        "domain": "supportnetwork.com.au",
+        "title": "Complex Care Services",
         "kind": "competitor"
       },
       {
         "position": 44,
-        "url": "https://unityability.com/what-is-complex-care-ndis/",
-        "domain": "unityability.com",
-        "title": "What Is Complex Care Under the NDIS?",
+        "url": "https://empowermentcaresupport.com.au/complex-nursing-care/",
+        "domain": "empowermentcaresupport.com.au",
+        "title": "Complex Nursing Care | Skilled NDIS ...",
         "kind": "competitor"
       },
       {
         "position": 45,
-        "url": "https://www.conceptcare.com.au/services/complex-care/",
-        "domain": "conceptcare.com.au",
-        "title": "Complex Care Service Provider | High Care Disability",
-        "kind": "competitor"
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0027/150768/complexcarefull1.pdf",
+        "domain": "health.qld.gov.au",
+        "title": "Complexity and health care: health practitioner workforce ...",
+        "kind": "directory"
       },
       {
         "position": 46,
@@ -379,65 +379,65 @@
       },
       {
         "position": 47,
-        "url": "https://www.unisc.edu.au/study/courses-and-programs/courses/course-library/nur/nur331-contexts-of-practice-complex-care",
-        "domain": "unisc.edu.au",
-        "title": "NUR331 Contexts of Practice: Complex Care",
-        "kind": "competitor"
-      },
-      {
-        "position": 48,
-        "url": "https://empowermentcaresupport.com.au/complex-nursing-care/",
-        "domain": "empowermentcaresupport.com.au",
-        "title": "Complex Nursing Care | Skilled NDIS ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 49,
         "url": "https://bridgeability.com.au/services/community-nursing-care",
         "domain": "bridgeability.com.au",
         "title": "Community Nursing Care",
         "kind": "competitor"
       },
       {
-        "position": 50,
-        "url": "https://www.clinicalkey.com.au/nursing/playcontent/1-s2.0-S1559776822000317",
-        "domain": "clinicalkey.com.au",
-        "title": "Page loading for Nursing",
+        "position": 48,
+        "url": "https://www.conceptcare.com.au/services/complex-care/",
+        "domain": "conceptcare.com.au",
+        "title": "Complex Care Service Provider | High Care Disability",
         "kind": "competitor"
       },
       {
-        "position": 51,
+        "position": 49,
         "url": "https://www.youtube.com/watch?v=YaB2uKcRRPE",
         "domain": "youtube.com",
         "title": "Clinical Nursing",
         "kind": "directory"
       },
       {
-        "position": 52,
-        "url": "https://www.apna.asn.au/hub/primary-times-articles/2017-primary-times-articles/enabling-primary-health-care-nurses-to-work-at-full-capacity-and-within-scope",
-        "domain": "apna.asn.au",
-        "title": "https",
-        "kind": "competitor"
-      },
-      {
-        "position": 53,
+        "position": 50,
         "url": "https://www.rch.org.au/uploadedFiles/Main/Content/nursing-education/chapter-1-nursing-competency-workbook.pdf",
         "domain": "rch.org.au",
         "title": "chapter-1-nursing-competency-workbook. ...",
         "kind": "competitor"
       },
       {
-        "position": 54,
+        "position": 51,
         "url": "https://heraldhealthcare.com.au/services/complex-care-community-nursing/",
         "domain": "heraldhealthcare.com.au",
         "title": "Complex Care & Community Nursing",
         "kind": "competitor"
       },
       {
-        "position": 55,
+        "position": 52,
+        "url": "https://hnc.org.au/health-professionals/education-events/training-opportunities/capacity-building-program/",
+        "domain": "hnc.org.au",
+        "title": "Building Nurse Capacity",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.agedcaremadeeasy.com.au/clinical-care-what-does-it-cover/",
+        "domain": "agedcaremadeeasy.com.au",
+        "title": "Clinical Care What Does It Cover?, And How It Is Now Fully ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
         "url": "https://www.wholecaresolutions.com.au/services/complex-care",
         "domain": "wholecaresolutions.com.au",
         "title": "Complex Care - Whole Care Solutions NDIS Platform",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.clinicalkey.com.au/nursing/dura/browse/bookChapter/3-s2.0-C20240000276",
+        "domain": "clinicalkey.com.au",
+        "title": "Page loading for Nursing",
         "kind": "competitor"
       },
       {
@@ -449,295 +449,295 @@
       },
       {
         "position": 57,
-        "url": "https://supportpoint.au/clinical-nursing-and-complex-care/",
-        "domain": "supportpoint.au",
-        "title": "NDIS Clinical Nursing and Complex Care Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 58,
         "url": "https://www.communitycarersnsw.com.au/complex-care-and-community-nursing",
         "domain": "communitycarersnsw.com.au",
         "title": "Complex Care and Community Nursing",
         "kind": "competitor"
       },
       {
-        "position": 59,
-        "url": "https://supportedindependentliving.com.au/complex-care/",
-        "domain": "supportedindependentliving.com.au",
-        "title": "NDIS Complex Care - Supported Independent Living",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
+        "position": 58,
         "url": "https://nationalchoicecare.com.au/services/specialist-care/complex-care",
         "domain": "nationalchoicecare.com.au",
         "title": "Complex Care at Home - National Choice Care",
         "kind": "competitor"
       },
       {
-        "position": 61,
+        "position": 59,
         "url": "https://www.researchgate.net/publication/257517751_Community_Nursing_Care_for_Clients_with_Chronic_and_Complex_Conditions",
         "domain": "researchgate.net",
         "title": "Community Nursing Care for Clients with Chronic and ...",
         "kind": "competitor"
       },
       {
+        "position": 60,
+        "url": "https://www.carealliance.com.au/videos/high-intensity-support",
+        "domain": "carealliance.com.au",
+        "title": "Complex care, done properly",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.accypn.org.au/content.cfm?page_id=3008830&current_category_code=26254&leca=2987",
+        "domain": "accypn.org.au",
+        "title": "https://www.accypn.org.au/content.cfm?page_id=3008...",
+        "kind": "competitor"
+      },
+      {
         "position": 62,
-        "url": "https://www.agedcaremadeeasy.com.au/clinical-care-what-does-it-cover/",
-        "domain": "agedcaremadeeasy.com.au",
-        "title": "Clinical Care What Does It Cover?, And How It Is Now Fully ...",
+        "url": "https://continuitycare.com.au/community-nursing/",
+        "domain": "continuitycare.com.au",
+        "title": "Community Nursing Queensland - Continuity Care",
         "kind": "competitor"
       },
       {
         "position": 63,
+        "url": "https://supportedindependentliving.com.au/complex-care/",
+        "domain": "supportedindependentliving.com.au",
+        "title": "NDIS Complex Care - Supported Independent Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.youtube.com/watch?v=dULQMioYvJM",
+        "domain": "youtube.com",
+        "title": "Residential aged care 24/7 registered nurse responsibility",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
         "url": "https://www.cena.org.au/public/118/files/Research/Participant-Info-Sheet_final_CNS-Role.pdf",
         "domain": "cena.org.au",
         "title": "Participant-Info-Sheet_final_CNS-Role.pdf",
         "kind": "competitor"
       },
       {
-        "position": 64,
-        "url": "https://hw.qld.gov.au/clinicians-hub/",
-        "domain": "hw.qld.gov.au",
-        "title": "Clinicians Hub",
+        "position": 66,
+        "url": "https://supportpoint.au/clinical-nursing-and-complex-care/",
+        "domain": "supportpoint.au",
+        "title": "NDIS Clinical Nursing and Complex Care Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/resources/sa+health+nursing+and+midwifery+capability+development+framework",
+        "domain": "sahealth.sa.gov.au",
+        "title": "Nursing and Midwifery Capability Development Framework",
         "kind": "directory"
       },
       {
-        "position": 65,
+        "position": 68,
+        "url": "https://www.health.vic.gov.au/allied-health-workforce/credentialling-competency-and-capability-framework",
+        "domain": "health.vic.gov.au",
+        "title": "Credentialling, competency and capability framework",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
         "url": "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0006/937959/WHIN-Framework-2024-2029.pdf",
         "domain": "heti.nsw.gov.au",
         "title": "Wellbeing Nurse Capability Framework 2024-2029 - HETI",
         "kind": "directory"
       },
       {
-        "position": 66,
-        "url": "https://hellocaptaink.com.au/comprehensive-nursing-assessment/",
-        "domain": "hellocaptaink.com.au",
-        "title": "Comprehensive Nursing Assessment Service Perth",
-        "kind": "competitor"
+        "position": 70,
+        "url": "https://www.agedcarequality.gov.au/strengthened-quality-standards/clinical-care/comprehensive-care",
+        "domain": "agedcarequality.gov.au",
+        "title": "Outcome 5.4: Comprehensive care",
+        "kind": "directory"
       },
       {
-        "position": 67,
+        "position": 71,
+        "url": "https://www.safetyandquality.gov.au/resources/components-comprehensive-care-plan-information-clinicians",
+        "domain": "safetyandquality.gov.au",
+        "title": "Components of the comprehensive care plan - Information for ...",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
         "url": "https://aci.health.nsw.gov.au/palliative-care/blueprint/essential-components/6",
         "domain": "aci.health.nsw.gov.au",
         "title": "Essential Component 6 | Palliative Care Blueprint",
         "kind": "directory"
       },
       {
-        "position": 68,
-        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/comprehensive-care-standard",
-        "domain": "safetyandquality.gov.au",
-        "title": "Comprehensive Care Standard",
-        "kind": "directory"
-      },
-      {
-        "position": 69,
-        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/03370117-9326-435c-a242-be223f766611/Nursing+and+Midwifery+Capability+Framework+2024-final.pdf?MOD=AJPERES",
-        "domain": "sahealth.sa.gov.au",
-        "title": "Nursing and Midwifery Capability Development Framework",
-        "kind": "directory"
-      },
-      {
-        "position": 70,
-        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0027/150768/complexcarefull1.pdf",
-        "domain": "health.qld.gov.au",
-        "title": "Complexity and health care: health practitioner workforce ...",
-        "kind": "directory"
-      },
-      {
-        "position": 71,
-        "url": "https://www.youtube.com/watch?v=Aci9g5THUTU",
-        "domain": "youtube.com",
-        "title": "Beyond Compliance - Defining Workforce Capability",
-        "kind": "directory"
-      },
-      {
-        "position": 72,
-        "url": "https://www.acn.edu.au/wp-content/uploads/Nurse-Executive-Capability-Framework.pdf",
-        "domain": "acn.edu.au",
-        "title": "NURSE EXECUTIVE CAPABILITY FRAMEWORK",
-        "kind": "competitor"
-      },
-      {
         "position": 73,
-        "url": "https://apps.parliament.qld.gov.au/find?id=5722T326",
-        "domain": "apps.parliament.qld.gov.au",
-        "title": "Clinical services capability framewoi:kw3,2......",
+        "url": "https://hw.qld.gov.au/clinicians-hub/",
+        "domain": "hw.qld.gov.au",
+        "title": "Clinicians Hub",
         "kind": "directory"
       },
       {
         "position": 74,
-        "url": "https://saicares.com.au/blog/what-is-the-importance-of-clinical-nursing-for-complex-disabilities/",
-        "domain": "saicares.com.au",
-        "title": "What Is The Importance of Clinical Nursing for Complex ...",
-        "kind": "competitor"
+        "url": "https://documents.parliament.qld.gov.au/tp/2012/5412T819.pdf",
+        "domain": "documents.parliament.qld.gov.au",
+        "title": "Attachments to Service Profi es",
+        "kind": "directory"
       },
       {
         "position": 75,
-        "url": "https://www-clinicalkey-com-au.tafeqld.idm.oclc.org/nursing/dura/browse/bookChapter/3-s2.0-C20200001283",
-        "domain": "www-clinicalkey-com-au.tafeqld.idm.oclc.org",
-        "title": "https://www-clinicalkey-com-au.tafeqld.idm.oclc.or...",
+        "url": "https://hellocaptaink.com.au/comprehensive-nursing-assessment/",
+        "domain": "hellocaptaink.com.au",
+        "title": "Comprehensive Nursing Assessment Service Perth",
         "kind": "competitor"
       },
       {
         "position": 76,
-        "url": "https://www.health.vic.gov.au/our-workforce-our-future/capabilities",
-        "domain": "health.vic.gov.au",
-        "title": "Capabilities | health.vic.gov.au",
-        "kind": "directory"
-      },
-      {
-        "position": 77,
-        "url": "https://www.health.gov.au/resources/videos/unleashing-the-potential-of-our-health-workforce-for-nurses-and-midwives?language=en",
-        "domain": "health.gov.au",
-        "title": "Unleashing the potential of our health workforce – for nurses ...",
-        "kind": "directory"
-      },
-      {
-        "position": 78,
-        "url": "https://www.youtube.com/watch?v=mdQRdoAZLmU",
-        "domain": "youtube.com",
-        "title": "Nursing Care Plans, Clinical Pathways & Risk Assessment Tools",
-        "kind": "directory"
-      },
-      {
-        "position": 79,
-        "url": "https://www.accypn.org.au/content.cfm?page_id=3008830&current_category_code=26254",
-        "domain": "accypn.org.au",
-        "title": "https://www.accypn.org.au/content.cfm?page_id=3008...",
-        "kind": "competitor"
-      },
-      {
-        "position": 80,
-        "url": "https://www-clinicalkey-com.ez.library.latrobe.edu.au/student/nursing/content/toc/3-s2.0-C20210019854",
-        "domain": "www-clinicalkey-com.ez.library.latrobe.edu.au",
-        "title": "https://www-clinicalkey-com.ez.library.latrobe.edu...",
-        "kind": "competitor"
-      },
-      {
-        "position": 81,
-        "url": "https://www.advancedisabilitymanagement.com.au/article/what-happens-during-a-complex-care-intake/",
-        "domain": "advancedisabilitymanagement.com.au",
-        "title": "Complex Care Intake Process: What to Expect, Step by Step",
-        "kind": "competitor"
-      },
-      {
-        "position": 82,
-        "url": "https://www-clinicalkey-com-au.wachslibresources.health.wa.gov.au/nursing/",
-        "domain": "www-clinicalkey-com-au.wachslibresources.health.wa.gov.au",
-        "title": "https://www-clinicalkey-com-au.wachslibresources.h...",
-        "kind": "directory"
-      },
-      {
-        "position": 83,
-        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/comprehensive-care-standard/further-information",
-        "domain": "safetyandquality.gov.au",
-        "title": "Further information on comprehensive care",
-        "kind": "directory"
-      },
-      {
-        "position": 84,
-        "url": "https://www.health.qld.gov.au/system-governance/licences/private-health/cscf",
-        "domain": "health.qld.gov.au",
-        "title": "Clinical services capability framework",
-        "kind": "directory"
-      },
-      {
-        "position": 85,
-        "url": "https://www.youtube.com/watch?v=7Jljv8uOa3U",
-        "domain": "youtube.com",
-        "title": "CEC's Comprehensive Care – Minimising Harm model overview",
-        "kind": "directory"
-      },
-      {
-        "position": 86,
         "url": "https://handbook.cqu.edu.au/he/units/view/NURS20164",
         "domain": "handbook.cqu.edu.au",
         "title": "NURS20164 - Australian Clinical Nursing Practice",
         "kind": "competitor"
       },
       {
+        "position": 77,
+        "url": "https://www.facebook.com/centraladlLHN/videos/calhn-introducing-the-professional-accountability-program_w-subtitles/1231626004248774/",
+        "domain": "facebook.com",
+        "title": "CALHN is the first health network in Australia to partner with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://www.health.qld.gov.au/system-governance/licences/private-health/cscf",
+        "domain": "health.qld.gov.au",
+        "title": "Clinical services capability framework",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www-clinicalkey-com-au.tafeqld.idm.oclc.org/nursing/dura/browse/bookChapter/3-s2.0-C20200001283",
+        "domain": "www-clinicalkey-com-au.tafeqld.idm.oclc.org",
+        "title": "https://www-clinicalkey-com-au.tafeqld.idm.oclc.or...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.cnsa.org.au/resource/capability-and-competency-what-is-the-difference.html",
+        "domain": "cnsa.org.au",
+        "title": "Capability and competency: what is the difference?",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://saicares.com.au/blog/what-is-the-importance-of-clinical-nursing-for-complex-disabilities/",
+        "domain": "saicares.com.au",
+        "title": "What Is The Importance of Clinical Nursing for Complex ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.health.gov.au/resources/videos/unleashing-the-potential-of-our-health-workforce-for-nurses-and-midwives?language=en",
+        "domain": "health.gov.au",
+        "title": "Unleashing the potential of our health workforce – for nurses ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=Aci9g5THUTU",
+        "domain": "youtube.com",
+        "title": "Beyond Compliance - Defining Workforce Capability",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www-clinicalkey-com.ez.library.latrobe.edu.au/student/nursing/content/toc/3-s2.0-C20210019854",
+        "domain": "www-clinicalkey-com.ez.library.latrobe.edu.au",
+        "title": "https://www-clinicalkey-com.ez.library.latrobe.edu...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+governance+and+leadership/clinical+services+capability+framework/clinical+services+capability+framework",
+        "domain": "sahealth.sa.gov.au",
+        "title": "Clinical Services Capability Framework",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/comprehensive-care-standard",
+        "domain": "safetyandquality.gov.au",
+        "title": "Comprehensive Care Standard",
+        "kind": "directory"
+      },
+      {
         "position": 87,
+        "url": "https://www.advancedisabilitymanagement.com.au/article/what-happens-during-a-complex-care-intake/",
+        "domain": "advancedisabilitymanagement.com.au",
+        "title": "Complex Care Intake Process: What to Expect, Step by Step",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www-clinicalkey-com-au.wachslibresources.health.wa.gov.au/nursing/",
+        "domain": "www-clinicalkey-com-au.wachslibresources.health.wa.gov.au",
+        "title": "https://www-clinicalkey-com-au.wachslibresources.h...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
         "url": "https://onecareassist.com.au/understanding-specialized-nursing-for-complex-needs/",
         "domain": "onecareassist.com.au",
         "title": "Understanding Specialized Nursing for Complex Needs",
         "kind": "competitor"
       },
       {
-        "position": 88,
-        "url": "https://www.schn.health.nsw.gov.au/clinical-hub/tools-and-resources/connect-pause-and-reflect/topics/navigating-complex-care",
-        "domain": "schn.health.nsw.gov.au",
-        "title": "Navigating complex care",
+        "position": 90,
+        "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0019/202906/329e8bc1a205918664fab97fe4b0404f7f69fdfd.pdf",
+        "domain": "childrens.health.qld.gov.au",
+        "title": "Child Development Clinical Capabilities Framework",
         "kind": "directory"
       },
       {
-        "position": 89,
+        "position": 91,
         "url": "https://www.health.vic.gov.au/media/17696",
         "domain": "health.vic.gov.au",
         "title": "Part 2 - Person centred care",
         "kind": "directory"
       },
       {
-        "position": 90,
+        "position": 92,
         "url": "https://www-clinicalkey-com-au.www.ezpdhcs.nt.gov.au/nursing/#!/",
         "domain": "www-clinicalkey-com-au.www.ezpdhcs.nt.gov.au",
         "title": "ClinicalKey for Nursing - Northern Territory Government",
         "kind": "directory"
       },
       {
-        "position": 91,
-        "url": "https://www.clinicalexcellence.qld.gov.au/improvement-exchange/statewide-comprehensive-assessment-and-care-planning-cacp-project",
-        "domain": "clinicalexcellence.qld.gov.au",
-        "title": "Statewide Comprehensive Assessment and Care Planning ...",
+        "position": 93,
+        "url": "https://www.acn.edu.au/wp-content/uploads/Nurse-Executive-Capability-Framework.pdf",
+        "domain": "acn.edu.au",
+        "title": "NURSE EXECUTIVE CAPABILITY FRAMEWORK",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=7Jljv8uOa3U",
+        "domain": "youtube.com",
+        "title": "CEC's Comprehensive Care – Minimising Harm model overview",
         "kind": "directory"
       },
       {
-        "position": 92,
+        "position": 95,
         "url": "https://tps.dtwd.wa.gov.au/module/2a1927af-5dd1-495a-bece-079e03a8dab9",
         "domain": "tps.dtwd.wa.gov.au",
         "title": "Contribute to the complex nursing care of the client",
         "kind": "directory"
       },
       {
-        "position": 93,
-        "url": "https://anmfvic.intersearch.com.au/cgi-bin/koha/opac-detail.pl?biblionumber=5115&query_desc=kw%2Cwrdl%3A%205115",
-        "domain": "anmfvic.intersearch.com.au",
-        "title": "Essential clinical skills - ANMF (Vic Branch) Library catalogue",
-        "kind": "competitor"
-      },
-      {
-        "position": 94,
-        "url": "https://www-clinicalkey-com.ezproxy.csu.edu.au/student/nursing/content/toc/3-s2.0-C20160032369",
-        "domain": "www-clinicalkey-com.ezproxy.csu.edu.au",
-        "title": "https://www-clinicalkey-com.ezproxy.csu.edu.au/stu...",
-        "kind": "competitor"
-      },
-      {
-        "position": 95,
-        "url": "https://www.health.vic.gov.au/our-workforce-our-future/structure-of-the-capability-framework",
-        "domain": "health.vic.gov.au",
-        "title": "Structure of the capability framework",
-        "kind": "directory"
-      },
-      {
         "position": 96,
-        "url": "https://www.youtube.com/watch?v=4KEsicNaexA",
-        "domain": "youtube.com",
-        "title": "Establishing a Clinical Governance Framework in Hospitals ...",
+        "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2020-126.pdf",
+        "domain": "resources.schn.health.nsw.gov.au",
+        "title": "Clinical Skills Assessment Framework",
         "kind": "directory"
       }
     ],
-    "ownPosition": 5
+    "ownPosition": 4
   },
   "chosen": [
     "https://erh.org.au/wp-content/uploads/2018/02/0558-PD-with-Leadership-Capabilities-Clinical-Nurse-Consultant-A-B-Complex-Care.pdf",
-    "https://onlinelibrary.wiley.com/doi/10.1111/nin.12633",
     "https://www.vu.edu.au/courses/units/nursing-and-complex-care-hnb3141",
-    "https://completenursing.com.au/what-is-complex-care/",
-    "https://www.qut.edu.au/study/unit?unitCode=NSN913"
+    "https://www.cnsa.org.au/asset/5A8E8267-290E-4F37-9EBBC59BE06315D4/?noRedirect=true",
+    "https://agedcaredecisions.com.au/support-at-home-clinical-care/",
+    "https://supportedcare.au/complex-care"
   ],
-  "chosenAt": "2026-12-21T23:21:09.032Z",
+  "chosenAt": "2026-12-28T23:06:28.246Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/clinical-capabilities",
@@ -785,11 +785,6 @@
       "tables": 0
     },
     {
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/nin.12633",
-      "ok": false,
-      "error": "The site answered 403"
-    },
-    {
       "url": "https://www.vu.edu.au/courses/units/nursing-and-complex-care-hnb3141",
       "ok": true,
       "title": "HNB3141 - Nursing and Complex Care | Victoria University",
@@ -817,125 +812,162 @@
       "tables": 0
     },
     {
-      "url": "https://completenursing.com.au/what-is-complex-care/",
+      "url": "https://www.cnsa.org.au/asset/5A8E8267-290E-4F37-9EBBC59BE06315D4/?noRedirect=true",
       "ok": true,
-      "title": "What Is Complex Care? High Intensity NDIS Support Explained",
-      "meta": "What complex care means, the eight NDIS high intensity supports, whether a nurse must deliver them, and how support plans and worker training work.",
+      "title": "",
+      "meta": "",
       "h1": "",
-      "headings": [
-        "H2: What Is Complex Care?",
-        "H2: Things That Count as High Intensity Support Under the NDIS",
-        "H2: Does High Intensity Support Have to Be Delivered by a Nurse?",
-        "H2: How Does a High Intensity Support Plan Work?",
-        "H2: How Do Workers Stay Competent?",
-        "H2: Can Complex Care Be Funded Outside the NDIS?",
-        "H2: Questions to Ask a Complex Care Provider",
-        "H2: Complex Care at Home With Complete Nursing and Home Care",
-        "H2: Frequently Asked Questions",
-        "H3: What is the difference between complex care and high intensity support?",
-        "H3: Can a support worker do PEG feeding?",
-        "H3: Is epilepsy a high intensity support?",
-        "H3: Does a provider need to be registered to deliver high intensity supports?",
-        "H3: Who is complex care for?",
-        "H2: Talk to Us About Complex Care",
-        "H2: Similar Posts",
-        "H2: Acknowledgements"
-      ],
-      "words": 1791,
+      "headings": [],
+      "words": 20553,
       "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://agedcaredecisions.com.au/support-at-home-clinical-care/",
+      "ok": true,
+      "title": "Why Complex Care Needs Do Not Always Mean Residential Aged Care % Receiving Complex Clinical Care While Remaining at Home Aged Care Decisions",
+      "meta": "Discover how your Support at Home funding can pay for nursing &amp; clinical care, so your loved one can remain at home &amp; get the care they need.",
+      "h1": "Receiving Complex Clinical Care While Remaining at Home",
+      "headings": [
+        "H1: Receiving Complex Clinical Care While Remaining at Home",
+        "H2: What Does Clinical Support at Home Actually Look Like?",
+        "H2: What Nursing Services Are Covered Under Support At Home?",
+        "H2: Can Chronic Conditions Really Be Managed at Home?",
+        "H2: How Do You Find a Provider with Strong Clinical Capability?",
+        "H2: Are You Making The Most of Your Existing Funding?",
+        "H2: You May Not Need to Move Into Residential Care",
+        "H2: Need Help Finding a Provider With Real Clinical Capability?",
+        "H4: Home Care",
+        "H4: Aged Care",
+        "H4: Respite Care",
+        "H4: DOWNLOAD OUR FREE 2026 AGED CARE GUIDE",
+        "H2: Latest Aged Care News",
+        "H4: RAD vs DAP in Aged Care: Why Did the Payment Rules Change?",
+        "H4: Gifting: Helping the Family Without Giving Away Your Financial Security",
+        "H4: Moving Into Residential Aged Care: What Happens to Your Support at Home Funding?"
+      ],
+      "words": 1466,
+      "faqs": 1,
       "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
         "BreadcrumbList",
         "ListItem",
-        "MedicalBusiness",
-        "Person",
-        "ImageObject",
-        "PostalAddress",
-        "GeoCoordinates",
-        "OpeningHoursSpecification",
-        "ContactPoint",
-        "Language",
-        "GeoShape",
-        "City"
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
       ],
       "tables": 0
     },
     {
-      "url": "https://www.qut.edu.au/study/unit?unitCode=NSN913",
+      "url": "https://supportedcare.au/complex-care",
       "ok": true,
-      "title": "QUT - Unit",
-      "meta": "This unit further develops your cognitive skills in clinical reasoning by integrating prior knowledge and skills that inform nursing practice in a range of complex and challenging clinical contexts such as perioperative care contexts. A particular focus is developing critical thinking and clinical r",
-      "h1": "NSN913 Nursing Therapeutics 4: Complex Care",
+      "title": "Complex Care & High Intensity Support | Nurse-Led NDIS Services",
+      "meta": "Discover nurse-led NDIS complex care at Supported Care, tailored for individuals with high-intensity needs. Compassionate, skilled support for complex health conditions",
+      "h1": "Nurse-Led Complex Care & High Intensity Support Services",
       "headings": [
-        "H1: NSN913 Nursing Therapeutics 4: Complex Care",
-        "H2: Unit information",
-        "H2: Dates and locations",
-        "H2: Fees",
-        "H3: Guide to fees",
-        "H2: Previous study requirements",
-        "H3: Guide to previous study requirements",
-        "H2: Unit outlines",
-        "H3: \\r\\n \\\">\\r\\n \\r\\n \\r\\n \\r\\n \\r\\n \\\">\\r\\n Overview \\r\\n \\r\\n \\r\\n Learning outcomes \\r\\n On successful completion of ",
-        "H3: Book a call back or appointment",
-        "H3: Chat with our advisers online",
-        "H2: Get in touch",
-        "H3: International students",
-        "H3: Ask us a question",
-        "H2: Book an appointment"
+        "H1: Nurse-Led Complex Care & High Intensity Support Services",
+        "H3: Download Brochure",
+        "H2: Caring today, transforming tomorrow .",
+        "H2: What is Complex Care ?",
+        "H2: Specialised and trained teams",
+        "H2: The Supported Care staff are trained to assist with",
+        "H2: Trained to Provide Quality Complex Care",
+        "H3: Our training covers ​",
+        "H2: Our Complex Care Services",
+        "H5: 24-Hour Care",
+        "H5: Palliative Care",
+        "H5: Neuro-Degenerative Conditions",
+        "H5: Behavioural and Emotional Support",
+        "H5: Medication and Wound Management",
+        "H5: PEG/PEJ and Enteral Feeding",
+        "H5: Diabetes Management",
+        "H5: Tracheostomy and Ventilation Management",
+        "H5: Spinal and Brain Injury Support",
+        "H2: Why Choose Nurse-Led Complex Care with Supported Care?",
+        "H5: Experienced Clinical Oversight",
+        "H5: Comprehensive Staff Training",
+        "H5: Personalised Plans",
+        "H2: Providing High-Intensity Care Services",
+        "H2: What Are High-Intensity Support Needs ?",
+        "H2: Creating your individual Supported Care Plan",
+        "H3: The Supported Care Pathway",
+        "H2: 1",
+        "H5: Initial Consultation",
+        "H2: 2",
+        "H5: Comprehensive Assessment",
+        "H2: 3",
+        "H5: Personalised Care Plan",
+        "H2: 4",
+        "H5: Regular Care Team Recruitment Plan",
+        "H2: 5",
+        "H5: Introduction to Your Support Team",
+        "H2: 6",
+        "H5: Planning",
+        "H2: 7",
+        "H5: Establishment and Specialist Training"
       ],
-      "words": 528,
+      "words": 1425,
       "faqs": 0,
       "schemaTypes": [
-        "WebPage",
-        "EducationalOrganization"
+        "Organization",
+        "PostalAddress",
+        "AdministrativeArea"
       ],
-      "tables": 1
+      "tables": 0
     }
   ],
   "report": {
-    "summary": "The /clinical-capabilities page already covers more clinical ground than the four ranking pages: seven named task areas, a who-does-what matrix, exclusions, restrictive practices, funding groups and seven FAQs across 1,786 words, matching completenursing.com.au's 1,791 words. Its main gaps are zero schema, where the only provider competitor runs 12 schema types, and missing visible trust detail such as the NDIS registration line, 10 years in business and a named clinical lead.",
+    "summary": "The page already covers the clinical capabilities topic more fully than any competitor ranking for it: seven task areas, a who-does-what matrix, 7 FAQs and 1,786 words, against one commercial competitor (supportedcare.au) with no FAQs or tables. Its main gaps are the absence of any schema, thin visible trust proof (NDIS registration and 10 years in business are not stated as facts), no single answer-first sentence defining complex care nursing, and no linked context for the broader complex care topics competitors open with.",
     "scoreNow": 73,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
         "points": 22,
         "max": 25,
-        "reason": "The page covers 7 clinical task areas plus governance, funding and exclusions, while completenursing.com.au (the only provider competitor) covers about 8 topic H2s; it lacks that page's 'questions to ask a provider' and 'is epilepsy a high intensity support' angles."
+        "reason": "The page covers 7 clinical task areas plus competency, exclusions, restrictive practices, funding, timing, governance and service area. supportedcare.au lists 9 service headings, and both it and agedcaredecisions.com.au open with what complex care is and how to choose a provider, which this page doe"
       },
       {
         "area": "Keywords used",
         "points": 15,
         "max": 20,
-        "reason": "The primary terms 'clinical capabilities' and 'complex care nursing' are in the title and H1, but the exact phrase 'clinical capabilities for complex care nursing' never appears in a body sentence, and no keyword volume data was supplied to confirm the supporting terms."
+        "reason": "Complex care nursing appears in the H1 and title, and task terms such as catheter care under the NDIS and complex wound care appear in the body. The exact phrase clinical capabilities complex care nursing never appears in the body copy, and no keyword volumes were supplied to prioritise variants."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 8,
         "max": 10,
-        "reason": "The page has 7 FAQs against 5 FAQ H3s on completenursing.com.au and 0 on the other 3 competitors, but it misses the registration and epilepsy questions that competitor answers."
+        "reason": "The page has 7 FAQs, against 1 on agedcaredecisions.com.au and 0 on every other competitor. Questions on registration status and on what complex care nursing is are still unanswered."
       },
       {
         "area": "Depth and length",
         "points": 9,
         "max": 10,
-        "reason": "At 1,786 words the page matches the 1,791-word provider competitor and beats the VU (757) and QUT (528) unit pages, though the 3,014-word ERH position description goes deeper on nurse capability standards."
+        "reason": "At 1,786 words the page is longer than the web page competitors (1,425, 1,466 and 757 words) and more specific, naming registration groups 0104 and 0114 and competency review intervals. The two PDFs (3,014 and 20,553 words) are role and standards documents, not service pages."
       },
       {
         "area": "Structure (headings, tables, comparison)",
         "points": 13,
         "max": 15,
-        "reason": "The page has 19 headings and 1 real task matrix table, against 0 tables on completenursing.com.au and 1 on QUT, but it has no second decision table such as task, typical frequency and what to send."
+        "reason": "The page has 19 headings and 1 real who-does-what table, while no competitor has a table. There is no answer-first summary block, and funding is explained in prose rather than in a second decision table."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "The page carries no schema at all, while completenursing.com.au uses 12 types including MedicalBusiness and BreadcrumbList, and VU and QUT both use WebPage plus BreadcrumbList."
+        "reason": "The page has no schema. agedcaredecisions.com.au carries Article, BreadcrumbList, Organization and Person, supportedcare.au carries Organization, and vu.edu.au carries BreadcrumbList."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 6,
         "max": 10,
-        "reason": "Nurse sign-off, NDIS Commission skills descriptors and incident reporting are shown, but the page never states the NDIS Registered status or 10 years in business plainly, and it has no named clinical lead, while completenursing.com.au shows a named Person author."
+        "reason": "Governance, nurse accountability and NDIS Commission reporting are explained in detail, but the page never plainly states that the business is NDIS Registered or has 10 years in business. It shows no named clinical lead and no reviews."
       }
     ],
     "have": [
@@ -944,31 +976,31 @@
         "evidence": "H2: The clinical tasks we are registered and trained to deliver (bowel, PEG, catheter, injections, wound, dysphagia, medication)"
       },
       {
-        "topic": "Registered nurse versus trained support worker split",
-        "evidence": "H2: Which tasks need a registered nurse? with the task matrix table"
+        "topic": "Nurse vs support worker matrix",
+        "evidence": "H2: Which tasks need a registered nurse? with a table showing task, delivered by, oversight and registration group"
       },
       {
-        "topic": "Competency sign-off and review",
-        "evidence": "H2: How competency is assessed and kept current, with yearly review and reassessment after three months"
+        "topic": "Competency and training",
+        "evidence": "H2: How competency is assessed and kept current"
       },
       {
         "topic": "Clear exclusions",
-        "evidence": "H2: What we do not deliver (tracheostomy, ventilator, behaviour support plans, prescribing, acute care)"
+        "evidence": "H2: What we do not deliver (no tracheostomy or ventilator support)"
       },
       {
         "topic": "Restrictive practices safeguards",
         "evidence": "H2: Restrictive practices: only as authorised in a behaviour support plan"
       },
       {
-        "topic": "Funding and registration groups 0104 and 0114",
-        "evidence": "H2: Funding and the registration group each task sits under"
+        "topic": "Funding and registration groups",
+        "evidence": "H2: Funding and the registration group each task sits under (0104 and 0114)"
       },
       {
-        "topic": "Referral turnaround",
+        "topic": "Referral response time",
         "evidence": "H2: How fast we confirm capability for a referral (within one business day)"
       },
       {
-        "topic": "Referrer workflow",
+        "topic": "Referrer process",
         "evidence": "H2: What referrers send us and what they get back"
       },
       {
@@ -976,14 +1008,14 @@
         "evidence": "H2: Clinical governance, escalation and review"
       },
       {
-        "topic": "Capability FAQs",
-        "evidence": "H2: Clinical capability questions (7 FAQs, including PEG feeding and catheter change)"
+        "topic": "Service area",
+        "evidence": "H2: Where these capabilities are available (Greater Sydney and Perth metro)"
       }
     ],
     "missing": [
       {
-        "topic": "Page-specific schema",
-        "why": "The page has no schema while 3 of 4 competitors carry it; completenursing.com.au runs MedicalBusiness, Person and BreadcrumbList",
+        "topic": "Schema markup",
+        "why": "The page has no schema. 3 of the 5 competitors carry schema (Organization, Article, BreadcrumbList).",
         "keywords": [
           "clinical capabilities complex care nursing"
         ],
@@ -993,10 +1025,22 @@
         "priority": "high"
       },
       {
-        "topic": "Visible registration and experience line",
-        "why": "The client is NDIS Registered with 10 years in business, but the page never states either plainly; completenursing.com.au answers whether a provider must be registered",
+        "topic": "One-sentence definition of complex care nursing",
+        "why": "Both commercial-style competitors open with a definition of complex care. The page has no answer-first definition of its own primary term.",
         "keywords": [
-          "registered ndis provider complex care nursing"
+          "complex care nursing",
+          "clinical capabilities complex care nursing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible trust facts: NDIS Registered and 10 years in business",
+        "why": "supportedcare.au headlines experienced clinical oversight. The page implies registration but never states the NDIS Registered status or years of experience plainly.",
+        "keywords": [
+          "registered complex care nursing provider"
         ],
         "volume": null,
         "intent": "commercial",
@@ -1004,10 +1048,11 @@
         "priority": "high"
       },
       {
-        "topic": "Questions to ask before placing a participant",
-        "why": "completenursing.com.au has a dedicated H2 on questions to ask a complex care provider, which suits a referrer-facing capability page",
+        "topic": "Insulin and diabetes-related injections spelt out",
+        "why": "supportedcare.au has a Diabetes Management heading. This page mentions insulin only inside the subcutaneous injections text.",
         "keywords": [
-          "complex care nursing provider questions"
+          "subcutaneous injections",
+          "insulin injections ndis"
         ],
         "volume": null,
         "intent": "commercial",
@@ -1015,10 +1060,11 @@
         "priority": "medium"
       },
       {
-        "topic": "Epilepsy and seizure management position",
-        "why": "completenursing.com.au answers 'Is epilepsy a high intensity support?'. The client must confirm whether it delivers this before the page says yes or no",
+        "topic": "What to check when choosing a provider for clinical capability",
+        "why": "agedcaredecisions.com.au has an H2 on finding a provider with strong clinical capability. Referrers need a decision checklist.",
         "keywords": [
-          "epilepsy management ndis provider"
+          "clinical capabilities",
+          "complex nursing care provider"
         ],
         "volume": null,
         "intent": "commercial",
@@ -1026,25 +1072,34 @@
         "priority": "medium"
       },
       {
-        "topic": "Clinical leadership and nurse credentials",
-        "why": "The ERH Clinical Nurse Consultant position description (3,014 words) and the VU and QUT units frame complex care around nurse capability. Our page names no accountable clinical lead",
+        "topic": "Downloadable or printable capability summary for referrers",
+        "why": "supportedcare.au offers a brochure download. Coordinators often file a capability statement.",
         "keywords": [
-          "complex care nurse capabilities"
+          "clinical capabilities"
         ],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 3,
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Funding comparison table",
+        "why": "No competitor has a table. A second table comparing 0104 and 0114 would answer the funding question in a structured, liftable form.",
+        "keywords": [
+          "complex care nursing funding"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
         "priority": "medium"
       },
       {
-        "topic": "Short definition of complex care nursing",
-        "why": "completenursing.com.au opens with 'What Is Complex Care?'. Our page should give one definition sentence and link to the blog that owns the full explanation",
-        "keywords": [
-          "complex care nursing"
-        ],
+        "topic": "Named clinical lead or reviewer byline",
+        "why": "agedcaredecisions.com.au carries Person schema and an author. A named nurse reviewer would back up the clinical claims.",
+        "keywords": [],
         "volume": null,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 1,
         "priority": "low"
       }
     ],
@@ -1054,133 +1109,142 @@
         "volume": null,
         "intent": "commercial",
         "inPage": false,
-        "where": "title, H1 and the opening paragraph as 'clinical capabilities for complex care nursing'"
+        "where": "Opening paragraph under the H1"
       },
       {
-        "keyword": "complex care nursing tasks",
+        "keyword": "complex care nursing",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H1 and the first H2 intro"
+        "where": "H1 and opening definition"
       },
       {
-        "keyword": "complex care nursing sydney",
+        "keyword": "clinical capabilities",
         "volume": null,
-        "intent": "local",
-        "inPage": false,
-        "where": "opening paragraph and the 'Where these capabilities are available' section"
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 and FAQ"
+      },
+      {
+        "keyword": "complex nursing care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "How fast we confirm capability section"
       },
       {
         "keyword": "bowel care ndis providers",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H3: Complex bowel care"
+        "where": "Complex bowel care H3"
       },
       {
         "keyword": "peg feeding ndis",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H3: Enteral feeding (PEG) and FAQ"
+        "where": "Enteral feeding (PEG) H3 and FAQ"
       },
       {
         "keyword": "catheter care ndis",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H3: Urinary catheter care and FAQ"
+        "where": "Urinary catheter care H3 and FAQ"
       },
       {
         "keyword": "complex wound care",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H3: Complex and chronic wound care"
+        "where": "Complex and chronic wound care H3"
       },
       {
-        "keyword": "dysphagia management ndis",
+        "keyword": "severe dysphagia management",
         "volume": null,
         "intent": "commercial",
-        "inPage": false,
-        "where": "H3: Severe dysphagia management, in a body sentence"
+        "inPage": true,
+        "where": "Severe dysphagia management H3"
       },
       {
         "keyword": "medication management ndis",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "H3: Medication management"
+        "where": "Medication management H3"
       },
       {
-        "keyword": "registered ndis provider complex care nursing",
+        "keyword": "subcutaneous injections",
         "volume": null,
         "intent": "commercial",
-        "inPage": false,
-        "where": "new trust line under the H1 and the FAQ"
+        "inPage": true,
+        "where": "Subcutaneous injections H3"
+      },
+      {
+        "keyword": "clinical nursing care",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Clinical governance section"
       }
     ],
     "recommended": {
-      "title": "Clinical Capabilities, Complex Care Nursing NSW | Abundance",
-      "meta": "Complex care nursing tasks Abundance delivers in Sydney: PEG, bowel, catheter, wound, dysphagia, injections and medication. Who does each, and what we do not.",
+      "title": "Complex Care Nursing Capabilities, Sydney | Abundance",
+      "meta": "See the complex care nursing tasks Abundance Healthcare delivers at home in Sydney and Perth: PEG, bowel, catheter, wound, dysphagia and medication care.",
       "h1": "Clinical Capabilities: Complex Care Nursing Tasks We Deliver"
     },
     "contentPlan": [
       {
         "action": "improve",
-        "section": "Clinical Capabilities: Complex Care Nursing Tasks We Deliver (opening)",
-        "what": "Open with one plain sentence using the exact phrase 'clinical capabilities for complex care nursing' in Sydney. Add a trust line stating Abundance Healthcare Group is NDIS Registered and has 10 years in business."
+        "section": "Clinical Capabilities: Complex Care Nursing Tasks We Deliver",
+        "what": "Open with one answer-first sentence that uses the exact phrase clinical capabilities complex care nursing and defines complex care nursing as nurse-planned clinical tasks delivered at home. For the wider NDIS meaning of complex care, mention it briefly and link to /blog/what-complex-care-means-ndis-plan."
       },
       {
         "action": "add",
-        "section": "Structured data",
-        "what": "Add Service schema (provider Organization, areaServed Greater Sydney with no street address), BreadcrumbList, and FAQPage that mirrors the visible FAQs word for word."
+        "section": "Registered, experienced and accountable",
+        "what": "State in plain words that Abundance Healthcare Group is an NDIS Registered provider with 10 years in business, and that a registered nurse is accountable for every clinical plan. Add a named clinical reviewer once the client supplies one."
+      },
+      {
+        "action": "improve",
+        "section": "Subcutaneous injections",
+        "what": "Spell out that insulin is the most common set injection and explain how dose checks, site rotation and nurse escalation work for participants with diabetes. Do not add any task the page does not already confirm."
       },
       {
         "action": "add",
-        "section": "Questions to ask before you place a participant with us",
-        "what": "Add a short answer-first list for coordinators: who signs off workers, how fast capability is confirmed, which registration groups apply, and what is excluded. Each point links to the section on this page that answers it."
+        "section": "What to check before placing a participant with any provider",
+        "what": "Write a short checklist for referrers: task-level sign off, a nurse-written plan, clear exclusions, a written capability answer and incident reporting, with each point answered by what this page already shows."
       },
       {
         "action": "improve",
-        "section": "Clinical governance, escalation and review",
-        "what": "Name the accountable clinical lead and their nursing registration once the client supplies them. List this as a client input and do not invent it."
-      },
-      {
-        "action": "improve",
-        "section": "The clinical tasks we are registered and trained to deliver",
-        "what": "Add one definition sentence of complex care nursing, then mention it briefly and link to /blog/what-complex-care-means-ndis-plan for the full explanation."
-      },
-      {
-        "action": "improve",
-        "section": "Which tasks need a registered nurse?",
-        "what": "Where the high intensity personal care tasks come up, mention them briefly and link to /services/assist-personal-activities-high. For nurse-only tasks, mention them briefly and link to /services/community-nursing-care, keeping the table as the comparison asset."
-      },
-      {
-        "action": "improve",
-        "section": "Severe dysphagia management",
-        "what": "Work 'dysphagia management' into a full body sentence, for example how the mealtime plan is followed. Keep it as decision support, not a how-to."
-      },
-      {
-        "action": "improve",
-        "section": "Where these capabilities are available",
-        "what": "Keep this to Greater Sydney with one line. Mention Perth briefly and link to /locations/wa instead of targeting Perth terms, and link to /locations-nsw for Sydney areas."
-      },
-      {
-        "action": "add",
-        "section": "Clinical capability questions",
-        "what": "Add FAQs on whether you are a registered provider and how long capability confirmation takes. Add an epilepsy FAQ only after the client confirms what it delivers."
+        "section": "Funding and the registration group each task sits under",
+        "what": "Add a second real table comparing group 0104 and group 0114: who delivers the support, the funding source and the price basis. For detail on nursing funding, mention it briefly and link to /services/community-nursing-care."
       },
       {
         "action": "improve",
         "section": "What referrers send us and what they get back",
-        "what": "Mention the intake process briefly and link to /for-referrers and /referral, so this page does not compete for the referrer or referral form terms."
+        "what": "Keep the five-step summary, but for full intake detail mention it briefly and link to /for-referrers and /referral rather than expanding the steps here."
+      },
+      {
+        "action": "improve",
+        "section": "The clinical tasks we are registered and trained to deliver",
+        "what": "Where high intensity supports are mentioned, mention briefly and link to /who-we-support/complex-high-intensity instead of defining high intensity needs on this page."
+      },
+      {
+        "action": "improve",
+        "section": "Where these capabilities are available",
+        "what": "Keep this section short. Mention Sydney and Perth briefly and link to /locations, without targeting any location page keyword."
+      },
+      {
+        "action": "add",
+        "section": "Clinical capability questions",
+        "what": "Add FAQs on NDIS registration status and on what complex care nursing covers, each with an answer-first 40 to 60 word reply, then add FAQPage, Service, Organization and BreadcrumbList schema that mirrors the visible content."
       }
     ],
     "faq": [
       {
         "q": "Can support workers do PEG feeding?",
-        "a": "Yes, when they are trained on enteral feeding and on the participant's own plan, and a nurse has signed them off. The worker gives feeds, flushes and daily site care, following the dietitian's regime exactly. Changes to the regime and any tube problems go to the registered nurse and the dietitian."
+        "a": "Yes, when they are trained on enteral feeding and on the participant's own plan, and a nurse has signed them off. The worker gives feeds, flushes and daily stoma site care, following the dietitian's regime exactly. Changes to the regime and any tube problems go to the nurse and the dietitian."
       },
       {
         "q": "Who can change a catheter under the NDIS?",
@@ -1191,39 +1255,43 @@
         "a": "No. We do not currently provide tracheostomy care or ventilator support, including day to day support for non-invasive ventilation as a high intensity task. If a participant needs either alongside supports we do deliver, tell us. A shared arrangement with another provider sometimes works, and sometimes we are not the right fit."
       },
       {
-        "q": "Which tasks need a registered nurse?",
-        "a": "A registered nurse is needed for assessment, for procedures restricted to nurses and for any task that changes from day to day. That covers catheter changes, wound assessment and dressing, PEG tube problems and nurse-only medication. Trained support workers carry out stable routines once the nurse has written the plan and signed them off."
-      },
-      {
-        "q": "How fast do you confirm capability for a referral?",
+        "q": "How quickly do you confirm whether you can take a referral?",
         "a": "We confirm capability and capacity within one business day of receiving the clinical detail. The answer is a yes, a no, or a yes with a start date. Where complex nursing care depends on overnight staffing, we confirm case by case and explain what the limit is."
       },
       {
-        "q": "How is support worker competency kept current?",
-        "a": "A registered nurse trains each worker on the task and on the participant's plan, watches them perform it, and signs them off before they work alone. Competency is reviewed yearly, whenever the plan changes, and after three months without delivering the support. Sign off is recorded per worker, per task and per participant."
+        "q": "How is each worker's competency checked?",
+        "a": "A registered nurse trains each worker on the task and on the participant's plan, watches them perform it and signs them off before they work alone. Competency is reviewed yearly, after any plan change and after three months without delivering the support. Sign off is recorded per worker, per task, per participant."
+      },
+      {
+        "q": "Which registration group does each clinical task sit under?",
+        "a": "Tasks done by trained support workers sit under group 0104, Assist Personal Activities High, and are funded from Core Supports at the high intensity price limit. Tasks done by a nurse sit under group 0114, Community Nursing Care, at nursing price limits. Both appear itemised on the service agreement."
       }
     ],
     "competitorNotes": [
       {
-        "domain": "completenursing.com.au",
-        "note": "It runs 12 schema types including MedicalBusiness and a named Person, and adds a 'Questions to Ask a Complex Care Provider' section plus registration and epilepsy FAQs."
+        "domain": "supportedcare.au",
+        "note": "Leads with a plain definition of complex care, a nurse-led positioning statement, a downloadable brochure and Organization schema with its service area."
       },
       {
-        "domain": "erh.org.au",
-        "note": "Its 3,014-word Clinical Nurse Consultant position description spells out nurse leadership and clinical capability standards in more depth than our governance section."
+        "domain": "agedcaredecisions.com.au",
+        "note": "Uses question-style H2s, including how to find a provider with strong clinical capability, and carries rich Article, Person, Organization and BreadcrumbList schema."
       },
       {
         "domain": "vu.edu.au",
-        "note": "It frames complex care around clear learning outcomes and carries WebPage and BreadcrumbList schema that our page lacks."
+        "note": "Ranks on academic authority and clean BreadcrumbList schema, although it is a university unit page rather than a provider."
       },
       {
-        "domain": "qut.edu.au",
-        "note": "It uses a single clear H1 with breadcrumb and EducationalOrganization schema, giving crawlers an explicit entity that our page does not provide."
+        "domain": "erh.org.au",
+        "note": "A clinical nurse consultant position description PDF whose detailed capability language matches the search phrase closely."
+      },
+      {
+        "domain": "cnsa.org.au",
+        "note": "A 20,553-word specialist nursing standards PDF that wins on sheer depth of capability definitions, not on service information."
       }
     ]
   },
-  "aiUsd": 0.185,
-  "reportAt": "2026-12-21T23:22:16.540Z",
+  "aiUsd": 0.2064,
+  "reportAt": "2026-12-28T23:07:40.545Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
