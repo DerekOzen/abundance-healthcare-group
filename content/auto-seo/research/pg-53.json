@@ -2,9 +2,9 @@
   "pageId": "pg-53",
   "path": "/blog/is-home-care-safe-for-patients-with-dementia",
   "keyword": "is home care safe for patients with dementia",
-  "createdAt": "2026-12-21T22:30:53.947Z",
+  "createdAt": "2026-12-28T22:32:30.457Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585724",
+  "serpTaskId": "se:249595405",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -33,7 +33,7 @@
       "url": "https://www.homecaring.com.au/dementia-care/",
       "domain": "homecaring.com.au",
       "title": "Dementia home care: Support in your own home",
-      "position": 6
+      "position": 7
     },
     {
       "url": "https://medlineplus.gov/ency/article/007428.htm",
@@ -93,6 +93,20 @@
       "source": "competitor"
     },
     {
+      "keyword": "assist in home care",
+      "volume": 1000,
+      "difficulty": 38,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home care assist",
+      "volume": 1000,
+      "difficulty": 27,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
       "keyword": "in home caring",
       "volume": 1000,
       "difficulty": 29,
@@ -100,30 +114,9 @@
       "source": "competitor"
     },
     {
-      "keyword": "assist in home care",
-      "volume": 880,
-      "difficulty": 38,
-      "intent": "transactional",
-      "source": "competitor"
-    },
-    {
       "keyword": "in home aged care",
       "volume": 880,
       "difficulty": 41,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "home care australia",
-      "volume": 720,
-      "difficulty": 41,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "homecare au",
-      "volume": 720,
-      "difficulty": 54,
       "intent": "informational",
       "source": "competitor"
     },
@@ -219,6 +212,13 @@
       "source": "competitor"
     },
     {
+      "keyword": "home care australia",
+      "volume": 590,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
       "keyword": "home care for elderly",
       "volume": 590,
       "difficulty": 30,
@@ -236,6 +236,13 @@
       "keyword": "home caregivers for elderly",
       "volume": 590,
       "difficulty": 27,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "homecare au",
+      "volume": 590,
+      "difficulty": 54,
       "intent": "informational",
       "source": "competitor"
     },
@@ -261,9 +268,37 @@
       "source": "competitor"
     },
     {
+      "keyword": "elderly home help",
+      "volume": 480,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "help at home for elderly",
+      "volume": 480,
+      "difficulty": 38,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
       "keyword": "help for elderly at home",
       "volume": 480,
       "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "help in home for elderly",
+      "volume": 480,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "help with the elderly at home",
+      "volume": 480,
+      "difficulty": 26,
       "intent": "informational",
       "source": "competitor"
     },
@@ -275,15 +310,15 @@
       "source": "competitor"
     },
     {
-      "keyword": "home help for the elderly",
+      "keyword": "home help for seniors",
       "volume": 480,
-      "difficulty": 25,
+      "difficulty": 22,
       "intent": "informational",
       "source": "competitor"
     },
     {
-      "keyword": "elderly home help",
-      "volume": 390,
+      "keyword": "home help for the elderly",
+      "volume": 480,
       "difficulty": 25,
       "intent": "informational",
       "source": "competitor"
@@ -292,34 +327,6 @@
       "keyword": "free home care for seniors",
       "volume": 390,
       "difficulty": 16,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "help at home for elderly",
-      "volume": 390,
-      "difficulty": 38,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "help in home for elderly",
-      "volume": 390,
-      "difficulty": 25,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "help with elderly at home",
-      "volume": 390,
-      "difficulty": 26,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "help with the elderly at home",
-      "volume": 390,
-      "difficulty": 26,
       "intent": "informational",
       "source": "competitor"
     },
@@ -342,13 +349,6 @@
       "volume": 390,
       "difficulty": 35,
       "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "home help for seniors",
-      "volume": 390,
-      "difficulty": 22,
-      "intent": "informational",
       "source": "competitor"
     },
     {
@@ -401,6 +401,13 @@
       "source": "competitor"
     },
     {
+      "keyword": "care packages for the elderly",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
       "keyword": "aged care domestic assistance",
       "volume": 210,
       "difficulty": 0,
@@ -411,13 +418,6 @@
       "keyword": "care for dementia at home",
       "volume": 210,
       "difficulty": 27,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "care packages for the elderly",
-      "volume": 210,
-      "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
     },
@@ -469,12 +469,12 @@
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585724",
+  "seTaskId": "249595405",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T22:35:55.856Z",
+    "at": "2026-12-28T22:36:22.269Z",
     "rows": [
       {
         "position": 1,
@@ -513,17 +513,17 @@
       },
       {
         "position": 6,
-        "url": "https://www.homecaring.com.au/dementia-care/",
-        "domain": "homecaring.com.au",
-        "title": "Dementia home care: Support in your own home",
-        "kind": "competitor"
-      },
-      {
-        "position": 7,
         "url": "https://abundancehealthcaregroup.com.au/blog/is-home-care-safe-for-patients-with-dementia/",
         "domain": "abundancehealthcaregroup.com.au",
         "title": "Is Home Care Safe For Patients With Dementia?",
         "kind": "own"
+      },
+      {
+        "position": 7,
+        "url": "https://www.homecaring.com.au/dementia-care/",
+        "domain": "homecaring.com.au",
+        "title": "Dementia home care: Support in your own home",
+        "kind": "competitor"
       },
       {
         "position": 8,
@@ -534,30 +534,30 @@
       },
       {
         "position": 9,
-        "url": "https://www.thecareside.com.au/conditions/dementia-home-care/",
-        "domain": "thecareside.com.au",
-        "title": "Dementia Home Care Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 10,
         "url": "https://mable.com.au/discover/dementia/making-a-home-safer-for-someone-with-dementia/",
         "domain": "mable.com.au",
         "title": "Making a home safer for someone with dementia",
         "kind": "competitor"
       },
       {
-        "position": 11,
-        "url": "https://www.aihw.gov.au/reports/dementia/dementia-in-aus/contents/aged-care/residential-aged-care",
-        "domain": "aihw.gov.au",
-        "title": "Dementia in Australia, Residential aged care",
-        "kind": "directory"
-      },
-      {
-        "position": 12,
+        "position": 10,
         "url": "https://agedcaredecisions.com.au/dementia-support-at-home/",
         "domain": "agedcaredecisions.com.au",
         "title": "Dementia Care Options Under Support at Home (2026 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.thecareside.com.au/conditions/dementia-home-care/",
+        "domain": "thecareside.com.au",
+        "title": "Dementia Home Care Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://cesphn.org.au/wp-content/uploads/2022/08/At_home_with_Dementia_A_manual_for_people_with_dementia_and_their_carers.pdf",
+        "domain": "cesphn.org.au",
+        "title": "At home with dementia",
         "kind": "competitor"
       },
       {
@@ -569,142 +569,142 @@
       },
       {
         "position": 14,
-        "url": "https://cesphn.org.au/wp-content/uploads/2022/08/At_home_with_Dementia_A_manual_for_people_with_dementia_and_their_carers.pdf",
-        "domain": "cesphn.org.au",
-        "title": "At home with dementia",
-        "kind": "competitor"
-      },
-      {
-        "position": 15,
         "url": "https://www.sydney.edu.au/news-opinion/news/2022/12/21/should-we-move-our-loved-one-with-dementia-into-a-nursing-home.html",
         "domain": "sydney.edu.au",
         "title": "Should we move our loved one with dementia into a ...",
         "kind": "competitor"
       },
       {
-        "position": 16,
+        "position": 15,
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10642071/",
         "domain": "pmc.ncbi.nlm.nih.gov",
         "title": "Home care for the elderly with dementia: a systematic review",
         "kind": "competitor"
       },
       {
-        "position": 17,
-        "url": "https://www.tricare.com.au/when-should-someone-with-dementia-move-into-dementia-care/",
-        "domain": "tricare.com.au",
-        "title": "When should someone with dementia move into dementia care?",
-        "kind": "competitor"
-      },
-      {
-        "position": 18,
+        "position": 16,
         "url": "https://www.myagedcare.gov.au/caring-someone-living-dementia",
         "domain": "myagedcare.gov.au",
         "title": "Caring for someone living with dementia",
         "kind": "directory"
       },
       {
+        "position": 17,
+        "url": "https://www.dementiacaring.com.au/our-services/home-care-package",
+        "domain": "dementiacaring.com.au",
+        "title": "Home care package",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.tricare.com.au/when-should-someone-with-dementia-move-into-dementia-care/",
+        "domain": "tricare.com.au",
+        "title": "When should someone with dementia move into dementia care?",
+        "kind": "competitor"
+      },
+      {
         "position": 19,
-        "url": "https://homewisehealth.com.au/caring-for-a-parent-with-dementia-at-home-sydney/",
-        "domain": "homewisehealth.com.au",
-        "title": "Caring for a Parent with Dementia at Home in Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
-        "url": "https://www.careforfamily.com.au/blog/nursing-home-alternatives-dementia/",
-        "domain": "careforfamily.com.au",
-        "title": "Nursing Home Alternatives for Seniors with Dementia",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
         "url": "https://cashealth.com.au/caring-for-parent-with-dementia-at-home/",
         "domain": "cashealth.com.au",
         "title": "Dementia Home Care: Powerful Ways to Stay Safer & ...",
         "kind": "competitor"
       },
       {
+        "position": 20,
+        "url": "https://homewisehealth.com.au/caring-for-a-parent-with-dementia-at-home-sydney/",
+        "domain": "homewisehealth.com.au",
+        "title": "Caring for a Parent with Dementia at Home in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.careforfamily.com.au/blog/nursing-home-alternatives-dementia/",
+        "domain": "careforfamily.com.au",
+        "title": "Nursing Home Alternatives for Seniors with Dementia",
+        "kind": "competitor"
+      },
+      {
         "position": 22,
+        "url": "https://www.aihw.gov.au/reports/dementia/dementia-in-aus/contents/aged-care/community-based-aged-care",
+        "domain": "aihw.gov.au",
+        "title": "Dementia in Australia, Community-based aged care",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
         "url": "https://www.aplaceformom.com/caregiver-resources/articles/memory-care-vs-home-care",
         "domain": "aplaceformom.com",
         "title": "Memory Care vs. Home Care for Dementia: 5 Key Differences",
         "kind": "competitor"
       },
       {
-        "position": 23,
-        "url": "https://www.hopkinsmedicine.org/health/caregiving/homecare",
-        "domain": "hopkinsmedicine.org",
-        "title": "Home Care",
-        "kind": "competitor"
-      },
-      {
         "position": 24,
-        "url": "https://homestyleagedcare.com.au/when-should-someone-go-to-a-dementia-care-home/",
-        "domain": "homestyleagedcare.com.au",
-        "title": "When To Move To A Dementia Care Home",
+        "url": "https://www.avivo.org.au/blog/dementia-care-at-home-how-local-support-makes-a-difference",
+        "domain": "avivo.org.au",
+        "title": "Dementia care at home: how local support makes a ...",
         "kind": "competitor"
       },
       {
         "position": 25,
-        "url": "https://vitalhomehealth.com.au/dementia-care-services-how-to-create-a-safe-and-comfortable-home-environment/",
-        "domain": "vitalhomehealth.com.au",
-        "title": "Dementia Care at Home: Creating a Safe Living Environment",
-        "kind": "competitor"
-      },
-      {
-        "position": 26,
-        "url": "https://www.youtube.com/watch?v=_LneALBpMfE",
-        "domain": "youtube.com",
-        "title": "Home Safety | UCLA Alzheimer's and Dementia Care Program",
-        "kind": "directory"
-      },
-      {
-        "position": 27,
-        "url": "https://www.rightathome.com.au/rah-blog/alzheimer-s-dementia-care-support/how-to-deal-with-alzheimers-disease-as-a-caregiver",
-        "domain": "rightathome.com.au",
-        "title": "How to Manage Alzheimer's Disease as a Caregiver",
-        "kind": "competitor"
-      },
-      {
-        "position": 28,
         "url": "https://www.dementia.org.au/get-support/home-dementia",
         "domain": "dementia.org.au",
         "title": "At Home with Dementia",
         "kind": "competitor"
       },
       {
-        "position": 29,
-        "url": "https://www.agedcareguide.com.au/talking-aged-care/in-home-dementia-care-solutions-families-can-trust",
-        "domain": "agedcareguide.com.au",
-        "title": "In-home dementia care: solutions families can trust",
+        "position": 26,
+        "url": "https://homestyleagedcare.com.au/when-should-someone-go-to-a-dementia-care-home/",
+        "domain": "homestyleagedcare.com.au",
+        "title": "When To Move To A Dementia Care Home",
         "kind": "competitor"
       },
       {
-        "position": 30,
-        "url": "https://www.health.gov.au/topics/aged-care/providing-aged-care-services/training-and-guidance/working-with-dementia?language=en",
-        "domain": "health.gov.au",
-        "title": "Working with dementia in aged care",
-        "kind": "directory"
-      },
-      {
-        "position": 31,
-        "url": "https://uandi.care/can-someone-with-dementia-stay-safely-at-home/",
-        "domain": "uandi.care",
-        "title": "Can someone with dementia stay safely at home? - U&I Care",
+        "position": 27,
+        "url": "https://www.hopkinsmedicine.org/health/caregiving/homecare",
+        "domain": "hopkinsmedicine.org",
+        "title": "Home Care",
         "kind": "competitor"
       },
       {
-        "position": 32,
+        "position": 28,
         "url": "https://www.dementia.com.au/resource-hub/moving-to-a-care-home-tips-for-aged-care-professionals",
         "domain": "dementia.com.au",
         "title": "Moving to a care home: Tips for aged care professionals",
         "kind": "competitor"
       },
       {
-        "position": 33,
+        "position": 29,
+        "url": "https://www.rightathome.com.au/rah-blog/alzheimer-s-dementia-care-support/how-to-deal-with-alzheimers-disease-as-a-caregiver",
+        "domain": "rightathome.com.au",
+        "title": "How to Manage Alzheimer's Disease as a Caregiver",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.youtube.com/watch?v=_LneALBpMfE",
+        "domain": "youtube.com",
+        "title": "Home Safety | UCLA Alzheimer's and Dementia Care Program",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.agedcareguide.com.au/talking-aged-care/in-home-dementia-care-solutions-families-can-trust",
+        "domain": "agedcareguide.com.au",
+        "title": "In-home dementia care: solutions families can trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
         "url": "https://www.estiahealth.com.au/blogs/care/dementia-and-nursing-homes/",
         "domain": "estiahealth.com.au",
         "title": "Dementia: home care or aged care home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://uandi.care/can-someone-with-dementia-stay-safely-at-home/",
+        "domain": "uandi.care",
+        "title": "Can someone with dementia stay safely at home? - U&I Care",
         "kind": "competitor"
       },
       {
@@ -716,44 +716,44 @@
       },
       {
         "position": 35,
+        "url": "https://www.health.gov.au/topics/aged-care/providing-aged-care-services/training-and-guidance/working-with-dementia?language=en",
+        "domain": "health.gov.au",
+        "title": "Working with dementia in aged care",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://vitalhomehealth.com.au/dementia-care-services-how-to-create-a-safe-and-comfortable-home-environment/",
+        "domain": "vitalhomehealth.com.au",
+        "title": "Dementia Care at Home: Creating a Safe Living Environment",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
         "url": "https://www.alz.org/help-support/caregiving/care-options/in-home-care",
         "domain": "alz.org",
         "title": "In-Home Care",
         "kind": "competitor"
       },
       {
-        "position": 36,
-        "url": "https://blog.rehabselect.net/caring-for-dementia-patients-at-home-vs-a-nursing-home",
-        "domain": "blog.rehabselect.net",
-        "title": "At Home Care vs. Memory Care Facility: Pros and Cons",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://www.youtube.com/watch?v=rnvsZVwu9nM",
-        "domain": "youtube.com",
-        "title": "Doctor Explains How to Choose the Right Care for a Loved One",
-        "kind": "directory"
-      },
-      {
         "position": 38,
-        "url": "https://www.homecareassistance.com.au/dementia-care-dos-and-donts/",
-        "domain": "homecareassistance.com.au",
-        "title": "Dementia Care Dos and Don'ts",
+        "url": "https://www.eviahealth.com.au/blog/in-home-care-dementia-support",
+        "domain": "eviahealth.com.au",
+        "title": "How In-Home Care Supports People Living with Dementia",
         "kind": "competitor"
       },
       {
         "position": 39,
-        "url": "https://aci.health.nsw.gov.au/projects/dementia-for-allied-health-professionals/at-home-with-dementia/home-environment",
-        "domain": "aci.health.nsw.gov.au",
-        "title": "Home environment | Better health for people living with ...",
-        "kind": "directory"
+        "url": "https://www.nhs.uk/conditions/dementia/living-with-dementia/home-environment/",
+        "domain": "nhs.uk",
+        "title": "How to make your home dementia friendly",
+        "kind": "competitor"
       },
       {
         "position": 40,
-        "url": "https://baptistcare.org.au/aged-care-homes/blog/what-is-dementia-care/",
-        "domain": "baptistcare.org.au",
-        "title": "What is Dementia Care?",
+        "url": "https://www.homecareassistance.com.au/dementia-care-dos-and-donts/",
+        "domain": "homecareassistance.com.au",
+        "title": "Dementia Care Dos and Don'ts",
         "kind": "competitor"
       },
       {
@@ -765,45 +765,45 @@
       },
       {
         "position": 42,
-        "url": "https://www.elder.org/articles/home-care/how-to-make-homes-safer-for-dementia-patients/",
-        "domain": "elder.org",
-        "title": "Making home safe for those with dementia Care",
+        "url": "https://101homecare.com.au/alzheimers-dementia-service/",
+        "domain": "101homecare.com.au",
+        "title": "Dementia & Alzheimer's Care at Home",
         "kind": "competitor"
       },
       {
         "position": 43,
-        "url": "https://www.verywellhealth.com/dementia-home-care-11713399",
-        "domain": "verywellhealth.com",
-        "title": "7 Signs At-Home Care Is Needed for Those With Dementia",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
         "url": "https://tophomecare.com.au/blog/in-home-care/dementia-care-at-home-guide",
         "domain": "tophomecare.com.au",
         "title": "Dementia Care at Home Guide",
         "kind": "competitor"
       },
       {
-        "position": 45,
-        "url": "https://anzmh.asn.au/blog/5-benefits-of-home-care-for-seniors-with-dementia",
-        "domain": "anzmh.asn.au",
-        "title": "5 Benefits of Home Care for Seniors With Dementia",
+        "position": 44,
+        "url": "https://www.justbettercare.com/news-events/when-to-consider-in-home-dementia-care",
+        "domain": "justbettercare.com",
+        "title": "When to Consider In-Home Dementia Care for a Loved One",
         "kind": "competitor"
       },
       {
+        "position": 45,
+        "url": "https://www.youtube.com/watch?v=rnvsZVwu9nM",
+        "domain": "youtube.com",
+        "title": "Doctor Explains How to Choose the Right Care for a Loved One",
+        "kind": "directory"
+      },
+      {
         "position": 46,
-        "url": "https://craigcare.com.au/resources/when-should-someone-with-dementia-go-into-a-care-home/",
-        "domain": "craigcare.com.au",
-        "title": "When Should Someone With Dementia Go Into A Care ...",
+        "url": "https://www.verywellhealth.com/dementia-home-care-11713399",
+        "domain": "verywellhealth.com",
+        "title": "7 Signs At-Home Care Is Needed for Those With Dementia",
         "kind": "competitor"
       },
       {
         "position": 47,
-        "url": "https://www.justbettercare.com/news-events/in-home-care-support-for-people-with-dementia",
-        "domain": "justbettercare.com",
-        "title": "How In-Home Care Supports People Living With Dementia?",
-        "kind": "competitor"
+        "url": "https://aci.health.nsw.gov.au/projects/dementia-for-allied-health-professionals/at-home-with-dementia/home-environment",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Home environment | Better health for people living with ...",
+        "kind": "directory"
       },
       {
         "position": 48,
@@ -814,107 +814,107 @@
       },
       {
         "position": 49,
-        "url": "https://nationalseniors.com.au/news/health/residential-care-may-benefit-dementia-patients",
-        "domain": "nationalseniors.com.au",
-        "title": "Residential care may benefit dementia patients",
+        "url": "https://anzmh.asn.au/blog/5-benefits-of-home-care-for-seniors-with-dementia",
+        "domain": "anzmh.asn.au",
+        "title": "5 Benefits of Home Care for Seniors With Dementia",
         "kind": "competitor"
       },
       {
         "position": 50,
+        "url": "https://baptistcare.org.au/aged-care-homes/blog/what-is-dementia-care/",
+        "domain": "baptistcare.org.au",
+        "title": "What is Dementia Care?",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://myhometouch.com/articles/live-in-care-for-dementia-patients",
+        "domain": "myhometouch.com",
+        "title": "Benefits of Live-in Care for Dementia Patients",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
         "url": "https://wisechoiceihc.com.au/tips-for-caring-parent-with-dementia-at-home/",
         "domain": "wisechoiceihc.com.au",
         "title": "Tips for caring parent or loved ones with dementia at home",
         "kind": "competitor"
       },
       {
-        "position": 51,
-        "url": "https://www.youtube.com/watch?v=xbiTKTx57ZU",
-        "domain": "youtube.com",
-        "title": "Creating a Dementia-Proof Home",
-        "kind": "directory"
-      },
-      {
-        "position": 52,
+        "position": 53,
         "url": "https://nestworksagedcare.com.au/blog/are-home-care-packages-suitable-for-dementia-care-at-home/",
         "domain": "nestworksagedcare.com.au",
         "title": "Are Home Care Packages Suitable for Dementia Care at ...",
         "kind": "competitor"
       },
       {
-        "position": 53,
-        "url": "https://tomahealth.com.au/support-someone-with-dementia-at-home/",
-        "domain": "tomahealth.com.au",
-        "title": "Supporting Dementia at Home: Family Care Guide",
-        "kind": "competitor"
-      },
-      {
         "position": 54,
-        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-coping-with-placement",
-        "domain": "betterhealth.vic.gov.au",
-        "title": "Dementia - adjusting to residential care",
+        "url": "https://www.youtube.com/watch?v=xbiTKTx57ZU",
+        "domain": "youtube.com",
+        "title": "Creating a Dementia-Proof Home",
         "kind": "directory"
       },
       {
         "position": 55,
+        "url": "https://assistinghands.com/38/texas/prestonhollow/blog/is-it-safe-to-care-for-a-dementia-patient-at-home/",
+        "domain": "assistinghands.com",
+        "title": "Is it Safe to Care for a Dementia Patient at Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-safety-issues",
+        "domain": "betterhealth.vic.gov.au",
+        "title": "Dementia - safety issues",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
         "url": "https://www.homecareassistancegoldcoast.com.au/dementia-care-dos-and-donts/",
         "domain": "homecareassistancegoldcoast.com.au",
         "title": "Dementia Do's and Dont's | Aged Care Agency",
         "kind": "competitor"
       },
       {
-        "position": 56,
+        "position": 58,
         "url": "https://www.dementia.com.au/resource-hub/navigating-care-transitions-with-dementia-support-australia",
         "domain": "dementia.com.au",
         "title": "Navigating care transitions with Dementia Support Australia",
         "kind": "competitor"
       },
       {
-        "position": 57,
-        "url": "https://healthinfo.healthengine.com.au/transition-of-patients-with-dementia-into-an-aged-care-home",
-        "domain": "healthinfo.healthengine.com.au",
-        "title": "Dementia: Transitioning into an aged care home",
-        "kind": "competitor"
-      },
-      {
-        "position": 58,
-        "url": "https://www.aihw.gov.au/reports/dementia/dementia-in-aus/contents/aged-care/community-based-aged-care",
-        "domain": "aihw.gov.au",
-        "title": "Dementia in Australia, Community-based aged care",
-        "kind": "directory"
-      },
-      {
         "position": 59,
-        "url": "https://www.facebook.com/abcinsydney/posts/video-and-photos-obtained-by-abc-investigations-show-two-dementia-patients-strap/10157178423889015/",
-        "domain": "facebook.com",
-        "title": "ABC Sydney",
-        "kind": "directory"
+        "url": "https://www.lanermc.org/community/lane-health-blog/is-home-health-good-for-dementia-patients",
+        "domain": "lanermc.org",
+        "title": "Is Home Health Good for Dementia Patients?",
+        "kind": "competitor"
       },
       {
         "position": 60,
-        "url": "https://aci.health.nsw.gov.au/chops/chops-key-principles/supportive-care-environment",
-        "domain": "aci.health.nsw.gov.au",
-        "title": "Supportive care environment | CHOPs",
-        "kind": "directory"
-      },
-      {
-        "position": 61,
-        "url": "https://informaconnect.com/should-you-keep-someone-living-with-dementia-in-an-aged-care-facility-during-a-pandemic/",
-        "domain": "informaconnect.com",
-        "title": "Should you keep someone living with Dementia in an aged ...",
+        "url": "https://www.careabout.com.au/blog/consider-nursing-home-dementia",
+        "domain": "careabout.com.au",
+        "title": "When Should Someone With Dementia Go Into a Care ...",
         "kind": "competitor"
       },
       {
-        "position": 62,
+        "position": 61,
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588132/",
         "domain": "pmc.ncbi.nlm.nih.gov",
         "title": "Supporting people with dementia to live at home - PMC - NIH",
         "kind": "competitor"
       },
       {
+        "position": 62,
+        "url": "https://aci.health.nsw.gov.au/chops/chops-key-principles/supportive-care-environment",
+        "domain": "aci.health.nsw.gov.au",
+        "title": "Supportive care environment | CHOPs",
+        "kind": "directory"
+      },
+      {
         "position": 63,
-        "url": "https://dovida.com.au/news/safety-with-dementia/",
-        "domain": "dovida.com.au",
-        "title": "Maintaining Independence at Home with Dementia",
+        "url": "https://informaconnect.com/should-you-keep-someone-living-with-dementia-in-an-aged-care-facility-during-a-pandemic/",
+        "domain": "informaconnect.com",
+        "title": "Should you keep someone living with Dementia in an aged ...",
         "kind": "competitor"
       },
       {
@@ -926,16 +926,16 @@
       },
       {
         "position": 65,
-        "url": "https://www.dementia.org.au/living-dementia/care-options/residential-care",
-        "domain": "dementia.org.au",
-        "title": "Residential care",
-        "kind": "competitor"
+        "url": "https://www.facebook.com/abcnews.au/videos/dementia-patients-dying-of-loneliness/889299061791559/",
+        "domain": "facebook.com",
+        "title": "Dementia patients 'dying of loneliness'",
+        "kind": "directory"
       },
       {
         "position": 66,
-        "url": "https://silverlinecare.com/how-do-care-homes-keep-people-with-dementia-safe/",
-        "domain": "silverlinecare.com",
-        "title": "How Do Care Homes Keep People With Dementia Safe?",
+        "url": "https://www.haiseyhomecare.com.au/blog/dementia-care-at-home-vs-nursing-home",
+        "domain": "haiseyhomecare.com.au",
+        "title": "Comparing Dementia Care at Home vs. Nursing Home Care",
         "kind": "competitor"
       },
       {
@@ -947,72 +947,72 @@
       },
       {
         "position": 68,
-        "url": "https://www.mycompanionship.com.au/post/dementia-care-in-home-care",
-        "domain": "mycompanionship.com.au",
-        "title": "Dementia Care at Home: Services, Support, and What ...",
+        "url": "https://residentialagedcare.com.au/choosing-a-home/dementia-care-in-aged-care-homes/",
+        "domain": "residentialagedcare.com.au",
+        "title": "Dementia Care in Aged Care Homes: Memory Support Units ...",
         "kind": "competitor"
       },
       {
         "position": 69,
-        "url": "https://www.haiseyhomecare.com.au/blog/dementia-care-at-home-vs-nursing-home",
-        "domain": "haiseyhomecare.com.au",
-        "title": "Comparing Dementia Care at Home vs. Nursing Home Care",
+        "url": "https://www.dementia.org.au/living-dementia/care-options/residential-care",
+        "domain": "dementia.org.au",
+        "title": "Residential care",
         "kind": "competitor"
       },
       {
         "position": 70,
-        "url": "https://eximiussupport.uk/making-the-tough-call-when-is-it-no-longer-safe-for-dementia-patients-to-stay-at-home/",
-        "domain": "eximiussupport.uk",
-        "title": "When Is It No Longer Safe For Dementia Patients To Stay ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 71,
-        "url": "https://theconversation.com/should-we-move-our-loved-one-with-dementia-into-a-nursing-home-6-things-to-consider-when-making-this-tough-decision-189770",
-        "domain": "theconversation.com",
-        "title": "Should we move our loved one with dementia into a ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 72,
-        "url": "https://vitalityhealthcare.health/post/home-care-for-dementia-stages-of-care-safety-guide",
-        "domain": "vitalityhealthcare.health",
-        "title": "Home Care for Dementia: What Families Need to Know",
-        "kind": "competitor"
-      },
-      {
-        "position": 73,
-        "url": "https://www.youtube.com/watch?v=3ZuhqHK8wDE",
-        "domain": "youtube.com",
-        "title": "Top 3 signs your loved one with dementia needs nursing home ...",
-        "kind": "directory"
-      },
-      {
-        "position": 74,
-        "url": "https://www.dementia.com.au/resource-hub/hospital-stays-tips-for-carers-and-healthcare-professionals",
-        "domain": "dementia.com.au",
-        "title": "Hospital stays: Tips for carers and healthcare professionals",
-        "kind": "competitor"
-      },
-      {
-        "position": 75,
-        "url": "https://www.careabout.com.au/blog/consider-nursing-home-dementia",
-        "domain": "careabout.com.au",
-        "title": "When Should Someone With Dementia Go Into a Care ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 76,
         "url": "https://connected-health.ie/understanding-the-importance-of-home-care-for-dementia-patients/",
         "domain": "connected-health.ie",
         "title": "Understanding the Importance of Home Care for Dementia ...",
         "kind": "competitor"
       },
       {
+        "position": 71,
+        "url": "https://eximiussupport.uk/making-the-tough-call-when-is-it-no-longer-safe-for-dementia-patients-to-stay-at-home/",
+        "domain": "eximiussupport.uk",
+        "title": "When Is It No Longer Safe For Dementia Patients To Stay ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://harmonyacs.com.au/services/support-at-home-program/dementia-care-at-home",
+        "domain": "harmonyacs.com.au",
+        "title": "Dementia Care at Home | Harmony Aged Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.dementia.com.au/resource-hub/hospital-stays-tips-for-carers-and-healthcare-professionals",
+        "domain": "dementia.com.au",
+        "title": "Hospital stays: Tips for carers and healthcare professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.mycompanionship.com.au/post/dementia-care-in-home-care",
+        "domain": "mycompanionship.com.au",
+        "title": "Dementia Care at Home: Services, Support, and What ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.homecaring.com.au/dementia-support-services-for-individuals-living-at-home-in-australia/",
+        "domain": "homecaring.com.au",
+        "title": "Dementia Support Services for Individuals Living at Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.aihw.gov.au/reports/dementia/dementia-in-aus/contents/what-is-dementia/care-and-support",
+        "domain": "aihw.gov.au",
+        "title": "What care and support is available to people with dementia?",
+        "kind": "directory"
+      },
+      {
         "position": 77,
-        "url": "https://rnpolicyco.com.au/dementia-care-at-home-policy",
-        "domain": "rnpolicyco.com.au",
-        "title": "Dementia Care at Home Policy and Procedure",
+        "url": "https://www.familycaregiversbc.ca/archives/video/care-at-home-series-practical-tips-for-safe-and-dignified-care",
+        "domain": "familycaregiversbc.ca",
+        "title": "Care at Home Series: Practical Tips for Safe and Dignified Care",
         "kind": "competitor"
       },
       {
@@ -1024,31 +1024,31 @@
       },
       {
         "position": 79,
-        "url": "https://www.homage.com.au/resources/dementia-caregiving-in-australia/",
-        "domain": "homage.com.au",
-        "title": "How to Care for Your Loved One Suffering From Dementia",
+        "url": "https://rnpolicyco.com.au/dementia-care-at-home-policy",
+        "domain": "rnpolicyco.com.au",
+        "title": "Dementia Care at Home Policy and Procedure",
         "kind": "competitor"
       },
       {
         "position": 80,
-        "url": "https://www.justbettercare.com/news-events/when-to-consider-in-home-dementia-care",
-        "domain": "justbettercare.com",
-        "title": "When to Consider In-Home Dementia Care for a Loved One",
+        "url": "https://amanahagedcare.com.au/dementia-and-alzheimers-care-at-home.html",
+        "domain": "amanahagedcare.com.au",
+        "title": "Dementia and Alzheimer's care at home",
         "kind": "competitor"
       },
       {
         "position": 81,
-        "url": "https://www.theweeklysource.com.au/video-home-care-is-entering-a-clinical-era/",
-        "domain": "theweeklysource.com.au",
-        "title": "Home care is now clinical care",
+        "url": "https://www.homecareassistance.com.au/caring-for-a-parent-with-dementia-at-home/",
+        "domain": "homecareassistance.com.au",
+        "title": "Caring for a Parent with Dementia at Home",
         "kind": "competitor"
       },
       {
         "position": 82,
-        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-safety-issues",
-        "domain": "betterhealth.vic.gov.au",
-        "title": "Dementia - safety issues",
-        "kind": "directory"
+        "url": "https://www.homage.com.au/resources/dementia-caregiving-in-australia/",
+        "domain": "homage.com.au",
+        "title": "How to Care for Your Loved One Suffering From Dementia",
+        "kind": "competitor"
       },
       {
         "position": 83,
@@ -1059,52 +1059,52 @@
       },
       {
         "position": 84,
-        "url": "https://www.tricare.com.au/navigating-dementia-is-it-time-to-consider-residential-aged-care/",
-        "domain": "tricare.com.au",
-        "title": "Navigating dementia: is it time to consider Residential Aged ...",
+        "url": "https://www.justbettercare.com/news-events/in-home-care-support-for-people-with-dementia",
+        "domain": "justbettercare.com",
+        "title": "How In-Home Care Supports People Living With Dementia?",
         "kind": "competitor"
       },
       {
         "position": 85,
-        "url": "https://www.oxacare.com.au/blog/when-should-someone-with-dementia-go-into-a-care-home",
-        "domain": "oxacare.com.au",
-        "title": "When Should Someone with Dementia go into Care",
-        "kind": "competitor"
+        "url": "https://www.youtube.com/watch?v=WTduFF6F_Dc",
+        "domain": "youtube.com",
+        "title": "In-Home Care For Those With Alzheimer's & Dementia",
+        "kind": "directory"
       },
       {
         "position": 86,
-        "url": "https://faq.infinityhealthcare.ca/faq/is-home-care-suitable-for-people-with-dementia/",
-        "domain": "faq.infinityhealthcare.ca",
-        "title": "Is home care suitable for people with dementia?",
-        "kind": "competitor"
-      },
-      {
-        "position": 87,
         "url": "https://www.agedcareguide.com.au/talking-aged-care/people-with-dementia-and-the-coronavirus",
         "domain": "agedcareguide.com.au",
         "title": "People with dementia and the coronavirus",
         "kind": "competitor"
       },
       {
+        "position": 87,
+        "url": "https://www.tricare.com.au/navigating-dementia-is-it-time-to-consider-residential-aged-care/",
+        "domain": "tricare.com.au",
+        "title": "Navigating dementia: is it time to consider Residential Aged ...",
+        "kind": "competitor"
+      },
+      {
         "position": 88,
-        "url": "https://carerank.com.au/guides/dementia-care",
-        "domain": "carerank.com.au",
-        "title": "Dementia care in an aged care home | CareRank",
+        "url": "https://faq.infinityhealthcare.ca/faq/is-home-care-suitable-for-people-with-dementia/",
+        "domain": "faq.infinityhealthcare.ca",
+        "title": "Is home care suitable for people with dementia?",
         "kind": "competitor"
       },
       {
         "position": 89,
-        "url": "https://www.dementia.org.au/living-dementia/home-life/creating-dementia-friendly-home",
-        "domain": "dementia.org.au",
-        "title": "Tips to create a dementia-friendly home",
+        "url": "https://www.oxacare.com.au/blog/when-should-someone-with-dementia-go-into-a-care-home",
+        "domain": "oxacare.com.au",
+        "title": "When Should Someone with Dementia go into Care",
         "kind": "competitor"
       },
       {
         "position": 90,
-        "url": "https://www.homecareassistance.com.au/caring-for-a-parent-with-dementia-at-home/",
-        "domain": "homecareassistance.com.au",
-        "title": "Caring for a Parent with Dementia at Home",
-        "kind": "competitor"
+        "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-coping-with-placement",
+        "domain": "betterhealth.vic.gov.au",
+        "title": "Dementia - adjusting to residential care",
+        "kind": "directory"
       },
       {
         "position": 91,
@@ -1115,38 +1115,38 @@
       },
       {
         "position": 92,
-        "url": "https://residentialagedcare.com.au/choosing-a-home/dementia-care-in-aged-care-homes/",
-        "domain": "residentialagedcare.com.au",
-        "title": "Dementia Care in Aged Care Homes: Memory Support Units ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
-        "url": "https://www.lanermc.org/community/lane-health-blog/is-home-health-good-for-dementia-patients",
-        "domain": "lanermc.org",
-        "title": "Is Home Health Good for Dementia Patients?",
-        "kind": "competitor"
-      },
-      {
-        "position": 94,
         "url": "https://www.dementia.com.au/resource-hub/moving-out-of-hospital-tips-for-carers-and-family-members",
         "domain": "dementia.com.au",
         "title": "Moving out of hospital: Tips for carers and family members",
         "kind": "competitor"
       },
       {
-        "position": 95,
-        "url": "https://www.youtube.com/watch?v=bmrjGtAu40w",
-        "domain": "youtube.com",
-        "title": "Safety Concerns for People Living with Dementia",
-        "kind": "directory"
-      },
-      {
-        "position": 96,
+        "position": 93,
         "url": "https://aci.health.nsw.gov.au/projects/for-people-living-with-dementia/at-home-with-dementia/your-home",
         "domain": "aci.health.nsw.gov.au",
         "title": "Your home",
         "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.dementia.org.au/living-dementia/home-life/creating-dementia-friendly-home",
+        "domain": "dementia.org.au",
+        "title": "Tips to create a dementia-friendly home",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://palmlakecare.com.au/news-and-articles/when-should-someone-with-dementia-go-into-a-care-home/",
+        "domain": "palmlakecare.com.au",
+        "title": "When should someone with dementia go into a care home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8751242/",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "title": "What constitutes 'good' home care for people with dementia ...",
+        "kind": "competitor"
       },
       {
         "position": 97,
@@ -1157,20 +1157,20 @@
       },
       {
         "position": 98,
-        "url": "https://palmlakecare.com.au/news-and-articles/when-should-someone-with-dementia-go-into-a-care-home/",
-        "domain": "palmlakecare.com.au",
-        "title": "When should someone with dementia go into a care home?",
+        "url": "https://homevisitnetwork.com.au/blog/dementia-at-home-when-to-get-professional-support/",
+        "domain": "homevisitnetwork.com.au",
+        "title": "Dementia at Home: When to Get Professional Support",
         "kind": "competitor"
       },
       {
         "position": 99,
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8751242/",
-        "domain": "pmc.ncbi.nlm.nih.gov",
-        "title": "What constitutes 'good' home care for people with dementia ...",
+        "url": "https://carerank.com.au/guides/dementia-care",
+        "domain": "carerank.com.au",
+        "title": "Dementia care in an aged care home | CareRank",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 7
+    "ownPosition": 6
   },
   "chosen": [
     "https://www.dementia.org.au/living-dementia/care-options/home-care",
@@ -1179,7 +1179,7 @@
     "https://www.homecaring.com.au/dementia-care/",
     "https://medlineplus.gov/ency/article/007428.htm"
   ],
-  "chosenAt": "2026-12-21T22:35:56.273Z",
+  "chosenAt": "2026-12-28T22:36:22.820Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/blog/is-home-care-safe-for-patients-with-dementia",
@@ -1235,14 +1235,55 @@
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082513/",
       "ok": true,
-      "title": "Checking your browser - reCAPTCHA",
-      "meta": "",
-      "h1": "",
-      "headings": [],
-      "words": 18,
+      "title": "Risk factors associated with home care safety for older people with dementia: family caregivers’ perspectives - PMC",
+      "meta": "Many older people with dementia currently prefer home care; however, homes are neither professionally designed nor regulated like health care facilities, and home care is more prone to safety incidents. Many studies have examined home care safety ...",
+      "h1": "Risk factors associated with home care safety for older people with dementia: family caregivers’ perspectives",
+      "headings": [
+        "H2: PERMALINK",
+        "H1: Risk factors associated with home care safety for older people with dementia: family caregivers’ perspectives",
+        "H3: Guo Yin",
+        "H3: Siting Lin",
+        "H3: Linghui Chen",
+        "H2: Abstract",
+        "H3: Background",
+        "H3: Methods",
+        "H3: Results",
+        "H3: Conclusion",
+        "H2: Background",
+        "H2: Methods",
+        "H3: Study design",
+        "H3: Participants",
+        "H4: Table 1.",
+        "H3: Data collection",
+        "H3: Data analysis",
+        "H3: Ethics",
+        "H2: Results",
+        "H3: Table 2.",
+        "H3: Theme I poor health of OPwD",
+        "H4: Decreased body function",
+        "H4: Comorbid chronic diseases",
+        "H3: Theme II dementia symptoms",
+        "H4: Memory and cognitive impairment",
+        "H4: Behavioral abnormalities",
+        "H4: Communication barriers",
+        "H3: Theme III unsafe home environment",
+        "H4: Safety hazards in the home environment",
+        "H4: Low utilization rate of home security facilities",
+        "H3: Theme IV Insufficient caring ability of family caregivers",
+        "H4: Heavy care burden for family caregivers",
+        "H4: Poor supervision of family caregivers",
+        "H4: Poor economic conditions of family caregivers",
+        "H3: Theme V lack of safety awareness of family caregivers",
+        "H4: Family caregivers lack safety knowledge",
+        "H4: Family caregiver’s inaction",
+        "H4: Lack of reflection by family caregivers",
+        "H4: Lack of social support",
+        "H2: Discussion"
+      ],
+      "words": 9592,
       "faqs": 0,
       "schemaTypes": [],
-      "tables": 0
+      "tables": 2
     },
     {
       "url": "https://www.alz.org/help-support/caregiving/safety/home-safety",
@@ -1357,98 +1398,104 @@
     }
   ],
   "report": {
-    "summary": "The page answers its question in 1,414 words across 10 H2s, which is longer than Dementia Australia (861), Alzheimer's Association (1,095) and MedlinePlus (896). It has no schema, no tables and no H3s, only one FAQ (which is off topic), no Australian funding or NDIS context, and no dementia keyword variants, while HomeCaring (3,184 words, 7 FAQs, FAQPage schema) covers far more services and questions.",
-    "scoreNow": 48,
+    "summary": "The page answers the core question with 1,414 words across benefits, risks, home safety, provider role and alternatives, which already outruns three of the five ranking competitors on length. It falls behind on funding pathways (NDIS for people under 65), a checklist or risk table, real dementia FAQs, schema and visible trust signals, and it carries a duplicate H2 and an off-topic referral FAQ.",
+    "scoreNow": 42,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
-        "points": 16,
+        "points": 14,
         "max": 25,
-        "reason": "The page covers definition, benefits, risks, home safety, the provider's role, alternatives and who can help, but it skips funding (Dementia Australia has separate under-65 and over-65 sections), behavioural support, respite, medication safety detail and emergency planning, which 2 to 3 competitors "
+        "reason": "Covers 7 core topics (definition, benefits, risks, home safety, provider role, alternatives, who can help) but misses funding (2 of 5 competitors), carer burden and respite (2 of 5), emergencies and medication safety detail (2 of 5) and progression of supports (1 of 5)."
       },
       {
         "area": "Keywords used",
-        "points": 11,
+        "points": 9,
         "max": 20,
-        "reason": "The primary phrase is in the title and H1, but none of the 7 dementia home care variants (210 searches each) appear verbatim, for example dementia home care, dementia care at home and care for dementia at home."
+        "reason": "The primary keyword sits in the title and H1, but none of the 7 dementia home care variants (210 searches each) appear as exact phrases, and NDIS is never linked to dementia in the body."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 2,
         "max": 10,
-        "reason": "There is 1 FAQ and it is about complex NDIS referrals, not dementia safety, against 7 dementia-specific FAQs on HomeCaring."
+        "reason": "1 FAQ, about NDIS referrals, not dementia safety, against HomeCaring's 7 dementia-specific FAQs."
       },
       {
         "area": "Depth and length",
-        "points": 7,
+        "points": 6,
         "max": 10,
-        "reason": "At 1,414 words the page beats 3 of 4 readable competitors (861 to 1,095 words) but sits well under HomeCaring's 3,184, and it adds no Australian specifics."
+        "reason": "1,414 words beats Dementia Australia (861), Alzheimer's Association (1,095) and MedlinePlus (896) but trails HomeCaring (3,184) and the PMC study (9,592) on specifics such as risk themes."
       },
       {
         "area": "Structure (headings, tables, comparison)",
-        "points": 7,
+        "points": 6,
         "max": 15,
-        "reason": "There are 10 H2s, but the H1 is repeated as an H2 and there are 0 H3s and 0 tables, while HomeCaring uses 20 H3s and Alzheimer's Association uses 2 checklist sections."
+        "reason": "10 H2s with no H3s and 0 tables, the first H2 repeats the H1, while PMC uses 2 tables and Alzheimer's Association uses 2 checklist sections."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "The page has no schema at all, while HomeCaring carries FAQPage, Organization and WebPage and Dementia Australia carries WebPage and NGO."
+        "reason": "0 schema types on the page, while HomeCaring ships Organization, FAQPage and WebPage and Dementia Australia ships NGO and WebPage."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 5,
         "max": 10,
-        "reason": "NDIS registration, Reg ID 4-JCLD6XE and nurse-led care are stated, but there is no named clinical author or reviewer, no last updated date, no sources for the 60-80% Alzheimer's figure, and the brand is misspelt as Abundance Health Care Group."
+        "reason": "NDIS registration and Reg ID 4-JCLD6XE appear only in the meta and hero, with no author byline, no last updated date and no mention of 10 years in business, versus PMC's named authors and MedlinePlus's review date."
       }
     ],
     "have": [
       {
-        "topic": "Definition of dementia and its types",
-        "evidence": "H2: What is dementia? (Alzheimer's 60-80% of cases, vascular, Lewy body, frontotemporal)"
+        "topic": "Definition of dementia and common symptoms",
+        "evidence": "H2: What is dementia?"
       },
       {
-        "topic": "Common symptoms",
-        "evidence": "Memory loss, disorientation, mood swings, difficulty with daily activities"
+        "topic": "Benefits of home care for dementia",
+        "evidence": "H2: Is home care suitable for dementia patients: Weighing the risks and benefits (familiarity, independence, individualised care)"
       },
       {
-        "topic": "Benefits of home care",
-        "evidence": "H2: Is home care suitable for dementia patients: Weighing the risks and benefits"
-      },
-      {
-        "topic": "Safety risks at home",
-        "evidence": "Wandering, falls, household hazards"
+        "topic": "Safety risks: wandering, falls, household hazards",
+        "evidence": "Wandering, Falls, Household hazards list under the risks and benefits H2"
       },
       {
         "topic": "Dementia-proofing the home",
-        "evidence": "H2: How can you make home care safer for someone with dementia? (clutter, lighting, securing medications, grab bars, door alarms)"
+        "evidence": "H2: How can you make home care safer for someone with dementia? (clutter, lighting, securing items, grab bars, door alarms)"
       },
       {
         "topic": "Role of trained carers",
         "evidence": "H2: The role of home care providers in ensuring safety (supervision, medication management, fall prevention, communication)"
       },
       {
-        "topic": "Signs home care may no longer suit",
+        "topic": "Signs it is time for other care",
         "evidence": "H2: When should you consider alternative care options?"
       },
       {
-        "topic": "Who can help with the decision",
-        "evidence": "H2: Who can help you decide if home care is right for dementia patients?"
+        "topic": "Who can help decide",
+        "evidence": "H2: Who can help you decide if home care is right for dementia patients? (doctors, agencies, support groups)"
       },
       {
-        "topic": "Provider credentials",
-        "evidence": "Nurse-led registered NDIS provider, Reg ID 4-JCLD6XE"
+        "topic": "NDIS registration",
+        "evidence": "Hero text: nurse-led registered NDIS provider, meta: Reg ID 4-JCLD6XE"
       }
     ],
     "missing": [
       {
-        "topic": "Dementia home care keyword variants in the copy",
-        "why": "7 informational variants at 210 searches each, none used verbatim; HomeCaring targets dementia home care in its title",
+        "topic": "How dementia home care is funded: NDIS for people under 65 vs aged care for over 65",
+        "why": "Dementia Australia has separate H2s for under 65 and over 65 funding and HomeCaring has a funding FAQ (2 of 5); it is the only angle that ties this article to an NDIS provider",
         "keywords": [
           "dementia home care",
-          "dementia care at home",
-          "care for dementia at home",
+          "dementia care at home"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Risks vs safeguards comparison table",
+        "why": "PMC groups risk into 5 themes with 2 tables; a semantic table under a question heading is the most extractable answer to the primary question",
+        "keywords": [
+          "is home care safe for patients with dementia",
           "dementia in home care"
         ],
         "volume": 210,
@@ -1457,75 +1504,65 @@
         "priority": "high"
       },
       {
-        "topic": "How dementia support at home is funded in Australia (NDIS for people under 65 vs aged care)",
-        "why": "Dementia Australia has separate under-65 and over-65 funding sections and HomeCaring has a funding FAQ; this is the business's NDIS angle and is absent from the page",
+        "topic": "Room by room home safety checklist",
+        "why": "Alzheimer's Association runs 2 checklist H2s, PMC and MedlinePlus also cover home hazards (3 of 5)",
         "keywords": [
-          "younger onset dementia ndis",
-          "dementia support under 65"
+          "dementia care in the home",
+          "care for dementia at home"
         ],
-        "volume": null,
+        "volume": 210,
         "intent": "informational",
-        "competitorsHaving": 2,
+        "competitorsHaving": 3,
         "priority": "high"
       },
       {
-        "topic": "Dementia-specific FAQ set",
-        "why": "HomeCaring answers 7 dementia questions; our only FAQ is about referrals",
+        "topic": "Carer burden, supervision gaps and respite",
+        "why": "PMC Theme IV (care burden, poor supervision) and HomeCaring respite H3 (2 of 5); family carers are the searcher",
         "keywords": [
-          "is home care safe for patients with dementia"
+          "dementia home carers",
+          "home caregiver"
         ],
-        "volume": null,
-        "intent": "informational",
-        "competitorsHaving": 1,
-        "priority": "high"
-      },
-      {
-        "topic": "Home safety checklist as a table",
-        "why": "Alzheimer's Association has 2 checklist sections; none of the competitors use a real table, so a room-by-room table gives information gain",
-        "keywords": [
-          "dementia home safety checklist"
-        ],
-        "volume": null,
-        "intent": "informational",
-        "competitorsHaving": 1,
-        "priority": "high"
-      },
-      {
-        "topic": "Managing behaviour changes and agitation safely",
-        "why": "HomeCaring has an H3 on behavioural support for complex needs; our page only mentions agitation in passing",
-        "keywords": [
-          "dementia behaviour support at home"
-        ],
-        "volume": null,
-        "intent": "informational",
-        "competitorsHaving": 1,
-        "priority": "medium"
-      },
-      {
-        "topic": "Medication safety in depth",
-        "why": "Alzheimer's Association has a Medication Safety section and HomeCaring has an H3 on medication management",
-        "keywords": [
-          "dementia medication safety"
-        ],
-        "volume": null,
+        "volume": 4400,
         "intent": "informational",
         "competitorsHaving": 2,
         "priority": "medium"
       },
       {
-        "topic": "Emergency planning",
-        "why": "Alzheimer's Association has a Preparing for Emergencies section",
+        "topic": "Medication safety detail",
+        "why": "Alzheimer's Association has a Medication Safety section and HomeCaring a medication H3 (2 of 5); our page has one line",
         "keywords": [
-          "dementia emergency plan"
+          "dementia at home care"
         ],
-        "volume": null,
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Preparing for emergencies",
+        "why": "Alzheimer's Association has a Preparing for Emergencies section (1 of 5); our page has no emergency plan guidance",
+        "keywords": [
+          "care for dementia at home"
+        ],
+        "volume": 210,
         "intent": "informational",
         "competitorsHaving": 1,
         "priority": "medium"
       },
       {
-        "topic": "Respite and support for family carers",
-        "why": "HomeCaring covers respite and family support in an H3 and 2 FAQs; Dementia Australia links to the National Dementia Helpline",
+        "topic": "Adjusting supports as dementia progresses",
+        "why": "HomeCaring FAQ on changing services as dementia progresses (1 of 5); our page jumps straight from home care to facilities",
+        "keywords": [
+          "dementia home care"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Behaviour changes and safety",
+        "why": "PMC Theme II behavioural abnormalities and HomeCaring behavioural support H3 (2 of 5); mention briefly and link to the difficult patients article",
         "keywords": [
           "dementia home carers"
         ],
@@ -1535,25 +1572,47 @@
         "priority": "medium"
       },
       {
-        "topic": "Safety technology and monitoring",
-        "why": "Alzheimer's Association has a Technology Safety section; our page only mentions door alarms",
+        "topic": "Health conditions that raise risk (comorbidities, body function)",
+        "why": "PMC Theme I poor health covers decreased body function and chronic disease (1 of 5)",
         "keywords": [
-          "dementia safety technology"
+          "dementia in home care"
         ],
-        "volume": null,
+        "volume": 210,
         "intent": "informational",
         "competitorsHaving": 1,
         "priority": "low"
       },
       {
-        "topic": "Adjusting support as dementia progresses",
-        "why": "HomeCaring has an FAQ on changing services as dementia progresses; our page jumps straight to alternative settings",
+        "topic": "Safety technology and home security devices",
+        "why": "PMC notes low use of home security facilities, Alzheimer's Association covers technology safety (2 of 5); mention briefly and link to the technology article",
         "keywords": [
-          "dementia at home care"
+          "in home caring"
+        ],
+        "volume": 1000,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Supported independent living as an alternative",
+        "why": "Dementia Australia has a Supported independent living H2 (1 of 5); our alternatives list only names assisted living and nursing homes",
+        "keywords": [
+          "dementia care in the home"
         ],
         "volume": 210,
         "intent": "informational",
         "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "National Dementia Helpline and support services",
+        "why": "Dementia Australia promotes the National Dementia Helpline and HomeCaring lists other support services (2 of 5)",
+        "keywords": [
+          "dementia home care"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
         "priority": "low"
       }
     ],
@@ -1563,166 +1622,180 @@
         "volume": null,
         "intent": "informational",
         "inPage": true,
-        "where": "title, H1, opening answer, FAQ"
+        "where": "title, H1, opening answer paragraph"
       },
       {
         "keyword": "dementia home care",
         "volume": 210,
         "intent": "informational",
         "inPage": false,
-        "where": "opening paragraph"
+        "where": "funding section H2 and opening paragraph"
       },
       {
         "keyword": "dementia care at home",
         "volume": 210,
         "intent": "informational",
         "inPage": false,
-        "where": "H2 on how carers support safety"
-      },
-      {
-        "keyword": "care for dementia at home",
-        "volume": 210,
-        "intent": "informational",
-        "inPage": false,
-        "where": "section on making home care safer"
-      },
-      {
-        "keyword": "dementia in home care",
-        "volume": 210,
-        "intent": "informational",
-        "inPage": false,
-        "where": "risks and benefits section"
-      },
-      {
-        "keyword": "dementia at home care",
-        "volume": 210,
-        "intent": "informational",
-        "inPage": false,
-        "where": "section on adjusting support as dementia progresses"
+        "where": "risks vs safeguards table intro"
       },
       {
         "keyword": "dementia care in the home",
         "volume": 210,
         "intent": "informational",
         "inPage": false,
-        "where": "home safety checklist table intro"
+        "where": "home safety checklist section"
+      },
+      {
+        "keyword": "care for dementia at home",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "emergency planning section"
+      },
+      {
+        "keyword": "dementia at home care",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "medication safety section"
+      },
+      {
+        "keyword": "dementia in home care",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on main risks"
       },
       {
         "keyword": "dementia home carers",
         "volume": 210,
         "intent": "informational",
         "inPage": false,
-        "where": "family carers and respite section, FAQ"
+        "where": "role of home care providers section"
+      },
+      {
+        "keyword": "home caregiver",
+        "volume": 4400,
+        "intent": "informational",
+        "inPage": false,
+        "where": "carer burden and respite section"
+      },
+      {
+        "keyword": "in home caring",
+        "volume": 1000,
+        "intent": "informational",
+        "inPage": false,
+        "where": "progression of supports section"
       }
     ],
     "recommended": {
-      "title": "Is Home Care Safe for Dementia Patients? Sydney | Abundance",
-      "meta": "Is home care safe for patients with dementia? Risks, safety measures, warning signs and how nurse-led NDIS support keeps people safer at home in Sydney.",
+      "title": "Is Home Care Safe for Patients with Dementia? | Abundance",
+      "meta": "Is home care safe for patients with dementia? See the risks, a home safety checklist, NDIS support for younger onset dementia and when to consider other care.",
       "h1": "Is Home Care Safe for Patients with Dementia?"
     },
     "contentPlan": [
       {
         "action": "improve",
         "section": "Is Home Care Safe For Patients With Dementia?",
-        "what": "Remove this H2 because it duplicates the H1. Open with a 40 to 60 word direct answer: home care can be safe when risks such as wandering, falls and household hazards are managed with home changes and trained support. Use the phrase dementia home care in that answer."
+        "what": "Remove this duplicate of the H1 and replace it with a 40 to 60 word answer-first paragraph: home care can be safe when risks are planned for, the home is adapted and trained dementia home carers provide supervision. Add a visible Last updated date and a named author byline."
       },
       {
         "action": "add",
-        "section": "How is dementia support at home funded in Australia?",
-        "what": "Explain the under-65 and over-65 pathways at a high level, and add a short answer on when the NDIS may apply to younger onset dementia. Confirm the exact wording with the client. Mention complex funded supports briefly and link to /blog/what-complex-care-means-ndis-plan."
+        "section": "How is dementia home care funded under the NDIS?",
+        "what": "Explain in plain terms that government home care support differs for people under 65 and over 65, and that as an NDIS provider we support NDIS participants; confirm wording with the client before publishing. Mention briefly and link to /blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney and /blog/what-complex-care-means-ndis-plan."
       },
       {
         "action": "add",
-        "section": "Home safety checklist: room by room",
-        "what": "Build a real table with room, hazard and practical fix columns, drawn from the existing tips (clutter, lighting, medications, grab bars, non-slip mats, door alarms), under a question-style heading."
+        "section": "Home care risks and how to reduce them",
+        "what": "A semantic table under a question H2 (What are the risks of dementia care at home?) with columns Risk, What it looks like, Safeguard, Who helps, covering wandering, falls, household hazards, medication errors and carer fatigue, using only facts already on the page."
       },
       {
         "action": "improve",
-        "section": "The role of home care providers in ensuring safety",
-        "what": "Rename it to include dementia care at home and split it into H3s: supervision, medication management, fall prevention and communication. Mention nurse-led clinical support briefly and link to /services/community-nursing-care, and link to /services/assist-personal-activities for personal care."
-      },
-      {
-        "action": "add",
-        "section": "Managing agitation and behaviour changes safely",
-        "what": "Cover calm routines and keeping the environment familiar. Mention it briefly and link to /blog/how-to-manage-difficult-patients-in-home-nursing-care rather than repeating that topic."
+        "section": "How can you make home care safer for someone with dementia?",
+        "what": "Turn the four tips into a room by room checklist with H3s (living areas, bathroom, kitchen, doors and exits) for dementia care in the home. Mention briefly and link to /blog/the-role-of-technology-in-disability-services for alarms and monitoring."
       },
       {
         "action": "add",
         "section": "Medication safety and emergency planning",
-        "what": "Expand medication safety (locked storage, set times, carer checks) and add a simple emergency plan covering wandering, falls and contact lists."
+        "what": "Expand the one-line medication point into what a care plan should record and who checks it, and add an emergency plan (contacts, wandering response). Mention briefly and link to /services/community-nursing-care for nurse-led medication support."
+      },
+      {
+        "action": "improve",
+        "section": "The role of home care providers in ensuring safety",
+        "what": "Add how dementia home carers handle behaviour changes, then mention briefly and link to /blog/how-to-manage-difficult-patients-in-home-nursing-care. Mention briefly and link to /services/assist-personal-activities for personal care."
       },
       {
         "action": "add",
-        "section": "Support for family carers",
-        "what": "Cover respite, support groups and the National Dementia Helpline. Use dementia home carers naturally in this section."
+        "section": "Supporting the family carer",
+        "what": "Cover carer burden, supervision gaps and respite, drawing on the risk themes families report, so the home caregiver sees where outside support fits. Link to /blog/how-to-build-a-circle-of-support-for-a-loved-one-with-a-disability."
       },
       {
         "action": "improve",
         "section": "When should you consider alternative care options?",
-        "what": "Replace the US term assisted living facilities with Australian terms, and add how support can be increased as dementia progresses before a move is needed."
-      },
-      {
-        "action": "improve",
-        "section": "Frequently asked",
-        "what": "Replace the off-topic referral FAQ with the 6 dementia safety questions below, and add FAQPage, Article, BreadcrumbList and Organization schema. Remove the em dash from the current FAQ text."
+        "what": "Add a short note on adjusting in home caring as needs change before moving to a facility, and list supported independent living alongside assisted living and nursing homes."
       },
       {
         "action": "improve",
         "section": "Conclusion: Making the best choice for your loved one with dementia",
-        "what": "Correct the brand name to Abundance Healthcare Group and confirm the free consultation claim with the client before keeping it. Add a named clinical reviewer byline, a last updated date and a source for the 60-80% Alzheimer's figure. Link to /referral for referrers."
+        "what": "Fix the brand name typo (Abundance Health Care Group to Abundance Healthcare Group), state NDIS registration and 10 years in business, and remove or confirm the free consultation claim with the client. Link to /referral for families and coordinators."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked",
+        "what": "Replace the off-topic referral FAQ with 6 dementia safety FAQs (below) and add Article, FAQPage (verbatim) and BreadcrumbList schema."
       }
     ],
     "faq": [
       {
         "q": "Is home care safe for patients with dementia?",
-        "a": "Home care can be safe for many people with dementia, but there is no one-size-fits-all answer. It depends on the person's needs, the stage of dementia and the support available. Understanding the risks, making the home safer and using trained home care providers can significantly improve safety and quality of life."
+        "a": "It can be. Whether home care is safe depends on the person's needs, the stage of dementia and the resources available. Safety improves when the home is adapted, risks such as wandering and falls are planned for, and trained carers provide supervision, medication management and regular communication with family and health professionals."
       },
       {
-        "q": "What are the main safety risks of caring for someone with dementia at home?",
-        "a": "The main risks are wandering, falls and household hazards. A person with dementia may become disoriented and wander away from home, which puts them at risk of getting lost or injured. Balance issues and impaired judgement raise the risk of falls. Loose rugs, sharp corners and unsecured cabinets also pose a threat."
+        "q": "What are the main safety risks of dementia care at home?",
+        "a": "The main risks are wandering, falls and household hazards. A person with dementia may become disoriented and leave home, putting them at risk of getting lost or injured. Balance issues and impaired judgement raise the risk of falls, and unmodified homes can contain loose rugs, sharp corners and unsecured cabinets."
       },
       {
-        "q": "How can you make a home safer for someone with dementia?",
-        "a": "Start by decluttering walkways and living spaces to reduce confusion and tripping hazards. Improve lighting throughout the home to aid visibility and reduce disorientation. Secure medications, knives and other dangerous objects out of reach. Consider grab bars in bathrooms, non-slip mats in the shower, and alarms on doors and windows to help prevent wandering."
+        "q": "How can I make the home safer for someone with dementia?",
+        "a": "Start by reducing clutter in walkways and living spaces, improving lighting throughout the home and securing medications, knives and other dangerous objects. Then consider grab bars in the bathroom, non-slip mats in the shower and alarms on doors and windows to help prevent wandering. These changes reduce confusion and tripping hazards."
       },
       {
-        "q": "How do home care workers keep a person with dementia safe?",
-        "a": "Workers trained in dementia care provide companionship and supervision during daily activities, which reduces the risk of falls and accidents. They help make sure medications are taken correctly and on time. They support mobility and use fall prevention strategies. They also keep regular contact with family members and health professionals so any safety concerns are picked up early."
+        "q": "What should a home care provider do to keep a person with dementia safe?",
+        "a": "Look for staff trained in dementia care who can supervise daily activities, make sure medications are taken correctly and on time, help with mobility and fall prevention, and keep regular communication between carers, family members and health professionals so changes in the person's condition and any new safety concerns are picked up early."
       },
       {
-        "q": "When might home care no longer be the safest option?",
-        "a": "Home care may no longer be enough when dementia becomes advanced and safety needs are too complex to manage at home. Other signs include frequent falls or injuries despite home changes, wandering that keeps happening and poses a significant risk, and being unable to manage basic tasks like toileting or dressing safely."
+        "q": "When is home care no longer the safest option for dementia?",
+        "a": "Consider other care when dementia is advanced and safety needs become too complex, when falls or injuries keep happening despite home changes, when wandering becomes persistent, or when the person can no longer manage tasks like toileting or dressing safely. Assisted living facilities and nursing homes offer more supervision and support."
       },
       {
-        "q": "Who can help decide if home care is right for someone with dementia?",
-        "a": "Start with the person's doctor and any dementia specialists, who can advise on their specific needs and whether home care suits them. Reputable home care providers with dementia experience can assess needs and recommend a care plan focused on safety. Support groups for families offer practical advice and emotional support."
+        "q": "Is Abundance Healthcare Group a registered NDIS provider?",
+        "a": "Yes. Abundance Healthcare Group is a nurse-led registered NDIS provider, registration ID 4-JCLD6XE. We take referrals from support coordinators, discharge planners and families for complex and high intensity NDIS care. Submit an enquiry and we will respond, usually on the same business day, to talk through what support may suit."
       }
     ],
     "competitorNotes": [
       {
         "domain": "dementia.org.au",
-        "note": "Explains Australian funding pathways with separate sections for people over and under 65, plus Supported Independent Living and the National Dementia Helpline, which our page lacks entirely."
-      },
-      {
-        "domain": "alz.org",
-        "note": "Turns safety advice into dedicated checklists and adds medication safety, emergency preparation, driving and technology sections that our page does not have."
-      },
-      {
-        "domain": "homecaring.com.au",
-        "note": "At 3,184 words it covers 14 service H3s, including behavioural support and respite, and adds 7 dementia FAQs with FAQPage and Organization schema."
-      },
-      {
-        "domain": "medlineplus.gov",
-        "note": "Gives a concise, medically reviewed overview with a visible review date and references, a trust signal our page does not show."
+        "note": "Splits government home care support for people under 65 and over 65 and covers supported independent living, which ties dementia care directly to funding pathways our page ignores."
       },
       {
         "domain": "pmc.ncbi.nlm.nih.gov",
-        "note": "The page was blocked by a captcha (18 words captured), so its content could not be compared, but its research-paper authority shows that Google rewards evidence-based sources for this query."
+        "note": "Organises home care safety into 5 evidence-based risk themes with 2 tables and named authors, giving far more depth and authority on why risks arise."
+      },
+      {
+        "domain": "alz.org",
+        "note": "Offers practical home safety checklists plus medication safety and emergency preparation sections that our single list of four tips does not match."
+      },
+      {
+        "domain": "homecaring.com.au",
+        "note": "Runs 14 service H3s, 7 dementia FAQs with FAQPage and Organization schema, and covers respite and behavioural support for complex needs."
+      },
+      {
+        "domain": "medlineplus.gov",
+        "note": "Shows a visible review date and references, a trust and freshness signal our page lacks."
       }
     ]
   },
-  "aiUsd": 0.3333,
-  "reportAt": "2026-12-21T22:37:06.763Z",
+  "aiUsd": 0.2198,
+  "reportAt": "2026-12-28T22:37:37.491Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
