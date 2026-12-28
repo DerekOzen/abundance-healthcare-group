@@ -2,9 +2,9 @@
   "pageId": "pg-57",
   "path": "/blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney",
   "keyword": "understanding the ndis a step by step guide for first time participants sydney",
-  "createdAt": "2026-12-21T22:40:53.040Z",
+  "createdAt": "2026-12-28T22:37:44.489Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585799",
+  "serpTaskId": "se:249595417",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -24,25 +24,102 @@
       "position": 5
     },
     {
-      "url": "https://whatability.com.au/blog/ndis-guide/",
-      "domain": "whatability.com.au",
-      "title": "The NDIS Guide: How It All Works",
-      "position": 6
-    },
-    {
       "url": "https://www.affectivecare.com.au/national-disability-insurance-scheme/",
       "domain": "affectivecare.com.au",
       "title": "National Disability Insurance Scheme (NDIS): A Clear ...",
       "position": 7
     },
     {
+      "url": "https://gilgalcareprovider.com.au/blog/complete-guide-to-the-ndis-for-first-time-participants-easy-step-by-step-breakdown/",
+      "domain": "gilgalcareprovider.com.au",
+      "title": "Complete Guide to the NDIS for First-Time Participants",
+      "position": 8
+    },
+    {
       "url": "https://www.wesleymission.org.au/about-us/news-and-stories/how-does-ndis-funding-work-your-2026-guide",
       "domain": "wesleymission.org.au",
       "title": "How does NDIS funding work? Your 2026 guide",
-      "position": 8
+      "position": 9
     }
   ],
   "keywords": [
+    {
+      "keyword": "national disability insurance",
+      "volume": 110000,
+      "difficulty": 29,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what does ndis stands for",
+      "volume": 2400,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is ndis australia",
+      "volume": 1600,
+      "difficulty": 34,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is the ndis australia",
+      "volume": 1600,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis scheme",
+      "volume": 480,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis what is",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is ndis scheme",
+      "volume": 390,
+      "difficulty": 34,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "national disability insurance scheme australia",
+      "volume": 320,
+      "difficulty": 20,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "national disability scheme nsw",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis meaning australia",
+      "volume": 260,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis disability",
+      "volume": 210,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "competitor"
+    },
     {
       "keyword": "ndis process",
       "volume": 70,
@@ -58,10 +135,10 @@
       "source": "competitor"
     },
     {
-      "keyword": "ndis org chart",
+      "keyword": "national disability insurance scheme plans",
       "volume": 70,
-      "difficulty": 1,
-      "intent": "navigational",
+      "difficulty": 20,
+      "intent": "informational",
       "source": "competitor"
     },
     {
@@ -77,32 +154,39 @@
       "difficulty": 0,
       "intent": "informational",
       "source": "competitor"
+    },
+    {
+      "keyword": "understanding the ndis",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
     }
   ],
-  "costUsd": 0.0486,
+  "costUsd": 0.0256,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585799",
+  "seTaskId": "249595417",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T22:45:55.504Z",
+    "at": "2026-12-28T22:41:44.977Z",
     "rows": [
       {
         "position": 1,
-        "url": "https://www.ndis.gov.au/understanding-ndis/where-begin/guide-getting-started",
+        "url": "https://www.ndis.gov.au/participants/applying/application-process/how-apply",
         "domain": "ndis.gov.au",
-        "title": "Guide to getting started",
+        "title": "How to apply | National Disability Insurance Scheme (NDIS)",
         "kind": "directory"
       },
       {
         "position": 2,
-        "url": "https://www.ndis.gov.au/applying/application-process/how-apply",
+        "url": "https://www.ndis.gov.au/participants/applying/understanding-ndis/guide-getting-started",
         "domain": "ndis.gov.au",
-        "title": "How to apply",
+        "title": "Guide to getting started | National Disability Insurance ...",
         "kind": "directory"
       },
       {
@@ -128,10 +212,10 @@
       },
       {
         "position": 6,
-        "url": "https://whatability.com.au/blog/ndis-guide/",
-        "domain": "whatability.com.au",
-        "title": "The NDIS Guide: How It All Works",
-        "kind": "competitor"
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/understanding-your-ndis-funding/guide-using-your-funding",
+        "domain": "ndis.gov.au",
+        "title": "Guide to using your funding | National Disability Insurance ...",
+        "kind": "directory"
       },
       {
         "position": 7,
@@ -142,100 +226,100 @@
       },
       {
         "position": 8,
+        "url": "https://gilgalcareprovider.com.au/blog/complete-guide-to-the-ndis-for-first-time-participants-easy-step-by-step-breakdown/",
+        "domain": "gilgalcareprovider.com.au",
+        "title": "Complete Guide to the NDIS for First-Time Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
         "url": "https://www.wesleymission.org.au/about-us/news-and-stories/how-does-ndis-funding-work-your-2026-guide",
         "domain": "wesleymission.org.au",
         "title": "How does NDIS funding work? Your 2026 guide",
         "kind": "competitor"
       },
       {
-        "position": 9,
+        "position": 10,
+        "url": "https://whatability.com.au/blog/ndis-guide/",
+        "domain": "whatability.com.au",
+        "title": "The NDIS Guide: How It All Works",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
         "url": "https://www.mcarthurcommunitycare.com.au/blog/navigating-the-ndis-a-step-by-step-guide-for-participants-and-carers/",
         "domain": "mcarthurcommunitycare.com.au",
         "title": "Navigating the NDIS: A Step-by-Step Guide for Participants ...",
         "kind": "competitor"
       },
       {
-        "position": 10,
-        "url": "https://365care.com.au/understanding-ndis",
-        "domain": "365care.com.au",
-        "title": "Understanding NDIS | Step-by-Step Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 11,
-        "url": "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan",
-        "domain": "ndis.gov.au",
-        "title": "Creating your first plan",
-        "kind": "directory"
-      },
-      {
         "position": 12,
-        "url": "https://www.endeavour.com.au/resources/blog/how-to-apply-for-the-ndis-a-step-by-step-guide",
-        "domain": "endeavour.com.au",
-        "title": "How to Apply for the NDIS: A Step-by-step Guide",
+        "url": "https://maximumsupportservices.com.au/blog/how-the-ndis-works-a-beginners-guide-for-participants-and-families/",
+        "domain": "maximumsupportservices.com.au",
+        "title": "How the NDIS Works: A Beginner's Guide for Participants and ...",
         "kind": "competitor"
       },
       {
         "position": 13,
-        "url": "https://planpartners.com.au/knowledge/getting-started-with-ndis",
-        "domain": "planpartners.com.au",
-        "title": "Getting started with the NDIS",
+        "url": "https://carenhelp.com.au/ndis-planning-guide",
+        "domain": "carenhelp.com.au",
+        "title": "NDIS Planning Guide",
         "kind": "competitor"
       },
       {
         "position": 14,
+        "url": "https://kuremara.com.au/latest-news/new-to-the-ndis-start-here-your-first-5-steps/",
+        "domain": "kuremara.com.au",
+        "title": "New to the NDIS? Start Here: Your First 5 Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
         "url": "https://www.supportagency.com.au/services/guidance-to-accessing-the-ndis/",
         "domain": "supportagency.com.au",
         "title": "Guidance to Accessing the NDIS",
         "kind": "competitor"
       },
       {
-        "position": 15,
+        "position": 16,
         "url": "https://priorityhealthgroup.com.au/blog/ndis-made-simple-what-you-need-to-know-to-get-started/",
         "domain": "priorityhealthgroup.com.au",
         "title": "NDIS Made Simple: What You Need to Know to Get Started",
         "kind": "competitor"
       },
       {
-        "position": 16,
-        "url": "https://clickability.com.au/blog/new-to-the-ndis-here-s-what-to-know-in-your-first-90-days/",
-        "domain": "clickability.com.au",
-        "title": "New to the NDIS? Here's What to Know in Your First 90 Days",
-        "kind": "competitor"
-      },
-      {
         "position": 17,
-        "url": "https://centreofhope.com.au/how-does-ndis-work-complete-guide-2026/",
-        "domain": "centreofhope.com.au",
-        "title": "How Does the NDIS Work? Complete Guide 2026",
-        "kind": "competitor"
-      },
-      {
-        "position": 18,
-        "url": "https://www.ndis.gov.au/participants/using-your-funding/understanding-your-ndis-funding/guide-using-your-funding",
+        "url": "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan",
         "domain": "ndis.gov.au",
-        "title": "Guide to using your funding",
+        "title": "Creating your first plan | National Disability Insurance ...",
         "kind": "directory"
       },
       {
-        "position": 19,
-        "url": "https://unitylift.com.au/blog/ndis-guide-nsw/",
-        "domain": "unitylift.com.au",
-        "title": "What Is the NDIS and How Does It Work? A Guide for NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
+        "position": 18,
         "url": "https://disabilitychoice.com.au/understanding-the-ndis/",
         "domain": "disabilitychoice.com.au",
         "title": "How the NDIS Works: A Plain-English Guide | DisabilityChoice",
         "kind": "competitor"
       },
       {
+        "position": 19,
+        "url": "https://centreofhope.com.au/how-does-ndis-work-complete-guide-2026/",
+        "domain": "centreofhope.com.au",
+        "title": "How Does the NDIS Work? Complete Guide 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.deepconnectionscommunityservices.com.au/ndis/what-is-the-ndis/",
+        "domain": "deepconnectionscommunityservices.com.au",
+        "title": "What Is the NDIS? Complete Guide for Participants",
+        "kind": "competitor"
+      },
+      {
         "position": 21,
-        "url": "https://gilgalcareprovider.com.au/blog/complete-guide-to-the-ndis-for-first-time-participants-easy-step-by-step-breakdown/",
-        "domain": "gilgalcareprovider.com.au",
-        "title": "Complete Guide to the NDIS for First-Time Participants",
+        "url": "https://365care.com.au/understanding-ndis",
+        "domain": "365care.com.au",
+        "title": "Understanding NDIS | Step-by-Step Guide",
         "kind": "competitor"
       },
       {
@@ -247,394 +331,394 @@
       },
       {
         "position": 23,
-        "url": "https://www.scopeaust.org.au/news/how-to-apply-for-ndis-a-complete-guide",
-        "domain": "scopeaust.org.au",
-        "title": "How to apply for NDIS: A complete guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 24,
-        "url": "https://www.deepconnectionscommunityservices.com.au/ndis/what-is-the-ndis/",
-        "domain": "deepconnectionscommunityservices.com.au",
-        "title": "What Is the NDIS? Complete Guide for Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 25,
-        "url": "https://carenhelp.com.au/ndis-planning-guide",
-        "domain": "carenhelp.com.au",
-        "title": "NDIS Planning Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 26,
-        "url": "https://futureable.com.au/blog/navigating-the-ndis--expert-tips-for-new-participants-in-sydney",
-        "domain": "futureable.com.au",
-        "title": "Navigating the NDIS: Expert Tips for New Participants in ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 27,
-        "url": "https://alliedkidstherapy.com.au/blog/navigating-the-ndis-as-a-family-first-steps/",
-        "domain": "alliedkidstherapy.com.au",
-        "title": "Navigating the NDIS as a Family – First Steps",
-        "kind": "competitor"
-      },
-      {
-        "position": 28,
-        "url": "https://steps2life.com.au/understanding-the-ndis/",
-        "domain": "steps2life.com.au",
-        "title": "Understanding the NDIS: Helpful 2026 Funding Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 29,
-        "url": "https://holisticme.com.au/understanding-ndis-beginners-guide/",
-        "domain": "holisticme.com.au",
-        "title": "Understanding the NDIS: A Beginner's Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 30,
         "url": "https://dcj.nsw.gov.au/children-and-families/national-disability-insurance-scheme-ndis/guidelines-for-caseworkers/ndis-plan-preparation-and-the-planning-process.html",
         "domain": "dcj.nsw.gov.au",
         "title": "NDIS Plan preparation and the planning process",
         "kind": "directory"
       },
       {
-        "position": 31,
-        "url": "https://ndisprovidergroup.com/ndis-frequently-asked-questions/",
-        "domain": "ndisprovidergroup.com",
-        "title": "NDIS Frequently Asked Questions | NDIS Provider group",
+        "position": 24,
+        "url": "https://clickability.com.au/blog/new-to-the-ndis-here-s-what-to-know-in-your-first-90-days/",
+        "domain": "clickability.com.au",
+        "title": "New to the NDIS? Here's What to Know in Your First 90 Days",
         "kind": "competitor"
       },
       {
-        "position": 32,
-        "url": "https://absolutecarehealth.com.au/resource-centre/what-is-ndis/",
-        "domain": "absolutecarehealth.com.au",
-        "title": "What Is the NDIS? A Plain-English Guide for Australians",
+        "position": 25,
+        "url": "https://alliedkidstherapy.com.au/blog/navigating-the-ndis-as-a-family-first-steps/",
+        "domain": "alliedkidstherapy.com.au",
+        "title": "Navigating the NDIS as a Family – First Steps",
         "kind": "competitor"
       },
       {
-        "position": 33,
+        "position": 26,
+        "url": "https://holisticme.com.au/understanding-ndis-beginners-guide/",
+        "domain": "holisticme.com.au",
+        "title": "Understanding the NDIS: A Beginner's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://steps2life.com.au/understanding-the-ndis/",
+        "domain": "steps2life.com.au",
+        "title": "Understanding the NDIS: Helpful 2026 Funding Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
         "url": "https://handsofangels.com.au/navigating-ndis-guide-for-adults-with-new-disabilities/",
         "domain": "handsofangels.com.au",
         "title": "Navigating NDIS: Guide for Adults with New Disabilities",
         "kind": "competitor"
       },
       {
-        "position": 34,
-        "url": "https://www.livaracare.com.au/ndis-guide",
-        "domain": "livaracare.com.au",
-        "title": "NDIS Guide: FAQs & Support Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 35,
-        "url": "https://www.bridgescare.com.au/transitioning-to-ndis-a-guide-for-new-participants/",
-        "domain": "bridgescare.com.au",
-        "title": "Transitioning to NDIS: A Guide for New Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 36,
-        "url": "https://phcndis.com.au/understanding-the-ndis-a-guide-for-new-participants/",
-        "domain": "phcndis.com.au",
-        "title": "Understanding the NDIS: A Guide for New Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://www.ndis.gov.au/",
-        "domain": "ndis.gov.au",
-        "title": "Home | National Disability Insurance Scheme (NDIS)",
-        "kind": "directory"
-      },
-      {
-        "position": 38,
-        "url": "https://tegrityservices.com.au/ndis-explained-sydney",
-        "domain": "tegrityservices.com.au",
-        "title": "The NDIS Explained: A Plain-English Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 39,
-        "url": "https://www.avemaria.au/step-by-step-guide-to-applying-for-ndis-services/",
-        "domain": "avemaria.au",
-        "title": "Step-by-Step Guide to Applying for NDIS Services - Ave Maria",
-        "kind": "competitor"
-      },
-      {
-        "position": 40,
-        "url": "https://ourfamilyrespite.com.au/navigating-the-ndis-a-step-by-step-guide-for-families-participants/",
-        "domain": "ourfamilyrespite.com.au",
-        "title": "NDIS Guide for Families & Participants Explained",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
+        "position": 29,
         "url": "https://connecting2care.com.au/2024/10/09/navigating-the-ndis-a-step-by-step-guide-for-first-time-participants/",
         "domain": "connecting2care.com.au",
         "title": "Navigating the NDIS: A Step-by-Step Guide for First-Time ...",
         "kind": "competitor"
       },
       {
-        "position": 42,
-        "url": "https://careassure.com.au/a-guide-to-ndis-for-all-ndis-participants-in-australia/",
-        "domain": "careassure.com.au",
-        "title": "A Guide To NDIS For All NDIS Participants in Australia",
+        "position": 30,
+        "url": "https://futureable.com.au/blog/navigating-the-ndis--expert-tips-for-new-participants-in-sydney",
+        "domain": "futureable.com.au",
+        "title": "Navigating the NDIS: Expert Tips for New Participants in ...",
         "kind": "competitor"
       },
       {
-        "position": 43,
+        "position": 31,
+        "url": "https://metrohealthcare.com.au/what-is-the-ndis-a-beginners-guide/",
+        "domain": "metrohealthcare.com.au",
+        "title": "What Is the NDIS? A Beginner's Guide for Australian Families",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.livaracare.com.au/ndis-guide",
+        "domain": "livaracare.com.au",
+        "title": "NDIS Guide: FAQs & Support Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://anzmh.asn.au/blog/ndis/beginners-guide-ndis-plan-management",
+        "domain": "anzmh.asn.au",
+        "title": "A Beginner's Guide to NDIS Plan Management",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://tegrityservices.com.au/ndis-explained-sydney",
+        "domain": "tegrityservices.com.au",
+        "title": "The NDIS Explained: A Plain-English Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://phcndis.com.au/understanding-the-ndis-a-guide-for-new-participants/",
+        "domain": "phcndis.com.au",
+        "title": "Understanding the NDIS: A Guide for New Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.avemaria.au/step-by-step-guide-to-applying-for-ndis-services/",
+        "domain": "avemaria.au",
+        "title": "Step-by-Step Guide to Applying for NDIS Services - Ave Maria",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.ndis.gov.au/participants/applying/understanding-ndis/our-guidelines",
+        "domain": "ndis.gov.au",
+        "title": "Our guidelines | National Disability Insurance Scheme ( ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.scopeaust.org.au/news/how-to-apply-for-ndis-a-complete-guide",
+        "domain": "scopeaust.org.au",
+        "title": "How to apply for NDIS: A complete guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
         "url": "https://disabilityplanservices.com.au/blog/starting-your-ndis-journey/",
         "domain": "disabilityplanservices.com.au",
         "title": "Starting Your Journey With The NDIS",
         "kind": "competitor"
       },
       {
-        "position": 44,
+        "position": 40,
         "url": "https://realsupportcare.com.au/blog/ndis-beginners/",
         "domain": "realsupportcare.com.au",
         "title": "Navigating NDIS: A Beginner's Guide",
         "kind": "competitor"
       },
       {
-        "position": 45,
-        "url": "https://www.facebook.com/NDISAus/videos/want-to-know-more-about-the-recent-ndis-changes-here-ndias-participant-advocate/28126996753635444/",
-        "domain": "facebook.com",
-        "title": "Want to know more about the recent NDIS changes? Here, ...",
-        "kind": "directory"
+        "position": 41,
+        "url": "https://versatileplanners.com.au/the-ndis-in-7-easy-steps/",
+        "domain": "versatileplanners.com.au",
+        "title": "The NDIS In 7 Easy Steps - Versatile Planners",
+        "kind": "competitor"
       },
       {
-        "position": 46,
+        "position": 42,
         "url": "https://praxissa.com.au/unlocking-the-ndis-a-nationwide-participants-handbook/",
         "domain": "praxissa.com.au",
         "title": "Unlocking the NDIS: A Nationwide Participant's Handbook",
         "kind": "competitor"
       },
       {
-        "position": 47,
-        "url": "https://bloom-healthcare.com.au/blog/navigating-the-ndis-a-step-by-step-guide-for-families/",
-        "domain": "bloom-healthcare.com.au",
-        "title": "How to Apply for NDIS | Step-by-Step Guide - Bloom Healthcare",
+        "position": 43,
+        "url": "https://ourfamilyrespite.com.au/navigating-the-ndis-a-step-by-step-guide-for-families-participants/",
+        "domain": "ourfamilyrespite.com.au",
+        "title": "NDIS Guide for Families & Participants Explained",
         "kind": "competitor"
       },
       {
-        "position": 48,
-        "url": "https://reconnectss.com.au/ndis-support-for-beginners-a-practical-guide-to-understanding-and-accessing-the-scheme/",
-        "domain": "reconnectss.com.au",
-        "title": "Essential NDIS Support for Beginners: Your Guide to ...",
+        "position": 44,
+        "url": "https://www.endeavour.com.au/resources/blog/how-to-apply-for-the-ndis-a-step-by-step-guide",
+        "domain": "endeavour.com.au",
+        "title": "How to Apply for the NDIS: A Step-by-step Guide",
         "kind": "competitor"
       },
       {
-        "position": 49,
-        "url": "https://enablehub.com.au/blog/navigating-national-disability-insurance-scheme/",
-        "domain": "enablehub.com.au",
-        "title": "Navigating the National Disability Insurance Scheme",
+        "position": 45,
+        "url": "https://www.bridgescare.com.au/transitioning-to-ndis-a-guide-for-new-participants/",
+        "domain": "bridgescare.com.au",
+        "title": "Transitioning to NDIS: A Guide for New Participants",
         "kind": "competitor"
       },
       {
-        "position": 50,
-        "url": "https://steadway.com.au/ndis-application-guide/",
-        "domain": "steadway.com.au",
-        "title": "NDIS Application Guide - Registered NDIS Provider NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 51,
-        "url": "https://fas.org.au/knowledge-centre/funding-sources/a-guide-to-the-ndis/",
-        "domain": "fas.org.au",
-        "title": "A Guide to the NDIS",
-        "kind": "competitor"
-      },
-      {
-        "position": 52,
+        "position": 46,
         "url": "https://accept.care/understanding-ndis",
         "domain": "accept.care",
         "title": "Understanding NDIS | Step-by-Step Guide",
         "kind": "competitor"
       },
       {
-        "position": 53,
-        "url": "https://mydisabilityprovider.com.au/how-to-navigate-ndis-in-melbourne-a-step-by-step-guide-for-new-participants/",
-        "domain": "mydisabilityprovider.com.au",
-        "title": "How to Navigate NDIS in Melbourne: A Step-by-Step Guide ...",
+        "position": 47,
+        "url": "https://enablehub.com.au/blog/navigating-national-disability-insurance-scheme/",
+        "domain": "enablehub.com.au",
+        "title": "Navigating the National Disability Insurance Scheme",
         "kind": "competitor"
       },
       {
-        "position": 54,
-        "url": "https://ndis.mattsglobal.com.au/ndis-access-support-guide",
-        "domain": "ndis.mattsglobal.com.au",
-        "title": "NDIS Access Support Guide | Help Applying for NDIS",
+        "position": 48,
+        "url": "https://bloom-healthcare.com.au/blog/navigating-the-ndis-a-step-by-step-guide-for-families/",
+        "domain": "bloom-healthcare.com.au",
+        "title": "How to Apply for NDIS | Step-by-Step Guide - Bloom Healthcare",
         "kind": "competitor"
       },
       {
-        "position": 55,
+        "position": 49,
         "url": "https://www.bccare.org.au/abeginnersguidetothendis/",
         "domain": "bccare.org.au",
         "title": "Understanding the NDIS: A Quick Beginner's Guide",
         "kind": "competitor"
       },
       {
-        "position": 56,
-        "url": "https://interchangewa.org.au/posts/how-do-i-apply-for-the-ndis-a-step-by-step-guide",
-        "domain": "interchangewa.org.au",
-        "title": "How Do I Apply for the NDIS: Step by Step Guide",
+        "position": 50,
+        "url": "https://ndis.mattsglobal.com.au/ndis-access-support-guide",
+        "domain": "ndis.mattsglobal.com.au",
+        "title": "NDIS Access Support Guide | Help Applying for NDIS",
         "kind": "competitor"
       },
       {
+        "position": 51,
+        "url": "https://planpartners.com.au/knowledge/ndis-guide-7-easy-steps",
+        "domain": "planpartners.com.au",
+        "title": "Get the most of the NDIS in 7 easy steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://fas.org.au/knowledge-centre/funding-sources/a-guide-to-the-ndis/",
+        "domain": "fas.org.au",
+        "title": "A Guide to the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/your-management-options/how-self-manage-your-funding",
+        "domain": "ndis.gov.au",
+        "title": "How to self-manage your funding",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://reconnectss.com.au/essential-guide-to-ndis-for-first-timers-steps-and-tips-for-success/",
+        "domain": "reconnectss.com.au",
+        "title": "Guide to the NDIS for First Timers: What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://mydisabilityprovider.com.au/how-to-navigate-ndis-in-melbourne-a-step-by-step-guide-for-new-participants/",
+        "domain": "mydisabilityprovider.com.au",
+        "title": "How to Navigate NDIS in Melbourne: A Step-by-Step Guide ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.instagram.com/reel/DfOR1uIzOfO/",
+        "domain": "instagram.com",
+        "title": "The new way of planning aims to make planning fairer and ...",
+        "kind": "directory"
+      },
+      {
         "position": 57,
-        "url": "https://nonabeldisability.com.au/ndis-application-guide/",
-        "domain": "nonabeldisability.com.au",
-        "title": "NDIS Application Guide: Your Step-by-Step Pathway in ...",
+        "url": "https://steadway.com.au/ndis-application-guide/",
+        "domain": "steadway.com.au",
+        "title": "NDIS Application Guide - Registered NDIS Provider NSW",
         "kind": "competitor"
       },
       {
         "position": 58,
-        "url": "https://www.ndis.gov.au/understanding-ndis/about-ndis/our-guidelines",
-        "domain": "ndis.gov.au",
-        "title": "Our guidelines",
-        "kind": "directory"
-      },
-      {
-        "position": 59,
-        "url": "https://abilitytoachieve.com.au/accessing-ndis-services-a-complete-guide/",
-        "domain": "abilitytoachieve.com.au",
-        "title": "Accessing NDIS Services: Complete Guide for Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
         "url": "https://www.mosaic.org.au/ndis-support-coordination/applying-ndis-funding-guide/",
         "domain": "mosaic.org.au",
         "title": "Applying for NDIS Funding: A Simple Guide for First-Time ...",
         "kind": "competitor"
       },
       {
+        "position": 59,
+        "url": "https://nonabeldisability.com.au/ndis-application-guide/",
+        "domain": "nonabeldisability.com.au",
+        "title": "NDIS Application Guide: Your Step-by-Step Pathway in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.vivantecare.com/post/understanding-ndis-a-guide-for-first-time-participants",
+        "domain": "vivantecare.com",
+        "title": "Understanding NDIS: A Guide for First-Time Participants",
+        "kind": "competitor"
+      },
+      {
         "position": 61,
-        "url": "https://maplecommunity.com.au/ndis-disability-support-guide/",
-        "domain": "maplecommunity.com.au",
-        "title": "NDIS Disability Support 101: A Simple Guide to Getting ...",
+        "url": "https://absolutecarehealth.com.au/resource-centre/what-is-ndis/",
+        "domain": "absolutecarehealth.com.au",
+        "title": "What Is the NDIS? A Plain-English Guide for Australians",
         "kind": "competitor"
       },
       {
         "position": 62,
-        "url": "https://disabilitysupportsolutions.com.au/how-to-get-started-with-the-ndis-a-step-by-step-guide/",
-        "domain": "disabilitysupportsolutions.com.au",
-        "title": "How to Get Started with the NDIS: Step-by-Step Guide",
-        "kind": "competitor"
-      },
-      {
-        "position": 63,
-        "url": "https://holisticfutures.com.au/ndis-guidelines-framework/",
-        "domain": "holisticfutures.com.au",
-        "title": "NDIS Funding Guide: What's Covered & How to Apply",
-        "kind": "competitor"
-      },
-      {
-        "position": 64,
-        "url": "https://advancecareagency.com.au/how-ndis-works-guide-participants-families/",
-        "domain": "advancecareagency.com.au",
-        "title": "How the NDIS Works: Guide for Participants & Families",
-        "kind": "competitor"
-      },
-      {
-        "position": 65,
         "url": "https://kingdomcareagency.com.au/understanding-the-ndis-a-quick-guide-to-getting-started/",
         "domain": "kingdomcareagency.com.au",
         "title": "Understanding the NDIS – A Quick Guide to Getting Started",
         "kind": "competitor"
       },
       {
-        "position": 66,
-        "url": "https://www.empowrd.com.au/understanding-the-ndis",
-        "domain": "empowrd.com.au",
-        "title": "Understanding the NDIS | Empowrd",
-        "kind": "competitor"
-      },
-      {
-        "position": 67,
-        "url": "https://sydneycaresupport.com.au/how-to-prepare-first-ndis-plan-meeting/",
-        "domain": "sydneycaresupport.com.au",
-        "title": "How to Prepare for Your First NDIS Plan Meeting (2026 ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 68,
+        "position": 63,
         "url": "https://lakeshorehealthcare.com.au/unlocking-financial-opportunities-with-home-equity-loans-5/",
         "domain": "lakeshorehealthcare.com.au",
         "title": "Navigating the NDIS: A Step-by-Step Guide for First-Time ...",
         "kind": "competitor"
       },
       {
-        "position": 69,
+        "position": 64,
+        "url": "https://orioncare.com.au/ndis-application-guide-for-first-timers/",
+        "domain": "orioncare.com.au",
+        "title": "How to Apply for the NDIS: Step-by-Step Guide for First- ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
         "url": "https://carebound.com.au/first-ndis-plan-easy-30-day-guide-for-families/",
         "domain": "carebound.com.au",
         "title": "First NDIS Plan? Your Easy 30-Day Guide to a Great Start",
         "kind": "competitor"
       },
       {
-        "position": 70,
-        "url": "https://adcs.au/getting-started-with-ndis/",
-        "domain": "adcs.au",
-        "title": "Getting Started with NDIS",
+        "position": 66,
+        "url": "https://holisticfutures.com.au/ndis-guidelines-framework/",
+        "domain": "holisticfutures.com.au",
+        "title": "NDIS Funding Guide: What's Covered & How to Apply",
         "kind": "competitor"
       },
       {
-        "position": 71,
-        "url": "https://livelearngroup.com.au/understanding-the-ndis-a-complete-guide-for-participants-and-carers/",
-        "domain": "livelearngroup.com.au",
-        "title": "Understanding the NDIS: A Guide for Participants & Carers",
+        "position": 67,
+        "url": "https://maplecommunity.com.au/ndis-disability-support-guide/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Disability Support 101: A Simple Guide to Getting ...",
         "kind": "competitor"
       },
       {
-        "position": 72,
+        "position": 68,
+        "url": "https://careassure.com.au/a-guide-to-ndis-for-all-ndis-participants-in-australia/",
+        "domain": "careassure.com.au",
+        "title": "A Guide To NDIS For All NDIS Participants in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
         "url": "https://www.rewiredtherapy.com.au/blog/a-beginners-guide-to-the-ndis",
         "domain": "rewiredtherapy.com.au",
         "title": "A Beginners Guide to the NDIS",
         "kind": "competitor"
       },
       {
-        "position": 73,
-        "url": "https://www.neighbourcare.org.au/abeginnersguidetothendis/",
-        "domain": "neighbourcare.org.au",
-        "title": "Understanding the NDIS: A Quick Beginner's Guide",
+        "position": 70,
+        "url": "https://advancecareagency.com.au/how-ndis-works-guide-participants-families/",
+        "domain": "advancecareagency.com.au",
+        "title": "How the NDIS Works: Guide for Participants & Families",
         "kind": "competitor"
       },
       {
-        "position": 74,
+        "position": 71,
         "url": "https://helpathandsupport.com.au/ndis/ndis-guide-in-seven-simple-steps/",
         "domain": "helpathandsupport.com.au",
         "title": "NDIS guide in Seven simple steps",
         "kind": "competitor"
       },
       {
-        "position": 75,
-        "url": "https://wisecareandsupport.com.au/navigating-the-ndis/",
-        "domain": "wisecareandsupport.com.au",
-        "title": "Navigating the NDIS: A Step-by-Step Guide for First-Time ...",
+        "position": 72,
+        "url": "https://www.osanability.com.au/ndis/applying-for-ndis-a-how-to-guide/",
+        "domain": "osanability.com.au",
+        "title": "Applying for NDIS: A How-to Guide",
         "kind": "competitor"
       },
       {
-        "position": 76,
+        "position": 73,
+        "url": "https://adcs.au/getting-started-with-ndis/",
+        "domain": "adcs.au",
+        "title": "Getting Started with NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.neighbourcare.org.au/abeginnersguidetothendis/",
+        "domain": "neighbourcare.org.au",
+        "title": "Understanding the NDIS: A Quick Beginner's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
         "url": "https://www.bridgingcapacity.com.au/demystifying-the-ndis-a-beginners-guide/a-beginners-guide",
         "domain": "bridgingcapacity.com.au",
         "title": "Demystifying the NDIS: A Beginner's Guide",
         "kind": "competitor"
       },
       {
+        "position": 76,
+        "url": "https://www.ndis.gov.au/participants/applying/understanding-ndis/how-ndis-works",
+        "domain": "ndis.gov.au",
+        "title": "How the NDIS works | National Disability Insurance ...",
+        "kind": "directory"
+      },
+      {
         "position": 77,
-        "url": "https://www.careaxis.com.au/blog/22/your-beginners-guide-to-ndis-support-in-2025.html",
-        "domain": "careaxis.com.au",
-        "title": "Your Beginner's Guide to NDIS Support in 2025",
+        "url": "https://wisecareandsupport.com.au/navigating-the-ndis/",
+        "domain": "wisecareandsupport.com.au",
+        "title": "Navigating the NDIS: A Step-by-Step Guide for First-Time ...",
         "kind": "competitor"
       },
       {
         "position": 78,
-        "url": "https://versatileplanners.com.au/the-ndis-in-7-easy-steps/",
-        "domain": "versatileplanners.com.au",
-        "title": "The NDIS In 7 Easy Steps - Versatile Planners",
+        "url": "https://grayspacecollective.com.au/how-to-navigate-the-ndis-a-simple-guide-for-families-and-participants/",
+        "domain": "grayspacecollective.com.au",
+        "title": "How to Navigate the NDIS: A Simple Guide for Families and ...",
         "kind": "competitor"
       },
       {
@@ -646,16 +730,16 @@
       },
       {
         "position": 80,
-        "url": "https://grayspacecollective.com.au/how-to-navigate-the-ndis-a-simple-guide-for-families-and-participants/",
-        "domain": "grayspacecollective.com.au",
-        "title": "How to Navigate the NDIS: A Simple Guide for Families and ...",
+        "url": "https://www.vistahomesupport.com.au/post/navigating-the-ndis-a-guide-for-families-and-participants",
+        "domain": "vistahomesupport.com.au",
+        "title": "Navigating the NDIS: A Guide for Families and Participants",
         "kind": "competitor"
       },
       {
         "position": 81,
-        "url": "https://www.vistahomesupport.com.au/post/navigating-the-ndis-a-guide-for-families-and-participants",
-        "domain": "vistahomesupport.com.au",
-        "title": "Navigating the NDIS: A Guide for Families and Participants",
+        "url": "https://www.empowrd.com.au/understanding-the-ndis",
+        "domain": "empowrd.com.au",
+        "title": "Understanding the NDIS | Empowrd",
         "kind": "competitor"
       },
       {
@@ -667,115 +751,115 @@
       },
       {
         "position": 83,
-        "url": "https://blog.daar.com.au/blog/ndis-explained-a-comprehensive-guide-for-participants",
-        "domain": "blog.daar.com.au",
-        "title": "NDIS Explained: A Comprehensive Guide for Participants - daar",
+        "url": "https://livelearngroup.com.au/understanding-the-ndis-a-complete-guide-for-participants-and-carers/",
+        "domain": "livelearngroup.com.au",
+        "title": "Understanding the NDIS: A Guide for Participants & Carers",
         "kind": "competitor"
       },
       {
         "position": 84,
+        "url": "https://prismaticcare.com.au/ndis-guide/",
+        "domain": "prismaticcare.com.au",
+        "title": "NDIS Guide: Eligibility, Plans & Funding - Prismatic Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
         "url": "https://www.buildkarendis.com.au/post/understanding-the-basics-of-the-ndis-a-beginner-s-guide",
         "domain": "buildkarendis.com.au",
         "title": "Understanding the Basics of the NDIS: A Beginner's Guide",
         "kind": "competitor"
       },
       {
-        "position": 85,
-        "url": "https://www.ndis.gov.au/publications/booklets-and-factsheets",
-        "domain": "ndis.gov.au",
-        "title": "Booklets and factsheets",
-        "kind": "directory"
-      },
-      {
         "position": 86,
-        "url": "https://www.facebook.com/NDISAus/videos/information-about-the-ndis-is-available-in-17-languages-including-auslan-languag/1457859669301736/",
-        "domain": "facebook.com",
-        "title": "Information about the NDIS is available in 17 languages ...",
-        "kind": "directory"
-      },
-      {
-        "position": 87,
         "url": "https://workflowsupportcare.com.au/elementor-1248/",
         "domain": "workflowsupportcare.com.au",
         "title": "NDIS Guide | Understanding the NDIS",
         "kind": "competitor"
       },
       {
-        "position": 88,
-        "url": "https://www.wyndhamelitesupportservices.com.au/ndis-guides/what-is-the-ndis/",
-        "domain": "wyndhamelitesupportservices.com.au",
-        "title": "What Is the NDIS and How Does It Work? (2026 Guide)",
-        "kind": "competitor"
-      },
-      {
-        "position": 89,
+        "position": 87,
         "url": "https://newwaycare.com.au/navigating-ndis-a-comprehensive-guide-for-beginners/",
         "domain": "newwaycare.com.au",
         "title": "Navigating NDIS: A Comprehensive Guide for Beginners",
         "kind": "competitor"
       },
       {
-        "position": 90,
-        "url": "https://lynalink.com.au/ndis-guide/",
-        "domain": "lynalink.com.au",
-        "title": "How the NDIS works: a plain guide for families | LynaLink",
+        "position": 88,
+        "url": "https://blog.daar.com.au/blog/ndis-explained-a-comprehensive-guide-for-participants",
+        "domain": "blog.daar.com.au",
+        "title": "NDIS Explained: A Comprehensive Guide for Participants - daar",
         "kind": "competitor"
       },
       {
-        "position": 91,
-        "url": "https://newbeginningshealthcare.com.au/understanding-ndis-a-guide-for-new-participants/",
-        "domain": "newbeginningshealthcare.com.au",
-        "title": "Understanding NDIS: A Guide for New Participants",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
+        "position": 89,
         "url": "https://damssupport.com.au/blog/understanding-the-ndis-beginners-guide",
         "domain": "damssupport.com.au",
         "title": "DAMS Support Services — Your Journey! Our Support",
         "kind": "competitor"
       },
       {
+        "position": 90,
+        "url": "https://www.wyndhamelitesupportservices.com.au/ndis-guides/what-is-the-ndis/",
+        "domain": "wyndhamelitesupportservices.com.au",
+        "title": "What Is the NDIS and How Does It Work? (2026 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://ndisinsider.com/ndis-registration-process-explained",
+        "domain": "ndisinsider.com",
+        "title": "NDIS Registration Process Explained: A Beginner's Guide ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements/how-check-your-eligibility",
+        "domain": "ndis.gov.au",
+        "title": "How to check your eligibility | National Disability Insurance ...",
+        "kind": "directory"
+      },
+      {
         "position": 93,
+        "url": "https://newbeginningshealthcare.com.au/understanding-ndis-a-guide-for-new-participants/",
+        "domain": "newbeginningshealthcare.com.au",
+        "title": "Understanding NDIS: A Guide for New Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.deepconnectionscommunityservices.com.au/ndis/how-does-the-ndis-work/",
+        "domain": "deepconnectionscommunityservices.com.au",
+        "title": "How Does the NDIS Work? Simple Guide for Beginners",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
         "url": "https://supportpath.com.au/guides/ndis",
         "domain": "supportpath.com.au",
         "title": "NDIS Guide for Families — Eligibility, Funding, Providers",
         "kind": "competitor"
       },
       {
-        "position": 94,
-        "url": "https://wwhealthservices.au/news/a-beginners-guide-to-the-ndis-what-you-need-to-know",
-        "domain": "wwhealthservices.au",
-        "title": "A beginner's guide to the NDIS: what you need to know",
-        "kind": "competitor"
-      },
-      {
-        "position": 95,
-        "url": "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan/guide-your-first-plan",
-        "domain": "ndis.gov.au",
-        "title": "Guide to your first plan",
-        "kind": "directory"
-      },
-      {
         "position": 96,
-        "url": "https://mabledirect.com.au/blogs/articles/ndis-101",
-        "domain": "mabledirect.com.au",
-        "title": "NDIS 101: An Introduction to the NDIS",
-        "kind": "competitor"
-      },
-      {
-        "position": 97,
         "url": "https://leadways.com.au/ndis",
         "domain": "leadways.com.au",
         "title": "A Beginner's Guide To NDIS: Understanding The Basics",
         "kind": "competitor"
       },
       {
-        "position": 98,
-        "url": "https://reconnectss.com.au/essential-guide-to-ndis-for-first-timers-steps-and-tips-for-success/",
-        "domain": "reconnectss.com.au",
-        "title": "Guide to the NDIS for First Timers: What You Need to Know",
+        "position": 97,
+        "url": "https://wwhealthservices.au/news/a-beginners-guide-to-the-ndis-what-you-need-to-know",
+        "domain": "wwhealthservices.au",
+        "title": "A beginner's guide to the NDIS: what you need to know",
         "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.facebook.com/NDISCommission/videos/our-provider-enewsletter-contains-useful-tips-and-information-for-registered-and/905041017773140/",
+        "domain": "facebook.com",
+        "title": "Our Provider eNewsletter contains useful tips and information ...",
+        "kind": "directory"
       },
       {
         "position": 99,
@@ -790,11 +874,11 @@
   "chosen": [
     "https://nurseaidaustralia.com.au/ndis-guide-first-time-participants/",
     "https://wekaredisability.com.au/blogs/a-beginners-guide-to-navigating-the-ndis-for-the-first-time/",
-    "https://whatability.com.au/blog/ndis-guide/",
     "https://www.affectivecare.com.au/national-disability-insurance-scheme/",
+    "https://gilgalcareprovider.com.au/blog/complete-guide-to-the-ndis-for-first-time-participants-easy-step-by-step-breakdown/",
     "https://www.wesleymission.org.au/about-us/news-and-stories/how-does-ndis-funding-work-your-2026-guide"
   ],
-  "chosenAt": "2026-12-21T22:45:56.028Z",
+  "chosenAt": "2026-12-28T22:41:45.469Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/blog/understanding-the-ndis-a-step-by-step-guide-for-first-time-participants-sydney",
@@ -926,14 +1010,14 @@
         "H2: How WeKare Disability Can Help",
         "H2: Conclusion",
         "H2: Related Posts",
+        "H3: NDIS Plan Reassessment: A Then, Now and Next Guide",
         "H3: Positive Behaviour Support NDIS: Understanding Plans and Rights",
         "H3: NDIS Early Childhood Intervention: Preparing for the First Conversation",
         "H3: NDIS Provider Broadford: 15 Questions Before You Start",
         "H3: Specialist Support Coordination for Complex NDIS Needs",
-        "H3: Building Everyday Independence Through NDIS Skills Development",
-        "H3: NDIS Supported Independent Living: What a Good Daily Arrangement Looks Like"
+        "H3: Building Everyday Independence Through NDIS Skills Development"
       ],
-      "words": 1195,
+      "words": 1193,
       "faqs": 0,
       "schemaTypes": [
         "ImageObject",
@@ -942,36 +1026,6 @@
         "WebPage",
         "Person",
         "BlogPosting"
-      ],
-      "tables": 0
-    },
-    {
-      "url": "https://whatability.com.au/blog/ndis-guide/",
-      "ok": true,
-      "title": "The NDIS Guide: How It All Works | What Ability",
-      "meta": "A plain-English guide to the NDIS: how it works, who&#039;s eligible, funding categories, understanding your plan, and choosing a provider. Start here.",
-      "h1": "The NDIS Guide: How It All Works",
-      "headings": [
-        "H1: The NDIS Guide: How It All Works",
-        "H3: Contents",
-        "H2: What would you like to know?",
-        "H2: Ready to choose a provider?",
-        "H3: Join the What Ability Newsletter",
-        "H3: Related articles",
-        "H3: Community access activity ideas: 30+ things to try",
-        "H3: NDIS Providers on the Gold Coast: What to Look For",
-        "H3: How to Choose an NDIS Provider in Brisbane"
-      ],
-      "words": 484,
-      "faqs": 0,
-      "schemaTypes": [
-        "BreadcrumbList",
-        "ListItem",
-        "BlogPosting",
-        "WebPage",
-        "Person",
-        "Organization",
-        "ImageObject"
       ],
       "tables": 0
     },
@@ -1042,6 +1096,40 @@
       "tables": 0
     },
     {
+      "url": "https://gilgalcareprovider.com.au/blog/complete-guide-to-the-ndis-for-first-time-participants-easy-step-by-step-breakdown/",
+      "ok": true,
+      "title": "Complete Guide to the NDIS for First-Time Participants: Easy, Step-by-Step Breakdown",
+      "meta": "Explore this detailed NDIS guide for first-time participants. Learn eligibility, funding, services, and maximise your plan benefits easily.",
+      "h1": "Complete Guide to the NDIS for First-Time Participants: Easy, Step-by-Step Breakdown",
+      "headings": [
+        "H1: Complete Guide to the NDIS for First-Time Participants: Easy, Step-by-Step Breakdown",
+        "H2: Who Is Eligible For NDIS Support?",
+        "H3: What Services Are Funded By The NDIS?",
+        "H3: How Do I Apply For NDIS Funding?",
+        "H3: How Do I Make The Most Of Your NDIS Plan?",
+        "H3: Conclusion",
+        "H3: Frequently Asked Questions",
+        "H2: Leave a Reply Cancel reply"
+      ],
+      "words": 810,
+      "faqs": 0,
+      "schemaTypes": [
+        "NewsArticle",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
       "url": "https://www.wesleymission.org.au/about-us/news-and-stories/how-does-ndis-funding-work-your-2026-guide",
       "ok": true,
       "title": "How does NDIS funding work? Your 2026 guide",
@@ -1064,7 +1152,7 @@
         "H2: Related Blog Posts",
         "H2: FAQs"
       ],
-      "words": 2191,
+      "words": 2196,
       "faqs": 1,
       "schemaTypes": [
         "WebPage",
@@ -1082,171 +1170,197 @@
     }
   ],
   "report": {
-    "summary": "The page is a thorough 2,967 word, 11 step guide that already matches or beats most ranking competitors on the core application journey: eligibility, evidence, access request, planning meeting, the three budgets and funding management. It falls behind on schema (none, while 4 of 5 competitors carry Article, BlogPosting or FAQPage markup), has no comparison tables, and does not cover choosing a provider, plan reviews, support coordination or participant rights the way the longer competitor guides do.",
-    "scoreNow": 62,
+    "summary": "This 2,967-word step-by-step guide already matches or beats most ranking competitors on process depth. It covers eligibility, evidence, the access request, the planning meeting, plan budgets and the first 30 days, and it carries far more question-and-answer blocks than any rival. It falls behind on four points: no schema at all (4 of 5 competitors have Article or BlogPosting markup), no clear 'What is the NDIS' definition section for the high-volume head terms, no comparison table, and no sections on plan reviews, choosing providers or support coordination.",
+    "scoreNow": 63,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
         "points": 19,
         "max": 25,
-        "reason": "Covers 8 of the core journey topics competitors use, but misses choosing a provider (4 of 5 competitors), plan reviews (2 of 5), support coordination (2 of 5) and rights and advocacy (2 of 5)."
+        "reason": "Covers 11 steps from eligibility to ongoing confidence, but misses topics that competitors cover: plan reviews (3 of 5), choosing providers (4 of 5), support coordination (2 of 5) and rights and advocacy (2 of 5)."
       },
       {
         "area": "Keywords used",
-        "points": 12,
+        "points": 13,
         "max": 20,
-        "reason": "Uses \"ndis process\" (70/mo) in the intro, but \"ndis processes\" (70/mo), \"ndis system\" (50/mo) and \"ndis resources\" (50/mo) do not appear in the copy, and the primary phrase sits mainly in the H1 and title."
+        "reason": "Uses 'understanding the ndis', 'National Disability Insurance Scheme' and 'NDIS process'. It lacks 'what is the ndis australia' (1,600), 'what does ndis stands for' (2,400), 'ndis scheme' (480) and 'national disability scheme nsw' (320)."
       },
       {
         "area": "Questions answered (FAQs)",
-        "points": 7,
+        "points": 8,
         "max": 10,
-        "reason": "Has 11 inline Q&A subheadings plus a 4 question FAQ section, more than any competitor (0 to 1 detected), but answers are not marked up and several lead with context instead of a direct answer."
+        "reason": "Has 10 inline Q&A blocks plus a 4-question FAQ section, against 0 to 1 FAQs on competitor pages, though answers are not marked up and some do not lead with a direct answer."
       },
       {
         "area": "Depth and length",
         "points": 8,
         "max": 10,
-        "reason": "At 2,967 words it is longer than 3 of 5 competitors (484, 1,195, 2,191) but shorter than Affective Care (4,876) and Nurse Aid Australia (4,405), which cover reviews, rights and providers."
+        "reason": "At 2,967 words it beats the competitor average of about 2,700 and three of five rivals, but is shorter than affectivecare.com.au (4,876) and nurseaidaustralia.com.au (4,405)."
       },
       {
         "area": "Structure (headings, tables, comparison)",
-        "points": 11,
+        "points": 10,
         "max": 15,
-        "reason": "Clear numbered H2 steps and 35 headings, but 0 tables, and the H1 is repeated word for word as the first H2; no competitor has a table either, so a budgets or funding management table would be a clear gain."
+        "reason": "Has a clear numbered H2/H3 tree, but repeats the H1 as an H2 and has 0 tables, so the three budgets and funding management options are not laid out as extractable comparisons."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema detected, while 4 of 5 competitors use Article or BlogPosting, 3 use BreadcrumbList and Wesley Mission adds FAQPage."
+        "reason": "Has no schema at all, while 4 of 5 competitors carry Article, BlogPosting or NewsArticle markup and wesleymission.org.au adds FAQPage and BreadcrumbList."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 5,
         "max": 10,
-        "reason": "States nurse-led registered NDIS provider and Reg ID 4-JCLD6XE, but has no author byline, no last updated date and does not mention the 10 years in business, while 3 competitors show a named Person author."
+        "reason": "States 'nurse-led registered NDIS provider' and Reg ID 4-JCLD6XE and links to NDIA guidance. It has no author or reviewer byline, no last-updated date and no mention of 10 years in business, while 2 competitors carry Person author markup."
       }
     ],
     "have": [
       {
-        "topic": "What the NDIS is and is not",
-        "evidence": "H2: Step 1: Understand what the NDIS is (and what it isn’t)"
+        "topic": "Plain-language explanation of what the NDIS funds and does not fund",
+        "evidence": "Step 1: Understand what the NDIS is (and what it isn't)"
       },
       {
-        "topic": "Eligibility basics and pathways",
-        "evidence": "H2: Step 2: Check eligibility basics (before you spend energy on paperwork)"
+        "topic": "Eligibility basics including age, residency and the two access pathways",
+        "evidence": "Step 2: Check eligibility basics (before you spend energy on paperwork)"
       },
       {
-        "topic": "Gathering functional and medical evidence",
-        "evidence": "H3: A simple evidence checklist to start with"
+        "topic": "Evidence gathering with a checklist and a functional impact method",
+        "evidence": "Step 3: Gather the right evidence; A simple evidence checklist to start with"
       },
       {
-        "topic": "Submitting an access request",
-        "evidence": "H2: Step 4: Submit an access request (application)"
+        "topic": "Submitting an access request and common reasons for delay",
+        "evidence": "Step 4: Submit an access request (application); Common reasons applications are delayed (or refused)"
       },
       {
-        "topic": "Reasons applications are delayed or refused",
-        "evidence": "H3: Common reasons applications are delayed (or refused)"
-      },
-      {
-        "topic": "Preparing for the planning meeting and writing goals",
-        "evidence": "H3: The three-part goal method (easy and effective)"
+        "topic": "Planning meeting preparation with a goal-writing method",
+        "evidence": "Step 5: Prepare for your planning meeting; The three-part goal method (easy and effective)"
       },
       {
         "topic": "The three support budgets",
-        "evidence": "H3: Core Supports, H3: Capital Supports, H3: Capacity Building Supports"
+        "evidence": "H3s: Core Supports, Capital Supports, Capacity Building Supports"
       },
       {
-        "topic": "Funding management options",
-        "evidence": "H2: Step 7: Choose how your funding is managed (and keep it simple at first)"
+        "topic": "Funding management choice",
+        "evidence": "Step 7: Choose how your funding is managed (and keep it simple at first)"
       },
       {
-        "topic": "Sydney specific practical tips",
-        "evidence": "Sydney tip: allow extra lead time for specialist reports around school holidays and end-of-year clinic closures"
+        "topic": "First 30 days of implementing a plan",
+        "evidence": "Step 8: Implement your plan (what to do in the first 30 days)"
       },
       {
-        "topic": "Common first plan mistakes",
-        "evidence": "H2: Step 9: Avoid common “first plan” mistakes"
+        "topic": "Sydney-specific practical tips",
+        "evidence": "Sydney tip: allow extra lead time for specialist reports; travel time across suburbs as a planning factor"
+      },
+      {
+        "topic": "Common first-plan mistakes and when to seek help",
+        "evidence": "Step 9: Avoid common 'first plan' mistakes; Step 10: Know when to seek extra help"
       }
     ],
     "missing": [
       {
-        "topic": "Choosing an NDIS provider",
-        "why": "Covered by 4 of 5 ranking competitors; first-time participants need to know what to look for once a plan arrives",
+        "topic": "A direct 'What is the NDIS' definition near the top",
+        "why": "The biggest-volume terms in the set are definitional. 5 of 5 competitors open with a 'What is the NDIS' section, while ours buries the definition inside Step 1.",
         "keywords": [
-          "ndis process"
+          "what is the ndis australia",
+          "what is ndis australia",
+          "national disability insurance",
+          "what is ndis scheme"
         ],
-        "volume": 70,
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "What NDIS stands for and its meaning",
+        "why": "'what does ndis stands for' has 2,400 searches a month and 'ndis meaning australia' has 260. A one-line expansion answers both.",
+        "keywords": [
+          "what does ndis stands for",
+          "ndis meaning australia"
+        ],
+        "volume": 2400,
         "intent": "informational",
         "competitorsHaving": 4,
         "priority": "high"
       },
       {
-        "topic": "Plan reviews and what happens when a plan ends",
-        "why": "Nurse Aid Australia and Wesley Mission both cover reviews and plan end dates; our guide stops at implementation",
+        "topic": "How the NDIS works in NSW for Sydney participants",
+        "why": "'national disability scheme nsw' has 320 searches a month. The page targets Sydney but never frames the scheme for NSW.",
+        "keywords": [
+          "national disability scheme nsw",
+          "national disability insurance scheme australia"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Plan reviews, reassessment and what happens when a plan ends",
+        "why": "3 of 5 competitors cover this (nurseaidaustralia, wekaredisability related posts, wesleymission 'when your plan runs out'). Our page stops at the first plan.",
+        "keywords": [
+          "national disability insurance scheme plans",
+          "ndis process"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "How funding amounts are decided and 'reasonable and necessary'",
+        "why": "affectivecare and wesleymission give this its own heading. Our page mentions the phrase once without explaining it.",
+        "keywords": [
+          "ndis scheme",
+          "ndis system"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Choosing NDIS providers (brief, linking out)",
+        "why": "4 of 5 competitors have a provider-choice section. Our site already has a dedicated registered vs non-registered page, so this page should only summarise and link to it.",
         "keywords": [
           "ndis processes"
         ],
         "volume": 70,
         "intent": "informational",
-        "competitorsHaving": 2,
-        "priority": "high"
+        "competitorsHaving": 4,
+        "priority": "medium"
       },
       {
-        "topic": "How the NDIS system works overall (NDIA, partners, reasonable and necessary)",
-        "why": "\"ndis system\" has 50 searches a month and is not used on the page; Affective Care and Wesley Mission explain how funding is decided",
+        "topic": "Role of a support coordinator (brief, linking out)",
+        "why": "affectivecare and wesleymission explain support coordination. Our site has a Level 3 support coordination page, so this page should mention it briefly and link.",
         "keywords": [
-          "ndis system"
+          "ndis process"
         ],
-        "volume": 50,
+        "volume": 70,
         "intent": "informational",
         "competitorsHaving": 2,
-        "priority": "high"
+        "priority": "low"
       },
       {
-        "topic": "Where to get trustworthy NDIS information and resources",
-        "why": "\"ndis resources\" has 50 searches a month; Affective Care has a dedicated section",
+        "topic": "Rights, advocacy and where to find trustworthy NDIS information",
+        "why": "affectivecare and nurseaidaustralia cover rights and advocacy. 'ndis resources' has 50 searches with navigational intent.",
         "keywords": [
           "ndis resources"
         ],
         "volume": 50,
         "intent": "navigational",
-        "competitorsHaving": 1,
-        "priority": "medium"
-      },
-      {
-        "topic": "Support coordination explained briefly",
-        "why": "Affective Care and Wesley Mission explain support coordinators; mention briefly and link to the site's specialist article",
-        "keywords": [],
-        "volume": null,
-        "intent": "informational",
         "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Participant rights, voice and advocacy",
-        "why": "Affective Care and Nurse Aid Australia cover rights and advocacy, a common first-time worry",
-        "keywords": [],
-        "volume": null,
-        "intent": "informational",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Children, families and the early intervention pathway",
-        "why": "Affective Care has a full section for families; our page mentions early intervention only in passing",
-        "keywords": [],
-        "volume": null,
-        "intent": "informational",
-        "competitorsHaving": 1,
         "priority": "low"
       },
       {
-        "topic": "NDIS quality and safeguards",
-        "why": "Wesley Mission covers the Quality and Safeguards Commission, which links naturally to registered provider status",
-        "keywords": [],
-        "volume": null,
+        "topic": "First-time participants who are children (early intervention context)",
+        "why": "affectivecare has a full families and children section. Our page only names the early intervention pathway.",
+        "keywords": [
+          "ndis disability"
+        ],
+        "volume": 210,
         "intent": "informational",
         "competitorsHaving": 1,
         "priority": "low"
@@ -1258,145 +1372,215 @@
         "volume": null,
         "intent": "informational",
         "inPage": true,
-        "where": "title, H1 and opening sentence"
+        "where": "title, H1 and opening paragraph"
+      },
+      {
+        "keyword": "understanding the ndis",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and opening sentence"
+      },
+      {
+        "keyword": "national disability insurance",
+        "volume": 110000,
+        "intent": "informational",
+        "inPage": true,
+        "where": "new 'What is the NDIS' section, first sentence"
+      },
+      {
+        "keyword": "what does ndis stands for",
+        "volume": 2400,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new 'What is the NDIS' section, as a direct answer line"
+      },
+      {
+        "keyword": "what is the ndis australia",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 near the top and FAQ"
+      },
+      {
+        "keyword": "what is ndis australia",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "close variant in the new definition section"
+      },
+      {
+        "keyword": "ndis scheme",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "funding decision section"
+      },
+      {
+        "keyword": "what is ndis scheme",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ question"
+      },
+      {
+        "keyword": "national disability insurance scheme australia",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "definition section"
+      },
+      {
+        "keyword": "national disability scheme nsw",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new NSW section"
+      },
+      {
+        "keyword": "ndis meaning australia",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "definition section"
+      },
+      {
+        "keyword": "ndis disability",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Step 2 eligibility copy"
       },
       {
         "keyword": "ndis process",
         "volume": 70,
         "intent": "informational",
         "inPage": true,
-        "where": "intro paragraph and a new short overview section near the top"
+        "where": "intro and a key takeaways block"
       },
       {
-        "keyword": "ndis processes",
+        "keyword": "national disability insurance scheme plans",
         "volume": 70,
         "intent": "informational",
         "inPage": false,
-        "where": "new plan reviews section"
+        "where": "Step 6 and the new plan review section"
       },
       {
         "keyword": "ndis system",
         "volume": 50,
         "intent": "informational",
         "inPage": false,
-        "where": "Step 1 section"
-      },
-      {
-        "keyword": "ndis resources",
-        "volume": 50,
-        "intent": "navigational",
-        "inPage": false,
-        "where": "new trusted information section and Step 10"
+        "where": "funding decision section"
       }
     ],
     "recommended": {
-      "title": "Understanding the NDIS: First-Time Guide Sydney | Abundance",
-      "meta": "A step-by-step guide to the NDIS process for first-time participants in Sydney: eligibility, evidence, access request, planning meeting and your first plan.",
+      "title": "Understanding the NDIS Sydney | Abundance Healthcare Group",
+      "meta": "Understanding the NDIS as a first-time participant in Sydney: eligibility, evidence, access request, planning meeting and your first plan, step by step.",
       "h1": "Understanding the NDIS: A Step-by-Step Guide for First-Time Participants in Sydney"
     },
     "contentPlan": [
       {
         "action": "improve",
         "section": "Understanding the NDIS: A Step-by-Step Guide for First-Time Participants (Sydney)",
-        "what": "Replace this duplicate H2 with a short overview heading such as \"The NDIS process at a glance\" and a 40 to 60 word answer-first summary listing the 11 steps."
+        "what": "Replace this duplicate H2 with a 'Key takeaways' block summarising the 11 steps of the NDIS process in 5 short bullets. Add a visible author or reviewer byline and a last-updated date."
+      },
+      {
+        "action": "add",
+        "section": "What is the NDIS in Australia?",
+        "what": "Open with a 40-60 word answer: NDIS stands for National Disability Insurance Scheme, and state what it is designed to do. Work in 'what is the ndis australia', 'national disability insurance scheme australia' and 'ndis meaning australia' naturally."
       },
       {
         "action": "improve",
-        "section": "Step 1: Understand what the NDIS is (and what it isn’t)",
-        "what": "Add one plain sentence explaining how the NDIS system works (the NDIA, planners and the reasonable and necessary test) so the \"ndis system\" term is covered naturally."
+        "section": "Step 2: Check eligibility basics (before you spend energy on paperwork)",
+        "what": "Lead with a one-sentence answer, then turn the age, residency and disability or early intervention requirements into a three-row table under a question heading such as 'Am I eligible for the NDIS?'."
+      },
+      {
+        "action": "add",
+        "section": "How the national disability scheme works for NSW participants",
+        "what": "Explain in plain terms that NSW participants apply through the same national scheme. Keep the existing Sydney tips on specialist report lead times and travel across suburbs here, and do not add any service area or provider keywords."
       },
       {
         "action": "improve",
         "section": "Step 6: Understand your plan when it arrives (so you can actually use it)",
-        "what": "Add a real table comparing Core, Capital and Capacity Building supports: what each budget is for and typical examples already listed on the page."
+        "what": "Add a comparison table of Core, Capital and Capacity Building Supports, with what each usually covers. Add a short paragraph explaining 'reasonable and necessary' and how the NDIS scheme decides funding amounts."
       },
       {
         "action": "improve",
         "section": "Step 7: Choose how your funding is managed (and keep it simple at first)",
-        "what": "Add a table comparing self-managed, plan-managed and NDIA-managed funding by who pays providers and which providers you can use, using only verified NDIA facts."
+        "what": "Add a table comparing self-managed, plan-managed and NDIA-managed funding by who pays providers and who keeps records. Mention support coordination briefly and link to /blog/level-3-support-coordination."
       },
       {
         "action": "add",
-        "section": "How to choose a provider for your first plan",
-        "what": "Explain what first-time participants should check (registration, experience with their needs, communication); mention briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you rather than repeating that comparison."
-      },
-      {
-        "action": "add",
-        "section": "Plan reviews and what happens when your plan ends",
-        "what": "Cover how NDIS processes for reviews and plan end dates work and what to prepare, answer-first in 40 to 60 words."
-      },
-      {
-        "action": "add",
-        "section": "When a support coordinator can help",
-        "what": "Two or three sentences on what a support coordinator does for new participants; mention briefly and link to /blog/level-3-support-coordination for complex needs."
+        "section": "Choosing providers for your first plan",
+        "what": "Give a short checklist of questions to ask a provider, then mention briefly and link to /blog/ndis-registered-vs-non-registered-providers-what-the-difference-means-for-you. Note that Abundance Healthcare Group is a nurse-led registered NDIS provider."
       },
       {
         "action": "improve",
-        "section": "Step 8: Implement your plan (what to do in the first 30 days)",
-        "what": "Keep the first 30 day focus only; mention briefly and link to /blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis for longer term goal tracking, and trim Step 11 to avoid overlap."
+        "section": "Step 11: Get clearer on your plan over time (confidence builds)",
+        "what": "Keep this section short. Mention goal tracking briefly and link to /blog/from-goal-setting-to-progress-tracking-making-the-most-of-your-first-12-months-on-the-ndis instead of expanding it here."
       },
       {
         "action": "add",
-        "section": "Trusted NDIS resources and your rights",
-        "what": "List official NDIS resources (NDIA, the Quality and Safeguards Commission, advocacy services) and summarise participant rights; must cite official sources only."
+        "section": "What happens at a plan review or when your plan ends?",
+        "what": "Explain in 2-3 answer-first paragraphs how national disability insurance scheme plans are reviewed, what to prepare and why it helps to start early, without inventing timeframes."
       },
       {
         "action": "add",
-        "section": "About this guide",
-        "what": "Add a named nurse author or reviewer byline, a visible last updated date, the NDIS Registered status, Reg ID 4-JCLD6XE and 10 years in business, plus BlogPosting, BreadcrumbList and FAQPage schema mirroring the visible FAQs."
+        "section": "Your rights and trusted NDIS resources",
+        "what": "Point readers to official NDIA guidance (already linked in Step 4) and explain that they can ask questions and seek independent advocacy. Then add Article, BreadcrumbList and FAQPage schema that mirrors the visible FAQ verbatim."
       }
     ],
     "faq": [
       {
-        "q": "Is the NDIS only for people with severe disability?",
-        "a": "Not necessarily. What matters is whether your disability is likely to be permanent and has a significant impact on everyday functioning. Two people can have the same diagnosis but very different functional impacts, so your evidence needs to explain clearly what daily life actually looks like for you, not just name the condition."
+        "q": "What is the NDIS?",
+        "a": "The National Disability Insurance Scheme (NDIS) is designed to support people with disability to work towards goals and increase independence and participation in everyday life. It can fund supports considered reasonable and necessary for your situation, such as help at home, therapies, equipment, community participation or skill-building supports."
       },
       {
-        "q": "Do I need a formal diagnosis to apply for the NDIS?",
-        "a": "A diagnosis helps, but it is rarely enough on its own. The NDIS focuses heavily on functional impact: what you can and cannot do, what help you need, how often, and what happens without support. Strong applications pair medical evidence of diagnosis and permanence with functional evidence about daily life."
+        "q": "Who is eligible for the NDIS?",
+        "a": "You generally need to be under 65 when you first apply and be an Australian citizen, permanent resident or Protected Special Category Visa holder. You must also meet the disability requirements, meaning a permanent condition with significant functional impact, or the early intervention requirements."
       },
       {
-        "q": "Who can apply for the NDIS?",
-        "a": "You generally need to be under 65 when you first apply, be an Australian citizen, permanent resident or hold a Protected Special Category Visa, and meet either the disability requirements or the early intervention requirements. If you are close to 65, timing matters, so seek advice early rather than waiting."
+        "q": "Is a diagnosis enough to get onto the NDIS?",
+        "a": "Usually not. A common misconception is that a diagnosis alone is enough. The NDIS focuses heavily on functional impact: what you can and cannot do, what help you need, how often you need it and what happens if supports are not in place. Clear functional evidence matters most."
       },
       {
         "q": "How long does an NDIS access request take?",
-        "a": "Timeframes vary depending on demand, how complete your evidence is and whether the NDIA asks for more information. The best way to reduce delays is to submit a clear, consistent application with strong functional evidence from the start, and to check the official NDIA guidance before you lodge anything."
-      },
-      {
-        "q": "Do I need to know exactly what supports to ask for at my planning meeting?",
-        "a": "No. You do not need to know every item number or exact plan structure. You do need to clearly explain your support needs and the outcomes you are working towards. Bring your day in the life notes, current supports, key reports, a weekly schedule and goals written in plain language."
+        "a": "Timeframes vary depending on demand, how complete your evidence is and whether more information is requested. The best way to reduce delays is to submit a clear, consistent application with strong functional evidence from the start, and to check the official NDIA guidance before you lodge anything."
       },
       {
         "q": "What are the three NDIS support budgets?",
-        "a": "Most plans are organised into three budgets. Core Supports usually cover everyday assistance and participation, such as help with daily activities at home. Capital Supports usually cover higher cost items like equipment or modifications. Capacity Building Supports help you build skills and independence over time, in line with your plan goals."
+        "a": "Most plans are organised into three budgets. Core Supports usually cover everyday assistance and participation. Capital Supports cover higher-cost items such as equipment or modifications. Capacity Building Supports help you build skills and independence. The details in each depend on your own plan, needs and goals."
+      },
+      {
+        "q": "What if I am turning 65 soon?",
+        "a": "Timing matters if you are close to 65, because people generally must apply before 65 to access the NDIS. If you are unsure whether you qualify, consider getting advice early so you do not lose options by waiting, and start gathering your evidence as soon as possible."
       }
     ],
     "competitorNotes": [
       {
         "domain": "affectivecare.com.au",
-        "note": "At 4,876 words it adds sections on children and families, rights and advocacy, trusted information sources and choosing providers and support coordinators, with Article and BreadcrumbList schema."
+        "note": "Its 4,876-word guide has dedicated H2s for what the NDIS funds, reasonable and necessary, three funding management options, children and families, rights and advocacy, and trustworthy information sources, all backed by Article and BreadcrumbList schema."
       },
       {
         "domain": "nurseaidaustralia.com.au",
-        "note": "Covers plan reviews, troubleshooting common challenges and choosing service providers across 4,405 words, linking the guide to its own services and NDIS ID."
+        "note": "Its 4,405-word guide adds plan reviews, troubleshooting common challenges and choosing providers, and shows its NDIS ID prominently as a trust signal."
       },
       {
         "domain": "wesleymission.org.au",
-        "note": "Explains how funding amounts are decided, what happens when a plan runs out and NDIS quality and safeguards, with FAQPage, BlogPosting and a named Person author."
+        "note": "It dates its guide for 2026, explains how funding amounts are decided and what happens when a plan runs out, and carries FAQPage, BlogPosting and Person author schema."
       },
       {
         "domain": "wekaredisability.com.au",
-        "note": "A shorter 1,195 word guide that still covers the role of a support worker and choosing providers, with BlogPosting and Person author schema."
+        "note": "It gives the three funding categories and the support worker role their own headings, and uses BlogPosting plus Person schema for author credibility despite only 1,193 words."
       },
       {
-        "domain": "whatability.com.au",
-        "note": "Ranks with only 484 words by acting as a hub with a contents block, a provider choice call to action and BreadcrumbList, BlogPosting and Organization schema."
+        "domain": "gilgalcareprovider.com.au",
+        "note": "It answers the core questions (eligibility, funded services, how to apply) as question-style headings and uses NewsArticle and Organization schema, even at only 810 words."
       }
     ]
   },
-  "aiUsd": 0.189,
-  "reportAt": "2026-12-21T22:46:59.780Z",
+  "aiUsd": 0.2228,
+  "reportAt": "2026-12-28T22:42:57.915Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
