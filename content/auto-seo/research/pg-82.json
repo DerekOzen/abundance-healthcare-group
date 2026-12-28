@@ -1,0 +1,1408 @@
+{
+  "pageId": "pg-82",
+  "path": "/who-we-support/complex-high-intensity",
+  "keyword": "ndis complex care for high intensity needs",
+  "createdAt": "2026-12-28T23:15:52.380Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595489",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://caredecisions.com.au/ndis-high-intensity-support/",
+      "domain": "caredecisions.com.au",
+      "title": "Everything You Need To Know About NDIS High Intensity ...",
+      "position": 2
+    },
+    {
+      "url": "https://kangaroocare.com.au/service/high-intensity-support/",
+      "domain": "kangaroocare.com.au",
+      "title": "NDIS High intensity Support In Brisbane - Kangaroo Care",
+      "position": 3
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-high-intensity-support/",
+      "domain": "supportnetwork.com.au",
+      "title": "NDIS High-Intensity Support",
+      "position": 4
+    },
+    {
+      "url": "https://activatedconcepts.com.au/disability-services/high-intensity-supports/",
+      "domain": "activatedconcepts.com.au",
+      "title": "NDIS High Intensity Supports Newcastle",
+      "position": 5
+    },
+    {
+      "url": "https://www.affectivecare.com.au/ndis-high-intensity-support/",
+      "domain": "affectivecare.com.au",
+      "title": "NDIS High Intensity Support: A Practical Guide for ...",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "high intensity supports ndis",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis high intensity support",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity support",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high intensity supports",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis high intensity support rates",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis high intensity supports",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis high intensity skills descriptors",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0492,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595489",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T23:20:56.264Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.ndiscommission.gov.au/sites/default/files/2024-09/High%20Intensity%20support%20skills%20descriptors.pdf",
+        "domain": "ndiscommission.gov.au",
+        "title": "High intensity support skills descriptors",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://caredecisions.com.au/ndis-high-intensity-support/",
+        "domain": "caredecisions.com.au",
+        "title": "Everything You Need To Know About NDIS High Intensity ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://kangaroocare.com.au/service/high-intensity-support/",
+        "domain": "kangaroocare.com.au",
+        "title": "NDIS High intensity Support In Brisbane - Kangaroo Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://supportnetwork.com.au/ndis-high-intensity-support/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS High-Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://activatedconcepts.com.au/disability-services/high-intensity-supports/",
+        "domain": "activatedconcepts.com.au",
+        "title": "NDIS High Intensity Supports Newcastle",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.affectivecare.com.au/ndis-high-intensity-support/",
+        "domain": "affectivecare.com.au",
+        "title": "NDIS High Intensity Support: A Practical Guide for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.tibii.com.au/high-intensity-support",
+        "domain": "tibii.com.au",
+        "title": "NDIS High Intensity Support Provider in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://mylifeaccommodationandcare.com.au/what-is-high-intensity-ndis-support-comprehensive-specialist-nursing-and-daily-care/",
+        "domain": "mylifeaccommodationandcare.com.au",
+        "title": "What is High Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://choicehealth.com.au/high-intensity-supports-ndis-supporting-complex-care-with-confidence/",
+        "domain": "choicehealth.com.au",
+        "title": "High Intensity Supports NDIS: Supporting Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://choicehealth.com.au/high-intensity-supports-ndis-supporting-complex-care-with-confidence/",
+        "domain": "choicehealth.com.au",
+        "title": "High Intensity Supports NDIS: Supporting Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.ndiscommission.gov.au/workforce/your-career-disability/career-development/i-want-focus-specific-type-support/high",
+        "domain": "ndiscommission.gov.au",
+        "title": "High intensity health-related support work",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://accessiblecare.com.au/high-intensity-supports-ndis-a-compassionate-guide-to-complex-care-in-2026/",
+        "domain": "accessiblecare.com.au",
+        "title": "High Intensity Supports NDIS: A Compassionate Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://abundancehealthcaregroup.com.au/who-we-support/complex-high-intensity/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS Complex Care for High Intensity Needs",
+        "kind": "own"
+      },
+      {
+        "position": 14,
+        "url": "https://supportnetwork.com.au/ndis-high-intensity-support/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS High-Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://careau.com.au/high-intensity-daily-personal-ndis/",
+        "domain": "careau.com.au",
+        "title": "High Intensity Daily Personal Activities | NDIS Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://saihomecare.com.au/high-intensity-complex-supports",
+        "domain": "saihomecare.com.au",
+        "title": "NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://serenitymode.com/blogs/high-intensity-support-complex-care-australia/",
+        "domain": "serenitymode.com",
+        "title": "NDIS High Intensity Support & Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://starrcare.com.au/high-intensity-supports-ndis/",
+        "domain": "starrcare.com.au",
+        "title": "High Intensity Supports NDIS | Participant Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.mmtcare.com.au/support-complex-disability",
+        "domain": "mmtcare.com.au",
+        "title": "Complex & High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://1careconnect.com.au/ndis-high-intensity-support/",
+        "domain": "1careconnect.com.au",
+        "title": "NDIS High Intensity Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://adcs.au/ndis-news-updates/what-is-high-intensity-support-under-the-ndis-a-guide-for-families-of-participants-with-complex-needs/",
+        "domain": "adcs.au",
+        "title": "What Is High Intensity Support Under the NDIS? A Guide ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.healthsupportcare.com.au/blog/how-does-ndis-high-intensity-personal-care-support-complex-care/",
+        "domain": "healthsupportcare.com.au",
+        "title": "How Does NDIS High-Intensity Personal Care Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://gentlegrid.com.au/ndis-high-intensity-care-ballarat/",
+        "domain": "gentlegrid.com.au",
+        "title": "High Intensity Support Ballarat | NDIS HIDA Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://royaltyhealthcare.com.au/blog/complex-care-under-the-ndis-a-family-guide-to-high-intensity-supports/",
+        "domain": "royaltyhealthcare.com.au",
+        "title": "Complex Care Under the NDIS: A Family Guide to High- ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://careassure.com.au/complex-care-services/",
+        "domain": "careassure.com.au",
+        "title": "NDIS Complex Care & High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://helponwheels.com.au/blog/what-is-high-intensity-ndis-support-and-who-needs-it",
+        "domain": "helponwheels.com.au",
+        "title": "High Intensity NDIS Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://coreassist.com.au/high-intensity-support/",
+        "domain": "coreassist.com.au",
+        "title": "NDIS High Intensity & Complex Care Support - Core Assist",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.pathwaystocare.com.au/",
+        "domain": "pathwaystocare.com.au",
+        "title": "Pathways to Care - NDIS Plan Management",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://kuremara.com.au/services/complex-care-brisbane/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Brisbane | High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://carevo.com.au/blog/ndis-high-intensity-support-needs",
+        "domain": "carevo.com.au",
+        "title": "NDIS High Intensity Support Needs Guide (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://helpalong.com.au/service/high-intensity-support/",
+        "domain": "helpalong.com.au",
+        "title": "High-Intensity Support NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://idealcareservices.com.au/high-intensity-ndis-supports/",
+        "domain": "idealcareservices.com.au",
+        "title": "High Intensity NDIS Supports: A Guide for Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://gracequalitycare.com.au/blog/high-intensity-supports-ndis/",
+        "domain": "gracequalitycare.com.au",
+        "title": "Who Needs High Intensity Supports Under the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://mysupportandcare.com.au/ComplexCare.dc.html",
+        "domain": "mysupportandcare.com.au",
+        "title": "Complex Care & High Intensity NDIS Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://supportedcare.au/complex-care",
+        "domain": "supportedcare.au",
+        "title": "Complex Care & High Intensity Support | Nurse-Led NDIS ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://tqn.care/high-care/",
+        "domain": "tqn.care",
+        "title": "NDIS High Intensity & Complex Care Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://vicna.com.au/high-intensity-support-services-in-melbourne/",
+        "domain": "vicna.com.au",
+        "title": "High intensity support in Melbourne: what it is and how ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://complexcarecontinuum.com.au/what-is-complex-care-ndis/",
+        "domain": "complexcarecontinuum.com.au",
+        "title": "What Is Complex Care? NDIS Meaning & Care at Home, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://ourpacc.com.au/services/high-intensity-support-ndis-complex-needs",
+        "domain": "ourpacc.com.au",
+        "title": "NDIS High Intensity Support Services in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://universalcarers.com.au/resources/what-is-high-intensity-nursing-support",
+        "domain": "universalcarers.com.au",
+        "title": "What Is High-Intensity Nursing Support Under the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://therapycare.com.au/daily-living/complex-care/",
+        "domain": "therapycare.com.au",
+        "title": "NDIS Complex Care and High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://aptos.com.au/what-is-complex-care-in-the-ndis-and-who-is-it-for/",
+        "domain": "aptos.com.au",
+        "title": "What Is Complex Care in the NDIS—and Who Is It For? - Aptos",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://ndis.lyfit.com.au/high-intensity-care/",
+        "domain": "ndis.lyfit.com.au",
+        "title": "High Intensity NDIS Support Enquiries",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://homeaidservices.com.au/support-services-adelaide/high-intensity-support/",
+        "domain": "homeaidservices.com.au",
+        "title": "NDIS High-Intensity Support Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://hildacare.com.au/our-services/complex-care-ndis/",
+        "domain": "hildacare.com.au",
+        "title": "Complex Care NDIS | High Intensity Support Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.facebook.com/policyandcompliance/posts/complex-care-is-complex-like-ndis-module-1-high-intensity-personal-activities-a-/122179002638185981/",
+        "domain": "facebook.com",
+        "title": "Complex Care is Complex. Like NDIS Module 1 High ...",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://carersnetwork.com.au/ndis-support-high-intensity-daily-personal-activities/",
+        "domain": "carersnetwork.com.au",
+        "title": "NDIS Support for High Intensity Daily Personal Activities",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://abilitysupportplus.com.au/ndis-complex-support-needs-funding/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "NDIS Complex Support Needs Funding: Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.homecaring.com.au/high-care/",
+        "domain": "homecaring.com.au",
+        "title": "High intensity NDIS supports and high care",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://abilityp.com.au/disability-services/complex-supports/",
+        "domain": "abilityp.com.au",
+        "title": "Complex + High Intensity Supports Melbourne | Ability Plus",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://helpathandsupport.com.au/complex-care-and-high-intensity-support-explained/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Don't Go It Alone: Complex Care and High Intensity ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
+        "domain": "independenceaustralia.com.au",
+        "title": "What is complex care and SIL?",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://paradisecommunityservices.com.au/high-intensity-support/",
+        "domain": "paradisecommunityservices.com.au",
+        "title": "High Intensity NDIS Support in Perth | Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://abundancehealthcaregroup.com.au/blog/ndis-high-intensity-support-criteria/",
+        "domain": "abundancehealthcaregroup.com.au",
+        "title": "NDIS High Intensity Support Criteria Explained",
+        "kind": "own"
+      },
+      {
+        "position": 55,
+        "url": "https://www.affectivecare.com.au/ndis-high-intensity-support/",
+        "domain": "affectivecare.com.au",
+        "title": "NDIS High Intensity Support: A Practical Guide for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://kangaroocare.com.au/which-ndis-provider-in-melbourne-offers-24-7-complex-care-support/",
+        "domain": "kangaroocare.com.au",
+        "title": "Which NDIS Provider in Melbourne Offers 24/7 Complex Care ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://ruhilcare.com.au/pages/services/high-intensity-support.html",
+        "domain": "ruhilcare.com.au",
+        "title": "High-Intensity NDIS Support NSW | Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://athomecare.au/services/medically-complex-care-high-intensity-support/adult-complex-care/",
+        "domain": "athomecare.au",
+        "title": "NDIS Complex Care Support Services For Adults",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://choicehealth.com.au/understanding-ndis-high-intensity-support/",
+        "domain": "choicehealth.com.au",
+        "title": "High-Intensity Support and Daily Personal Activities under ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.newaydisability.com.au/ndis-high-complex-care-melbourne/",
+        "domain": "newaydisability.com.au",
+        "title": "NDIS Complex & High-Intensity Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://completenursing.com.au/complex-disability-care/",
+        "domain": "completenursing.com.au",
+        "title": "Complex Care and High Intensity NDIS Support in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.justliving.net.au/services/high-intensity-support/",
+        "domain": "justliving.net.au",
+        "title": "High-Intensity NDIS Support in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.rosewoodgardens.com.au/complex-care",
+        "domain": "rosewoodgardens.com.au",
+        "title": "High-Intensity & Complex Care | 1:1 & 2:1 NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://supportnetwork.com.au/what-complex-care-actually-costs-in-australia-high-intensity-rates-explained/",
+        "domain": "supportnetwork.com.au",
+        "title": "What Complex Care Actually Costs in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.ndiscommission.gov.au/rules-and-standards/ndis-practice-standards/supplementary-module-high-intensity-daily-personal",
+        "domain": "ndiscommission.gov.au",
+        "title": "High intensity daily personal activities",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://supportedindependentliving.com.au/complex-care/",
+        "domain": "supportedindependentliving.com.au",
+        "title": "NDIS Complex Care - Supported Independent Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://careprods.com.au/high-intensity-supports-for-ndis-participants/",
+        "domain": "careprods.com.au",
+        "title": "NDIS High Intensity Support for Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://keypointcaresolutions.au/services/complex-care/",
+        "domain": "keypointcaresolutions.au",
+        "title": "NDIS High Intensity Support in Cranbourne | Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.disabilitychoicematter.com.au/high-intensity-and-complex-care/",
+        "domain": "disabilitychoicematter.com.au",
+        "title": "High Intensity Supports & Complex Care | NDIS Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.disabilityinsights.com.au/articles/navigating-ndis-funding-for-24-7-support-and-high-intensity-needs/",
+        "domain": "disabilityinsights.com.au",
+        "title": "NDIS Funding for 24/7 Support and High-Intensity Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.carechoice.com.au/complex-care/",
+        "domain": "carechoice.com.au",
+        "title": "Complex Care and High-Intensity Support - CareChoice",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://pacificcommunitycare.com.au/ndis-providers-hobart/complex-care-hobart/",
+        "domain": "pacificcommunitycare.com.au",
+        "title": "NDIS Complex Care Hobart and High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://communitycarefoundation.org.au/ndis-direct-support/high-intensity-supports/",
+        "domain": "communitycarefoundation.org.au",
+        "title": "High Intensity Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://kuremara.com.au/ndis-melbourne/complex-care-melbourne/",
+        "domain": "kuremara.com.au",
+        "title": "Complex Care Melbourne | High-Intensity NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.beyondhealthservices.com.au/blogs/understanding-the-ndis/what-are-high-intensity-supports-and-who-needs-them",
+        "domain": "beyondhealthservices.com.au",
+        "title": "NDIS High-Intensity Supports: Examples & Worker Skills",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://lyfit.com.au/high-intensity-care/",
+        "domain": "lyfit.com.au",
+        "title": "High Intensity Care Sydney | NDIS Complex Support - LYFIT",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://greatwaysupport.com.au/our-services/complex-care-high-intensity-support/",
+        "domain": "greatwaysupport.com.au",
+        "title": "Complex Care & High-Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://mycareliving.com.au/understanding-high-intensity-nursing-care-under-the-ndis/",
+        "domain": "mycareliving.com.au",
+        "title": "Understanding High-Intensity Nursing Care Under the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://rahacommunitycare.com.au/services/high-intensity-daily-personal-activities-complex-care-ndis-code-0104",
+        "domain": "rahacommunitycare.com.au",
+        "title": "NDIS Complex Clinical Care In Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.genovation.org.au/newpage",
+        "domain": "genovation.org.au",
+        "title": "NDIS Complex Care | Genovation | Wollongong & Illawarra",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://ndhs.au/services/high-intensity-daily-personal-activities",
+        "domain": "ndhs.au",
+        "title": "High Intensity Daily Personal Activities Victoria | NDHS",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://capablecareservices.com.au/services/high-intensity-care",
+        "domain": "capablecareservices.com.au",
+        "title": "High intensity & nursing care | NDIS Northern Territory & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://accessiblecare.com.au/ndis-high-intensity-supports-a-compassionate-guide-to-complex-care-in-2026/",
+        "domain": "accessiblecare.com.au",
+        "title": "NDIS High Intensity Supports: A Compassionate Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.thrivecaresupportservices.com.au/understanding-high-intensity-nursing-care-under-the-ndis/",
+        "domain": "thrivecaresupportservices.com.au",
+        "title": "High Intensity Nursing | NDIS Care Support Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://expert2care.org/services/high-intensity-complex-care",
+        "domain": "expert2care.org",
+        "title": "NDIS High Intensity & Complex Care Melbourne | Expert 2Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.goldencarecentre.com.au/ndis-high-intensity-and-complex-support",
+        "domain": "goldencarecentre.com.au",
+        "title": "NDIS High Intensity and Complex Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://cyrusability.com.au/high-intensity-support/",
+        "domain": "cyrusability.com.au",
+        "title": "High Intensity NDIS Support Perth - Cyrus Ability Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://timelessservicesvic.com.au/ndis-support-complex-care/",
+        "domain": "timelessservicesvic.com.au",
+        "title": "NDIS complex care support in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://carecenter.com.au/high-intensity-daily-personal-activities-with-ndis-complex-care-made-clear/",
+        "domain": "carecenter.com.au",
+        "title": "High-Intensity Daily Personal Activities with NDIS - Care Center",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://completechoice.com.au/high-intensity-complex-care/",
+        "domain": "completechoice.com.au",
+        "title": "High Intensity & Complex Care Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://westernhealthcaregroup.com.au/complex-health-and-high-intensity-daily-personal-care/",
+        "domain": "westernhealthcaregroup.com.au",
+        "title": "NDIS Complex Disability Support Perth | High Intensity Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.thynkcare.com.au/high-intensity-ndis-supports-who-may-need-them-and-why/",
+        "domain": "thynkcare.com.au",
+        "title": "High Intensity NDIS Supports: Who May Need Them and Why",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://abilityaidsupport.com.au/get-the-right-high-intensity-care-with-your-ndis-plan/",
+        "domain": "abilityaidsupport.com.au",
+        "title": "High intensity NDIS supports at home",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://capablecareservices.com.au/services/high-intensity-care",
+        "domain": "capablecareservices.com.au",
+        "title": "High intensity & nursing care | NDIS Northern Territory & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://maplecommunity.com.au/core-supports/complex-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Care Support for High Intensity Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.lotuscaresa.com.au/how-high-intensity-support-helps-with-complex-ndis-needs/",
+        "domain": "lotuscaresa.com.au",
+        "title": "How High Intensity Support Helps with Complex NDIS Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://aeondisabilityservices.com.au/a-complete-guide-to-understanding-ndis-high-intensity-supports/",
+        "domain": "aeondisabilityservices.com.au",
+        "title": "Complete Guide to Understanding NDIS High Intensity ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://bestcareservices.com.au/resources/complete-guide-to-ndis-high-intensity-supports/",
+        "domain": "bestcareservices.com.au",
+        "title": "A Complete Guide to NDIS High Intensity Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.ghca.com.au/disability-services/complex-care/",
+        "domain": "ghca.com.au",
+        "title": "Complex Care Support for NDIS Participants | GHCA",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 13
+  },
+  "chosen": [
+    "https://caredecisions.com.au/ndis-high-intensity-support/",
+    "https://kangaroocare.com.au/service/high-intensity-support/",
+    "https://supportnetwork.com.au/ndis-high-intensity-support/",
+    "https://activatedconcepts.com.au/disability-services/high-intensity-supports/",
+    "https://www.affectivecare.com.au/ndis-high-intensity-support/"
+  ],
+  "chosenAt": "2026-12-28T23:20:56.752Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support/complex-high-intensity",
+    "ok": true,
+    "title": "NDIS Complex Care for High Intensity Needs | Abundance",
+    "meta": "NDIS complex care at home in Sydney and Perth: nurse authored plans, trained teams and overnight rosters for participants with high intensity needs.",
+    "h1": "NDIS Complex Care for High Intensity Needs",
+    "headings": [
+      "H1: NDIS Complex Care for High Intensity Needs",
+      "H2: What NDIS complex care is, and who it is for",
+      "H2: How we deliver complex care at home",
+      "H3: A nurse authored care plan",
+      "H3: A trained, consistent team",
+      "H3: Overnight and continuous rosters",
+      "H2: Complex care or standard support: how they differ",
+      "H2: Why providers decline complex participants, and what we do differently",
+      "H2: Funding complex care in a plan",
+      "H2: Capacity and start times",
+      "H2: From first call to a settled roster",
+      "H2: Managing risk and change",
+      "H2: Plan reviews and evidence for the NDIA",
+      "H2: Complex care across Sydney and Perth",
+      "H2: Complex care questions"
+    ],
+    "words": 1618,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://caredecisions.com.au/ndis-high-intensity-support/",
+      "ok": true,
+      "title": "Everything You Need To Know About NDIS High Intensity Supports",
+      "meta": "What are NDIS High Intensity Supports, who qualifies &amp; how do specialised daily supports help participants with complex health?",
+      "h1": "Everything You Need to Know About NDIS High Intensity Supports",
+      "headings": [
+        "H1: Everything You Need to Know About NDIS High Intensity Supports",
+        "H2: What Are High Intensity Supports Under the NDIS?",
+        "H2: Who Qualifies for High Intensity Supports?",
+        "H2: NDIS High Intensity Supports Eligibility Criteria",
+        "H2: How Are NDIS High Intensity Supports Funded?",
+        "H2: Are There Out-of-Pocket Costs for NDIS High Intensity Supports?",
+        "H2: Which NDIS Budget Category Covers High Intensity Supports?",
+        "H2: Who Is Allowed to Provide High Intensity Supports?",
+        "H2: Can High Intensity Supports Be Self-Managed, Plan-Managed or Agency-Managed?",
+        "H3: Agency-managed (NDIA-managed)",
+        "H3: Plan-managed",
+        "H3: Self-managed",
+        "H2: What Evidence Does the NDIS Require for High Intensity Supports?",
+        "H2: How to Get High Intensity Supports Added to Your NDIS Plan",
+        "H3: If you are applying for the NDIS for the first time",
+        "H3: If you already have an NDIS plan",
+        "H2: Get Help Finding the Right High Intensity Support Provider",
+        "H3: Find Compatible NDIS System Providers Near You",
+        "H2: Share"
+      ],
+      "words": 1414,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://kangaroocare.com.au/service/high-intensity-support/",
+      "ok": true,
+      "title": "NDIS High intensity Support In Brisbane - Kangaroo Care",
+      "meta": "Kangaroo Care provides expert NDIS High Intensity Support in Brisbane and melbourne, delivered by qualified nurses with personalised and reliable care.",
+      "h1": "NDIS High intensity Support",
+      "headings": [
+        "H3: High intensity Support",
+        "H1: NDIS High intensity Support",
+        "H2: The types of high intensity personal support Kangaroo Care provide includes:",
+        "H2: Frequently Asked Questions",
+        "H2: WE SUPPORT",
+        "H2: Proud participant of the UN Global Compact in support of strengthening corporate sustainability practices",
+        "H4: Useful Links",
+        "H4: Services",
+        "H4: We’re Available",
+        "H2: ©2026, Kangaroocare. All Rights Reserved. | Website by FMI"
+      ],
+      "words": 635,
+      "faqs": 9,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject",
+        "FAQPage",
+        "Question"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supportnetwork.com.au/ndis-high-intensity-support/",
+      "ok": true,
+      "title": "NDIS High-Intensity Support | Support Network",
+      "meta": "NDIS high-intensity daily activities explained â€” what counts, the training and pricing involved, and how to find verified high-intensity workers.",
+      "h1": "High-Intensity Support for Complex Care Needs",
+      "headings": [
+        "H1: High-Intensity Support for Complex Care Needs",
+        "H2: What Is High-Intensity Support?",
+        "H2: What Are High-Intensity Supports Under the NDIS?",
+        "H3: Complex bowel care",
+        "H3: Enteral feeding",
+        "H3: Severe dysphagia",
+        "H3: Tracheostomy and ventilation",
+        "H3: Catheter management",
+        "H3: Epilepsy and injections",
+        "H2: Who May Need High-Intensity Support?",
+        "H3: High physical support needs",
+        "H3: Personal care and daily routines",
+        "H2: Talk Through Your High-Intensity Support Needs",
+        "H2: High-Intensity Support at Home",
+        "H3: Complex support needs",
+        "H3: 24-hour and overnight support",
+        "H2: Finding Appropriately Experienced Support Workers",
+        "H3: Consistency of support workers",
+        "H3: High-intensity support for families",
+        "H2: Are You a Support Coordinator, Case Manager or Health Professional?",
+        "H3: What to include in your referral",
+        "H2: Ready to Find Experienced Support Workers?",
+        "H2: High-Intensity Support: Frequently Asked Questions",
+        "H2: Related Support Network Services",
+        "H3: Complex care",
+        "H3: 24-hour care at home",
+        "H3: Overnight care",
+        "H3: NDIS support workers",
+        "H2: Talk to Us About High-Intensity Support",
+        "H3: Tell us about the support needed"
+      ],
+      "words": 1336,
+      "faqs": 9,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://activatedconcepts.com.au/disability-services/high-intensity-supports/",
+      "ok": true,
+      "title": "NDIS high intensity supports Newcastle | Activated Concepts",
+      "meta": "Registered for eight high intensity supports such as tracheostomy, ventilator, catheter and complex wound management, with nursing oversight in the Hunter.",
+      "h1": "Complex care and high intensity supports",
+      "headings": [
+        "H1: Complex care and high intensity supports",
+        "H2: What does this support cover?",
+        "H2: Complex care",
+        "H2: High intensity supports",
+        "H2: Why choose us?",
+        "H2: Frequently asked questions",
+        "H3: Let's have a chat"
+      ],
+      "words": 565,
+      "faqs": 1,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Service",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.affectivecare.com.au/ndis-high-intensity-support/",
+      "ok": true,
+      "title": "NDIS High Intensity Support: A Practical Guide for Participants and Providers - Affective Care",
+      "meta": "Discover what NDIS High Intensity Support covers and what participants and families can expect from skilled, safe personal care.",
+      "h1": "NDIS High Intensity Support: A Practical Guide for Participants and Providers",
+      "headings": [
+        "H1: NDIS High Intensity Support: A Practical Guide for Participants and Providers",
+        "H2: Core Essentials",
+        "H2: What is NDIS High Intensity Support?",
+        "H2: Types of NDIS High Intensity Supports (Updated List)",
+        "H3: Complex Bowel Care",
+        "H3: Enteral Feeding (PEG, PEJ, NG Tubes)",
+        "H3: Tracheostomy Care",
+        "H3: Ventilator Management",
+        "H3: Subcutaneous Injections",
+        "H3: Complex Wound Care",
+        "H3: Seizure Management & Emergency Medication",
+        "H3: Catheter Care (Indwelling and Suprapubic)",
+        "H3: Mealtime Management for Dysphagia (Swallowing Support)",
+        "H3: Behaviour Support for High-Risk Behaviours",
+        "H2: Levels of NDIS High Intensity Support",
+        "H3: Level 1: Lower Risk, Predictable High-Intensity Tasks",
+        "H3: Level 2: Moderate Complexity, Higher Skill Requirements",
+        "H3: Level 3: High Complexity, High Clinical Risk",
+        "H3: Why Understanding Levels Matters",
+        "H2: NDIS High Intensity Support Training & Skills Requirements",
+        "H3: Core Skills a High Intensity Support Worker Must Have",
+        "H3: Responsibilities of a High Intensity Support Worker",
+        "H3: Training Expectations",
+        "H2: NDIS High Intensity Support Rates (2025 Updated)",
+        "H3: Latest High Intensity Support Rates (2024-25)",
+        "H3: Why the High Intensity Support Rate is Higher",
+        "H2: Risk Management and Compliance in High Intensity Supports",
+        "H3: Why High-Intensity Supports Require Strong Risk Management",
+        "H3: A Holistic and Emotionally-Centred Approach",
+        "H2: How to Access NDIS High Intensity Support (Step-by-Step Guide)",
+        "H3: Step 1: Identify Your High-Risk Daily Personal Needs",
+        "H3: Step 2: Gather Assessments, Reports & Evidence",
+        "H3: Step 3: Discuss Your High Intensity Needs in the NDIS Planning Meeting",
+        "H3: Step 4: Ensure the Correct Supports are Included in Your NDIS Plan",
+        "H3: Step 5: Choose a Qualified High Intensity Provider (Module 1 Registered)",
+        "H3: Step 6: Begin Services with a Detailed Safety & Care Plan",
+        "H2: What Families and Participants Can Expect From Affective Care",
+        "H3: Clear and Compassionate Communication",
+        "H3: Empathy, Choice, and Respect",
+        "H3: Emotionally-Centred Practice"
+      ],
+      "words": 4257,
+      "faqs": 1,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "PropertyValue"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The page is a strong, answer-first complex care money page at 1618 words with 7 FAQs and a comparison table, which is longer than four of the five ranking competitors and more specific on rosters, nurse oversight and decline reasons. It falls behind on naming the individual high intensity supports, on using the exact high intensity support search terms, and on schema: it carries none, while competitors carry FAQPage, Service and BreadcrumbList.",
+    "scoreNow": 62,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers definition, delivery, standard vs complex, funding, start times, process, risk and reviews, but names only 2 clinical tasks (tube feeding, bowel care), while 3 of 5 competitors list 6 to 10 named high intensity supports and 1 explains plan management options."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "Only 'high intensity support' appears verbatim; 'high intensity supports ndis' (320), 'ndis high intensity support' (210) and 'high intensity supports' (110) are not used as phrases, while all 5 competitors put them in title or H1."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "7 commercial FAQs against 9 on two competitors and 0 or 1 on the other three, with no question on which supports count as high intensity or on rates."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "1618 words beats 4 of 5 competitors (565 to 1414) but trails the 4257 word Affective Care guide, mainly on per-task detail."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "14 H2/H3 headings and 1 real comparison table, against up to 40 headings on Affective Care and no tables on 4 of 5 competitors, but there is no per-task H3 breakdown."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while 2 competitors carry FAQPage, 1 carries Service and 4 carry BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Shows the NDIS registration ID and registered nurse oversight, but does not state the 10 years in business or show any reviews, where competitors show authors and organisation details."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Plain definition of NDIS complex care",
+        "evidence": "H2: What NDIS complex care is, and who it is for"
+      },
+      {
+        "topic": "Nurse written care plan",
+        "evidence": "H3: A nurse authored care plan"
+      },
+      {
+        "topic": "Consistent, task trained team",
+        "evidence": "H3: A trained, consistent team"
+      },
+      {
+        "topic": "Overnight and 24 hour rosters",
+        "evidence": "H3: Overnight and continuous rosters; FAQ: Can the NDIS fund 24 hour care at home?"
+      },
+      {
+        "topic": "Standard vs complex care comparison table",
+        "evidence": "H2: Complex care or standard support: how they differ"
+      },
+      {
+        "topic": "Why providers decline and our scope limits",
+        "evidence": "H2: Why providers decline complex participants, and what we do differently (ventilator support named as out of scope)"
+      },
+      {
+        "topic": "Funding from Core Supports and nursing",
+        "evidence": "H2: Funding complex care in a plan"
+      },
+      {
+        "topic": "Response time and start dates",
+        "evidence": "H2: Capacity and start times (reply within one business day)"
+      },
+      {
+        "topic": "Five step onboarding process",
+        "evidence": "H2: From first call to a settled roster"
+      },
+      {
+        "topic": "Evidence for NDIA plan reviews",
+        "evidence": "H2: Plan reviews and evidence for the NDIA"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Named list of the high intensity supports we deliver",
+        "why": "3 of 5 competitors (Support Network, Affective Care, Kangaroo Care) give each support its own H3 or list item; supports the 320 and 210 volume head terms",
+        "keywords": [
+          "high intensity supports ndis",
+          "ndis high intensity support"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Exact high intensity support phrasing in headings and body",
+        "why": "All 5 competitors use 'high intensity support(s)' in title or H1; our page uses only one partial match",
+        "keywords": [
+          "high intensity supports",
+          "high intensity support"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "How high intensity support is priced in a plan",
+        "why": "'ndis high intensity support rates' has 70 searches; Affective Care has a rates section and Care Decisions covers costs and out of pocket questions",
+        "keywords": [
+          "ndis high intensity support rates"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Self, plan and agency managed participants",
+        "why": "Care Decisions gives this 3 H3s; families choosing a registered provider ask whether their management type limits them",
+        "keywords": [
+          "ndis high intensity supports"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Worker training and skills for high intensity tasks",
+        "why": "Affective Care covers skills and training expectations; 'ndis high intensity skills descriptors' has 50 searches",
+        "keywords": [
+          "ndis high intensity skills descriptors"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Who qualifies for high intensity support (brief, linked)",
+        "why": "Care Decisions and Support Network cover eligibility; owned by /blog/ndis-high-intensity-support-criteria so only summarise and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Support for families holding care together",
+        "why": "Support Network has a dedicated H3 for families; our page mentions families only in passing",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Page schema (Service, FAQPage, BreadcrumbList)",
+        "why": "4 of 5 competitors carry BreadcrumbList, 2 carry FAQPage, 1 carries Service; our page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis complex care for high intensity needs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "high intensity supports ndis",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2: High intensity supports we deliver under the NDIS"
+      },
+      {
+        "keyword": "ndis high intensity support",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening paragraph and H2: Funding complex care in a plan"
+      },
+      {
+        "keyword": "high intensity support",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Funding section, keep and add to comparison table heading"
+      },
+      {
+        "keyword": "high intensity supports",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro sentence of the new supports list section"
+      },
+      {
+        "keyword": "ndis high intensity support rates",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Funding section, a short pricing factors paragraph and FAQ"
+      },
+      {
+        "keyword": "ndis high intensity supports",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "new H3 on plan, self and agency managed participants"
+      },
+      {
+        "keyword": "ndis high intensity skills descriptors",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H3: A trained, consistent team"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Complex Care, High Intensity Needs Sydney | Abundance",
+      "meta": "NDIS complex care at home in Sydney and Perth for high intensity needs: nurse written care plans, task trained teams and a reply within one business day.",
+      "h1": "NDIS Complex Care for High Intensity Needs"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "High intensity supports we deliver under the NDIS",
+        "what": "Open with a 40 to 60 word answer using 'high intensity supports ndis', then list each support the team actually delivers (bowel care, tube feeding and others confirmed by the client) in one line each. Mention briefly and link to /clinical-capabilities for the full task list rather than repeating it."
+      },
+      {
+        "action": "improve",
+        "section": "What NDIS complex care is, and who it is for",
+        "what": "Work 'ndis high intensity support' into the definition sentence and add one line on eligibility that mentions briefly and links to /blog/ndis-high-intensity-support-criteria instead of explaining criteria here."
+      },
+      {
+        "action": "improve",
+        "section": "Funding complex care in a plan",
+        "what": "Add a short paragraph on what drives ndis high intensity support rates (support type, nursing vs support worker, time of day, overnight type) without quoting figures, and state that all prices are itemised in the service agreement."
+      },
+      {
+        "action": "add",
+        "section": "Plan, self or agency managed: can we support you?",
+        "what": "Explain in 2 to 3 short paragraphs how a registered provider works with each management type, only once the client confirms which types they accept."
+      },
+      {
+        "action": "improve",
+        "section": "A trained, consistent team",
+        "what": "Add how workers are trained against the ndis high intensity skills descriptors and signed off per participant, using only training facts the client confirms."
+      },
+      {
+        "action": "improve",
+        "section": "Complex care or standard support: how they differ",
+        "what": "Rename the table heading to a question such as 'Complex care or standard support: which does the participant need?' and add a row for overnight support type (active overnight vs sleepover)."
+      },
+      {
+        "action": "add",
+        "section": "Help for families holding the care together",
+        "what": "A short scenario block for families currently covering clinical tasks themselves: what we take on first and how the nurse assessment starts, linking to /referral."
+      },
+      {
+        "action": "improve",
+        "section": "Complex care across Sydney and Perth",
+        "what": "Keep the Campbelltown base and Perth links; add the 10 years in business as a trust line and mention briefly and link to /locations rather than naming suburb pages here."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema with areaServed Sydney and Perth and provider Organization (NDIS registration ID), BreadcrumbList for Home > Who We Support > Complex Care, and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is complex care in the NDIS?",
+        "a": "It is support for a person whose daily care includes clinical tasks, high hours or rapidly changing needs. It brings trained support workers and nurses together under one plan, written and overseen by a registered nurse. Abundance Healthcare Group provides it at home in Sydney and Perth, with capacity confirmed case by case."
+      },
+      {
+        "q": "Can the NDIS fund 24 hour care at home?",
+        "a": "It can, where the NDIA accepts that support is reasonable and necessary across the whole day and night. The decision depends on assessments from health professionals showing why each part of the day needs a worker. Whether we can staff a roster like that is a separate question, which we answer case by case."
+      },
+      {
+        "q": "Do you take participants other providers have declined?",
+        "a": "Often. We look at what the participant needs, not at who has said no. If the tasks are within our scope and we can staff the hours, we take the referral. If a task is outside our scope, such as ventilator support, we tell you why in writing within one business day."
+      },
+      {
+        "q": "How is high intensity support funded in an NDIS plan?",
+        "a": "Complex care is funded mostly from Core Supports: high intensity support under Assistance with Daily Life, and nursing as a disability related health support. The NDIA price limits differ for standard and high intensity support, for nursing and for the time of day. We itemise every part in the service agreement."
+      },
+      {
+        "q": "What is the difference between active overnight and sleepover support?",
+        "a": "With active overnight support the worker is awake and working through the night. With sleepover support the worker sleeps at the home and gets up only when needed, for a limited amount of help. The NDIA prices them differently, and night staffing is usually what decides the start date for a complex roster."
+      },
+      {
+        "q": "How soon can complex care start?",
+        "a": "We reply to every complex referral within one business day. A daytime roster with a current care plan can start once workers are trained. A roster with overnight shifts or several clinical tasks takes longer, and we give you a realistic date we can keep, not the earliest one we can imagine."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "supportnetwork.com.au",
+        "note": "Gives each high intensity support (bowel care, enteral feeding, dysphagia, tracheostomy, catheter, epilepsy) its own H3 and has a referrer section listing what to include."
+      },
+      {
+        "domain": "affectivecare.com.au",
+        "note": "Covers the topic in 4257 words with per-task H3s, a rates section, training and skills requirements and a six step access guide."
+      },
+      {
+        "domain": "caredecisions.com.au",
+        "note": "Answers funding questions in depth, including out of pocket costs, budget category and how self, plan and agency managed participants can use high intensity supports."
+      },
+      {
+        "domain": "kangaroocare.com.au",
+        "note": "Carries 9 FAQs marked up with FAQPage schema and uses 'NDIS High intensity Support' verbatim in title and H1."
+      },
+      {
+        "domain": "activatedconcepts.com.au",
+        "note": "Combines 'complex care and high intensity supports' in the H1 and uses Service, BreadcrumbList and FAQPage schema despite a short 565 word page."
+      }
+    ]
+  },
+  "aiUsd": 0.1898,
+  "reportAt": "2026-12-28T23:22:01.261Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
