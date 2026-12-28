@@ -1,0 +1,1464 @@
+{
+  "pageId": "pg-83",
+  "path": "/who-we-support/mental-health-psychosocial",
+  "keyword": "ndis psychosocial support complex needs",
+  "createdAt": "2026-12-28T23:17:49.071Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595492",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+      "domain": "maplecommunity.com.au",
+      "title": "What Is The NDIS Complex Support Needs Allowance?",
+      "position": 1
+    },
+    {
+      "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+      "domain": "inclusionaustralia.org.au",
+      "title": "Complex-Support-Needs-and-Restrictive-Practices-NDIS- ...",
+      "position": 2
+    },
+    {
+      "url": "https://stride.com.au/what-we-do/ndis-support/",
+      "domain": "stride.com.au",
+      "title": "NDIS for Mental Health | Support for Psychosocial Disability",
+      "position": 3
+    },
+    {
+      "url": "https://www.mentalhealthaustralia.org.au/articles/news/getting-ndis-right-people-psychosocial-disability/",
+      "domain": "mentalhealthaustralia.org.au",
+      "title": "Getting the NDIS right for people with psychosocial disability",
+      "position": 5
+    },
+    {
+      "url": "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/",
+      "domain": "reconnectss.com.au",
+      "title": "Navigating Complex NDIS Support: Your Essential Guide",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "mental health and ndis",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis and mental health",
+      "volume": 480,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis and psychosocial disability",
+      "volume": 390,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "psychosocial disability ndis",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "psychosocial support",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis social worker",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis social workers",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "supporting your life",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis mental health support worker",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "social worker ndis",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis complex support needs pathway",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis mental health supports",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis psychiatrist",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis psychosocial",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "psychosocial support services",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "informal supports ndis",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ndis for ptsd",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ptsd ndis",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "scribble mental health",
+      "volume": 50,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tsp for all",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0263,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595492",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T23:21:20.930Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+        "domain": "maplecommunity.com.au",
+        "title": "What Is The NDIS Complex Support Needs Allowance?",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+        "domain": "inclusionaustralia.org.au",
+        "title": "Complex-Support-Needs-and-Restrictive-Practices-NDIS- ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://stride.com.au/what-we-do/ndis-support/",
+        "domain": "stride.com.au",
+        "title": "NDIS for Mental Health | Support for Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.ndisreview.gov.au/resources/fact-sheet/psychosocial-supports",
+        "domain": "ndisreview.gov.au",
+        "title": "Psychosocial supports",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.mentalhealthaustralia.org.au/articles/news/getting-ndis-right-people-psychosocial-disability/",
+        "domain": "mentalhealthaustralia.org.au",
+        "title": "Getting the NDIS right for people with psychosocial disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/",
+        "domain": "reconnectss.com.au",
+        "title": "Navigating Complex NDIS Support: Your Essential Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://abilityoptions.org.au/what-is-psychosocial-disability-and-how-can-the-ndis-help/",
+        "domain": "abilityoptions.org.au",
+        "title": "What is Psychosocial Disability & How Can the NDIS Help?",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://anchoredcare.com.au/service/complex-support-needs-physical-psychosocial/",
+        "domain": "anchoredcare.com.au",
+        "title": "Complex Care | NDIS Disability Service Providers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.aihw.gov.au/mental-health/topic-areas/community-based-services/psychosocial-disability-support",
+        "domain": "aihw.gov.au",
+        "title": "Psychosocial disability support - Mental health - AIHW",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.mmtcare.com.au/support-psychosocial-support",
+        "domain": "mmtcare.com.au",
+        "title": "Psychosocial Disability Support NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.hihvic.com.au/how-the-ndis-supports-people-with-complex-needs-and-where-specialist-support-comes-in",
+        "domain": "hihvic.com.au",
+        "title": "How the NDIS Supports People with Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://maplecommunity.com.au/5-signs-you-may-need-complex-ndis-support/",
+        "domain": "maplecommunity.com.au",
+        "title": "5 Signs You May Need Complex NDIS Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.ndiscommission.gov.au/workforce/your-career-disability/career-development/i-want-focus-specific-type-support/support",
+        "domain": "ndiscommission.gov.au",
+        "title": "Support for psychosocial disability",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.csbs.com.au/faqs/high-complex-needs-faqs/",
+        "domain": "csbs.com.au",
+        "title": "High Complex Needs FAQ's",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.kismet.healthcare/guides/ndis/ndis-mental-health",
+        "domain": "kismet.healthcare",
+        "title": "NDIS and Mental Health: Psychosocial Disability, Evidence ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.livebig.com.au/news/supporting-participants-with-psychosocial-disability-a-multidisciplinary-approach/",
+        "domain": "livebig.com.au",
+        "title": "Supporting Participants with Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://togetherweheal.com.au/psychosocial-disability-ndis/",
+        "domain": "togetherweheal.com.au",
+        "title": "Psychosocial Disability NDIS: Complete Guide to Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.health.gov.au/our-work/commonwealth-psychosocial-support-program?language=en",
+        "domain": "health.gov.au",
+        "title": "Commonwealth Psychosocial Support Program",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.carechoice.com.au/complex-care/",
+        "domain": "carechoice.com.au",
+        "title": "Complex Care and High-Intensity Support - CareChoice",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://mycareliving.com.au/ndis-for-mental-health-and-psychosocial-disability/",
+        "domain": "mycareliving.com.au",
+        "title": "NDIS for Mental Health and Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.osanability.com.au/ndis/understanding-complex-care-needs-in-the-ndis/",
+        "domain": "osanability.com.au",
+        "title": "Understanding Complex Care Needs in the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.cohealth.org.au/our-services/using-our-services/exceptionally-complex-support-needs-program/",
+        "domain": "cohealth.org.au",
+        "title": "Exceptionally complex support needs program",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.homecaring.com.au/complex-care/",
+        "domain": "homecaring.com.au",
+        "title": "Complex care at home for NDIS and aged care",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.independenceaustralia.com.au/ndis/what-is-complex-care/",
+        "domain": "independenceaustralia.com.au",
+        "title": "What is complex care and SIL?",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.ndis.gov.au/media/8690/download?attachment",
+        "domain": "ndis.gov.au",
+        "title": "This document was released under the Freedom of ...",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.disabilitysupportguide.com.au/talking-disability/ndis-complex-support-a-participants-guide-to-high-needs-care",
+        "domain": "disabilitysupportguide.com.au",
+        "title": "NDIS Complex Support: a participant's guide to high-needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://grattan.edu.au/news/a-better-way-to-help-people-with-psychosocial-disability/",
+        "domain": "grattan.edu.au",
+        "title": "A better way to help people with psychosocial disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.complexcare.com.au/ndis-services/",
+        "domain": "complexcare.com.au",
+        "title": "NDIS Services - Complex Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://mhrm.mhcc.org.au/chapters/12-the-national-disability-insurance-scheme-ndis/12e-services-and-supports/",
+        "domain": "mhrm.mhcc.org.au",
+        "title": "Chapter 12 Section E: Services and Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://enableability.com.au/your-guide-to-psychosocial-disability-support-under-the-ndis/",
+        "domain": "enableability.com.au",
+        "title": "What actually counts as psychosocial disability under NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://idmhconnect.health/i-am-professional/working-diverse-groups/people-complex-needs",
+        "domain": "idmhconnect.health",
+        "title": "People with complex needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://findingnorth.org.au/get-help/ndis/",
+        "domain": "findingnorth.org.au",
+        "title": "NDIS for Mental Health",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://supportnetwork.com.au/ndis-complex-care-a-complete-guide-to-funding-support/",
+        "domain": "supportnetwork.com.au",
+        "title": "NDIS Complex Care: A Complete Guide to Funding ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://carevo.com.au/conditions/psychosocial-disability",
+        "domain": "carevo.com.au",
+        "title": "Psychosocial Disability - NDIS mental health support",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://aptos.com.au/support-coordination-for-people-with-psychosocial-disabilities-ndis-and-mental-health/",
+        "domain": "aptos.com.au",
+        "title": "Psychosocial Disability & the NDIS | Mental Health Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://extraordinaryabilities.com.au/what-are-complex-support-needs-in-the-ndis/",
+        "domain": "extraordinaryabilities.com.au",
+        "title": "What Are Complex Support Needs in the NDIS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://careau.com.au/ndis-psychosocial-disability-eligibility-melbourne/",
+        "domain": "careau.com.au",
+        "title": "NDIS Psychosocial Disability Criteria & Eligibility",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://braveminds.net.au/blog/ndis-psychosocial-disability-guide",
+        "domain": "braveminds.net.au",
+        "title": "NDIS Psychosocial Disability Guide for Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://complexpsychology.com.au/services/pbs/",
+        "domain": "complexpsychology.com.au",
+        "title": "Positive Behaviour Support (PBS)",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://therapiasupport.com.au/complex-support-needs/",
+        "domain": "therapiasupport.com.au",
+        "title": "Complex Support Needs NDIS Melbourne | Therapia",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://westvicphn.com.au/health-professionals/health-topics/mental-health-care/psychosocial-supports/psychosocial-support-through-the-ndis/",
+        "domain": "westvicphn.com.au",
+        "title": "Psychosocial Support Through the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.conceptcare.com.au/navigating-ndis-and-complex-care-services/",
+        "domain": "conceptcare.com.au",
+        "title": "Navigating NDIS and Complex Care Services: What You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://abilitysupportplus.com.au/ndis-complex-support-needs-funding/",
+        "domain": "abilitysupportplus.com.au",
+        "title": "NDIS Complex Support Needs Funding: Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://supportd.com.au/glossary/complex-support-needs",
+        "domain": "supportd.com.au",
+        "title": "Complex support needs and the NDIS complex support pathway",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://careable.com.au/services/psychosocial-support",
+        "domain": "careable.com.au",
+        "title": "Psychosocial Disability Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.sane.org/information-and-resources/the-sane-blog/mental-illness/psychosocial-disability-and-barriers-to-ndis-access",
+        "domain": "sane.org",
+        "title": "Psychosocial disability and barriers to NDIS access",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://nwmphn.org.au/our-work/mental-health/psychosocial-supports/",
+        "domain": "nwmphn.org.au",
+        "title": "Psychosocial supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.csbs.com.au/services/ndis-supports-for-high-complex-needs/",
+        "domain": "csbs.com.au",
+        "title": "NDIS Supports for High & Complex Needs in SIL",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://montsunssc.com.au/understanding-psychosocial-disability-and-ndis-support-options/",
+        "domain": "montsunssc.com.au",
+        "title": "Understanding Psychosocial Disability and NDIS Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://compasscare.net.au/severe-psychosocial-disabilities/",
+        "domain": "compasscare.net.au",
+        "title": "Severe Psychosocial Disability Support in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://maplecommunity.com.au/supporting-people-with-ndis-complex-needs-comprehensive-complex-care-services/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Support Needs Pathway Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://hildacare.com.au/our-services/psychosocial-disability-support/",
+        "domain": "hildacare.com.au",
+        "title": "NDIS Psychosocial Disability Support Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://myplanmanager.com.au/psychosocial-disability-explained/",
+        "domain": "myplanmanager.com.au",
+        "title": "Psychosocial disability explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://enrichmentcare.com.au/disability-support/complex-needs-support/",
+        "domain": "enrichmentcare.com.au",
+        "title": "Complex Needs NDIS Support Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://helpathandsupport.com.au/psychosocial-disability-support/",
+        "domain": "helpathandsupport.com.au",
+        "title": "Psychosocial Disability NDIS Support | Practical Daily ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://superiorqualitycare.com.au/supporting-complex-needs",
+        "domain": "superiorqualitycare.com.au",
+        "title": "Supporting NDIS Participants With Complex Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://hyrecoordination.com.au/ndis-complex-support-needs/",
+        "domain": "hyrecoordination.com.au",
+        "title": "NDIS Complex Support Needs: What It Means and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://providers.dffh.vic.gov.au/program-requirements-children-complex-disability-support-needs-victoria",
+        "domain": "providers.dffh.vic.gov.au",
+        "title": "DFFH Providers website",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://mycarelinkau.com/conditions/psychosocial-disability",
+        "domain": "mycarelinkau.com",
+        "title": "NDIS Psychosocial Disability Support - My Care Link Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.myalliedhealthspace.org/resources/assisting-people-with-psychosocial-disability-to-access-the-ndis-a-guide-for-commonwealth-funded-community-mental-health-service-providers.",
+        "domain": "myalliedhealthspace.org",
+        "title": "Assisting people with psychosocial disability to access the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://carestepsaustralia.com.au/blog/ndis-support-psychosocial-disability",
+        "domain": "carestepsaustralia.com.au",
+        "title": "NDIS Support for Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.mackillop.org.au/programs/parenting-children-with-complex-disability-program",
+        "domain": "mackillop.org.au",
+        "title": "Parenting Children with Complex Disability Program",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://complexconnect.com.au/specialist-coordination",
+        "domain": "complexconnect.com.au",
+        "title": "Specialist Support Coordination Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://huntercaregroup.org/psychosocial-supports/",
+        "domain": "huntercaregroup.org",
+        "title": "NDIS Psychosocial Supports In NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://likefamily.com.au/blog/ndis-for-mental-health-understanding-and-accessing-support/",
+        "domain": "likefamily.com.au",
+        "title": "NDIS for mental health: Understanding and accessing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://victorcare.com.au/living-with-a-psychosocial-disability-daily-challenges-and-support-strategies/",
+        "domain": "victorcare.com.au",
+        "title": "Living with a Psychosocial Disability | NDIS Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://you-connect.com.au/understanding-complex-care-supports/",
+        "domain": "you-connect.com.au",
+        "title": "Understanding Complex Care Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.earlystartaustralia.com.au/service/psychosocial-disability/",
+        "domain": "earlystartaustralia.com.au",
+        "title": "Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.arksc.org/blog/psychosocial-disabilities-and-the-ndis",
+        "domain": "arksc.org",
+        "title": "Psychosocial Disabilities & the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://crescentcare.org.au/blog/ndis-psychosocial-disability-support",
+        "domain": "crescentcare.org.au",
+        "title": "NDIS Psychosocial Disability: How to Get Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://vocal.media/lifehack/how-can-ndis-help-people-with-complex-support-needs-live-better",
+        "domain": "vocal.media",
+        "title": "How Can NDIS Help People With Complex Support Needs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.achora.com.au/blog/ndis-mental-health-support/",
+        "domain": "achora.com.au",
+        "title": "NDIS Mental Health Support: Psychosocial Disability ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://infinitesupport.com.au/blog/ndis-psychosocial-disability-support-what-is-funded",
+        "domain": "infinitesupport.com.au",
+        "title": "NDIS Psychosocial Disability Support: What Is Funded?",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.perthdisabilityservices.com.au/what-is-psychosocial-support-a-guide-for-ndis-participants-2/",
+        "domain": "perthdisabilityservices.com.au",
+        "title": "What Is Psychosocial Support? A Guide for NDIS Participants",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://mycarespace.com.au/resources/accessing-ndis-mental-health-or-psychosocial-disability",
+        "domain": "mycarespace.com.au",
+        "title": "Accessing the NDIS with Mental Health or Psychosocial ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://careandconnects.com.au/how-we-help/psychosocial-support/",
+        "domain": "careandconnects.com.au",
+        "title": "Psychosocial Disability Supports",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://psupportservices.com.au/services/ndis-complex-support-needs-pathway/",
+        "domain": "psupportservices.com.au",
+        "title": "NDIS Complex Support Needs Program - PSS",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.ndis.gov.au/participants/using-your-funding/ndis-support-budgets-and-types",
+        "domain": "ndis.gov.au",
+        "title": "NDIS support budgets and types",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www.leapin.com.au/news/psychosocial-disability-and-the-ndis/",
+        "domain": "leapin.com.au",
+        "title": "Psychosocial disability and the NDIS.",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.leapin.com.au/news/psychosocial-disability-and-the-ndis/",
+        "domain": "leapin.com.au",
+        "title": "Psychosocial disability and the NDIS.",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://thesaltfoundation.org.au/ndis-blog/mental-health/examples-of-psychosocial-disability/",
+        "domain": "thesaltfoundation.org.au",
+        "title": "Examples of Psychosocial Disability and NDIS Funding",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.novida.com.au/blog/ndis-access-for-psychosocial-disability",
+        "domain": "novida.com.au",
+        "title": "NDIS access for psychosocial disability - Novida",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://clickability.com.au/blog/psychosocial-disability-and-the-ndis/",
+        "domain": "clickability.com.au",
+        "title": "Psychosocial Disability and the NDIS",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://enrichmentcare.com.au/disability-support/psychosocial-disability-support/",
+        "domain": "enrichmentcare.com.au",
+        "title": "Psychosocial Disability Support & NDIS Workers",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://maplecommunity.com.au/core-supports/complex-care/",
+        "domain": "maplecommunity.com.au",
+        "title": "NDIS Complex Care Support for High Intensity Needs",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://legacycare.com.au/psychosocial-disability/",
+        "domain": "legacycare.com.au",
+        "title": "NDIS Support for Psychosocial Disability | Legacy Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://ndhs.au/services/psychosocial-support",
+        "domain": "ndhs.au",
+        "title": "NDIS Psychosocial Disability Support | NDHS",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://aptos.com.au/ndis-and-mental-health-understanding-psychosocial-disability-support/",
+        "domain": "aptos.com.au",
+        "title": "Psychosocial Disability & the NDIS | Mental Health Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.betterlifecareservices.com.au/ndis-guide/mental-health-and-psychosocial-disability-in-ndis",
+        "domain": "betterlifecareservices.com.au",
+        "title": "NDIS Mental Health & Psychosocial Disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://aptos.com.au/ndis-and-mental-health-understanding-psychosocial-disability-support/",
+        "domain": "aptos.com.au",
+        "title": "Psychosocial Disability & the NDIS | Mental Health Support ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://stride.com.au/articles/accessing-psychosocial-support-through-ndis/",
+        "domain": "stride.com.au",
+        "title": "Psychosocial Support: How NDIS can help you access it - Stride",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.disabilityinsights.com.au/articles/psychosocial-disability-and-the-ndis-a-comprehensive-guide/",
+        "domain": "disabilityinsights.com.au",
+        "title": "Psychosocial Disability and the NDIS - A Comprehensive Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.complexcss.com.au/services",
+        "domain": "complexcss.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://carevo.com.au/blog/ndis-support-for-psychosocial-disability",
+        "domain": "carevo.com.au",
+        "title": "NDIS Support for Psychosocial Disability 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.circlesc.com.au/resources/ndis-complex-care-a-guide-for-support-coordinators",
+        "domain": "circlesc.com.au",
+        "title": "NDIS Complex Care: A Guide for Support Coordinators",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.allied.org.au/improving_the_ndis_for_people_with_psychosocial_disability",
+        "domain": "allied.org.au",
+        "title": "Improving the NDIS for people with psychosocial disability",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://compasscare.net.au/ndis-eligibility-criteria-for-psychosocial-disability/",
+        "domain": "compasscare.net.au",
+        "title": "NDIS eligibility criteria for psychosocial disability.",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.kc3supports.com.au/service/ndis-psychosocial",
+        "domain": "kc3supports.com.au",
+        "title": "Psychosocial Disability Support Services | KC3 Supports",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://maplecommunity.com.au/complex-support-needs-allowance/",
+    "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+    "https://stride.com.au/what-we-do/ndis-support/",
+    "https://www.mentalhealthaustralia.org.au/articles/news/getting-ndis-right-people-psychosocial-disability/",
+    "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/"
+  ],
+  "chosenAt": "2026-12-28T23:21:21.457Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/who-we-support/mental-health-psychosocial",
+    "ok": true,
+    "title": "NDIS Psychosocial Support, Complex Needs | Abundance",
+    "meta": "NDIS psychosocial support in Sydney and Perth for people with complex mental health needs: daily living, community access and consistent workers.",
+    "h1": "NDIS Psychosocial Support for Complex Mental Health Needs",
+    "headings": [
+      "H1: NDIS Psychosocial Support for Complex Mental Health Needs",
+      "H2: What NDIS psychosocial support is",
+      "H2: How we support recovery",
+      "H3: Daily living and routine",
+      "H3: Getting to appointments and into the community",
+      "H3: When physical health needs sit alongside",
+      "H2: Psychosocial support, recovery coaching or clinical care?",
+      "H2: Workers who stay",
+      "H2: Funding psychosocial support",
+      "H2: Starting support, including after a hospital stay",
+      "H2: First meetings and building trust",
+      "H2: When someone is unwell: escalation and crisis services",
+      "H2: Reviewing goals",
+      "H2: Where we provide psychosocial support",
+      "H2: Psychosocial support questions"
+    ],
+    "words": 1510,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://maplecommunity.com.au/complex-support-needs-allowance/",
+      "ok": true,
+      "title": "What Is The NDIS Complex Support Needs Allowance? | Maple",
+      "meta": "Learn how the NDIS supports people with complex disability needs. Explore the Complex Support Needs Pathway, eligibility and funding options.",
+      "h1": "What Is The NDIS Complex Support Needs Allowance?",
+      "headings": [
+        "H2: What Is The NDIS Complex Support Needs Allowance?",
+        "H1: What Is The NDIS Complex Support Needs Allowance?",
+        "H2: Who Has Complex Support Needs?",
+        "H2: Is There an Actual Complex Care “Allowance”?",
+        "H2: What Kind of Supports Are Available?",
+        "H2: Putting You First",
+        "H2: Need Help Navigating Complex NDIS Supports?",
+        "H3: Latest news",
+        "H3: Video tours: step inside our Stanmore and Campbelltown SIL homes",
+        "H3: Ross&#8217;s story: 9 years with Maple",
+        "H3: Changing NDIS providers: your service agreement, notice periods and 5 steps"
+      ],
+      "words": 677,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.inclusionaustralia.org.au/wp-content/uploads/2023/10/Complex-Support-Needs-and-Restrictive-Practices-NDIS-Review-Background-Paper-Easy-Read.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 20120,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://stride.com.au/what-we-do/ndis-support/",
+      "ok": true,
+      "title": "NDIS for Mental Health | Support for Psychosocial Disability",
+      "meta": "Expert NDIS mental health support. Stride helps people with psychosocial disability live with purpose and confidence.",
+      "h1": "NDIS support",
+      "headings": [
+        "H3: Services",
+        "H3: Who we help",
+        "H3: What we do",
+        "H3: About",
+        "H4: Commonly searched",
+        "H4: Pages",
+        "H1: NDIS support",
+        "H2: Overview",
+        "H4: Who is NDIS support for?",
+        "H4: What can Stride help me with?",
+        "H4: How do I get started?",
+        "H2: NDIS Supported Independent Living (SIL)",
+        "H2: Find NDIS SIL vacancies near you",
+        "H5: Stay up-to-date",
+        "H2: Quarterly updates, stories and news from the Stride community."
+      ],
+      "words": 828,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "ImageObject",
+        "PostalAddress",
+        "ContactPoint"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.mentalhealthaustralia.org.au/articles/news/getting-ndis-right-people-psychosocial-disability/",
+      "ok": true,
+      "title": "Getting the NDIS right for people with psychosocial disability | Mental Health Australia",
+      "meta": "",
+      "h1": "Getting the NDIS right for people with psychosocial disability",
+      "headings": [
+        "H1: Getting the NDIS right for people with psychosocial disability",
+        "H4: Feature Story by Frank Quinlan Chief Executive Officer Mental Health Council of Australia",
+        "H4: What is Psychosocial Disability?",
+        "H3: Key challenges",
+        "H4: Possible solutions",
+        "H4: Conclusion"
+      ],
+      "words": 2662,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 1
+    },
+    {
+      "url": "https://reconnectss.com.au/navigating-complex-ndis-support-your-essential-guide/",
+      "ok": true,
+      "title": "Navigating Complex NDIS Support: Your Essential Guide to Care Options",
+      "meta": "Discover essential care options and expert guidance for navigating the complex NDIS support. Read the article to empower your choices today.",
+      "h1": "Navigating Complex NDIS Support: Your Essential Guide",
+      "headings": [
+        "H1: Navigating Complex NDIS Support: Your Essential Guide",
+        "H2: Quick Answer",
+        "H2: Key Takeaways",
+        "H1: Mental Health Support in Complex Care",
+        "H1: Daily Support and Care for Complex Needs",
+        "H1: NDIS Complex Support Services",
+        "H1: Independent Living and Long Term Support",
+        "H1: Frequently Asked Questions",
+        "H3: What is complex NDIS support?",
+        "H3: Who delivers complex care?",
+        "H3: Does NDIS fund complex care?",
+        "H3: What is specialist support coordination?",
+        "H3: Can mental health conditions be part of complex care?",
+        "H1: Final Thoughts",
+        "H2: You May Also Like",
+        "H2: NDIS Provider Devonport: Services and How to Get Started",
+        "H2: What the October 2026 Funding Reset Means for Your Plan (and NDIS Funding Changes 2027)",
+        "H4: Search",
+        "H4: Search by Categories",
+        "H4: Close",
+        "H3: Book a Free 1:1 Consultation With Our NDIS Expert",
+        "H2: Book Consultation",
+        "H4: Close"
+      ],
+      "words": 1716,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "This page already covers NDIS psychosocial support for complex needs in more practical depth than the ranking competitors, with 1,510 words, 6 FAQs and a comparison table. Most ranking pages are general explainers or advocacy pieces. The biggest gaps are zero schema (every commercial competitor carries 8 to 12 types), the exact keyword not appearing in one sentence, and a few supporting terms not yet used.",
+    "scoreNow": 73,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 22,
+        "max": 25,
+        "reason": "The page covers what psychosocial support is, daily living, community access, physical health, funding, starting, escalation and reviews, which is more than any of the 5 competitors. It does not yet mention the complex support needs pathway that 2 competitors (Maple, Reconnect) discuss."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "The page uses 'NDIS psychosocial support', 'psychosocial support worker' and 'NDIS mental health support', but the primary phrase never appears inside one sentence. 'ndis mental health support worker' (90) and 'psychosocial support services' (70) are absent."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 visible FAQs, against 0 on 4 competitors and 5 question headings on Reconnect. There are no FAQs on cost, start time or who the support suits."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "At 1,510 words the page beats Maple (677) and Stride (828) and is close to Reconnect (1,716). It is specific on funding changes, crisis lines and the handover process."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "There are 12 H2s, 3 H3s and 1 comparison table, against 0 to 1 tables across competitors. Question-style headings are limited to one H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while Maple (12 types), Reconnect (8) and Stride (11) all carry BreadcrumbList, Organization or Article markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The NDIS registration ID 4-JCLD6XE is shown. The page does not state the 10 years in business and has no reviews or named clinical oversight."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of NDIS psychosocial support",
+        "evidence": "H2: What NDIS psychosocial support is"
+      },
+      {
+        "topic": "Daily living and routine support",
+        "evidence": "H3: Daily living and routine"
+      },
+      {
+        "topic": "Community access and appointments",
+        "evidence": "H3: Getting to appointments and into the community"
+      },
+      {
+        "topic": "Physical health needs alongside mental health",
+        "evidence": "H3: When physical health needs sit alongside"
+      },
+      {
+        "topic": "Psychosocial support vs recovery coaching vs clinical care comparison table",
+        "evidence": "H2: Psychosocial support, recovery coaching or clinical care?"
+      },
+      {
+        "topic": "Consistent workers",
+        "evidence": "H2: Workers who stay"
+      },
+      {
+        "topic": "Funding from Core Supports and the October 2026 change",
+        "evidence": "H2: Funding psychosocial support"
+      },
+      {
+        "topic": "Starting after a hospital stay",
+        "evidence": "H2: Starting support, including after a hospital stay"
+      },
+      {
+        "topic": "Crisis and escalation safeguards",
+        "evidence": "H2: When someone is unwell: escalation and crisis services"
+      },
+      {
+        "topic": "Service area Sydney and Perth",
+        "evidence": "H2: Where we provide psychosocial support"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary keyword inside one sentence in the opening",
+        "why": "The page's own head term is not in copy as a phrase or close variant. It is the core commercial target.",
+        "keywords": [
+          "ndis psychosocial support complex needs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema (Service, BreadcrumbList, FAQPage, Organization)",
+        "why": "3 of 5 competitors carry 8 to 12 schema types. The page has none.",
+        "keywords": [
+          "ndis psychosocial support complex needs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "What an NDIS mental health support worker does",
+        "why": "Commercial provider-selection term with 90 searches. The page talks about workers but never uses the phrase.",
+        "keywords": [
+          "ndis mental health support worker",
+          "psychosocial support worker"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Psychosocial disability and NDIS access",
+        "why": "390 searches each for the psychosocial disability NDIS terms. The page explains access in one paragraph but not as a question-led section.",
+        "keywords": [
+          "psychosocial disability ndis",
+          "ndis and psychosocial disability",
+          "ndis psychosocial"
+        ],
+        "volume": 390,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "NDIS and mental health: what is and is not funded",
+        "why": "480 searches. The FAQ answers it briefly, and Mental Health Australia and Stride cover it at length.",
+        "keywords": [
+          "mental health and ndis",
+          "ndis and mental health",
+          "ndis mental health supports"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Psychosocial support services list",
+        "why": "70 searches. Services are spread across H3s with no single summary line using the term.",
+        "keywords": [
+          "psychosocial support services",
+          "psychosocial support"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Years of experience as a trust signal",
+        "why": "The business has 10 years in operation. Competitors such as Maple show tenure stories.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Complex support needs pathway mention",
+        "why": "70 searches. Maple and Reconnect explain complex needs. The topic sits closest to the complex care blog.",
+        "keywords": [
+          "ndis complex support needs pathway"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Conditions that can lead to psychosocial disability, such as PTSD",
+        "why": "50 searches each. Examples help searchers recognise their situation.",
+        "keywords": [
+          "ndis for ptsd",
+          "ptsd ndis"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "ndis psychosocial support complex needs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, H1 and the first sentence"
+      },
+      {
+        "keyword": "ndis mental health support worker",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Workers who stay section"
+      },
+      {
+        "keyword": "psychosocial disability ndis",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What NDIS psychosocial support is section"
+      },
+      {
+        "keyword": "ndis and psychosocial disability",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "psychosocial support",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 and body"
+      },
+      {
+        "keyword": "ndis and mental health",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on what the NDIS covers"
+      },
+      {
+        "keyword": "mental health and ndis",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Funding section"
+      },
+      {
+        "keyword": "ndis mental health supports",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "How we support recovery intro"
+      },
+      {
+        "keyword": "psychosocial support services",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "How we support recovery intro"
+      },
+      {
+        "keyword": "ndis psychosocial",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and body"
+      },
+      {
+        "keyword": "ndis for ptsd",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What NDIS psychosocial support is section"
+      }
+    ],
+    "recommended": {
+      "title": "NDIS Psychosocial Support Complex Needs Sydney | Abundance",
+      "meta": "NDIS psychosocial support in Sydney for people with complex needs: daily living, community access, consistent workers and nurse support for physical health.",
+      "h1": "NDIS Psychosocial Support for Complex Needs and Mental Health"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Hero and opening paragraph",
+        "what": "Open with one sentence that states Abundance Healthcare Group provides NDIS psychosocial support for complex needs in Sydney. Then keep the existing definition."
+      },
+      {
+        "action": "improve",
+        "section": "What NDIS psychosocial support is",
+        "what": "Add a short answer-first paragraph on how psychosocial disability NDIS access works. Name example conditions such as PTSD without claiming outcomes."
+      },
+      {
+        "action": "improve",
+        "section": "How we support recovery",
+        "what": "Add one lead sentence that summarises our psychosocial support services and NDIS mental health supports: daily living, community access and nurse-managed physical health."
+      },
+      {
+        "action": "improve",
+        "section": "Workers who stay",
+        "what": "Describe what an NDIS mental health support worker does on a typical visit. Add the 10 years in business as experience evidence."
+      },
+      {
+        "action": "improve",
+        "section": "Funding psychosocial support",
+        "what": "Add a plain sentence on how mental health and NDIS funding split. The NDIS funds daily living and participation supports, and the health system funds treatment."
+      },
+      {
+        "action": "add",
+        "section": "Is psychosocial support right for complex needs?",
+        "what": "Add a short scenario set: after a hospital stay, mental illness alongside diabetes or wounds, and a support breakdown with a previous provider. Each scenario should carry a direct answer. For high intensity care, mention it briefly and link to /who-we-support/complex-high-intensity."
+      },
+      {
+        "action": "improve",
+        "section": "Reviewing goals",
+        "what": "Mention the complex support needs pathway in one sentence. Mention it briefly and link to /blog/what-complex-care-means-ndis-plan rather than explaining it here."
+      },
+      {
+        "action": "improve",
+        "section": "Where we provide psychosocial support",
+        "what": "Mention it briefly and link to /locations-nsw for Sydney coverage and /locations/wa for Perth. Do not target those location terms here."
+      },
+      {
+        "action": "improve",
+        "section": "Psychosocial support questions",
+        "what": "Add FAQs on cost and funding, how quickly support starts, and who the support suits. Keep every answer answer-first in 40 to 60 words."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service (areaServed Sydney and Perth, no street address), BreadcrumbList, Organization and FAQPage schema. The FAQPage markup must mirror the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is NDIS psychosocial support for?",
+        "a": "It is for people whose mental health condition has become a lasting disability that affects daily life. Abundance Healthcare Group provides it in Sydney and Perth for people with complex needs, including those who also live with a physical health condition such as diabetes, continence needs or wounds."
+      },
+      {
+        "q": "How is psychosocial support funded under the NDIS?",
+        "a": "It is funded from the NDIS Core Supports budget. Assistance with Daily Life covers help at home, and Assistance with Social, Economic and Community Participation covers getting out. We charge within the NDIA's current price limits. Check your balance with your plan manager or coordinator before planning regular outings."
+      },
+      {
+        "q": "How quickly can psychosocial support start?",
+        "a": "We reply on capacity within one business day. Support can start once we have met the person and agreed a routine. After an inpatient stay, starting before or on the day of discharge helps the first weeks at home go more smoothly, and we work to the ward's handover."
+      },
+      {
+        "q": "Will I have the same support worker each time?",
+        "a": "We keep teams small and stable and choose each psychosocial support worker for patience and reliability as well as skills. When a worker has to change, we introduce the new person alongside the familiar one first, wherever the roster allows, so trust is not lost."
+      },
+      {
+        "q": "Can you support both mental health and physical health needs?",
+        "a": "Yes. Support workers help with daily living and community access, and our nurses manage physical health needs such as diabetes, continence or wound care under the same plan. That means one team sees the whole person rather than several separate services."
+      },
+      {
+        "q": "Do you provide clinical mental health treatment or crisis care?",
+        "a": "No. We do not diagnose, provide therapy or prescribe, and we are not a crisis service. We work alongside the person's psychiatrist, psychologist, GP or community mental health team. If someone is at immediate risk, workers call triple zero and report to the coordinator the same day."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "maplecommunity.com.au",
+        "note": "Uses rich schema (Article, Organization, Person, BreadcrumbList) and directly explains complex support needs and what supports are available."
+      },
+      {
+        "domain": "stride.com.au",
+        "note": "Its title targets 'NDIS for Mental Health' and 'Psychosocial Disability' head terms directly, and it carries Organization contact schema."
+      },
+      {
+        "domain": "reconnectss.com.au",
+        "note": "Leads with a Quick Answer and Key Takeaways block and has 5 question headings on complex care, giving answer engines liftable text."
+      },
+      {
+        "domain": "mentalhealthaustralia.org.au",
+        "note": "Offers 2,662 words of authoritative context on psychosocial disability and NDIS challenges, which builds topical depth around the psychosocial disability terms."
+      },
+      {
+        "domain": "inclusionaustralia.org.au",
+        "note": "Its long Easy Read background paper on complex support needs ranks on sheer depth and authority, not on commercial intent."
+      }
+    ]
+  },
+  "aiUsd": 0.1778,
+  "reportAt": "2026-12-28T23:22:22.271Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
